@@ -1,0 +1,60 @@
+{"item_id": "97b50722953ec96a", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds an option to delete automations from the frontend."}
+{"item_id": "df353022c41e312b", "verdict": "not_shipped", "cid": null, "reason": "Update entities for devices do not provide Supervisor installation on Raspbian."}
+{"item_id": "a2bb7110acf15095", "verdict": "not_shipped", "cid": null, "reason": "Sensibo Pure Boost is unrelated to a Pure Jongo speaker integration request."}
+{"item_id": "100add53130c40eb", "verdict": "not_shipped", "cid": null, "reason": "No candidates listed; Edimax SP 1101 switch support was not delivered."}
+{"item_id": "c009a494bcc0647c", "verdict": "not_shipped", "cid": null, "reason": "No candidates listed; no bistable switch behaviour option was delivered."}
+{"item_id": "fba9d8b48ddbb1a3", "verdict": "not_shipped", "cid": null, "reason": "Entity naming standardization project does not add multi-language entity aliases."}
+{"item_id": "180f2f0815551da6", "verdict": "not_shipped", "cid": null, "reason": "No candidates listed; SmartMote remote support was not delivered."}
+{"item_id": "38ad982ec098d653", "verdict": "not_shipped", "cid": null, "reason": "Update entities for other integrations do not update the tuyaapi library."}
+{"item_id": "2a596c48bd7742d4", "verdict": "not_shipped", "cid": null, "reason": "Automation editor improvements do not add derived or inherited automations and scripts."}
+{"item_id": "3c24a8b312d602fb", "verdict": "not_shipped", "cid": null, "reason": "No candidate changes utility meter cycles or adds rolling utility meter windows."}
+{"item_id": "550d424f7d8220fe", "verdict": "not_shipped", "cid": null, "reason": "Generic camera preview is not template support for the MJPEG IP camera."}
+{"item_id": "2e17f9ee153e79f8", "verdict": "not_shipped", "cid": null, "reason": "No candidate runs Home Assistant on Android TV or improves Android TV integration."}
+{"item_id": "b4ed285c9b7677a9", "verdict": "not_shipped", "cid": null, "reason": "Entity naming project does not add friendly names for Steam sensor entities."}
+{"item_id": "8ce534233b6f2009", "verdict": "not_shipped", "cid": null, "reason": "Sensor additions are for devices; no derivative sensor helper is delivered here."}
+{"item_id": "076a39089f34a083", "verdict": "not_shipped", "cid": null, "reason": "Alexa routine triggers from buttons do not expose input_button to Google Assistant."}
+{"item_id": "ba80630dd12e400e", "verdict": "not_shipped", "cid": null, "reason": "LED BLE covers Bluetooth LEDs, not the LEDENET wifi RGB LED controller."}
+{"item_id": "4e7863d00688b497", "verdict": "not_shipped", "cid": null, "reason": "Sensibo split timers do not add a configurable frontend for the timer component."}
+{"item_id": "5e42a60242714c6b", "verdict": "not_shipped", "cid": null, "reason": "Fully Kiosk items share a word only; nothing disables Wemo discovery fully."}
+{"item_id": "8189b6c950c04be2", "verdict": "not_shipped", "cid": null, "reason": "No candidate lets the Ruckus tracker track only selected devices."}
+{"item_id": "f2a0ed68cc028b28", "verdict": "not_shipped", "cid": null, "reason": "Alexa routine triggers and Prusa buttons do not add a toggle button entity."}
+{"item_id": "1973bbcdd80e592a", "verdict": "not_shipped", "cid": null, "reason": "No candidate rescans or retries entities that are temporarily unreachable."}
+{"item_id": "4b0d0de6c56add85", "verdict": "not_shipped", "cid": null, "reason": "Generic ESPHome suggestion is not delivered; update entities listed are for other integrations."}
+{"item_id": "2c8b35f5a6a7309c", "verdict": "not_shipped", "cid": null, "reason": "Network settings and UPnP discovery do not add Extron serial protocol support."}
+{"item_id": "ef271055ce32050e", "verdict": "partial", "cid": 3, "reason": "Netatmo now supports Legrand devices, related to Legrand Home+ shutters; Schneider meter absent."}
+{"item_id": "6280b5042906d843", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds play/pause control for Vizio SmartCast media players."}
+{"item_id": "919a4ba1d312358f", "verdict": "not_shipped", "cid": null, "reason": "Kelvin color temperatures and state colors do not address working with RGBW colors."}
+{"item_id": "e1179b0b302d4b5b", "verdict": "not_shipped", "cid": null, "reason": "Background naming standardization project does not let users change entity names as asked."}
+{"item_id": "0772ec5f6a3ac1c5", "verdict": "not_shipped", "cid": null, "reason": "No candidate derives device location from router wifi signal strength."}
+{"item_id": "01d05153148070ef", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds a Noon Home lighting integration."}
+{"item_id": "a697245289fd4c82", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds confirmation or safety lock for button and switch presses."}
+{"item_id": "c602eff3e8691b87", "verdict": "not_shipped", "cid": null, "reason": "No candidate splits known_devices.yaml or changes its include handling."}
+{"item_id": "d7a1f56516d001a5", "verdict": "not_shipped", "cid": null, "reason": "Unique ID support added to other integrations, not to Frontier Silicon radio."}
+{"item_id": "f21f16cb7852f688", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds a momentary button or pulsed switch to Lovelace."}
+{"item_id": "9a9e7d8d9411cf38", "verdict": "not_shipped", "cid": null, "reason": "No candidate lets disabled helpers be re-enabled without restarting Home Assistant."}
+{"item_id": "086cb8f0cc5a8b3c", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds a CS:GO game state integration or Inventor AC support."}
+{"item_id": "e9838a9e432c7e4a", "verdict": "not_shipped", "cid": null, "reason": "SwitchBot bulb support does not give instant feedback on light sliders."}
+{"item_id": "1602e58c1236c803", "verdict": "not_shipped", "cid": null, "reason": "Finding the right integration does not clearly add filtering by local or cloud classifiers."}
+{"item_id": "aa2c4f37c33a464f", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds template support for REST sensor json_attributes_path."}
+{"item_id": "b5d748c58487d8fc", "verdict": "not_shipped", "cid": null, "reason": "MQTT v5 and update entities do not add an MQTT disconnect option."}
+{"item_id": "d9176c2fcd27e0f6", "verdict": "not_shipped", "cid": null, "reason": "MQTT quality and v5 support do not add bridging with an embedded broker."}
+{"item_id": "59e7808127a346cc", "verdict": "not_shipped", "cid": null, "reason": "KNX IP-Secure routing does not add the scaling speed 225.001 value type."}
+{"item_id": "3284d605d22bf68e", "verdict": "not_shipped", "cid": null, "reason": "Bluetooth items do not explicitly add SOLEM irrigation tap timer support."}
+{"item_id": "d1764a9eb09e0221", "verdict": "not_shipped", "cid": null, "reason": "No candidate lets image processing save face-detection snapshots to disk."}
+{"item_id": "0972b66ded380f17", "verdict": "not_shipped", "cid": null, "reason": "Verisure multifactor and other integrations do not add AMC alarm support."}
+{"item_id": "e92e570f34518902", "verdict": "not_shipped", "cid": null, "reason": "No candidate allows rolling back to a previous release from the UI."}
+{"item_id": "91f3675747065bc9", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds Tasmota SetOption 114 support or a version attribute."}
+{"item_id": "f2db54b95c590360", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds LK IHC integration or IHC blinds and alarm support."}
+{"item_id": "6055126f3f220f3b", "verdict": "not_shipped", "cid": null, "reason": "Sonos loudness settings do not add Hue zones to the Hue integration."}
+{"item_id": "7ab37a6da3e01cca", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds Phorus PS5 wifi speaker support for local announcements."}
+{"item_id": "3694509e0958f203", "verdict": "partial", "cid": 4, "reason": "Unique IDs added to several YAML integrations, but not standard for all entities."}
+{"item_id": "6cbcad90222bfe52", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds new device components to the TaHoma integration."}
+{"item_id": "ebf6d15353305ec7", "verdict": "not_shipped", "cid": null, "reason": "Zigbee backup is not a built-in network backup for Home Assistant snapshots."}
+{"item_id": "9decfa5870397a4f", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds a graph or target temperature to generic thermostat cards."}
+{"item_id": "52a3589d8da0c312", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds Viomi STYJ02YM vacuum support or yeedi vacuum integration."}
+{"item_id": "dbd9a81ad8eea11b", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds a Balena Sound integration; Pushover line does not mention sounds."}
+{"item_id": "ad2635388777eea7", "verdict": "not_shipped", "cid": null, "reason": "Sync hotkey and settings history changes do not add WebDAV sync support."}
+{"item_id": "9d25352177015770", "verdict": "not_shipped", "cid": null, "reason": "New commands listed do not add a Command F find-in-note shortcut."}
+{"item_id": "6a5e52b9e373e7d4", "verdict": "not_shipped", "cid": null, "reason": "Plugin API and core plugin changes do not deliver a calendar plugin."}
+{"item_id": "e9540424d2980d49", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds support for Opus audio files."}
+{"item_id": "1e6558501a2fae26", "verdict": "not_shipped", "cid": null, "reason": "Plugin API and core plugin changes do not deliver an Anki plugin."}

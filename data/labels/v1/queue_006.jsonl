@@ -1,0 +1,60 @@
+{"item_id": "e30e9f8500d0adce", "verdict": "not_shipped", "cid": null, "reason": "No candidate lets users reveal passwords instead of dots by default."}
+{"item_id": "0f77793c83fd57f2", "verdict": "not_shipped", "cid": null, "reason": "Vague iOS copy and paste updates do not mention automatic clipboard clearing."}
+{"item_id": "5abe0d68a047d79e", "verdict": "not_shipped", "cid": null, "reason": "Candidates cover organization billing and SCIM, not grouping or sorting vault objects."}
+{"item_id": "6f817cacfff9f787", "verdict": "not_shipped", "cid": null, "reason": "Nothing adds attachments at creation, attachment previews, or attachment titles."}
+{"item_id": "ec3d3ced39fb3618", "verdict": "not_shipped", "cid": null, "reason": "SSH agent is unrelated to desktop user agent or CLI login security asks."}
+{"item_id": "a67eda65291bac05", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds an add-new-login option to the autosave prompt or iOS."}
+{"item_id": "99b4d205313dfd55", "verdict": "not_shipped", "cid": null, "reason": "Small desktop tweaks do not deliver a unified desktop experience."}
+{"item_id": "69906879d4d85e3d", "verdict": "not_shipped", "cid": null, "reason": "No candidate changes CLI search wildcard or default matching behavior."}
+{"item_id": "82c062274f79aab7", "verdict": "not_shipped", "cid": null, "reason": "Nothing about vault icon changes, locked icon color, or offline saving."}
+{"item_id": "84dbdcd4349c1cc0", "verdict": "not_shipped", "cid": null, "reason": "No filtering of logins by Firefox container or referrer is shipped."}
+{"item_id": "f3ea5dbb50cce14e", "verdict": "not_shipped", "cid": null, "reason": "No card expiry display, birth date field, or login expiry date added."}
+{"item_id": "d902aca0142aa3df", "verdict": "not_shipped", "cid": null, "reason": "Candidates are policies; nothing merges folders or deletes folder contents."}
+{"item_id": "7b5738d689e82cdf", "verdict": "not_shipped", "cid": null, "reason": "No custom card type or card type hiding appears in candidates."}
+{"item_id": "8f14a2e6c85e1374", "verdict": "not_shipped", "cid": null, "reason": "No desktop quicksearch, launch minimized, ARM build, or secure desktop prompt."}
+{"item_id": "46bcb76b403ae507", "verdict": "not_shipped", "cid": null, "reason": "Nothing periodically requires master password when using Face ID or fingerprint."}
+{"item_id": "9599e42917c436cc", "verdict": "not_shipped", "cid": null, "reason": "Filter persistence does not improve search results or find attachments on mobile."}
+{"item_id": "c9c259dac16b3029", "verdict": "not_shipped", "cid": null, "reason": "Passphrase minimum change is not a maximum length cap or 256 limit."}
+{"item_id": "4f976531c4cbd999", "verdict": "not_shipped", "cid": null, "reason": "No duress, multiple, or key-file master password support is shipped."}
+{"item_id": "80dc6356e2b64e7c", "verdict": "not_shipped", "cid": null, "reason": "No new item types, merging, templates, or free item choice when autofilling."}
+{"item_id": "8420b343eed5b49f", "verdict": "not_shipped", "cid": null, "reason": "No global or desktop keyboard shortcuts appear among the candidates."}
+{"item_id": "b3b552b860ea9cef", "verdict": "not_shipped", "cid": null, "reason": "Desktop generator UI refresh adds no presets or new generator options."}
+{"item_id": "c01d9109dffd4f4d", "verdict": "partial", "cid": 1, "reason": "Inline menu gains TOTP selection, but no item filtering by typing."}
+{"item_id": "1bd6eff559c39d49", "verdict": "not_shipped", "cid": null, "reason": "Nested collections in search is not nested folders or UI improvements asked."}
+{"item_id": "3ad2d1f833a7d2a5", "verdict": "partial", "cid": 1, "reason": "iOS duplicate passkey prevention improves passkeys but not passkey login or toggle."}
+{"item_id": "0b7d13e2822d6a8d", "verdict": "not_shipped", "cid": null, "reason": "No card scanning, postal code field, or mobile card autofill shipped."}
+{"item_id": "a134657346dba181", "verdict": "shipped", "cid": 2, "reason": "Zip export now includes file attachments, delivering the attachment export ask."}
+{"item_id": "a2bd5afb613d63f9", "verdict": "not_shipped", "cid": null, "reason": "Extension tweaks do not add anti-keylogger, offline support, fonts, or proxy."}
+{"item_id": "654ac0ed37c07baa", "verdict": "not_shipped", "cid": null, "reason": "No new custom field types or options appear in candidates."}
+{"item_id": "34a9e4f857a2f99f", "verdict": "not_shipped", "cid": null, "reason": "Nothing internationalizes, removes, or relocates the web vault."}
+{"item_id": "6406f4abb1b6e897", "verdict": "not_shipped", "cid": null, "reason": "Unassigned items listing is not similarity, sorting, export, or password age reports."}
+{"item_id": "3a74ee521db34133", "verdict": "not_shipped", "cid": null, "reason": "Edge importer and limit increase do not add Enpass, Password Hub, Passwork imports."}
+{"item_id": "75abbcb526bc0e72", "verdict": "not_shipped", "cid": null, "reason": "No secure note types, templates, or edit history in candidates."}
+{"item_id": "04d7588edac37471", "verdict": "not_shipped", "cid": null, "reason": "Dynamic colors are not custom site icons, icon packs, or app icon changes."}
+{"item_id": "a6d014ad408350be", "verdict": "partial", "cid": 1, "reason": "Android wallpaper-based dynamic colors is a limited theming option, not new themes."}
+{"item_id": "8ff84b1ada26d3e4", "verdict": "not_shipped", "cid": null, "reason": "No folder name in search, access lists, or character position display."}
+{"item_id": "35c91664861ca07f", "verdict": "partial", "cid": 1, "reason": "Only extension notifications were redesigned, a small part of a refreshed look."}
+{"item_id": "e5b5d36784d4c62f", "verdict": "not_shipped", "cid": null, "reason": "Attachment export is not exporting cards and identities items."}
+{"item_id": "88fb41da057c75b4", "verdict": "not_shipped", "cid": null, "reason": "No default organization, access audit, 2FA enforcement policy, or re-invite feature."}
+{"item_id": "fc227e4ca3e00a89", "verdict": "not_shipped", "cid": null, "reason": "Legacy key migration is not mobile key rotation, backup, or minimum key policy."}
+{"item_id": "fd76f435a286e298", "verdict": "shipped", "cid": 1, "reason": "Inline autofill menu can now select TOTP codes, delivering TOTP autofill."}
+{"item_id": "8405de7a0f13fa2f", "verdict": "not_shipped", "cid": null, "reason": "Permission settings changes do not add multi-select or collection-filtered export."}
+{"item_id": "672fb3a0b1a97eff", "verdict": "partial", "cid": 1, "reason": "Biometric unlock added for Snap installs, not Homebrew or auto-prompt."}
+{"item_id": "135e7fd06e3bd3b8", "verdict": "partial", "cid": 3, "reason": "SSO button moved to first step streamlines login, not skipping identifier entirely."}
+{"item_id": "10281339d7585ad5", "verdict": "not_shipped", "cid": null, "reason": "Notification redesigns do not add UnifiedPush, login alerts, or organization notifications."}
+{"item_id": "e5d4e98ad5096cf3", "verdict": "not_shipped", "cid": null, "reason": "No Android fingerprint unlock change when master password required."}
+{"item_id": "14629e6d4b761006", "verdict": "partial", "cid": 1, "reason": "Desktop re-prompt now gates all fields, related to hiding passwords without master password."}
+{"item_id": "a0d72ab1edc5362e", "verdict": "not_shipped", "cid": null, "reason": "No emergency access changes such as custom time or TOTP access."}
+{"item_id": "4b7a31e8e267c9c7", "verdict": "not_shipped", "cid": null, "reason": "No candidate shows an item's folder or subfolder entries."}
+{"item_id": "7b5522b18ef7ae39", "verdict": "not_shipped", "cid": null, "reason": "No client certificate support appears in any of the candidates."}
+{"item_id": "1829fdd4339ab3d1", "verdict": "not_shipped", "cid": null, "reason": "No automatic HaveIBeenPwned checking is mentioned in candidates."}
+{"item_id": "a0179d6276cd8ff9", "verdict": "not_shipped", "cid": null, "reason": "No Android face unlock support appears among the candidate lines."}
+{"item_id": "4d5ce0c25b94b775", "verdict": "not_shipped", "cid": null, "reason": "Claimed accounts allow deletion, not recovering deleted accounts."}
+{"item_id": "7d0b3906af034858", "verdict": "partial", "cid": 2, "reason": "TOTP sync with Authenticator app relates to separate TOTP app ask partly."}
+{"item_id": "0f0efd7e1f7e8568", "verdict": "not_shipped", "cid": null, "reason": "No offline access controls for organization vaults shipped."}
+{"item_id": "bf8f1c9d248f2366", "verdict": "partial", "cid": 1, "reason": "Recovery code now logs in directly, a related change, not confusable-free codes."}
+{"item_id": "bad7dc32bdfe78ad", "verdict": "not_shipped", "cid": null, "reason": "No alphabetical scroll bar or jumplist in candidates."}
+{"item_id": "8e22d30899e0d17f", "verdict": "not_shipped", "cid": null, "reason": "Nothing adds InputStick or copies TOTP during Android autofill."}
+{"item_id": "0146012d8796a11e", "verdict": "not_shipped", "cid": null, "reason": "Registry move does not ship a CLI docker image or exposed ports."}
+{"item_id": "048e8d38b23f668a", "verdict": "not_shipped", "cid": null, "reason": "No cross-platform parity for move-to-organization or editing is stated."}
+{"item_id": "4d91a24c7e6517a2", "verdict": "not_shipped", "cid": null, "reason": "Loading time work is not smaller app size, window size, or text size."}

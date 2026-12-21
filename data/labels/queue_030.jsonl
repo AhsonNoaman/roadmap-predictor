@@ -1,0 +1,60 @@
+{"item_id": "6675e2eb275060da", "verdict": "not_shipped", "cid": null, "reason": "Only a filters menu classname and other Bases additions; no toggle buttons for filter groups."}
+{"item_id": "a7b3024263fb85ba", "verdict": "not_shipped", "cid": null, "reason": "No candidate mentions Mermaid diagrams or aliased links inside Mermaid."}
+{"item_id": "a7f1c39f01aa0402", "verdict": "not_shipped", "cid": null, "reason": "File explorer changes shown, but nothing automatically reveals the active file in navigation."}
+{"item_id": "5157e6cc45c6dd13", "verdict": "not_shipped", "cid": null, "reason": "Tab and preview changes shown; nothing lets settings open in a new tab."}
+{"item_id": "af27ea6a24449877", "verdict": "not_shipped", "cid": null, "reason": "Plugin update checks only; nothing decouples Mermaid updates from Obsidian releases."}
+{"item_id": "3cb0abd704e4f6e0", "verdict": "partial", "cid": 5, "reason": "Formula and file properties display dates by OS locale; only part of date/time internationalization."}
+{"item_id": "f9eb8a7b26f82d0b", "verdict": "not_shipped", "cid": null, "reason": "Candidates are build notes; nothing about reminders for expired commercial licenses."}
+{"item_id": "c2d6bba5c87bf793", "verdict": "not_shipped", "cid": null, "reason": "Context menu additions elsewhere; nothing shows editor context menu when right-clicking callouts."}
+{"item_id": "981682f154b26258", "verdict": "not_shipped", "cid": null, "reason": "Copy path submenu added to file menu, not submenus in the editor context menu."}
+{"item_id": "4ac62b24455a5c51", "verdict": "not_shipped", "cid": null, "reason": "Layout mentions are app UI; no ELK layout support for Mermaid diagrams."}
+{"item_id": "bd867ccc4d9997d7", "verdict": "not_shipped", "cid": null, "reason": "No candidate addresses Vim normal mode or Escape behavior inside links."}
+{"item_id": "c2fd89f9c0b080b2", "verdict": "not_shipped", "cid": null, "reason": "Canvas tweaks only; no freeform infinite-canvas page mode for notes."}
+{"item_id": "a0973d0904c36e70", "verdict": "not_shipped", "cid": null, "reason": "Note creation shortcuts and widgets; no snippet note type or code editor integration."}
+{"item_id": "becc53968425bac0", "verdict": "not_shipped", "cid": null, "reason": "Property changes shown but no readable formatting for number properties."}
+{"item_id": "388165426c91c4e4", "verdict": "not_shipped", "cid": null, "reason": "Link-related changes shown but no colored links feature."}
+{"item_id": "cb29d2a5a669c5ae", "verdict": "not_shipped", "cid": null, "reason": "Shared images now embedded by default; no option to choose generated image syntax."}
+{"item_id": "44d7cf0d370dff45", "verdict": "not_shipped", "cid": null, "reason": "Pop-out window CSS mirroring only; nothing allows popups from iframes on Publish sites."}
+{"item_id": "b891a0cacd6f3a3b", "verdict": "not_shipped", "cid": null, "reason": "PDF export focus change only; whitespace between embeds not addressed."}
+{"item_id": "4aa724bc230f7d3b", "verdict": "not_shipped", "cid": null, "reason": "Copy behaviors only; no graphic or SVG clipboard paste support."}
+{"item_id": "4a50978fa841f77a", "verdict": "not_shipped", "cid": null, "reason": "Navigation changes unrelated to how unsupported file formats appear in navigation."}
+{"item_id": "49c0f54644c01d0d", "verdict": "not_shipped", "cid": null, "reason": "Search view focus tweaks; no F3 shortcut to reveal hidden search box."}
+{"item_id": "252e588683b7852e", "verdict": "not_shipped", "cid": null, "reason": "Toast redesign and plugin update settings; no muting of community plugin notifications."}
+{"item_id": "b727002e7aaadbfd", "verdict": "not_shipped", "cid": null, "reason": "Search performance and focus changes; no proximity or vicinity search operator."}
+{"item_id": "4140db84cba67d86", "verdict": "not_shipped", "cid": null, "reason": "Canvas and editor tweaks; nothing about larger viewport resolutions in canvas editor."}
+{"item_id": "791c666bb38115c8", "verdict": "not_shipped", "cid": null, "reason": "html() function and link changes; no slide stacking or slide link rendering."}
+{"item_id": "34e48c1f637a5095", "verdict": "not_shipped", "cid": null, "reason": "Canvas duplicate option and embeds tweaks; no file embed shown as sticky note."}
+{"item_id": "67f1454fcb5ce859", "verdict": "not_shipped", "cid": null, "reason": "Only file recovery extension display; no Covington LaTeX glossing support."}
+{"item_id": "20b56268dc4f82f9", "verdict": "not_shipped", "cid": null, "reason": "Daily note format and widgets; no index or listing for daily notes."}
+{"item_id": "075eac8f1478b921", "verdict": "not_shipped", "cid": null, "reason": "Nothing about whitespace in Zettel or unique note ID formats."}
+{"item_id": "925d690b4bf545db", "verdict": "not_shipped", "cid": null, "reason": "Group by and setting groups added; no drag handle indicator on groups."}
+{"item_id": "4f4554bec69767d6", "verdict": "not_shipped", "cid": null, "reason": "New Bases functions only; no notepad function delivered."}
+{"item_id": "33a7dc6342915779", "verdict": "not_shipped", "cid": null, "reason": "Copy image menu item added, not an Add image option in context menu."}
+{"item_id": "c50274f35b7f58e8", "verdict": "not_shipped", "cid": null, "reason": "Bases API and grouping changes; no totals or summary values for Bases views."}
+{"item_id": "c509edc98f0bfb84", "verdict": "not_shipped", "cid": null, "reason": "Bases API changes listed; nothing improves file.backlinks or file.links."}
+{"item_id": "8f845a2c64f4dc09", "verdict": "not_shipped", "cid": null, "reason": "Formula evaluation API only; no line break support in Bases formulas."}
+{"item_id": "479e99b7978467a9", "verdict": "not_shipped", "cid": null, "reason": "Daily note and property changes; no Insert Date command for date properties."}
+{"item_id": "ee5e81f699180eb2", "verdict": "not_shipped", "cid": null, "reason": "URI action changes only; no site blocklist in Web Viewer."}
+{"item_id": "5dff8674235598c2", "verdict": "partial", "cid": 1, "reason": "Duplicate list property values delivered (other title), not centralised settings for frequent values."}
+{"item_id": "b41a7690b8f44e88", "verdict": "not_shipped", "cid": null, "reason": "CLI and import changes; nothing new about PDF export."}
+{"item_id": "c16a36637279ac3d", "verdict": "not_shipped", "cid": null, "reason": "Generic parity notes with desktop versions; no specific desktop functionality delivered to mobile."}
+{"item_id": "68fe779f13110710", "verdict": "not_shipped", "cid": null, "reason": "Drag and drop import added; no toggle to disable drag and drop on mobile."}
+{"item_id": "9750dc0a2e71b3b4", "verdict": "not_shipped", "cid": null, "reason": "Submenu and property changes only; no candidate changes or improves unlinked mentions."}
+{"item_id": "82a5278855c65e01", "verdict": "not_shipped", "cid": null, "reason": "No MediaWiki-style templates or template features in candidates."}
+{"item_id": "f0bf801c33197ac7", "verdict": "not_shipped", "cid": null, "reason": "Quick switcher drag support only; no alias support in quick switcher."}
+{"item_id": "39f3f7b0bbee12ef", "verdict": "not_shipped", "cid": null, "reason": "Settings and graph changes; no Mermaid diagrams in outline pane."}
+{"item_id": "322cf08f9d27f30a", "verdict": "not_shipped", "cid": null, "reason": "Widgets and shortcuts only; nothing about highlights or pipe links."}
+{"item_id": "8e43ddcca95820a2", "verdict": "not_shipped", "cid": null, "reason": "Daily note format and path changes; no appending future daily notes."}
+{"item_id": "3ac3ce5f4edf3d51", "verdict": "not_shipped", "cid": null, "reason": "Graph command modifiers only; no new local graph visualization."}
+{"item_id": "7976800f5f76586d", "verdict": "not_shipped", "cid": null, "reason": "Font bundling changes; no hotkey for changing font size."}
+{"item_id": "f9b9b366dec0e871", "verdict": "not_shipped", "cid": null, "reason": "Native share sheet and styling; no native EPUB support."}
+{"item_id": "7d818c0c9a0bf04c", "verdict": "partial", "cid": 1, "reason": "Vague tables ask; new table selection and summaries add some table features."}
+{"item_id": "4f62cb63be12313f", "verdict": "not_shipped", "cid": null, "reason": "Embed fixes only; no ability to detach embeds."}
+{"item_id": "41970b746d4f97f7", "verdict": "not_shipped", "cid": null, "reason": "Mobile shortcuts only; no shortcut for adding footnotes."}
+{"item_id": "fed3160ef3eab7b8", "verdict": "not_shipped", "cid": null, "reason": "Search filter buttons added; no filter option for shortcuts or hotkeys."}
+{"item_id": "e5e9d9cc93d399d5", "verdict": "not_shipped", "cid": null, "reason": "No right-click option to add, copy or change block identifiers."}
+{"item_id": "bc3d9f46c81a86cb", "verdict": "not_shipped", "cid": null, "reason": "CLI parameter changes; no filename format setting for downloading attachments."}
+{"item_id": "ea9be2ded9cfa746", "verdict": "not_shipped", "cid": null, "reason": "Toggle styling only; no per-document readable line length toggle."}
+{"item_id": "d4bba306d9462478", "verdict": "not_shipped", "cid": null, "reason": "No per-file readable line length setting among candidates."}
+{"item_id": "a79f29a5f0cfca66", "verdict": "not_shipped", "cid": null, "reason": "Default file and tab behavior changes; settings still not opened in a new tab."}
+{"item_id": "a11129432a89a1c3", "verdict": "not_shipped", "cid": null, "reason": "Daily note changes only; no improvement to date and time property management."}

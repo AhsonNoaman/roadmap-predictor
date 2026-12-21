@@ -1,0 +1,60 @@
+{"item_id": "9c2e66c6bb6a6f29", "verdict": "not_shipped", "cid": null, "reason": "System fonts and Canvas tweaks do not deliver independent fonts or multi-folder moves."}
+{"item_id": "ac465a22e8b7bc51", "verdict": "not_shipped", "cid": null, "reason": "No font size above 30 pixels; candidates cover Canvas and tree redesign."}
+{"item_id": "6970648bfef59680", "verdict": "not_shipped", "cid": null, "reason": "No collapse all or expand all commands shown; file explorer hotkeys are unspecified."}
+{"item_id": "60826986a8ff5580", "verdict": "not_shipped", "cid": null, "reason": "No per-pane zoom; zoom changes apply only to Canvas behavior."}
+{"item_id": "be387e9cb54b1e7f", "verdict": "not_shipped", "cid": null, "reason": "No unlinked mention improvements; candidates cover spacing variables, headings and Canvas."}
+{"item_id": "af3dcbef4e9bf44e", "verdict": "not_shipped", "cid": null, "reason": "No Canvas plugin API; candidates are core plugin renames and YAML fixes."}
+{"item_id": "398769111191c06b", "verdict": "not_shipped", "cid": null, "reason": "No labels above the cursor; tab and bookmark changes are unrelated."}
+{"item_id": "d84662fd7baa664e", "verdict": "not_shipped", "cid": null, "reason": "Global search not extended to PDF text; PDF changes are selection and menus."}
+{"item_id": "5cc94e3d2ed4d21b", "verdict": "not_shipped", "cid": null, "reason": "No footnotes in Live Preview tables; only single column table support and performance."}
+{"item_id": "4d36f633e62fd9dc", "verdict": "not_shipped", "cid": null, "reason": "No in-page find improvements; property search syntax and hotkey filtering are different."}
+{"item_id": "ba0103a3d613df66", "verdict": "not_shipped", "cid": null, "reason": "Only Canvas touch focus fixes; no in-links within a canvas."}
+{"item_id": "a1f7352445893ab0", "verdict": "not_shipped", "cid": null, "reason": "Only generic version roll-up lines and share menu fix; no specific requested fix."}
+{"item_id": "b120beb2b5b414ba", "verdict": "partial", "cid": 3, "reason": "No search in Settings; new Search in folder item matches the search within folder title."}
+{"item_id": "767ca5688f9bdf46", "verdict": "shipped", "cid": 1, "reason": "Support for the new table editor delivers new table features, matching the table editor title."}
+{"item_id": "eaf058b1db98816c", "verdict": "not_shipped", "cid": null, "reason": "No candidate release lines were provided for full-pane PDF."}
+{"item_id": "226a01eb15076e52", "verdict": "not_shipped", "cid": null, "reason": "No candidate release lines were provided for better PDF interaction."}
+{"item_id": "e833269a726360a5", "verdict": "not_shipped", "cid": null, "reason": "No toggle for expanding or collapsing split notes; split commands only copy scroll position."}
+{"item_id": "2109316c9b638e33", "verdict": "not_shipped", "cid": null, "reason": "New commands for alias, layout and folders do not deliver Command F find."}
+{"item_id": "79790c4c9df866f6", "verdict": "not_shipped", "cid": null, "reason": "Minor search suggestion tweaks do not deliver a better go-to-file experience."}
+{"item_id": "a6bb39bda2bfc69e", "verdict": "not_shipped", "cid": null, "reason": "No Scrintal format converter; Live Preview and table alignment changes are unrelated."}
+{"item_id": "3ec6f52466ff9cf8", "verdict": "not_shipped", "cid": null, "reason": "DataLoom features not built in; only table selection and Sync defaults changed."}
+{"item_id": "d731b5574d889f3d", "verdict": "not_shipped", "cid": null, "reason": "No columns in Live Preview; candidates concern page and footnote previews."}
+{"item_id": "ea0dfa4bd56523b7", "verdict": "not_shipped", "cid": null, "reason": "No Scrintal converter; only number keypad change and generic version roll-up lines."}
+{"item_id": "a8e63d68b23a1aec", "verdict": "not_shipped", "cid": null, "reason": "No copy-link context menu item; bookmark menu items were removed instead."}
+{"item_id": "ad5ea5f43feb3d6d", "verdict": "not_shipped", "cid": null, "reason": "Footnote and page preview changes do not improve Live Preview as asked."}
+{"item_id": "3d4405a168b46b26", "verdict": "not_shipped", "cid": null, "reason": "No fix for a mislabeled command identified; candidates are unrelated tab and command changes."}
+{"item_id": "83096977acad4f8a", "verdict": "not_shipped", "cid": null, "reason": "No property pages; only property menu sorting and copy changes."}
+{"item_id": "e774769ee960abd0", "verdict": "not_shipped", "cid": null, "reason": "No title bar style setting; candidates hide frontmatter and tab buttons."}
+{"item_id": "59dc8d892e3118d4", "verdict": "not_shipped", "cid": null, "reason": "No plugin directory feature; plugin install and load-time messages are different."}
+{"item_id": "99e0290af4da9088", "verdict": "not_shipped", "cid": null, "reason": "No code block folding; candidates cover spellcheck, links and footnote menus."}
+{"item_id": "21739671d2401e0b", "verdict": "not_shipped", "cid": null, "reason": "No automatic Publish; Sync history and Publish collaborator options are different."}
+{"item_id": "76be83278b7e95c8", "verdict": "not_shipped", "cid": null, "reason": "No one-way syncing option; Sync changes cover setup, warnings and activity filters."}
+{"item_id": "349d651e17821bd1", "verdict": "not_shipped", "cid": null, "reason": "No Command F find feature; new commands cover footnotes, properties and Publish."}
+{"item_id": "02c674d00af3a95e", "verdict": "not_shipped", "cid": null, "reason": "Paths still not addressed; template sorting by path and search counts are unrelated."}
+{"item_id": "053032c2d58cd798", "verdict": "not_shipped", "cid": null, "reason": "No title bar style setting; candidates hide tab buttons and frontmatter in embeds."}
+{"item_id": "1adb7198213f2fd3", "verdict": "not_shipped", "cid": null, "reason": "No user-defined Publish table of contents; outline auto-scroll is a different feature."}
+{"item_id": "fe5b9ba5be77291d", "verdict": "not_shipped", "cid": null, "reason": "No properties display change in Reading mode; only error messages and media rendering."}
+{"item_id": "49c90b683c88893c", "verdict": "not_shipped", "cid": null, "reason": "No per-document readable line length toggle; candidates cover fonts, tabs and cards."}
+{"item_id": "7fc11af438dac2e4", "verdict": "not_shipped", "cid": null, "reason": "Adaptive app icon does not add alternative app icons as requested."}
+{"item_id": "ca799295e1b04243", "verdict": "not_shipped", "cid": null, "reason": "Sync vault limit not raised; candidates cover onboarding, encryption and history view."}
+{"item_id": "2ee45395605abbcc", "verdict": "not_shipped", "cid": null, "reason": "No /insert slash command; new commands cover Bases, readable length and unique links."}
+{"item_id": "57badce3fe61a15f", "verdict": "not_shipped", "cid": null, "reason": "No WebDAV sync option; candidates are Obsidian Sync history and conflict settings."}
+{"item_id": "73494ecdbdc6b462", "verdict": "not_shipped", "cid": null, "reason": "No spellcheck indicator in status bar; edge-to-edge layout and link functions differ."}
+{"item_id": "7fea69389e84a446", "verdict": "partial", "cid": 7, "reason": "Table summaries and selection add table features but not splitting or filtering asked."}
+{"item_id": "eaa193454b613e5d", "verdict": "not_shipped", "cid": null, "reason": "Footnotes sidebar view does not add a shortcut or hotkey for inserting footnotes."}
+{"item_id": "badf528447464e14", "verdict": "not_shipped", "cid": null, "reason": "No external search integration; candidates concern properties and search focus."}
+{"item_id": "74a5fd0e733b1ef1", "verdict": "not_shipped", "cid": null, "reason": "No title-less callouts; only large callout parsing performance improved."}
+{"item_id": "ad3e9098130bf469", "verdict": "not_shipped", "cid": null, "reason": "No read-only mode for Bases; candidates are Bases API and grouping changes."}
+{"item_id": "a07c75a7c2ab69b6", "verdict": "not_shipped", "cid": null, "reason": "Icons added to settings sections do not provide alternative app icons."}
+{"item_id": "964070d990ed6b08", "verdict": "not_shipped", "cid": null, "reason": "No paste-as-code-block action; candidates cover language defaults and Bases API."}
+{"item_id": "f547ec90ac058a7c", "verdict": "not_shipped", "cid": null, "reason": "Settings section icons and Bookmarks search do not provide alternative app icons."}
+{"item_id": "72951f8e4a0b14ae", "verdict": "not_shipped", "cid": null, "reason": "No code block folding; Mermaid banner and copy-paste changes are unrelated."}
+{"item_id": "89b06bd646021f96", "verdict": "not_shipped", "cid": null, "reason": "No Web Viewer site blocklist; candidates cover URI actions and share sheet."}
+{"item_id": "68d09ad490ffda00", "verdict": "not_shipped", "cid": null, "reason": "No block anchor support in URIs; only URI confirmation dialog changes."}
+{"item_id": "5fa01990a5ea952a", "verdict": "partial", "cid": 1, "reason": "Bases table column resizing adds a table feature but not splitting or filtering."}
+{"item_id": "9f3b752ff570d9a6", "verdict": "not_shipped", "cid": null, "reason": "Settings reorganization and text scaling do not deliver the requested interface improvements."}
+{"item_id": "c32b2d568be238a7", "verdict": "not_shipped", "cid": null, "reason": "No line breaks in Bases formulas; candidates cover Sync menus, colors and kanban."}
+{"item_id": "51cab0ffb4b4bf92", "verdict": "not_shipped", "cid": null, "reason": "No paste-as-code-block action; candidates cover Mermaid, math classes and Bases."}
+{"item_id": "12eaddd109e8f475", "verdict": "not_shipped", "cid": null, "reason": "No per-folder sort settings; File Explorer changes concern dragging and focus."}
+{"item_id": "62ef17941f840f82", "verdict": "not_shipped", "cid": null, "reason": "No Canvas grouping options; candidates cover Bookmarks search and color highlights."}

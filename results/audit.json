@@ -1,0 +1,10 @@
+{
+  "obsidian_archive_check": {
+    "note": "Themes containing at least one topic the forum later moved to 'Feature archive' (implemented) vs themes with none. Word-match hit rate in the 180 days after the cutoff.",
+    "themes_with_archived_member": 19593,
+    "hit_rate_with_archived_member": 0.07620068391772572,
+    "themes_without": 31035,
+    "hit_rate_without": 0.04417593040115998
+  },
+  "audit_sample_rows": 60
+}

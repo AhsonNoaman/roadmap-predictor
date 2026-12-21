@@ -1,0 +1,60 @@
+{"item_id": "14e03911ff8e9e3a", "verdict": "not_shipped", "cid": null, "reason": "No candidates at all; nothing delivers an AppDaemon module repository."}
+{"item_id": "636d91ab80c2bcdc", "verdict": "not_shipped", "cid": null, "reason": "No candidates; nothing adds Envisalink zone occupancy hold time option."}
+{"item_id": "758f04a3d6c55659", "verdict": "not_shipped", "cid": null, "reason": "Tami4 filter sensors are integration-specific; no new clean/dirty filter device class added."}
+{"item_id": "b24402b8995e8078", "verdict": "not_shipped", "cid": null, "reason": "UniFi lines add restart button and WLAN controls, not connected device count."}
+{"item_id": "7de519933132dcc5", "verdict": "not_shipped", "cid": null, "reason": "Only sentence and notification triggers plus MQTT water heaters; no MQTT device trigger parity."}
+{"item_id": "300061d57a611e22", "verdict": "not_shipped", "cid": null, "reason": "Candidates cover other meters and sensors; no S0PCM pulse meter support."}
+{"item_id": "cd047e07d005dc71", "verdict": "not_shipped", "cid": null, "reason": "Only a service response change; no multi-server support in Android companion app."}
+{"item_id": "2a4bf53dfe453193", "verdict": "not_shipped", "cid": null, "reason": "Generic automation editor improvements; nothing explicitly allows reordering conditions."}
+{"item_id": "527c4359cbdae81c", "verdict": "not_shipped", "cid": null, "reason": "Automation editor and shutdown trigger changes; no counter of automation trigger runs."}
+{"item_id": "1a01466b841950f0", "verdict": "not_shipped", "cid": null, "reason": "Climate toggle and other entity changes; nothing about all/none entity_ids for alerts."}
+{"item_id": "af857a1fa72eaf9c", "verdict": "not_shipped", "cid": null, "reason": "No candidates; nothing makes HAOS installable from a USB drive."}
+{"item_id": "7d3429292f70c932", "verdict": "not_shipped", "cid": null, "reason": "Only new device integrations listed; no camera features or controls in the app."}
+{"item_id": "1ea6ec3d97766e85", "verdict": "not_shipped", "cid": null, "reason": "System Bridge notifications and shutdown trigger; no iOS notification URL/app opening."}
+{"item_id": "f90bf7b495d297b6", "verdict": "not_shipped", "cid": null, "reason": "Z-Wave logging and Gemini AI lines; no Harmony 890 Z-Wave integration."}
+{"item_id": "9b5c5298299508fe", "verdict": "not_shipped", "cid": null, "reason": "Script field UI and Remote UI changes; no join dev channel option in UI."}
+{"item_id": "5462dbc4542cfd24", "verdict": "not_shipped", "cid": null, "reason": "Generic climate features and SwitchBot climate; no Daikin BRP069C4x support."}
+{"item_id": "24fcc70f677dbe25", "verdict": "not_shipped", "cid": null, "reason": "Only trend helper sample setting; no dictionary helper added."}
+{"item_id": "93283cb82465838c", "verdict": "not_shipped", "cid": null, "reason": "Generic trigger and lights changes; no trigger for Hue scene changes."}
+{"item_id": "527ae761c9306723", "verdict": "not_shipped", "cid": null, "reason": "Other brand integrations listed; no Airconet air conditioner integration."}
+{"item_id": "10c2597af881d455", "verdict": "not_shipped", "cid": null, "reason": "Proximity, to-do and repair changes; no Tiko heating integration."}
+{"item_id": "a19ee3ac39a19faa", "verdict": "not_shipped", "cid": null, "reason": "Other energy integrations listed; no Enphase system status sensor."}
+{"item_id": "0b5f917f1d73cf14", "verdict": "not_shipped", "cid": null, "reason": "No candidates; nothing makes Met.no follow home location."}
+{"item_id": "5b2d2902d7cda183", "verdict": "not_shipped", "cid": null, "reason": "Generic buttons and BLE tracking; no Fritz IP address exposure or DECT440 buttons."}
+{"item_id": "7bb3d36cd8f0b1f0", "verdict": "not_shipped", "cid": null, "reason": "Only a shutdown trigger fix; no open-ended camera.record duration."}
+{"item_id": "7cdca5e73cd471e7", "verdict": "not_shipped", "cid": null, "reason": "UniFi Protect sound sensors only; no global UniFi bandwidth monitoring."}
+{"item_id": "ca24bd101fb19b5f", "verdict": "not_shipped", "cid": null, "reason": "Romy vacuum and other sensors; no iAqualink cleaner or pump sensor."}
+{"item_id": "7e9e559f686305bf", "verdict": "not_shipped", "cid": null, "reason": "Device monitoring integrations only; no HA security self-health monitor component."}
+{"item_id": "2f2e9afdb828671c", "verdict": "not_shipped", "cid": null, "reason": "Energy integrations and settings categories; no shortcut to energy settings on energy page."}
+{"item_id": "29d00caf59d83841", "verdict": "not_shipped", "cid": null, "reason": "Alarm default code and shutdown trigger; no alarm notification channel."}
+{"item_id": "09d451a5ab2292c1", "verdict": "not_shipped", "cid": null, "reason": "Xiaomi BLE locks and ZHA updates; no Aqara FP1 or region support."}
+{"item_id": "7757726982e50af6", "verdict": "not_shipped", "cid": null, "reason": "Condition buttons and trend changes; no elapsed time display for for-time conditions."}
+{"item_id": "2831a87c82a02ba4", "verdict": "not_shipped", "cid": null, "reason": "Tesla-related and other integrations expanded; no Smartcar.com vehicle integration added."}
+{"item_id": "cb964df72ccb4d51", "verdict": "not_shipped", "cid": null, "reason": "Sensor group standard deviation and helpers; no grouped light auto-sync."}
+{"item_id": "714d1c7f4121f17d", "verdict": "not_shipped", "cid": null, "reason": "Card features, drag-drop and visibility; no templating for all cards."}
+{"item_id": "dcf608f8aa5c6913", "verdict": "partial", "cid": 4, "reason": "New energy graph for individual devices relates to per-device breakdown, not true disaggregation."}
+{"item_id": "a4eccde404644a2c", "verdict": "not_shipped", "cid": null, "reason": "Network-named integrations only; no default network adapter selector."}
+{"item_id": "4a3e614f53d3add7", "verdict": "not_shipped", "cid": null, "reason": "Card visibility and device integrations; no group control based on specific entity."}
+{"item_id": "d2cfdbd3859f690c", "verdict": "shipped", "cid": 6, "reason": "Drag-and-drop rearrangement of cards lets users move a card to dashboard start."}
+{"item_id": "7c0db1018ec859cf", "verdict": "not_shipped", "cid": null, "reason": "Media player and extractor changes; nothing for Kodi web link or sensors."}
+{"item_id": "96e52cd7ee94dfeb", "verdict": "partial", "cid": 2, "reason": "Climate toggle service gives a way to turn climate off, not an Off mode option."}
+{"item_id": "277e2fbbd2029bf0", "verdict": "not_shipped", "cid": null, "reason": "Unrelated device and token changes; no option to suppress Lovelace refresh message."}
+{"item_id": "cb38a8fa1bb9deb3", "verdict": "not_shipped", "cid": null, "reason": "Ping, trend, and sensor group lines; no sensor counting active HA installations."}
+{"item_id": "ed8936fdcabdf1e0", "verdict": "not_shipped", "cid": null, "reason": "Assist time, data tables and services; no Any.do tasks integration."}
+{"item_id": "a04135bad811f219", "verdict": "not_shipped", "cid": null, "reason": "Sensor additions to integrations; no sensor-only mode for companion app."}
+{"item_id": "bbcd283db98810be", "verdict": "not_shipped", "cid": null, "reason": "Other integrations expanded; no Chipolo Bluetooth tracker integration was added."}
+{"item_id": "2ea94b82854aa1a7", "verdict": "not_shipped", "cid": null, "reason": "Media player and blind buttons; no is_shuffle slide button or Slide speed control."}
+{"item_id": "64a5605b26866113", "verdict": "partial", "cid": 10, "reason": "TP-Link integration adds many new devices but TP100 plug support not specifically stated."}
+{"item_id": "c02bf86a8d66b661", "verdict": "not_shipped", "cid": null, "reason": "Time, AirGradient, Matter lines; no last-communication time value for Z-Wave devices."}
+{"item_id": "f2e9693fc152f8a6", "verdict": "not_shipped", "cid": null, "reason": "ZHA updates and graph improvements; no multiple gateway support in ZHA."}
+{"item_id": "dc7e888a5c96f2b9", "verdict": "not_shipped", "cid": null, "reason": "Repairs template functions and Aranet; no Whirlpool AC integration."}
+{"item_id": "f450cc11fe81e268", "verdict": "not_shipped", "cid": null, "reason": "Service rename and device links; no interception of service calls for alarm sensors."}
+{"item_id": "17038827e000ba8c", "verdict": "partial", "cid": 6, "reason": "Collapsible sections for blueprints is related, but not collapsing sections in scripts/automations."}
+{"item_id": "87828b4e5ed5da93", "verdict": "not_shipped", "cid": null, "reason": "Other HVAC and service additions; no Renault stop charge or stop HVAC."}
+{"item_id": "091092b87ed8acdb", "verdict": "not_shipped", "cid": null, "reason": "Dashboard and calendar lines; no custom colors for Google calendars."}
+{"item_id": "1d3b5782d106d016", "verdict": "not_shipped", "cid": null, "reason": "Item grouping and Mealie shopping lists; no removing specific ticked shopping list items."}
+{"item_id": "5e53fc41bc7588b7", "verdict": "not_shipped", "cid": null, "reason": "Gateway and Zigbee lines; nothing about Dusun multi-protocol gateways as bridges."}
+{"item_id": "919bfb022eb4d160", "verdict": "not_shipped", "cid": null, "reason": "Lock and HomeKit event changes; no HomeKit switch entity_config lock type."}
+{"item_id": "f2c6c3a91266abd2", "verdict": "not_shipped", "cid": null, "reason": "Voice and Assist lines; no animated idle screen for ESP32-S3-BOX."}
+{"item_id": "d443d6524b08fdae", "verdict": "not_shipped", "cid": null, "reason": "Entity categories on device page differ; no user Lovelace/automation categories per entity."}
+{"item_id": "c38678c9c85cfd4b", "verdict": "not_shipped", "cid": null, "reason": "UI editors and custom integration notices; installed custom cards not surfaced in UI picker."}

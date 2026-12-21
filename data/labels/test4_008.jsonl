@@ -1,0 +1,60 @@
+{"item_id": "564776d0ba522964", "verdict": "not_shipped", "cid": null, "reason": "Automation editor and variables changes; no option for handling exceptions in automations."}
+{"item_id": "4f4f71c2f6ce6015", "verdict": "not_shipped", "cid": null, "reason": "Unrelated integration additions; no standard include/exclude format for Prometheus."}
+{"item_id": "d11913def2f77c34", "verdict": "not_shipped", "cid": null, "reason": "Alarm integrations and status sensors; no per-user alarm PIN codes with access logging."}
+{"item_id": "76afd77f4eb7fbb0", "verdict": "not_shipped", "cid": null, "reason": "ESPHome sub-devices and other features; no generic custom_command like Modbus."}
+{"item_id": "473b3759c0ac3fbc", "verdict": "partial", "cid": 9, "reason": "Per-location backup retention settings relate to backup configuration, but not named backup profiles."}
+{"item_id": "aa504dd860b17804", "verdict": "not_shipped", "cid": null, "reason": "Other notification integrations added; nothing for Android TV notifications."}
+{"item_id": "a397f4094aef2583", "verdict": "not_shipped", "cid": null, "reason": "Generic controls and switches; no EnOcean control of Z-Wave switches or multicasting."}
+{"item_id": "31053b5b700e66bc", "verdict": "not_shipped", "cid": null, "reason": "No candidates; nothing allows manual non-fossil percentage for power supplier."}
+{"item_id": "f0419dbd56e67945", "verdict": "not_shipped", "cid": null, "reason": "Climate presets and humidifiers; no choosing the temperature sensor a climate reads."}
+{"item_id": "0c662e64540d1770", "verdict": "not_shipped", "cid": null, "reason": "Integration sub-entries and SmartThings; no filter or separation in Add Integration list."}
+{"item_id": "5a04e763b6dbb539", "verdict": "partial", "cid": 2, "reason": "Controlling individual group members relates to listing group member entities, ask only partly met."}
+{"item_id": "a2949d3e60469b76", "verdict": "not_shipped", "cid": null, "reason": "iOS dropdown fix and others; no preserving panel mode website settings in iOS app."}
+{"item_id": "52e6595c6d1779e0", "verdict": "not_shipped", "cid": null, "reason": "Other alarm integrations listed; no Vanderbilt SPC alarm changes or unique IDs."}
+{"item_id": "b5d3f54da0862344", "verdict": "not_shipped", "cid": null, "reason": "Zoom, tooltips, templates insert; no template showing all UI elements."}
+{"item_id": "ad03b11644b1f7a4", "verdict": "not_shipped", "cid": null, "reason": "Tab management and search options UI; no TAB key navigation in search/replace form."}
+{"item_id": "6c137fc3610f42a9", "verdict": "not_shipped", "cid": null, "reason": "Publish theme and app icon; no option to modify translucency level."}
+{"item_id": "8b62ae8e707e53d6", "verdict": "not_shipped", "cid": null, "reason": "Only fold properties command; no Fold All that hides only subheadings."}
+{"item_id": "a9f3af6b79483c3f", "verdict": "not_shipped", "cid": null, "reason": "Checkbox indeterminate state and table fixes; no rendering checkboxes inside tables."}
+{"item_id": "b54c0e316a4a8fca", "verdict": "not_shipped", "cid": null, "reason": "Sync storage and loading screens; nothing for multiple physical screens usage."}
+{"item_id": "26f269f4d6334a95", "verdict": "partial", "cid": 6, "reason": "Copy annotation button delivers copying PDF annotations, a second title; first is forum meta request."}
+{"item_id": "4ca5eee03e737e95", "verdict": "not_shipped", "cid": null, "reason": "Tab behavior tweaks only; no tabs for switching between vaults."}
+{"item_id": "7c1335cd237ef4a4", "verdict": "not_shipped", "cid": null, "reason": "Formatting and Note Composer changes; no update function for embedded notes."}
+{"item_id": "66855adde4810203", "verdict": "not_shipped", "cid": null, "reason": "Folder search and menu changes; no hotkeys to move between daily notes."}
+{"item_id": "7385d31a5d62df13", "verdict": "not_shipped", "cid": null, "reason": "Date property and list property changes; no Confluence-like task list with date popup."}
+{"item_id": "8753727ebb52e1e7", "verdict": "not_shipped", "cid": null, "reason": "Icon tweaks and properties; no icon marking plugins as mobile compatible."}
+{"item_id": "b4d381a2765525e3", "verdict": "not_shipped", "cid": null, "reason": "Fonts, dark mode, API changelog pointer; no theme settings system or API."}
+{"item_id": "4a25290ce7848287", "verdict": "not_shipped", "cid": null, "reason": "App-wide animation speedup; no control of graph timelapse animation speed."}
+{"item_id": "ce3ffc6cf3affdd3", "verdict": "not_shipped", "cid": null, "reason": "Save layout command and layout tweaks; no visual layout of linked notes."}
+{"item_id": "f14b6a37270adf24", "verdict": "not_shipped", "cid": null, "reason": "Active heading and workspace highlighting; no activating existing pane for an opened note."}
+{"item_id": "273be34d60dbdc70", "verdict": "not_shipped", "cid": null, "reason": "Mobile navigation tweaks and heading preview; no easier way to navigate Preview."}
+{"item_id": "87e126b171d132f9", "verdict": "not_shipped", "cid": null, "reason": "Sidebar tab and pane menu tweaks; no reordering of sidebar panes."}
+{"item_id": "422da9a2d5c31805", "verdict": "not_shipped", "cid": null, "reason": "Google fonts in CSS and table links; no custom head content for Publish."}
+{"item_id": "4ceb24a5bf6fd9c9", "verdict": "not_shipped", "cid": null, "reason": "Publish full-text search and fonts; no custom redirects or 404 handling."}
+{"item_id": "91eab013c5526f32", "verdict": "not_shipped", "cid": null, "reason": "Context menu tweaks only; no added context for subheading autosuggest."}
+{"item_id": "1ce4fcd493cf0235", "verdict": "not_shipped", "cid": null, "reason": "Tab autocomplete for tags and table deletion; no bullet point expansion features."}
+{"item_id": "719ccc80d7e4e19f", "verdict": "not_shipped", "cid": null, "reason": "CSS variable and language attribute changes; no CSS comments as snippet descriptions."}
+{"item_id": "e80e585965620a82", "verdict": "not_shipped", "cid": null, "reason": "Generic list and indentation improvements; no HOME key moving after list marker."}
+{"item_id": "9b7d1c6752d3bec8", "verdict": "not_shipped", "cid": null, "reason": "Fold and table fixes; no new horizontal rule types."}
+{"item_id": "17c97c6b2795788a", "verdict": "partial", "cid": 1, "reason": "Improved Sync loading experience relates to third title about new-machine Sync start, not first."}
+{"item_id": "504522dc8f77d71c", "verdict": "not_shipped", "cid": null, "reason": "Property UI tweaks only; no backlinks or properties for non-markdown files."}
+{"item_id": "a3d9378646b03b17", "verdict": "not_shipped", "cid": null, "reason": "Fold editing fix and Sync changes; no syncing heading folds across linked panes."}
+{"item_id": "546ff022bb811b8c", "verdict": "not_shipped", "cid": null, "reason": "Button and menu tweaks; no moving Daily Note button next to Star icon."}
+{"item_id": "d8a04fe2bdd074e1", "verdict": "not_shipped", "cid": null, "reason": "Create folder command and footnotes; no open folder in graph view from right click."}
+{"item_id": "e7d659409c4c3d58", "verdict": "not_shipped", "cid": null, "reason": "Mobile drawer and sync log tweaks; no per-note undo/redo history retention."}
+{"item_id": "b12b3192e3c3ff55", "verdict": "not_shipped", "cid": null, "reason": "emulateMobile testing aid differs; no compatibility flags for plugins."}
+{"item_id": "15b110743b744cb2", "verdict": "not_shipped", "cid": null, "reason": "Toggle bullet list and other lines; no custom hotkeys for list indent in/out."}
+{"item_id": "b1eb81683b1ae803", "verdict": "not_shipped", "cid": null, "reason": "Selection-based word count and table alignment; no new note from selection."}
+{"item_id": "7f23d84bfa6a6ece", "verdict": "not_shipped", "cid": null, "reason": "Cursor and table tweaks; no syncing cursor location between edit and preview."}
+{"item_id": "ceb6a8323a96e169", "verdict": "not_shipped", "cid": null, "reason": "Footnote rendering changes; no change to nested checkbox strike-through in reading mode."}
+{"item_id": "a5a9cb0bfc192a23", "verdict": "not_shipped", "cid": null, "reason": "Editor performance and parsing; no Monaco editor support."}
+{"item_id": "d4dab72b6fe6312d", "verdict": "not_shipped", "cid": null, "reason": "PDF export RTL rendering only; no fix for embed title format mismatch in PDF export."}
+{"item_id": "1ec5fe9d28699287", "verdict": "not_shipped", "cid": null, "reason": "Vague media line and PDF export RTL; no full-pane PDF view."}
+{"item_id": "ee5fad7251df6709", "verdict": "not_shipped", "cid": null, "reason": "Mobile app tweaks and Publish; no F-Droid or FOSS APK release."}
+{"item_id": "3f602a700e9df95d", "verdict": "not_shipped", "cid": null, "reason": "Prepend and footnote previews; no current content context shown at page top."}
+{"item_id": "fb76739630e4a88b", "verdict": "not_shipped", "cid": null, "reason": "Footnote and menu changes; no header reference link updating or backlink context."}
+{"item_id": "a164aeee1c74e020", "verdict": "not_shipped", "cid": null, "reason": "Path completion and folder commands; no symbolic link support."}
+{"item_id": "7471546db7c33a69", "verdict": "not_shipped", "cid": null, "reason": "Slow plugin startup disable prompt differs; no per-file plugin disabling."}
+{"item_id": "875da83546bbb9b7", "verdict": "not_shipped", "cid": null, "reason": "Publish commands and previews; no permanent exclusion from graph view or Publish."}
+{"item_id": "c4668e8f29bdc969", "verdict": "not_shipped", "cid": null, "reason": "Blank lines in footnotes only; reading mode still not showing source blank lines."}
+{"item_id": "b6daa6053cd0e537", "verdict": "not_shipped", "cid": null, "reason": "Search suggestion tweaks; no file search enabled by default."}

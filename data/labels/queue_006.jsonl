@@ -1,0 +1,45 @@
+{"item_id": "c179524163fbe42e", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds an OnlyKey integration; integrations page and Sentinel are different."}
+{"item_id": "d4c15f921ced8be4", "verdict": "not_shipped", "cid": null, "reason": "No candidate improves folder management; collection settings and SCIM changes are different areas."}
+{"item_id": "04c296c99f5c84bf", "verdict": "not_shipped", "cid": null, "reason": "Generic request to learn from competitors; no candidate maps to a concrete ask."}
+{"item_id": "dff8a135e43ebf22", "verdict": "not_shipped", "cid": null, "reason": "No candidate lets users remove trusted devices from two-step login; device approval notes differ."}
+{"item_id": "eb65fc91de57b36e", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds the responsible user to password history entries."}
+{"item_id": "a9845faba31ba0b4", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds listing or sorting items by newest; unrelated list and import notes."}
+{"item_id": "18b0ee83c7b22b2e", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds new color themes; UI refreshes and desktop changes are not themes."}
+{"item_id": "fd0c5ddda3322ef8", "verdict": "not_shipped", "cid": null, "reason": "No candidate makes logging out harder or changes logout behavior."}
+{"item_id": "fbb78603362c1bcd", "verdict": "not_shipped", "cid": null, "reason": "No candidate adopts Android BiometricPrompt API; API notes concern Public API endpoints."}
+{"item_id": "c7bba6286a9c4a3b", "verdict": "not_shipped", "cid": null, "reason": "No candidate delivers a Bitwarden extension for Chrome on Android."}
+{"item_id": "00f5f498d2b5acc3", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds display support for WQHD+ resolution."}
+{"item_id": "4356f708560cfdab", "verdict": "not_shipped", "cid": null, "reason": "No candidate changes or adds context menu functionality."}
+{"item_id": "785720f5146f509d", "verdict": "not_shipped", "cid": null, "reason": "No candidate lets the Firefox sidebar open from the extension button."}
+{"item_id": "7d8bf813b8efa228", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds more vault timeout options or durations."}
+{"item_id": "f73d1c7af72e5ba2", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds tag support for vault items."}
+{"item_id": "fe60fb5e117da477", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds OAuth account sign-in; sign-up verification notes are different."}
+{"item_id": "c8bd68cacfe23f6c", "verdict": "not_shipped", "cid": null, "reason": "No candidate exposes ports in the unified Docker image; registry move is different."}
+{"item_id": "3e5649094a49597b", "verdict": "not_shipped", "cid": null, "reason": "No candidate sets a default organization for members of multiple organizations."}
+{"item_id": "5a1938d6b84fc4ee", "verdict": "not_shipped", "cid": null, "reason": "No candidate prompts users to log in on the browser extension."}
+{"item_id": "a6bd67da2b783cfe", "verdict": "not_shipped", "cid": null, "reason": "Inline menu gains TOTP and options, but no search or typing filter for items."}
+{"item_id": "63946e603e2ff59e", "verdict": "not_shipped", "cid": null, "reason": "Vague stateless service request; no candidate delivers a matching capability."}
+{"item_id": "282491fd90239435", "verdict": "not_shipped", "cid": null, "reason": "No candidate supports running Bitwarden locally from a USB stick."}
+{"item_id": "a5879fcab7de97f0", "verdict": "not_shipped", "cid": null, "reason": "No candidate makes billing tab read-only for provider-managed organizations."}
+{"item_id": "8b28949978ce38ba", "verdict": "not_shipped", "cid": null, "reason": "No candidate lets users select among two-factor providers; provider portal notes unrelated."}
+{"item_id": "a2a653562db26ca1", "verdict": "not_shipped", "cid": null, "reason": "Generic request to learn from KeePass; no candidate maps to a concrete ask."}
+{"item_id": "053285cb6c2e4a57", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds a grid view layout for vault items."}
+{"item_id": "499626c085ed7be1", "verdict": "not_shipped", "cid": null, "reason": "Web device approval is for login, not unlocking the vault with another client."}
+{"item_id": "9e3f210717bfe50a", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds a dedicated view listing all passkeys."}
+{"item_id": "12eb2ae25e6ac36d", "verdict": "not_shipped", "cid": null, "reason": "No candidate extends invitation email validity beyond seven days."}
+{"item_id": "ac4d91a159c014c6", "verdict": "partial", "cid": 4, "reason": "Extension gains several quick copy actions, possibly related, but TOTP copy on dashboard not stated."}
+{"item_id": "d4a183d6aa502379", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds email magic link login for websites."}
+{"item_id": "7b30017d927c3bdd", "verdict": "not_shipped", "cid": null, "reason": "No candidate keeps passwords out of Windows clipboard history."}
+{"item_id": "74d90e5e59e22346", "verdict": "not_shipped", "cid": null, "reason": "No candidate displays remaining TOTP time in extension vault view or quick copy."}
+{"item_id": "ff4a5e356618d652", "verdict": "not_shipped", "cid": null, "reason": "No candidate restores support for legacy iOS devices."}
+{"item_id": "8b6b107635439207", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds an extra code or PIN when visiting the browser."}
+{"item_id": "cd8b91700ac116c3", "verdict": "not_shipped", "cid": null, "reason": "No candidate shows which folder or collection an item belongs to."}
+{"item_id": "3f61d8807e8f32a7", "verdict": "not_shipped", "cid": null, "reason": "Only candidate is reordering website URIs, unrelated to adding MFA support."}
+{"item_id": "6dcb3ac3c8fea7ee", "verdict": "not_shipped", "cid": null, "reason": "No candidate improves keyboard-only launching of search matches."}
+{"item_id": "4e402e7b427756c9", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds a way to dismiss the currently displayed item."}
+{"item_id": "2709ae5d6960e8a2", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds integrity counters to vault exports."}
+{"item_id": "08d2c3fff9fa95ce", "verdict": "not_shipped", "cid": null, "reason": "Generic request to learn from competitors; no candidate maps to a concrete ask."}
+{"item_id": "99c6fdf6f2ed66d2", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds an OnlyKey integration; integrations page is only help links."}
+{"item_id": "7bc96348ff939c5b", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds separate inline menu toggles for cards, identities and logins."}
+{"item_id": "056cddcb4e191f54", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds an autofill menu for choosing among multiple items."}
+{"item_id": "ee6bc52b69eb2332", "verdict": "not_shipped", "cid": null, "reason": "Inline menu gains TOTP support, but no search or typing filter for items."}

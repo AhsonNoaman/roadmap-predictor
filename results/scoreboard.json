@@ -1,0 +1,5618 @@
+{
+ "generated_at": "2026-12-21T09:41:01+00:00",
+ "horizon_days": 180,
+ "top_k": 10,
+ "held_out_from": "2023-01-01",
+ "apps": {
+  "pooled": {
+   "name": "All three apps",
+   "cutoffs": 14,
+   "predictions": 380,
+   "word_match": {
+    "model_hit_rate": 0.497,
+    "model_hit_rate_ci95": [
+     0.429,
+     0.571
+    ],
+    "most_requested_hit_rate": 0.258,
+    "most_requested_90d_hit_rate": 0.247,
+    "team_recent_work_hit_rate": 0.342,
+    "random_hit_rate": 0.049,
+    "base_rate": 0.057,
+    "auc": 0.748,
+    "brier": 0.0499,
+    "brier_constant": 0.0541,
+    "model_hit_rate_90d": 0.345,
+    "base_rate_90d": 0.031
+   },
+   "verified": {
+    "model": {
+     "n": 380,
+     "shipped_rate": 0.02631578947368421,
+     "shipped_or_partial_rate": 0.20526315789473684,
+     "shipped_or_partial_ci95": [
+      0.16578947368421051,
+      0.24736842105263157
+     ],
+     "shipped_ci95": [
+      0.013157894736842105,
+      0.04473684210526316
+     ]
+    },
+    "model_v3": {
+     "n": 380,
+     "shipped_rate": 0.013157894736842105,
+     "shipped_or_partial_rate": 0.15526315789473685,
+     "shipped_or_partial_ci95": [
+      0.12105263157894737,
+      0.19210526315789472
+     ],
+     "shipped_ci95": [
+      0.002631578947368421,
+      0.02631578947368421
+     ]
+    },
+    "most_requested_all_time": {
+     "n": 380,
+     "shipped_rate": 0.005263157894736842,
+     "shipped_or_partial_rate": 0.1,
+     "shipped_or_partial_ci95": [
+      0.07105263157894737,
+      0.13157894736842105
+     ],
+     "shipped_ci95": [
+      0.0,
+      0.013223684210525955
+     ]
+    },
+    "most_requested_90d": {
+     "n": 380,
+     "shipped_rate": 0.034210526315789476,
+     "shipped_or_partial_rate": 0.16052631578947368,
+     "shipped_or_partial_ci95": [
+      0.12625,
+      0.2
+     ],
+     "shipped_ci95": [
+      0.015789473684210527,
+      0.05263157894736842
+     ]
+    },
+    "team_recent_work": {
+     "n": 380,
+     "shipped_rate": 0.02894736842105263,
+     "shipped_or_partial_rate": 0.16052631578947368,
+     "shipped_or_partial_ci95": [
+      0.12368421052631579,
+      0.19736842105263158
+     ],
+     "shipped_ci95": [
+      0.013157894736842105,
+      0.04473684210526316
+     ]
+    },
+    "random_sample": {
+     "n": 760,
+     "shipped_rate": 0.005263157894736842,
+     "shipped_or_partial_rate": 0.05263157894736842,
+     "shipped_or_partial_ci95": [
+      0.038125,
+      0.06973684210526315
+     ],
+     "shipped_ci95": [
+      0.0013157894736842105,
+      0.010526315789473684
+     ]
+    },
+    "lift_model_vs_random_sample": 3.9000000000000004,
+    "lift_model_vs_most_requested": 2.052631578947368
+   }
+  },
+  "bitwarden": {
+   "name": "Bitwarden",
+   "cutoffs": 14,
+   "predictions": 140,
+   "word_match": {
+    "model_hit_rate": 0.364,
+    "model_hit_rate_ci95": [
+     0.25,
+     0.486
+    ],
+    "most_requested_hit_rate": 0.171,
+    "most_requested_90d_hit_rate": 0.164,
+    "team_recent_work_hit_rate": 0.314,
+    "random_hit_rate": 0.023,
+    "base_rate": 0.026,
+    "auc": 0.772,
+    "brier": 0.0236,
+    "brier_constant": 0.0252,
+    "model_hit_rate_90d": 0.25,
+    "base_rate_90d": 0.014
+   },
+   "verified": {
+    "model": {
+     "n": 140,
+     "shipped_rate": 0.03571428571428571,
+     "shipped_or_partial_rate": 0.18571428571428572,
+     "shipped_or_partial_ci95": [
+      0.12142857142857143,
+      0.25
+     ],
+     "shipped_ci95": [
+      0.007142857142857143,
+      0.07142857142857142
+     ]
+    },
+    "model_v3": {
+     "n": 140,
+     "shipped_rate": 0.02142857142857143,
+     "shipped_or_partial_rate": 0.21428571428571427,
+     "shipped_or_partial_ci95": [
+      0.15,
+      0.2857142857142857
+     ],
+     "shipped_ci95": [
+      0.0,
+      0.05
+     ]
+    },
+    "most_requested_all_time": {
+     "n": 140,
+     "shipped_rate": 0.0,
+     "shipped_or_partial_rate": 0.10714285714285714,
+     "shipped_or_partial_ci95": [
+      0.05714285714285714,
+      0.16428571428571428
+     ],
+     "shipped_ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "most_requested_90d": {
+     "n": 140,
+     "shipped_rate": 0.02857142857142857,
+     "shipped_or_partial_rate": 0.19285714285714287,
+     "shipped_or_partial_ci95": [
+      0.12857142857142856,
+      0.2571428571428571
+     ],
+     "shipped_ci95": [
+      0.007142857142857143,
+      0.05714285714285714
+     ]
+    },
+    "team_recent_work": {
+     "n": 140,
+     "shipped_rate": 0.014285714285714285,
+     "shipped_or_partial_rate": 0.18571428571428572,
+     "shipped_or_partial_ci95": [
+      0.12857142857142856,
+      0.25
+     ],
+     "shipped_ci95": [
+      0.0,
+      0.03571428571428571
+     ]
+    },
+    "random_sample": {
+     "n": 280,
+     "shipped_rate": 0.0035714285714285713,
+     "shipped_or_partial_rate": 0.06428571428571428,
+     "shipped_or_partial_ci95": [
+      0.039196428571428577,
+      0.09285714285714286
+     ],
+     "shipped_ci95": [
+      0.0,
+      0.010714285714285714
+     ]
+    },
+    "lift_model_vs_random_sample": 2.8888888888888893,
+    "lift_model_vs_most_requested": 1.7333333333333334
+   }
+  },
+  "homeassistant": {
+   "name": "Home Assistant",
+   "cutoffs": 10,
+   "predictions": 100,
+   "word_match": {
+    "model_hit_rate": 0.64,
+    "model_hit_rate_ci95": [
+     0.57,
+     0.7
+    ],
+    "most_requested_hit_rate": 0.3,
+    "most_requested_90d_hit_rate": 0.31,
+    "team_recent_work_hit_rate": 0.42,
+    "random_hit_rate": 0.071,
+    "base_rate": 0.073,
+    "auc": 0.707,
+    "brier": 0.0629,
+    "brier_constant": 0.0678,
+    "model_hit_rate_90d": 0.49,
+    "base_rate_90d": 0.039
+   },
+   "verified": {
+    "model": {
+     "n": 100,
+     "shipped_rate": 0.02,
+     "shipped_or_partial_rate": 0.27,
+     "shipped_or_partial_ci95": [
+      0.19,
+      0.35
+     ],
+     "shipped_ci95": [
+      0.0,
+      0.05
+     ]
+    },
+    "model_v3": {
+     "n": 100,
+     "shipped_rate": 0.01,
+     "shipped_or_partial_rate": 0.17,
+     "shipped_or_partial_ci95": [
+      0.1,
+      0.24
+     ],
+     "shipped_ci95": [
+      0.0,
+      0.03
+     ]
+    },
+    "most_requested_all_time": {
+     "n": 100,
+     "shipped_rate": 0.02,
+     "shipped_or_partial_rate": 0.17,
+     "shipped_or_partial_ci95": [
+      0.1,
+      0.24
+     ],
+     "shipped_ci95": [
+      0.0,
+      0.05
+     ]
+    },
+    "most_requested_90d": {
+     "n": 100,
+     "shipped_rate": 0.04,
+     "shipped_or_partial_rate": 0.19,
+     "shipped_or_partial_ci95": [
+      0.12,
+      0.26
+     ],
+     "shipped_ci95": [
+      0.01,
+      0.08
+     ]
+    },
+    "team_recent_work": {
+     "n": 100,
+     "shipped_rate": 0.02,
+     "shipped_or_partial_rate": 0.12,
+     "shipped_or_partial_ci95": [
+      0.06,
+      0.19
+     ],
+     "shipped_ci95": [
+      0.0,
+      0.05
+     ]
+    },
+    "random_sample": {
+     "n": 200,
+     "shipped_rate": 0.01,
+     "shipped_or_partial_rate": 0.075,
+     "shipped_or_partial_ci95": [
+      0.04,
+      0.115
+     ],
+     "shipped_ci95": [
+      0.0,
+      0.025
+     ]
+    },
+    "lift_model_vs_random_sample": 3.6000000000000005,
+    "lift_model_vs_most_requested": 1.588235294117647
+   }
+  },
+  "obsidian": {
+   "name": "Obsidian",
+   "cutoffs": 14,
+   "predictions": 140,
+   "word_match": {
+    "model_hit_rate": 0.529,
+    "model_hit_rate_ci95": [
+     0.414,
+     0.636
+    ],
+    "most_requested_hit_rate": 0.314,
+    "most_requested_90d_hit_rate": 0.286,
+    "team_recent_work_hit_rate": 0.314,
+    "random_hit_rate": 0.06,
+    "base_rate": 0.057,
+    "auc": 0.738,
+    "brier": 0.0494,
+    "brier_constant": 0.0534,
+    "model_hit_rate_90d": 0.336,
+    "base_rate_90d": 0.033
+   },
+   "verified": {
+    "model": {
+     "n": 140,
+     "shipped_rate": 0.02142857142857143,
+     "shipped_or_partial_rate": 0.17857142857142858,
+     "shipped_or_partial_ci95": [
+      0.11428571428571428,
+      0.24285714285714285
+     ],
+     "shipped_ci95": [
+      0.0,
+      0.05
+     ]
+    },
+    "model_v3": {
+     "n": 140,
+     "shipped_rate": 0.007142857142857143,
+     "shipped_or_partial_rate": 0.08571428571428572,
+     "shipped_or_partial_ci95": [
+      0.04285714285714286,
+      0.1357142857142857
+     ],
+     "shipped_ci95": [
+      0.0,
+      0.02142857142857143
+     ]
+    },
+    "most_requested_all_time": {
+     "n": 140,
+     "shipped_rate": 0.0,
+     "shipped_or_partial_rate": 0.04285714285714286,
+     "shipped_or_partial_ci95": [
+      0.014285714285714285,
+      0.07857142857142857
+     ],
+     "shipped_ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "most_requested_90d": {
+     "n": 140,
+     "shipped_rate": 0.03571428571428571,
+     "shipped_or_partial_rate": 0.10714285714285714,
+     "shipped_or_partial_ci95": [
+      0.05714285714285714,
+      0.16428571428571428
+     ],
+     "shipped_ci95": [
+      0.007142857142857143,
+      0.07142857142857142
+     ]
+    },
+    "team_recent_work": {
+     "n": 140,
+     "shipped_rate": 0.05,
+     "shipped_or_partial_rate": 0.16428571428571428,
+     "shipped_or_partial_ci95": [
+      0.10714285714285714,
+      0.22142857142857142
+     ],
+     "shipped_ci95": [
+      0.021250000000000012,
+      0.08571428571428572
+     ]
+    },
+    "random_sample": {
+     "n": 280,
+     "shipped_rate": 0.0035714285714285713,
+     "shipped_or_partial_rate": 0.025,
+     "shipped_or_partial_ci95": [
+      0.007142857142857143,
+      0.04285714285714286
+     ],
+     "shipped_ci95": [
+      0.0,
+      0.010714285714285714
+     ]
+    },
+    "lift_model_vs_random_sample": 7.142857142857142,
+    "lift_model_vs_most_requested": 4.166666666666667
+   }
+  }
+ },
+ "timeline": [
+  {
+   "app": "bitwarden",
+   "cutoff": "2023-01-01",
+   "hits": 1,
+   "of": 10,
+   "base_rate": 0.027
+  },
+  {
+   "app": "bitwarden",
+   "cutoff": "2023-04-01",
+   "hits": 1,
+   "of": 10,
+   "base_rate": 0.029
+  },
+  {
+   "app": "bitwarden",
+   "cutoff": "2023-07-01",
+   "hits": 3,
+   "of": 10,
+   "base_rate": 0.026
+  },
+  {
+   "app": "bitwarden",
+   "cutoff": "2023-10-01",
+   "hits": 2,
+   "of": 10,
+   "base_rate": 0.016
+  },
+  {
+   "app": "bitwarden",
+   "cutoff": "2024-01-01",
+   "hits": 6,
+   "of": 10,
+   "base_rate": 0.018
+  },
+  {
+   "app": "bitwarden",
+   "cutoff": "2024-04-01",
+   "hits": 4,
+   "of": 10,
+   "base_rate": 0.028
+  },
+  {
+   "app": "bitwarden",
+   "cutoff": "2024-07-01",
+   "hits": 1,
+   "of": 10,
+   "base_rate": 0.022
+  },
+  {
+   "app": "bitwarden",
+   "cutoff": "2024-10-01",
+   "hits": 7,
+   "of": 10,
+   "base_rate": 0.025
+  },
+  {
+   "app": "bitwarden",
+   "cutoff": "2025-01-01",
+   "hits": 7,
+   "of": 10,
+   "base_rate": 0.032
+  },
+  {
+   "app": "bitwarden",
+   "cutoff": "2025-04-01",
+   "hits": 6,
+   "of": 10,
+   "base_rate": 0.029
+  },
+  {
+   "app": "bitwarden",
+   "cutoff": "2025-07-01",
+   "hits": 5,
+   "of": 10,
+   "base_rate": 0.03
+  },
+  {
+   "app": "bitwarden",
+   "cutoff": "2025-10-01",
+   "hits": 3,
+   "of": 10,
+   "base_rate": 0.031
+  },
+  {
+   "app": "bitwarden",
+   "cutoff": "2026-01-01",
+   "hits": 3,
+   "of": 10,
+   "base_rate": 0.029
+  },
+  {
+   "app": "bitwarden",
+   "cutoff": "2026-04-01",
+   "hits": 2,
+   "of": 10,
+   "base_rate": 0.019
+  },
+  {
+   "app": "homeassistant",
+   "cutoff": "2023-01-01",
+   "hits": 7,
+   "of": 10,
+   "base_rate": 0.082
+  },
+  {
+   "app": "homeassistant",
+   "cutoff": "2023-04-01",
+   "hits": 7,
+   "of": 10,
+   "base_rate": 0.085
+  },
+  {
+   "app": "homeassistant",
+   "cutoff": "2023-07-01",
+   "hits": 7,
+   "of": 10,
+   "base_rate": 0.081
+  },
+  {
+   "app": "homeassistant",
+   "cutoff": "2023-10-01",
+   "hits": 6,
+   "of": 10,
+   "base_rate": 0.073
+  },
+  {
+   "app": "homeassistant",
+   "cutoff": "2024-01-01",
+   "hits": 6,
+   "of": 10,
+   "base_rate": 0.067
+  },
+  {
+   "app": "homeassistant",
+   "cutoff": "2024-04-01",
+   "hits": 8,
+   "of": 10,
+   "base_rate": 0.07
+  },
+  {
+   "app": "homeassistant",
+   "cutoff": "2024-07-01",
+   "hits": 7,
+   "of": 10,
+   "base_rate": 0.072
+  },
+  {
+   "app": "homeassistant",
+   "cutoff": "2024-10-01",
+   "hits": 6,
+   "of": 10,
+   "base_rate": 0.063
+  },
+  {
+   "app": "homeassistant",
+   "cutoff": "2025-01-01",
+   "hits": 6,
+   "of": 10,
+   "base_rate": 0.061
+  },
+  {
+   "app": "homeassistant",
+   "cutoff": "2025-04-01",
+   "hits": 4,
+   "of": 10,
+   "base_rate": 0.084
+  },
+  {
+   "app": "obsidian",
+   "cutoff": "2023-01-01",
+   "hits": 9,
+   "of": 10,
+   "base_rate": 0.063
+  },
+  {
+   "app": "obsidian",
+   "cutoff": "2023-04-01",
+   "hits": 3,
+   "of": 10,
+   "base_rate": 0.074
+  },
+  {
+   "app": "obsidian",
+   "cutoff": "2023-07-01",
+   "hits": 6,
+   "of": 10,
+   "base_rate": 0.063
+  },
+  {
+   "app": "obsidian",
+   "cutoff": "2023-10-01",
+   "hits": 2,
+   "of": 10,
+   "base_rate": 0.05
+  },
+  {
+   "app": "obsidian",
+   "cutoff": "2024-01-01",
+   "hits": 5,
+   "of": 10,
+   "base_rate": 0.062
+  },
+  {
+   "app": "obsidian",
+   "cutoff": "2024-04-01",
+   "hits": 4,
+   "of": 10,
+   "base_rate": 0.06
+  },
+  {
+   "app": "obsidian",
+   "cutoff": "2024-07-01",
+   "hits": 2,
+   "of": 10,
+   "base_rate": 0.037
+  },
+  {
+   "app": "obsidian",
+   "cutoff": "2024-10-01",
+   "hits": 5,
+   "of": 10,
+   "base_rate": 0.049
+  },
+  {
+   "app": "obsidian",
+   "cutoff": "2025-01-01",
+   "hits": 8,
+   "of": 10,
+   "base_rate": 0.057
+  },
+  {
+   "app": "obsidian",
+   "cutoff": "2025-04-01",
+   "hits": 5,
+   "of": 10,
+   "base_rate": 0.049
+  },
+  {
+   "app": "obsidian",
+   "cutoff": "2025-07-01",
+   "hits": 9,
+   "of": 10,
+   "base_rate": 0.068
+  },
+  {
+   "app": "obsidian",
+   "cutoff": "2025-10-01",
+   "hits": 6,
+   "of": 10,
+   "base_rate": 0.064
+  },
+  {
+   "app": "obsidian",
+   "cutoff": "2026-01-01",
+   "hits": 5,
+   "of": 10,
+   "base_rate": 0.06
+  },
+  {
+   "app": "obsidian",
+   "cutoff": "2026-04-01",
+   "hits": 5,
+   "of": 10,
+   "base_rate": 0.043
+  }
+ ],
+ "calibration": [
+  {
+   "bin": 1,
+   "n": 13851,
+   "mean_predicted": 0.017,
+   "observed_rate": 0.009
+  },
+  {
+   "bin": 2,
+   "n": 13851,
+   "mean_predicted": 0.024,
+   "observed_rate": 0.019
+  },
+  {
+   "bin": 3,
+   "n": 13851,
+   "mean_predicted": 0.031,
+   "observed_rate": 0.024
+  },
+  {
+   "bin": 4,
+   "n": 13851,
+   "mean_predicted": 0.037,
+   "observed_rate": 0.029
+  },
+  {
+   "bin": 5,
+   "n": 13851,
+   "mean_predicted": 0.042,
+   "observed_rate": 0.035
+  },
+  {
+   "bin": 6,
+   "n": 13852,
+   "mean_predicted": 0.048,
+   "observed_rate": 0.041
+  },
+  {
+   "bin": 7,
+   "n": 13851,
+   "mean_predicted": 0.056,
+   "observed_rate": 0.05
+  },
+  {
+   "bin": 8,
+   "n": 13850,
+   "mean_predicted": 0.067,
+   "observed_rate": 0.063
+  },
+  {
+   "bin": 9,
+   "n": 13851,
+   "mean_predicted": 0.092,
+   "observed_rate": 0.085
+  },
+  {
+   "bin": 10,
+   "n": 13852,
+   "mean_predicted": 0.222,
+   "observed_rate": 0.218
+  }
+ ],
+ "examples": [
+  {
+   "app": "bitwarden",
+   "cutoff": "2023-01-01",
+   "deadline": "2023-06-30",
+   "ask": "Make it harder to Log Out",
+   "similar_requests": 11,
+   "verdict": "not_shipped",
+   "reason": "Nothing makes logging out harder; login-with-device changes are unrelated to logout friction.",
+   "shipped": null,
+   "shipped_on": null,
+   "source": null
+  },
+  {
+   "app": "bitwarden",
+   "cutoff": "2023-01-01",
+   "deadline": "2023-06-30",
+   "ask": "Add a filter to the event logs",
+   "similar_requests": 6,
+   "verdict": "not_shipped",
+   "reason": "No candidate adds filtering to event logs; Splunk SIEM integration is a different capability.",
+   "shipped": null,
+   "shipped_on": null,
+   "source": null
+  },
+  {
+   "app": "bitwarden",
+   "cutoff": "2023-01-01",
+   "deadline": "2023-06-30",
+   "ask": "Allow more than 1 username for each account",
+   "similar_requests": 3,
+   "verdict": "not_shipped",
+   "reason": "No candidate lets an item store multiple usernames; candidates cover master password and KDF changes.",
+   "shipped": null,
+   "shipped_on": null,
+   "source": null
+  },
+  {
+   "app": "bitwarden",
+   "cutoff": "2023-01-01",
+   "deadline": "2023-06-30",
+   "ask": "Lock Options after app update",
+   "similar_requests": 2,
+   "verdict": "not_shipped",
+   "reason": "Nothing about preserving lock options after app updates; policy updates are unrelated.",
+   "shipped": null,
+   "shipped_on": null,
+   "source": null
+  },
+  {
+   "app": "bitwarden",
+   "cutoff": "2023-01-01",
+   "deadline": "2023-06-30",
+   "ask": "Integration with OnlyKey",
+   "similar_requests": 5,
+   "verdict": "not_shipped",
+   "reason": "No OnlyKey integration; only Splunk SIEM integration is announced.",
+   "shipped": null,
+   "shipped_on": null,
+   "source": null
+  },
+  {
+   "app": "bitwarden",
+   "cutoff": "2023-01-01",
+   "deadline": "2023-06-30",
+   "ask": "Bitwarden for Streaming Devices",
+   "similar_requests": 13,
+   "verdict": "not_shipped",
+   "reason": "No candidate brings Bitwarden to streaming devices; log in with device is not that.",
+   "shipped": null,
+   "shipped_on": null,
+   "source": null
+  },
+  {
+   "app": "bitwarden",
+   "cutoff": "2023-01-01",
+   "deadline": "2023-06-30",
+   "ask": "GPG-encrypted vault exports",
+   "similar_requests": 11,
+   "verdict": "not_shipped",
+   "reason": "No candidate adds GPG encryption for vault exports; only new importers listed.",
+   "shipped": null,
+   "shipped_on": null,
+   "source": null
+  },
+  {
+   "app": "bitwarden",
+   "cutoff": "2023-01-01",
+   "deadline": "2023-06-30",
+   "ask": "Panic receiver for mobile",
+   "similar_requests": 1,
+   "verdict": "not_shipped",
+   "reason": "No mobile panic receiver feature appears in any candidate.",
+   "shipped": null,
+   "shipped_on": null,
+   "source": null
+  },
+  {
+   "app": "bitwarden",
+   "cutoff": "2023-01-01",
+   "deadline": "2023-06-30",
+   "ask": "Add to Vault From Browser Extension",
+   "similar_requests": 3,
+   "verdict": "partial",
+   "reason": "Notification bar for adding items to vault improved, but only for policy-restricted users.",
+   "shipped": "Browser Extension - Improved notification bars: Notification bars for adding undetected items to your vault now have more intuitive workflows for users subject to the Remove individual vault policy. See here.",
+   "shipped_on": "2023-03-15",
+   "source": "https://bitwarden.com/help/releasenotes/"
+  },
+  {
+   "app": "bitwarden",
+   "cutoff": "2023-01-01",
+   "deadline": "2023-06-30",
+   "ask": "Bitwarden - Terraform Provider",
+   "similar_requests": 3,
+   "verdict": "partial",
+   "reason": "No Terraform provider, but cid 1 delivers another title: Bitwarden as iOS verification code provider.",
+   "shipped": "iOS - Choose Bitwarden for verification codes: Users on iOS 16+ can now set Bitwarden as their default application for storing verification codes when scanned codes directly from the camera app. See here.",
+   "shipped_on": "2023-03-15",
+   "source": "https://bitwarden.com/help/releasenotes/"
+  },
+  {
+   "app": "bitwarden",
+   "cutoff": "2023-04-01",
+   "deadline": "2023-09-28",
+   "ask": "Make it harder to Log Out",
+   "similar_requests": 11,
+   "verdict": "not_shipped",
+   "reason": "Nothing makes logging out harder; login-with-device and 2FA changes are unrelated.",
+   "shipped": null,
+   "shipped_on": null,
+   "source": null
+  },
+  {
+   "app": "bitwarden",
+   "cutoff": "2023-04-01",
+   "deadline": "2023-09-28",
+   "ask": "Bitwarden for Streaming Devices",
+   "similar_requests": 12,
+   "verdict": "not_shipped",
+   "reason": "No candidate supports streaming devices; login with device and trusted SSO devices are different.",
+   "shipped": null,
+   "shipped_on": null,
+   "source": null
+  },
+  {
+   "app": "bitwarden",
+   "cutoff": "2023-04-01",
+   "deadline": "2023-09-28",
+   "ask": "Bitwarden for apple watch",
+   "similar_requests": 7,
+   "verdict": "not_shipped",
+   "reason": "No candidate in this window adds Apple Watch support or complications.",
+   "shipped": null,
+   "shipped_on": null,
+   "source": null
+  },
+  {
+   "app": "bitwarden",
+   "cutoff": "2023-04-01",
+   "deadline": "2023-09-28",
+   "ask": "Integration with OnlyKey",
+   "similar_requests": 5,
+   "verdict": "not_shipped",
+   "reason": "No OnlyKey integration; only Splunk and Forward Email integrations listed.",
+   "shipped": null,
+   "shipped_on": null,
+   "source": null
+  },
+  {
+   "app": "bitwarden",
+   "cutoff": "2023-04-01",
+   "deadline": "2023-09-28",
+   "ask": "Autofill when there is only one login available",
+   "similar_requests": 6,
+   "verdict": "not_shipped",
+   "reason": "No automatic autofill when only one login matches; candidates cover generators and imports.",
+   "shipped": null,
+   "shipped_on": null,
+   "source": null
+  },
+  {
+   "app": "bitwarden",
+   "cutoff": "2023-04-01",
+   "deadline": "2023-09-28",
+   "ask": "Internationalize the web vault",
+   "similar_requests": 1,
+   "verdict": "not_shipped",
+   "reason": "No web vault internationalization; candidates cover policies, alerts, exports and EU Cloud.",
+   "shipped": null,
+   "shipped_on": null,
+   "source": null
+  },
+  {
+   "app": "bitwarden",
+   "cutoff": "2023-04-01",
+   "deadline": "2023-09-28",
+   "ask": "Add to Vault From Browser Extension",
+   "similar_requests": 3,
+   "verdict": "not_shipped",
+   "reason": "No change to adding items to vault from the browser extension.",
+   "shipped": null,
+   "shipped_on": null,
+   "source": null
+  },
+  {
+   "app": "bitwarden",
+   "cutoff": "2023-04-01",
+   "deadline": "2023-09-28",
+   "ask": "Secret key",
+   "similar_requests": 4,
+   "verdict": "not_shipped",
+   "reason": "Secrets Manager items do not provide a user secret key or dual-control secrets.",
+   "shipped": null,
+   "shipped_on": null,
+   "source": null
+  },
+  {
+   "app": "bitwarden",
+   "cutoff": "2023-04-01",
+   "deadline": "2023-09-28",
+   "ask": "Opt-out Web vault / No web vault",
+   "similar_requests": 1,
+   "verdict": "not_shipped",
+   "reason": "No option to opt out of or disable the web vault.",
+   "shipped": null,
+   "shipped_on": null,
+   "source": null
+  },
+  {
+   "app": "bitwarden",
+   "cutoff": "2023-04-01",
+   "deadline": "2023-09-28",
+   "ask": "Locked vault doesn't allow \"Log in with Device\"",
+   "similar_requests": 2,
+   "verdict": "partial",
+   "reason": "Locked-vault unlock by device not delivered; cid 1 extends Log in with Device, another title.",
+   "shipped": "Login with device for self-hosted: Bitwarden applications connected to self-hosted servers can now log in by sending an authentication request to a registered device instead of using a master password (see here).",
+   "shipped_on": "2023-07-15",
+   "source": "https://bitwarden.com/help/releasenotes/"
+  },
+  {
+   "app": "bitwarden",
+   "cutoff": "2023-07-01",
+   "deadline": "2023-12-28",
+   "ask": "Duress master password",
+   "similar_requests": 1,
+   "verdict": "not_shipped",
+   "reason": "No duress master password feature; candidates cover device login, SSO and imports.",
+   "shipped": null,
+   "shipped_on": null,
+   "source": null
+  },
+  {
+   "app": "bitwarden",
+   "cutoff": "2023-07-01",
+   "deadline": "2023-12-28",
+   "ask": "New password suggestion",
+   "similar_requests": 3,
+   "verdict": "not_shipped",
+   "reason": "CLI generator flags do not add new-password suggestions during signup or editing.",
+   "shipped": null,
+   "shipped_on": null,
+   "source": null
+  },
+  {
+   "app": "bitwarden",
+   "cutoff": "2023-07-01",
+   "deadline": "2023-12-28",
+   "ask": "More KDF Iterations",
+   "similar_requests": 3,
+   "verdict": "not_shipped",
+   "reason": "No candidate raises KDF iterations or lets admins set them in this window.",
+   "shipped": null,
+   "shipped_on": null,
+   "source": null
+  },
+  {
+   "app": "bitwarden",
+   "cutoff": "2023-07-01",
+   "deadline": "2023-12-28",
+   "ask": "Self-Hosted Bitwarden Server IPv6 support",
+   "similar_requests": 3,
+   "verdict": "not_shipped",
+   "reason": "No IPv6 support for self-hosted server among candidates.",
+   "shipped": null,
+   "shipped_on": null,
+   "source": null
+  },
+  {
+   "app": "bitwarden",
+   "cutoff": "2023-07-01",
+   "deadline": "2023-12-28",
+   "ask": "Autofill when there is only one login available",
+   "similar_requests": 6,
+   "verdict": "not_shipped",
+   "reason": "No automatic autofill when a single login matches among candidates.",
+   "shipped": null,
+   "shipped_on": null,
+   "source": null
+  },
+  {
+   "app": "bitwarden",
+   "cutoff": "2023-07-01",
+   "deadline": "2023-12-28",
+   "ask": "Make it harder to Log Out",
+   "similar_requests": 12,
+   "verdict": "not_shipped",
+   "reason": "Nothing makes logging out harder; event log and passkey changes are unrelated.",
+   "shipped": null,
+   "shipped_on": null,
+   "source": null
+  },
+  {
+   "app": "bitwarden",
+   "cutoff": "2023-07-01",
+   "deadline": "2023-12-28",
+   "ask": "Bitwarden for apple watch",
+   "similar_requests": 7,
+   "verdict": "not_shipped",
+   "reason": "No candidate in this window adds Apple Watch support or complications.",
+   "shipped": null,
+   "shipped_on": null,
+   "source": null
+  },
+  {
+   "app": "bitwarden",
+   "cutoff": "2023-07-01",
+   "deadline": "2023-12-28",
+   "ask": "Log in with Device",
+   "similar_requests": 2,
+   "verdict": "shipped",
+   "reason": "Candidate 1 delivers log in by sending an authentication request to a registered device.",
+   "shipped": "Login with device for self-hosted: Bitwarden applications connected to self-hosted servers can now log in by sending an authentication request to a registered device instead of using a master password (see here).",
+   "shipped_on": "2023-07-15",
+   "source": "https://bitwarden.com/help/releasenotes/"
+  },
+  {
+   "app": "bitwarden",
+   "cutoff": "2023-07-01",
+   "deadline": "2023-12-28",
+   "ask": "Bitwarden password manager practice",
+   "similar_requests": 4,
+   "verdict": "not_shipped",
+   "reason": "Vague practice question; manager collection access change does not address it.",
+   "shipped": null,
+   "shipped_on": null,
+   "source": null
+  },
+  {
+   "app": "bitwarden",
+   "cutoff": "2023-07-01",
+   "deadline": "2023-12-28",
+   "ask": "Enhancement request: More vault timeout options",
+   "similar_requests": 10,
+   "verdict": "not_shipped",
+   "reason": "No new vault timeout options; candidates cover passkeys, imports and context menu auto-fill.",
+   "shipped": null,
+   "shipped_on": null,
+   "source": null
+  },
+  {
+   "app": "bitwarden",
+   "cutoff": "2023-10-01",
+   "deadline": "2024-03-29",
+   "ask": "Adding new users using the CLI",
+   "similar_requests": 9,
+   "verdict": "not_shipped",
+   "reason": "No candidate adds user creation via CLI; CLI event log labeling is different.",
+   "shipped": null,
+   "shipped_on": null,
+   "source": null
+  },
+  {
+   "app": "bitwarden",
+   "cutoff": "2023-10-01",
+   "deadline": "2024-03-29",
+   "ask": "Bitwarden password manager practice",
+   "similar_requests": 4,
+   "verdict": "not_shipped",
+   "reason": "Vague practice question; Manager role deprecation and collection changes do not address it.",
+   "shipped": null,
+   "shipped_on": null,
+   "source": null
+  },
+  {
+   "app": "bitwarden",
+   "cutoff": "2023-10-01",
+   "deadline": "2024-03-29",
+   "ask": "Secret key",
+   "similar_requests": 3,
+   "verdict": "not_shipped",
+   "reason": "No user-provided secret key feature; TOTP capture and Secrets Manager items differ.",
+   "shipped": null,
+   "shipped_on": null,
+   "source": null
+  },
+  {
+   "app": "bitwarden",
+   "cutoff": "2023-10-01",
+   "deadline": "2024-03-29",
+   "ask": "Manager should be able to see group Members",
+   "similar_requests": 1,
+   "verdict": "not_shipped",
+   "reason": "Manager role deprecated; nothing lets managers view group members.",
+   "shipped": null,
+   "shipped_on": null,
+   "source": null
+  },
+  {
+   "app": "bitwarden",
+   "cutoff": "2023-10-01",
+   "deadline": "2024-03-29",
+   "ask": "Need Themes",
+   "similar_requests": 12,
+   "verdict": "not_shipped",
+   "reason": "No new themes; candidates cover account switching, hardware acceleration and collections.",
+   "shipped": null,
+   "shipped_on": null,
+   "source": null
+  },
+  {
+   "app": "bitwarden",
+   "cutoff": "2023-10-01",
+   "deadline": "2024-03-29",
+   "ask": "Enhancement request: More vault timeout options",
+   "similar_requests": 9,
+   "verdict": "not_shipped",
+   "reason": "No new vault timeout options; candidates cover web app redesign and organization features.",
+   "shipped": null,
+   "shipped_on": null,
+   "source": null
+  },
+  {
+   "app": "bitwarden",
+   "cutoff": "2023-10-01",
+   "deadline": "2024-03-29",
+   "ask": "More KDF Iterations",
+   "similar_requests": 3,
+   "verdict": "not_shipped",
+   "reason": "No candidate raises KDF iterations or lets admins set them.",
+   "shipped": null,
+   "shipped_on": null,
+   "source": null
+  },
+  {
+   "app": "bitwarden",
+   "cutoff": "2023-10-01",
+   "deadline": "2024-03-29",
+   "ask": "Require master password re-prompt for all logins",
+   "similar_requests": 5,
+   "verdict": "not_shipped",
+   "reason": "Passkey login is not a master password re-prompt for all logins.",
+   "shipped": null,
+   "shipped_on": null,
+   "source": null
+  },
+  {
+   "app": "bitwarden",
+   "cutoff": "2023-10-01",
+   "deadline": "2024-03-29",
+   "ask": "Default Organization when Member of Multiple Organizations",
+   "similar_requests": 4,
+   "verdict": "not_shipped",
+   "reason": "No default organization setting for multi-organization members among candidates.",
+   "shipped": null,
+   "shipped_on": null,
+   "source": null
+  },
+  {
+   "app": "bitwarden",
+   "cutoff": "2023-10-01",
+   "deadline": "2024-03-29",
+   "ask": "Bitwarden on desktop",
+   "similar_requests": 3,
+   "verdict": "not_shipped",
+   "reason": "Hardware acceleration and import options do not deliver the requested desktop Bitwarden capability.",
+   "shipped": null,
+   "shipped_on": null,
+   "source": null
+  },
+  {
+   "app": "bitwarden",
+   "cutoff": "2024-01-01",
+   "deadline": "2024-06-29",
+   "ask": "Adding new users using the CLI",
+   "similar_requests": 9,
+   "verdict": "not_shipped",
+   "reason": "No candidate adds creating users via CLI; bulk device approval and Docker image differ.",
+   "shipped": null,
+   "shipped_on": null,
+   "source": null
+  },
+  {
+   "app": "bitwarden",
+   "cutoff": "2024-01-01",
+   "deadline": "2024-06-29",
+   "ask": "Bitwarden password manager practice",
+   "similar_requests": 6,
+   "verdict": "not_shipped",
+   "reason": "Vague practice request; getting-started module does not clearly deliver it.",
+   "shipped": null,
+   "shipped_on": null,
+   "source": null
+  },
+  {
+   "app": "bitwarden",
+   "cutoff": "2024-01-01",
+   "deadline": "2024-06-29",
+   "ask": "Make it harder to Log Out",
+   "similar_requests": 12,
+   "verdict": "not_shipped",
+   "reason": "No candidate makes logging out harder or adds confirmation.",
+   "shipped": null,
+   "shipped_on": null,
+   "source": null
+  },
+  {
+   "app": "bitwarden",
+   "cutoff": "2024-01-01",
+   "deadline": "2024-06-29",
+   "ask": "Add to Vault From Browser Extension",
+   "similar_requests": 5,
+   "verdict": "not_shipped",
+   "reason": "Extension settings and passkey changes do not add a new add-to-vault capability.",
+   "shipped": null,
+   "shipped_on": null,
+   "source": null
+  },
+  {
+   "app": "bitwarden",
+   "cutoff": "2024-01-01",
+   "deadline": "2024-06-29",
+   "ask": "Add support for Passkeys",
+   "similar_requests": 6,
+   "verdict": "shipped",
+   "reason": "Mobile apps can now create and sign in with passkeys; passkey support delivered.",
+   "shipped": "Use passkeys on mobile apps: Password Manager mobile apps can now be used to create and sign in with passkeys. This feature is available for iOS and as a beta for Android. Learn more here.",
+   "shipped_on": "2024-04-15",
+   "source": "https://bitwarden.com/help/releasenotes/"
+  },
+  {
+   "app": "bitwarden",
+   "cutoff": "2024-01-01",
+   "deadline": "2024-06-29",
+   "ask": "Add a filter to the event logs",
+   "similar_requests": 7,
+   "verdict": "partial",
+   "reason": "No event log filters, but Splunk Cloud integration delivers sending event logs to remote servers.",
+   "shipped": "Splunk Cloud integration: The Bitwarden Event Logs app is available for information and event management on Splunk Cloud Classic and Splunk Cloud Victoria. Learn more here.",
+   "shipped_on": "2024-05-15",
+   "source": "https://bitwarden.com/help/releasenotes/"
+  },
+  {
+   "app": "bitwarden",
+   "cutoff": "2024-01-01",
+   "deadline": "2024-06-29",
+   "ask": "Username Generator",
+   "similar_requests": 2,
+   "verdict": "not_shipped",
+   "reason": "No candidate changes the username generator or saves its email field.",
+   "shipped": null,
+   "shipped_on": null,
+   "source": null
+  },
+  {
+   "app": "bitwarden",
+   "cutoff": "2024-01-01",
+   "deadline": "2024-06-29",
+   "ask": "Secret key",
+   "similar_requests": 2,
+   "verdict": "not_shipped",
+   "reason": "Secrets Manager integrations and key migration do not provide the requested secret key feature.",
+   "shipped": null,
+   "shipped_on": null,
+   "source": null
+  },
+  {
+   "app": "bitwarden",
+   "cutoff": "2024-01-01",
+   "deadline": "2024-06-29",
+   "ask": "Add ImprovMX to the Username Generator",
+   "similar_requests": 1,
+   "verdict": "not_shipped",
+   "reason": "No candidate adds ImprovMX to the username generator.",
+   "shipped": null,
+   "shipped_on": null,
+   "source": null
+  },
+  {
+   "app": "bitwarden",
+   "cutoff": "2024-01-01",
+   "deadline": "2024-06-29",
+   "ask": "Manager should be able to see group Members",
+   "similar_requests": 1,
+   "verdict": "not_shipped",
+   "reason": "Manager role deprecation does not let managers view group members.",
+   "shipped": null,
+   "shipped_on": null,
+   "source": null
+  },
+  {
+   "app": "bitwarden",
+   "cutoff": "2024-04-01",
+   "deadline": "2024-09-28",
+   "ask": "Add support for Passkeys",
+   "similar_requests": 7,
+   "verdict": "shipped",
+   "reason": "Mobile apps can now create and sign in with passkeys, delivering passkey support.",
+   "shipped": "Use passkeys on mobile apps: Password Manager mobile apps can now be used to create and sign in with passkeys. This feature is available for iOS and as a beta for Android. Learn more here.",
+   "shipped_on": "2024-04-15",
+   "source": "https://bitwarden.com/help/releasenotes/"
+  },
+  {
+   "app": "bitwarden",
+   "cutoff": "2024-04-01",
+   "deadline": "2024-09-28",
+   "ask": "Make it harder to Log Out",
+   "similar_requests": 12,
+   "verdict": "not_shipped",
+   "reason": "No candidate makes logging out harder or adds confirmation.",
+   "shipped": null,
+   "shipped_on": null,
+   "source": null
+  },
+  {
+   "app": "bitwarden",
+   "cutoff": "2024-04-01",
+   "deadline": "2024-09-28",
+   "ask": "Add a filter to the event logs",
+   "similar_requests": 6,
+   "verdict": "partial",
+   "reason": "No event log filters, but Splunk Cloud integration delivers sending event logs to remote servers.",
+   "shipped": "Splunk Cloud integration: The Bitwarden Event Logs app is available for information and event management on Splunk Cloud Classic and Splunk Cloud Victoria. Learn more here.",
+   "shipped_on": "2024-05-15",
+   "source": "https://bitwarden.com/help/releasenotes/"
+  },
+  {
+   "app": "bitwarden",
+   "cutoff": "2024-04-01",
+   "deadline": "2024-09-28",
+   "ask": "Adding new users using the CLI",
+   "similar_requests": 9,
+   "verdict": "not_shipped",
+   "reason": "No candidate adds user creation via CLI; Linux desktop biometrics is not CLI biometrics.",
+   "shipped": null,
+   "shipped_on": null,
+   "source": null
+  },
+  {
+   "app": "bitwarden",
+   "cutoff": "2024-04-01",
+   "deadline": "2024-09-28",
+   "ask": "Add Via browser support",
+   "similar_requests": 4,
+   "verdict": "not_shipped",
+   "reason": "No support for Via browser; extension changes concern Manifest V3 and settings.",
+   "shipped": null,
+   "shipped_on": null,
+   "source": null
+  },
+  {
+   "app": "bitwarden",
+   "cutoff": "2024-04-01",
+   "deadline": "2024-09-28",
+   "ask": "Prompt to Login on Browser Extension",
+   "similar_requests": 2,
+   "verdict": "not_shipped",
+   "reason": "No candidate adds a login prompt from the browser extension.",
+   "shipped": null,
+   "shipped_on": null,
+   "source": null
+  },
+  {
+   "app": "bitwarden",
+   "cutoff": "2024-04-01",
+   "deadline": "2024-09-28",
+   "ask": "Manage Collections from the Mobile apps",
+   "similar_requests": 5,
+   "verdict": "partial",
+   "reason": "No mobile collection management, but Can manage permission lets users manage assigned collections.",
+   "shipped": "Collection management and deprecation of manager role: Self-hosted servers can now access collections management functionality and will have users with the Manager role migrated to the User role with a new Can manage permission. Learn more here.",
+   "shipped_on": "2024-05-15",
+   "source": "https://bitwarden.com/help/releasenotes/"
+  },
+  {
+   "app": "bitwarden",
+   "cutoff": "2024-04-01",
+   "deadline": "2024-09-28",
+   "ask": "Account Switching Improvements",
+   "similar_requests": 4,
+   "verdict": "not_shipped",
+   "reason": "No candidate improves account switching or raises the account limit.",
+   "shipped": null,
+   "shipped_on": null,
+   "source": null
+  },
+  {
+   "app": "bitwarden",
+   "cutoff": "2024-04-01",
+   "deadline": "2024-09-28",
+   "ask": "Integration with OnlyKey",
+   "similar_requests": 9,
+   "verdict": "not_shipped",
+   "reason": "Listed integrations are Splunk, Rapid7, Secrets Manager; none is OnlyKey.",
+   "shipped": null,
+   "shipped_on": null,
+   "source": null
+  },
+  {
+   "app": "bitwarden",
+   "cutoff": "2024-04-01",
+   "deadline": "2024-09-28",
+   "ask": "Self-Hosted Bitwarden Server IPv6 support",
+   "similar_requests": 4,
+   "verdict": "not_shipped",
+   "reason": "Self-hosted updates cover collections and device approval, not IPv6 support.",
+   "shipped": null,
+   "shipped_on": null,
+   "source": null
+  },
+  {
+   "app": "bitwarden",
+   "cutoff": "2024-07-01",
+   "deadline": "2024-12-28",
+   "ask": "Add support for Passkeys",
+   "similar_requests": 7,
+   "verdict": "partial",
+   "reason": "Core passkey support predates window; inline autofill for passkeys improves the passkey system.",
+   "shipped": "Inline autofill menu for passkeys: Use the inline autofill menu to authenticate with passkeys. Learn more here.",
+   "shipped_on": "2024-09-15",
+   "source": "https://bitwarden.com/help/releasenotes/"
+  },
+  {
+   "app": "bitwarden",
+   "cutoff": "2024-07-01",
+   "deadline": "2024-12-28",
+   "ask": "Make it harder to Log Out",
+   "similar_requests": 12,
+   "verdict": "not_shipped",
+   "reason": "No candidate makes logging out harder or adds confirmation.",
+   "shipped": null,
+   "shipped_on": null,
+   "source": null
+  },
+  {
+   "app": "bitwarden",
+   "cutoff": "2024-07-01",
+   "deadline": "2024-12-28",
+   "ask": "Bitwarden password manager practice",
+   "similar_requests": 6,
+   "verdict": "not_shipped",
+   "reason": "No candidate adds nested folders, iPad shortcuts, default manager setting, or Android icons.",
+   "shipped": null,
+   "shipped_on": null,
+   "source": null
+  },
+  {
+   "app": "bitwarden",
+   "cutoff": "2024-07-01",
+   "deadline": "2024-12-28",
+   "ask": "Add to Vault From Browser Extension",
+   "similar_requests": 5,
+   "verdict": "not_shipped",
+   "reason": "Extension UI refresh and Linux biometrics do not add an add-to-vault capability.",
+   "shipped": null,
+   "shipped_on": null,
+   "source": null
+  },
+  {
+   "app": "bitwarden",
+   "cutoff": "2024-07-01",
+   "deadline": "2024-12-28",
+   "ask": "Integration with OnlyKey",
+   "similar_requests": 11,
+   "verdict": "not_shipped",
+   "reason": "Listed integrations are SIEM and SCIM tools; none is OnlyKey.",
+   "shipped": null,
+   "shipped_on": null,
+   "source": null
+  },
+  {
+   "app": "bitwarden",
+   "cutoff": "2024-07-01",
+   "deadline": "2024-12-28",
+   "ask": "Self-Hosted Bitwarden Server IPv6 support",
+   "similar_requests": 4,
+   "verdict": "not_shipped",
+   "reason": "Self-hosted updates shown do not add IPv6 support.",
+   "shipped": null,
+   "shipped_on": null,
+   "source": null
+  },
+  {
+   "app": "bitwarden",
+   "cutoff": "2024-07-01",
+   "deadline": "2024-12-28",
+   "ask": "Improve folder management",
+   "similar_requests": 7,
+   "verdict": "not_shipped",
+   "reason": "Collection setting split is not folder management improvement.",
+   "shipped": null,
+   "shipped_on": null,
+   "source": null
+  },
+  {
+   "app": "bitwarden",
+   "cutoff": "2024-07-01",
+   "deadline": "2024-12-28",
+   "ask": "Account Switching Improvements",
+   "similar_requests": 4,
+   "verdict": "not_shipped",
+   "reason": "No candidate improves account switching or raises the account limit.",
+   "shipped": null,
+   "shipped_on": null,
+   "source": null
+  },
+  {
+   "app": "bitwarden",
+   "cutoff": "2024-07-01",
+   "deadline": "2024-12-28",
+   "ask": "Prompt to Login on Browser Extension",
+   "similar_requests": 2,
+   "verdict": "not_shipped",
+   "reason": "No candidate adds a login prompt from the browser extension.",
+   "shipped": null,
+   "shipped_on": null,
+   "source": null
+  },
+  {
+   "app": "bitwarden",
+   "cutoff": "2024-07-01",
+   "deadline": "2024-12-28",
+   "ask": "New Permission concept for Bitwarden",
+   "similar_requests": 6,
+   "verdict": "not_shipped",
+   "reason": "Small collection permission tweaks do not create a new permission concept.",
+   "shipped": null,
+   "shipped_on": null,
+   "source": null
+  },
+  {
+   "app": "bitwarden",
+   "cutoff": "2024-10-01",
+   "deadline": "2025-03-30",
+   "ask": "Add support for Passkeys",
+   "similar_requests": 7,
+   "verdict": "partial",
+   "reason": "Core passkey support not shown; preventing duplicate iOS passkeys improves the passkey system.",
+   "shipped": "Prevent duplicate passkeys on iOS: Duplicate passkeys cannot be saved on iOS that match an existing username and service already stored in the Bitwarden vault. The existing passkey may be modified or overwritten instead. Learn more about creating passkeys here.",
+   "shipped_on": "2025-02-15",
+   "source": "https://bitwarden.com/help/releasenotes/"
+  },
+  {
+   "app": "bitwarden",
+   "cutoff": "2024-10-01",
+   "deadline": "2025-03-30",
+   "ask": "Bitwarden password manager practice",
+   "similar_requests": 6,
+   "verdict": "not_shipped",
+   "reason": "No candidate adds nested folders, iPad shortcuts, default manager setting, or Android icons.",
+   "shipped": null,
+   "shipped_on": null,
+   "source": null
+  },
+  {
+   "app": "bitwarden",
+   "cutoff": "2024-10-01",
+   "deadline": "2025-03-30",
+   "ask": "Bitwarden - Terraform Provider",
+   "similar_requests": 4,
+   "verdict": "not_shipped",
+   "reason": "No Terraform provider; Provider Portal and iOS TOTP keyboard changes do not deliver other titles.",
+   "shipped": null,
+   "shipped_on": null,
+   "source": null
+  },
+  {
+   "app": "bitwarden",
+   "cutoff": "2024-10-01",
+   "deadline": "2025-03-30",
+   "ask": "Integration with OnlyKey",
+   "similar_requests": 10,
+   "verdict": "not_shipped",
+   "reason": "No candidate adds an OnlyKey integration; integrations page and Sentinel are different.",
+   "shipped": null,
+   "shipped_on": null,
+   "source": null
+  },
+  {
+   "app": "bitwarden",
+   "cutoff": "2024-10-01",
+   "deadline": "2025-03-30",
+   "ask": "Add Via browser support",
+   "similar_requests": 4,
+   "verdict": "not_shipped",
+   "reason": "No Via browser support; extension changes cover loading, filters and autofill options.",
+   "shipped": null,
+   "shipped_on": null,
+   "source": null
+  },
+  {
+   "app": "bitwarden",
+   "cutoff": "2024-10-01",
+   "deadline": "2025-03-30",
+   "ask": "Inline auto-fill",
+   "similar_requests": 4,
+   "verdict": "partial",
+   "reason": "Inline autofill menu extended to TOTP codes and generation; related inline autofill enhancements.",
+   "shipped": "Inline autofill for TOTP codes: The inline autofill menu can now be used to select TOTP codes. Learn more about the inline autofill menu here.",
+   "shipped_on": "2025-01-15",
+   "source": "https://bitwarden.com/help/releasenotes/"
+  },
+  {
+   "app": "bitwarden",
+   "cutoff": "2024-10-01",
+   "deadline": "2025-03-30",
+   "ask": "Improve folder management",
+   "similar_requests": 7,
+   "verdict": "not_shipped",
+   "reason": "No candidate improves folder management; collection settings and SCIM changes are different areas.",
+   "shipped": null,
+   "shipped_on": null,
+   "source": null
+  },
+  {
+   "app": "bitwarden",
+   "cutoff": "2024-10-01",
+   "deadline": "2025-03-30",
+   "ask": "In-memory encryption",
+   "similar_requests": 6,
+   "verdict": "not_shipped",
+   "reason": "No in-memory or server-side encryption; legacy key migration and FIDO2 2FA are different.",
+   "shipped": null,
+   "shipped_on": null,
+   "source": null
+  },
+  {
+   "app": "bitwarden",
+   "cutoff": "2024-10-01",
+   "deadline": "2025-03-30",
+   "ask": "Learn from Competitive Applications",
+   "similar_requests": 1,
+   "verdict": "not_shipped",
+   "reason": "Generic request to learn from competitors; no candidate maps to a concrete ask.",
+   "shipped": null,
+   "shipped_on": null,
+   "source": null
+  },
+  {
+   "app": "bitwarden",
+   "cutoff": "2024-10-01",
+   "deadline": "2025-03-30",
+   "ask": "GPG-encrypted vault exports",
+   "similar_requests": 12,
+   "verdict": "not_shipped",
+   "reason": "No candidate adds GPG-encrypted, delayed, or attachment-inclusive vault exports.",
+   "shipped": null,
+   "shipped_on": null,
+   "source": null
+  },
+  {
+   "app": "bitwarden",
+   "cutoff": "2025-01-01",
+   "deadline": "2025-06-30",
+   "ask": "Inline auto-fill",
+   "similar_requests": 5,
+   "verdict": "partial",
+   "reason": "Inline autofill menu gains TOTP selection, an extension of inline autofill rather than the base ask.",
+   "shipped": "Inline autofill for TOTP codes: The inline autofill menu can now be used to select TOTP codes. Learn more about the inline autofill menu here.",
+   "shipped_on": "2025-01-15",
+   "source": "https://bitwarden.com/help/releasenotes/"
+  },
+  {
+   "app": "bitwarden",
+   "cutoff": "2025-01-01",
+   "deadline": "2025-06-30",
+   "ask": "Bitwarden - Terraform Provider",
+   "similar_requests": 4,
+   "verdict": "not_shipped",
+   "reason": "Provider portal and subscription notes do not deliver a Terraform provider.",
+   "shipped": null,
+   "shipped_on": null,
+   "source": null
+  },
+  {
+   "app": "bitwarden",
+   "cutoff": "2025-01-01",
+   "deadline": "2025-06-30",
+   "ask": "Learn from Competitive Applications",
+   "similar_requests": 1,
+   "verdict": "not_shipped",
+   "reason": "Generic request to learn from competitors; no candidate maps to a concrete ask.",
+   "shipped": null,
+   "shipped_on": null,
+   "source": null
+  },
+  {
+   "app": "bitwarden",
+   "cutoff": "2025-01-01",
+   "deadline": "2025-06-30",
+   "ask": "Autofill menu when more than one item",
+   "similar_requests": 1,
+   "verdict": "not_shipped",
+   "reason": "No candidate adds an autofill menu for choosing among multiple items.",
+   "shipped": null,
+   "shipped_on": null,
+   "source": null
+  },
+  {
+   "app": "bitwarden",
+   "cutoff": "2025-01-01",
+   "deadline": "2025-06-30",
+   "ask": "Integration with OnlyKey",
+   "similar_requests": 10,
+   "verdict": "not_shipped",
+   "reason": "No candidate adds an OnlyKey integration; integrations page is only help links.",
+   "shipped": null,
+   "shipped_on": null,
+   "source": null
+  },
+  {
+   "app": "bitwarden",
+   "cutoff": "2025-01-01",
+   "deadline": "2025-06-30",
+   "ask": "Add support for Passkeys",
+   "similar_requests": 7,
+   "verdict": "partial",
+   "reason": "Duplicate passkey prevention on iOS refines passkey handling but is not general passkey support.",
+   "shipped": "Prevent duplicate passkeys on iOS: Duplicate passkeys cannot be saved on iOS that match an existing username and service already stored in the Bitwarden vault. The existing passkey may be modified or overwritten instead. Learn more about creating passkeys here.",
+   "shipped_on": "2025-02-15",
+   "source": "https://bitwarden.com/help/releasenotes/"
+  },
+  {
+   "app": "bitwarden",
+   "cutoff": "2025-01-01",
+   "deadline": "2025-06-30",
+   "ask": "Bitwarden on desktop",
+   "similar_requests": 3,
+   "verdict": "not_shipped",
+   "reason": "Desktop generator UI refresh and exports do not deliver the vague desktop request.",
+   "shipped": null,
+   "shipped_on": null,
+   "source": null
+  },
+  {
+   "app": "bitwarden",
+   "cutoff": "2025-01-01",
+   "deadline": "2025-06-30",
+   "ask": "In-memory encryption",
+   "similar_requests": 6,
+   "verdict": "not_shipped",
+   "reason": "Encryption key migration is not in-memory encryption of vault data.",
+   "shipped": null,
+   "shipped_on": null,
+   "source": null
+  },
+  {
+   "app": "bitwarden",
+   "cutoff": "2025-01-01",
+   "deadline": "2025-06-30",
+   "ask": "Bundle invoices",
+   "similar_requests": 3,
+   "verdict": "not_shipped",
+   "reason": "No invoice bundling; candidates cover device approvals, recovery codes and sponsorships.",
+   "shipped": null,
+   "shipped_on": null,
+   "source": null
+  },
+  {
+   "app": "bitwarden",
+   "cutoff": "2025-01-01",
+   "deadline": "2025-06-30",
+   "ask": "Bitwarden for Streaming Devices",
+   "similar_requests": 11,
+   "verdict": "partial",
+   "reason": "New device login protection delivers the 2FA-for-new-devices title, not streaming device apps.",
+   "shipped": "New device login protection: To keep your account safe and secure, Bitwarden will gradually begin requiring additional verification for users who do not use two-step login or SSO. Learn more here.",
+   "shipped_on": "2025-02-15",
+   "source": "https://bitwarden.com/help/releasenotes/"
+  },
+  {
+   "app": "bitwarden",
+   "cutoff": "2025-04-01",
+   "deadline": "2025-09-28",
+   "ask": "Bitwarden for Streaming Devices",
+   "similar_requests": 12,
+   "verdict": "not_shipped",
+   "reason": "Device approval and logging notes do not deliver Bitwarden apps for streaming devices.",
+   "shipped": null,
+   "shipped_on": null,
+   "source": null
+  },
+  {
+   "app": "bitwarden",
+   "cutoff": "2025-04-01",
+   "deadline": "2025-09-28",
+   "ask": "New Permission concept for Bitwarden",
+   "similar_requests": 6,
+   "verdict": "partial",
+   "reason": "Manage account recovery permission expands member permissions, not a new permission concept overall.",
+   "shipped": "Member permissions update: Organization members with the Manage account recovery permission can reset organization member's master passwords. This permission can be granted separately from the Manage users permission. Learn more here.",
+   "shipped_on": "2025-07-15",
+   "source": "https://bitwarden.com/help/releasenotes/"
+  },
+  {
+   "app": "bitwarden",
+   "cutoff": "2025-04-01",
+   "deadline": "2025-09-28",
+   "ask": "Add Via browser support",
+   "similar_requests": 4,
+   "verdict": "not_shipped",
+   "reason": "No Via browser support; Android Chrome and Brave autofill integrations are different.",
+   "shipped": null,
+   "shipped_on": null,
+   "source": null
+  },
+  {
+   "app": "bitwarden",
+   "cutoff": "2025-04-01",
+   "deadline": "2025-09-28",
+   "ask": "Bitwarden - Terraform Provider",
+   "similar_requests": 4,
+   "verdict": "shipped",
+   "reason": "Secrets Manager now offers a Terraform provider, directly delivering the request.",
+   "shipped": "Terraform Provider: Bitwarden Secrets Manager now offers a Terraform provider, capable of fetching, creating, and managing Secrets Manager secrets for your Terraform infrastructure. Learn more about the Terraform provider here.",
+   "shipped_on": "2025-09-15",
+   "source": "https://bitwarden.com/help/releasenotes/"
+  },
+  {
+   "app": "bitwarden",
+   "cutoff": "2025-04-01",
+   "deadline": "2025-09-28",
+   "ask": "Integration with OnlyKey",
+   "similar_requests": 9,
+   "verdict": "not_shipped",
+   "reason": "No candidate adds an OnlyKey integration; Chromium Android integrations are different.",
+   "shipped": null,
+   "shipped_on": null,
+   "source": null
+  },
+  {
+   "app": "bitwarden",
+   "cutoff": "2025-04-01",
+   "deadline": "2025-09-28",
+   "ask": "Add support for Passkeys",
+   "similar_requests": 9,
+   "verdict": "not_shipped",
+   "reason": "No candidate concerns passkey support; notes cover autofill, PIN and biometrics.",
+   "shipped": null,
+   "shipped_on": null,
+   "source": null
+  },
+  {
+   "app": "bitwarden",
+   "cutoff": "2025-04-01",
+   "deadline": "2025-09-28",
+   "ask": "Inline autofill menu",
+   "similar_requests": 3,
+   "verdict": "partial",
+   "reason": "Existing inline autofill menu gets a display safety tweak, a small related improvement only.",
+   "shipped": "To further protect against malicious websites, the inline autofill menu is now always displayed above other content on a web page.",
+   "shipped_on": "2025-08-15",
+   "source": "https://bitwarden.com/help/releasenotes/"
+  },
+  {
+   "app": "bitwarden",
+   "cutoff": "2025-04-01",
+   "deadline": "2025-09-28",
+   "ask": "Add Domain Field",
+   "similar_requests": 6,
+   "verdict": "not_shipped",
+   "reason": "No candidate adds a domain field to items.",
+   "shipped": null,
+   "shipped_on": null,
+   "source": null
+  },
+  {
+   "app": "bitwarden",
+   "cutoff": "2025-04-01",
+   "deadline": "2025-09-28",
+   "ask": "Bitwarden on desktop",
+   "similar_requests": 3,
+   "verdict": "not_shipped",
+   "reason": "Desktop exports, biometrics and SSH settings do not deliver the vague desktop request.",
+   "shipped": null,
+   "shipped_on": null,
+   "source": null
+  },
+  {
+   "app": "bitwarden",
+   "cutoff": "2025-04-01",
+   "deadline": "2025-09-28",
+   "ask": "[User Option] Open the browser extension in a new tab instead of dropping down",
+   "similar_requests": 3,
+   "verdict": "not_shipped",
+   "reason": "No candidate opens the browser extension in a new tab instead of dropdown.",
+   "shipped": null,
+   "shipped_on": null,
+   "source": null
+  },
+  {
+   "app": "bitwarden",
+   "cutoff": "2025-07-01",
+   "deadline": "2025-12-28",
+   "ask": "Enable Organization-Owned SSH Keys in SSH Agent",
+   "similar_requests": 8,
+   "verdict": "shipped",
+   "reason": "SSH keys from the SSH agent can now be stored in organization collections.",
+   "shipped": "Organization SSH keys: SSH keys created with the Bitwarden SSH agent can now be stored and shared in organization collections. Learn more about the Bitwarden SSH agent here.",
+   "shipped_on": "2025-09-15",
+   "source": "https://bitwarden.com/help/releasenotes/"
+  },
+  {
+   "app": "bitwarden",
+   "cutoff": "2025-07-01",
+   "deadline": "2025-12-28",
+   "ask": "Add Via browser support",
+   "similar_requests": 4,
+   "verdict": "not_shipped",
+   "reason": "No candidate adds support for the Via browser; Chrome and Brave integrations only.",
+   "shipped": null,
+   "shipped_on": null,
+   "source": null
+  },
+  {
+   "app": "bitwarden",
+   "cutoff": "2025-07-01",
+   "deadline": "2025-12-28",
+   "ask": "Add support for Passkeys",
+   "similar_requests": 14,
+   "verdict": "partial",
+   "reason": "Log in to Bitwarden with passkeys is related passkey work, not storing passkeys generally.",
+   "shipped": "Log in with passkeys: Now generally available in the browser extension and web app, log in to your Bitwarden account faster and more securely using passkeys.",
+   "shipped_on": "2025-11-15",
+   "source": "https://bitwarden.com/help/releasenotes/"
+  },
+  {
+   "app": "bitwarden",
+   "cutoff": "2025-07-01",
+   "deadline": "2025-12-28",
+   "ask": "[User Option] Open the browser extension in a new tab instead of dropping down",
+   "similar_requests": 3,
+   "verdict": "not_shipped",
+   "reason": "No candidate opens the browser extension in a new tab instead of dropdown.",
+   "shipped": null,
+   "shipped_on": null,
+   "source": null
+  },
+  {
+   "app": "bitwarden",
+   "cutoff": "2025-07-01",
+   "deadline": "2025-12-28",
+   "ask": "New Permission concept for Bitwarden",
+   "similar_requests": 6,
+   "verdict": "partial",
+   "reason": "Manage account recovery permission expands member permissions, not a new permission concept overall.",
+   "shipped": "Member permissions update: Organization members with the Manage account recovery permission can reset organization member's master passwords. This permission can be granted separately from the Manage users permission. Learn more here.",
+   "shipped_on": "2025-07-15",
+   "source": "https://bitwarden.com/help/releasenotes/"
+  },
+  {
+   "app": "bitwarden",
+   "cutoff": "2025-07-01",
+   "deadline": "2025-12-28",
+   "ask": "Use UnifiedPush for notifications",
+   "similar_requests": 8,
+   "verdict": "not_shipped",
+   "reason": "No candidate adopts UnifiedPush for push notifications; policy renames and emails differ.",
+   "shipped": null,
+   "shipped_on": null,
+   "source": null
+  },
+  {
+   "app": "bitwarden",
+   "cutoff": "2025-07-01",
+   "deadline": "2025-12-28",
+   "ask": "Bitwarden password manager practice",
+   "similar_requests": 6,
+   "verdict": "not_shipped",
+   "reason": "Vague practice request; candidates are unrelated imports, alerts and secrets notes.",
+   "shipped": null,
+   "shipped_on": null,
+   "source": null
+  },
+  {
+   "app": "bitwarden",
+   "cutoff": "2025-07-01",
+   "deadline": "2025-12-28",
+   "ask": "Add Domain Field",
+   "similar_requests": 6,
+   "verdict": "not_shipped",
+   "reason": "No domain field added to items; candidates are domain policies and passkey login.",
+   "shipped": null,
+   "shipped_on": null,
+   "source": null
+  },
+  {
+   "app": "bitwarden",
+   "cutoff": "2025-07-01",
+   "deadline": "2025-12-28",
+   "ask": "Agent Windows Bitwarden",
+   "similar_requests": 3,
+   "verdict": "not_shipped",
+   "reason": "Organization SSH keys and Windows Hello update do not deliver the Windows agent ask.",
+   "shipped": null,
+   "shipped_on": null,
+   "source": null
+  },
+  {
+   "app": "bitwarden",
+   "cutoff": "2025-07-01",
+   "deadline": "2025-12-28",
+   "ask": "GPG-encrypted vault exports",
+   "similar_requests": 12,
+   "verdict": "not_shipped",
+   "reason": "Page renames and imports do not add GPG-encrypted vault exports.",
+   "shipped": null,
+   "shipped_on": null,
+   "source": null
+  },
+  {
+   "app": "bitwarden",
+   "cutoff": "2025-10-01",
+   "deadline": "2026-03-30",
+   "ask": "SSH Agent: Native Support for SSH Agent in WSL",
+   "similar_requests": 9,
+   "verdict": "not_shipped",
+   "reason": "Importing SSH keys from 1Password does not add native SSH agent support in WSL.",
+   "shipped": null,
+   "shipped_on": null,
+   "source": null
+  },
+  {
+   "app": "bitwarden",
+   "cutoff": "2025-10-01",
+   "deadline": "2026-03-30",
+   "ask": "Add Via browser support",
+   "similar_requests": 4,
+   "verdict": "not_shipped",
+   "reason": "No candidate adds support for the Via browser.",
+   "shipped": null,
+   "shipped_on": null,
+   "source": null
+  },
+  {
+   "app": "bitwarden",
+   "cutoff": "2025-10-01",
+   "deadline": "2026-03-30",
+   "ask": "Bitwarden password manager practice",
+   "similar_requests": 6,
+   "verdict": "not_shipped",
+   "reason": "Vague practice request; candidates are unrelated alerts, imports and logs.",
+   "shipped": null,
+   "shipped_on": null,
+   "source": null
+  },
+  {
+   "app": "bitwarden",
+   "cutoff": "2025-10-01",
+   "deadline": "2026-03-30",
+   "ask": "New Permission concept for Bitwarden",
+   "similar_requests": 5,
+   "verdict": "not_shipped",
+   "reason": "No candidate introduces a new permission model or per-collection permissions.",
+   "shipped": null,
+   "shipped_on": null,
+   "source": null
+  },
+  {
+   "app": "bitwarden",
+   "cutoff": "2025-10-01",
+   "deadline": "2026-03-30",
+   "ask": "Make it harder to Log Out",
+   "similar_requests": 15,
+   "verdict": "not_shipped",
+   "reason": "No candidate makes logging out harder or adds logout confirmation.",
+   "shipped": null,
+   "shipped_on": null,
+   "source": null
+  },
+  {
+   "app": "bitwarden",
+   "cutoff": "2025-10-01",
+   "deadline": "2026-03-30",
+   "ask": "Integration with OnlyKey",
+   "similar_requests": 11,
+   "verdict": "not_shipped",
+   "reason": "No candidate adds an OnlyKey integration; integrations listed are SIEM and Jenkins.",
+   "shipped": null,
+   "shipped_on": null,
+   "source": null
+  },
+  {
+   "app": "bitwarden",
+   "cutoff": "2025-10-01",
+   "deadline": "2026-03-30",
+   "ask": "Add a filter to the event logs",
+   "similar_requests": 7,
+   "verdict": "partial",
+   "reason": "SIEM integrations deliver event log forwarding (another title), but no event log filters.",
+   "shipped": "Sumo Logic SIEM integration: A new integration is available for security information and event management (SIEM) with Sumo Logic. The integration offers comprehensive event coverage across authentication, organizational activities, and vault items.",
+   "shipped_on": "2025-10-15",
+   "source": "https://bitwarden.com/help/releasenotes/"
+  },
+  {
+   "app": "bitwarden",
+   "cutoff": "2025-10-01",
+   "deadline": "2026-03-30",
+   "ask": "Add new types",
+   "similar_requests": 21,
+   "verdict": "not_shipped",
+   "reason": "SSH import and archiving do not add new vault item types.",
+   "shipped": null,
+   "shipped_on": null,
+   "source": null
+  },
+  {
+   "app": "bitwarden",
+   "cutoff": "2025-10-01",
+   "deadline": "2026-03-30",
+   "ask": "Inline autofill menu",
+   "similar_requests": 4,
+   "verdict": "not_shipped",
+   "reason": "No candidate changes the inline autofill menu itself.",
+   "shipped": null,
+   "shipped_on": null,
+   "source": null
+  },
+  {
+   "app": "bitwarden",
+   "cutoff": "2025-10-01",
+   "deadline": "2026-03-30",
+   "ask": "Use UnifiedPush for notifications",
+   "similar_requests": 10,
+   "verdict": "not_shipped",
+   "reason": "No candidate adds UnifiedPush as a push notification transport.",
+   "shipped": null,
+   "shipped_on": null,
+   "source": null
+  },
+  {
+   "app": "bitwarden",
+   "cutoff": "2026-01-01",
+   "deadline": "2026-06-30",
+   "ask": "Make it harder to Log Out",
+   "similar_requests": 15,
+   "verdict": "not_shipped",
+   "reason": "No candidate makes logging out harder or adds logout confirmation.",
+   "shipped": null,
+   "shipped_on": null,
+   "source": null
+  },
+  {
+   "app": "bitwarden",
+   "cutoff": "2026-01-01",
+   "deadline": "2026-06-30",
+   "ask": "Add support for Passkeys",
+   "similar_requests": 14,
+   "verdict": "partial",
+   "reason": "Importing passkeys from Bitwarden JSON is related passkey work, not full passkey support.",
+   "shipped": "Import passkeys from a Bitwarden .json: Passkeys that are exported from Bitwarden in a .json file can now be imported to a new Bitwarden account or used as a short-term backup.",
+   "shipped_on": "2026-02-01",
+   "source": "https://bitwarden.com/help/releasenotes/"
+  },
+  {
+   "app": "bitwarden",
+   "cutoff": "2026-01-01",
+   "deadline": "2026-06-30",
+   "ask": "Integration with OnlyKey",
+   "similar_requests": 11,
+   "verdict": "not_shipped",
+   "reason": "No candidate adds an OnlyKey integration; integrations listed are SIEM and Jenkins.",
+   "shipped": null,
+   "shipped_on": null,
+   "source": null
+  },
+  {
+   "app": "bitwarden",
+   "cutoff": "2026-01-01",
+   "deadline": "2026-06-30",
+   "ask": "Organization enterprise policies",
+   "similar_requests": 9,
+   "verdict": "partial",
+   "reason": "New automatic confirmation policy adds to enterprise policies but none of the specific requested ones.",
+   "shipped": "Automatic confirmation policy: A new policy allows for automatic confirmation of new members joining the organization. Using this policy requires an understanding of how it works and Bitwarden support must be contacted to activate it in your organization.",
+   "shipped_on": "2026-03-01",
+   "source": "https://bitwarden.com/help/releasenotes/"
+  },
+  {
+   "app": "bitwarden",
+   "cutoff": "2026-01-01",
+   "deadline": "2026-06-30",
+   "ask": "HTTPS Improvements",
+   "similar_requests": 6,
+   "verdict": "not_shipped",
+   "reason": "No HTTP to HTTPS conversion or related HTTPS improvements among candidates.",
+   "shipped": null,
+   "shipped_on": null,
+   "source": null
+  },
+  {
+   "app": "bitwarden",
+   "cutoff": "2026-01-01",
+   "deadline": "2026-06-30",
+   "ask": "Add a filter to the event logs",
+   "similar_requests": 7,
+   "verdict": "partial",
+   "reason": "SIEM integrations deliver event log forwarding (another title), but no event log filters.",
+   "shipped": "Huntress SIEM integration: Bitwarden Teams and Enterprise organizations can now integrate with Huntress for security information and event management (SIEM).",
+   "shipped_on": "2026-02-01",
+   "source": "https://bitwarden.com/help/releasenotes/"
+  },
+  {
+   "app": "bitwarden",
+   "cutoff": "2026-01-01",
+   "deadline": "2026-06-30",
+   "ask": "Add Via browser support",
+   "similar_requests": 4,
+   "verdict": "not_shipped",
+   "reason": "No Via browser support; candidates are extension autofill and clipboard changes.",
+   "shipped": null,
+   "shipped_on": null,
+   "source": null
+  },
+  {
+   "app": "bitwarden",
+   "cutoff": "2026-01-01",
+   "deadline": "2026-06-30",
+   "ask": "SSH Agent: Native Support for SSH Agent in WSL",
+   "similar_requests": 9,
+   "verdict": "not_shipped",
+   "reason": "1Password SSH import and other notes do not add SSH agent support in WSL.",
+   "shipped": null,
+   "shipped_on": null,
+   "source": null
+  },
+  {
+   "app": "bitwarden",
+   "cutoff": "2026-01-01",
+   "deadline": "2026-06-30",
+   "ask": "Inline autofill menu",
+   "similar_requests": 7,
+   "verdict": "not_shipped",
+   "reason": "Click-to-autofill and fill assist concern the popup, not the inline autofill menu.",
+   "shipped": null,
+   "shipped_on": null,
+   "source": null
+  },
+  {
+   "app": "bitwarden",
+   "cutoff": "2026-01-01",
+   "deadline": "2026-06-30",
+   "ask": "Default Organization when Member of Multiple Organizations",
+   "similar_requests": 4,
+   "verdict": "not_shipped",
+   "reason": "No candidate lets members set a default organization across multiple organizations.",
+   "shipped": null,
+   "shipped_on": null,
+   "source": null
+  },
+  {
+   "app": "bitwarden",
+   "cutoff": "2026-04-01",
+   "deadline": "2026-09-28",
+   "ask": "Add support for Passkeys",
+   "similar_requests": 13,
+   "verdict": "not_shipped",
+   "reason": "Devices lists and Android credential exchange do not add passkey support.",
+   "shipped": null,
+   "shipped_on": null,
+   "source": null
+  },
+  {
+   "app": "bitwarden",
+   "cutoff": "2026-04-01",
+   "deadline": "2026-09-28",
+   "ask": "Make it harder to Log Out",
+   "similar_requests": 15,
+   "verdict": "not_shipped",
+   "reason": "No candidate makes logging out harder; event log additions cover Sends, not items.",
+   "shipped": null,
+   "shipped_on": null,
+   "source": null
+  },
+  {
+   "app": "bitwarden",
+   "cutoff": "2026-04-01",
+   "deadline": "2026-09-28",
+   "ask": "Integration with OnlyKey",
+   "similar_requests": 11,
+   "verdict": "not_shipped",
+   "reason": "No candidate adds an OnlyKey integration; only SIEM and biometrics integrations.",
+   "shipped": null,
+   "shipped_on": null,
+   "source": null
+  },
+  {
+   "app": "bitwarden",
+   "cutoff": "2026-04-01",
+   "deadline": "2026-09-28",
+   "ask": "Default Organization when Member of Multiple Organizations",
+   "similar_requests": 4,
+   "verdict": "not_shipped",
+   "reason": "No candidate lets members set a default organization across multiple organizations.",
+   "shipped": null,
+   "shipped_on": null,
+   "source": null
+  },
+  {
+   "app": "bitwarden",
+   "cutoff": "2026-04-01",
+   "deadline": "2026-09-28",
+   "ask": "Organization enterprise policies",
+   "similar_requests": 10,
+   "verdict": "partial",
+   "reason": "New vault banner enterprise policy adds to policies but none of the specific requested ones.",
+   "shipped": "Vault banner Enterprise policy: Admins can now display custom banners at the top of members' vaults, such as service announcements or company reminders.",
+   "shipped_on": "2026-07-01",
+   "source": "https://bitwarden.com/help/releasenotes/"
+  },
+  {
+   "app": "bitwarden",
+   "cutoff": "2026-04-01",
+   "deadline": "2026-09-28",
+   "ask": "Increase the storage for paid subscription",
+   "similar_requests": 1,
+   "verdict": "not_shipped",
+   "reason": "No candidates listed; nothing increases paid subscription storage.",
+   "shipped": null,
+   "shipped_on": null,
+   "source": null
+  },
+  {
+   "app": "bitwarden",
+   "cutoff": "2026-04-01",
+   "deadline": "2026-09-28",
+   "ask": "HTTPS Improvements",
+   "similar_requests": 6,
+   "verdict": "not_shipped",
+   "reason": "No HTTP to HTTPS conversion; candidates cover SIEM, quick actions and Send policy.",
+   "shipped": null,
+   "shipped_on": null,
+   "source": null
+  },
+  {
+   "app": "bitwarden",
+   "cutoff": "2026-04-01",
+   "deadline": "2026-09-28",
+   "ask": "Time-delay for vault export",
+   "similar_requests": 9,
+   "verdict": "not_shipped",
+   "reason": "SSH autofill and Keeper import do not add a time delay for vault export.",
+   "shipped": null,
+   "shipped_on": null,
+   "source": null
+  },
+  {
+   "app": "bitwarden",
+   "cutoff": "2026-04-01",
+   "deadline": "2026-09-28",
+   "ask": "More KDF Iterations",
+   "similar_requests": 4,
+   "verdict": "not_shipped",
+   "reason": "Send, SIEM and policy notes do not change KDF iteration settings.",
+   "shipped": null,
+   "shipped_on": null,
+   "source": null
+  },
+  {
+   "app": "bitwarden",
+   "cutoff": "2026-04-01",
+   "deadline": "2026-09-28",
+   "ask": "iOS-\u81ea\u52a8\u586b\u5145\u5bc6\u7801\u9875\u9762\u529f\u80fd\u4f18\u5316",
+   "similar_requests": 2,
+   "verdict": "not_shipped",
+   "reason": "No iOS autofill page optimization; only devices list and policy enforcement on iOS.",
+   "shipped": null,
+   "shipped_on": null,
+   "source": null
+  },
+  {
+   "app": "homeassistant",
+   "cutoff": "2023-01-01",
+   "deadline": "2023-06-30",
+   "ask": "Cloud Backup and Thanks",
+   "similar_requests": 1,
+   "verdict": "not_shipped",
+   "reason": "Faster backups is not a cloud backup feature; no candidate delivers it.",
+   "shipped": null,
+   "shipped_on": null,
+   "source": null
+  },
+  {
+   "app": "homeassistant",
+   "cutoff": "2023-01-01",
+   "deadline": "2023-06-30",
+   "ask": "Bluetooth support for Projecta PM300-BT?",
+   "similar_requests": 9,
+   "verdict": "not_shipped",
+   "reason": "Other Bluetooth integrations shipped, none for the Projecta PM300-BT device.",
+   "shipped": null,
+   "shipped_on": null,
+   "source": null
+  },
+  {
+   "app": "homeassistant",
+   "cutoff": "2023-01-01",
+   "deadline": "2023-06-30",
+   "ask": "ISY errors anyone have a resole thanks",
+   "similar_requests": 1,
+   "verdict": "not_shipped",
+   "reason": "Request is a support question about ISY errors; no candidate addresses ISY.",
+   "shipped": null,
+   "shipped_on": null,
+   "source": null
+  },
+  {
+   "app": "homeassistant",
+   "cutoff": "2023-01-01",
+   "deadline": "2023-06-30",
+   "ask": "Shelly feature request",
+   "similar_requests": 10,
+   "verdict": "partial",
+   "reason": "Vague Shelly request; candidates add new Shelly device support, not the specific asks.",
+   "shipped": "The Shelly integration now supports the Shelly Plus WallDimmer US, thanks @thecode!",
+   "shipped_on": "2023-01-04",
+   "source": "https://www.home-assistant.io/blog/2023/01/04/release-20231/"
+  },
+  {
+   "app": "homeassistant",
+   "cutoff": "2023-01-01",
+   "deadline": "2023-06-30",
+   "ask": "Bluetooth support for speakers",
+   "similar_requests": 4,
+   "verdict": "not_shipped",
+   "reason": "No candidate adds Bluetooth speaker support; only other Bluetooth device integrations.",
+   "shipped": null,
+   "shipped_on": null,
+   "source": null
+  },
+  {
+   "app": "homeassistant",
+   "cutoff": "2023-01-01",
+   "deadline": "2023-06-30",
+   "ask": "Bluetooth Proxy on ESP8266",
+   "similar_requests": 2,
+   "verdict": "not_shipped",
+   "reason": "No candidate adds Bluetooth proxy support on ESP8266.",
+   "shipped": null,
+   "shipped_on": null,
+   "source": null
+  },
+  {
+   "app": "homeassistant",
+   "cutoff": "2023-01-01",
+   "deadline": "2023-06-30",
+   "ask": "CardDav Calendar Support",
+   "similar_requests": 15,
+   "verdict": "not_shipped",
+   "reason": "No CardDAV calendar support; calendar event creation service does not deliver it.",
+   "shipped": null,
+   "shipped_on": null,
+   "source": null
+  },
+  {
+   "app": "homeassistant",
+   "cutoff": "2023-01-01",
+   "deadline": "2023-06-30",
+   "ask": "Better automations with \"schedules\"",
+   "similar_requests": 14,
+   "verdict": "not_shipped",
+   "reason": "No schedule helper or schedule-based automation improvements shipped.",
+   "shipped": null,
+   "shipped_on": null,
+   "source": null
+  },
+  {
+   "app": "homeassistant",
+   "cutoff": "2023-01-01",
+   "deadline": "2023-06-30",
+   "ask": "Add integration for Grundfos (BLE)",
+   "similar_requests": 8,
+   "verdict": "not_shipped",
+   "reason": "New BLE integrations are Mopeka, LD2410, not Grundfos or other requested lamps.",
+   "shipped": null,
+   "shipped_on": null,
+   "source": null
+  },
+  {
+   "app": "homeassistant",
+   "cutoff": "2023-01-01",
+   "deadline": "2023-06-30",
+   "ask": "Local Calendar Enhancements",
+   "similar_requests": 11,
+   "verdict": "partial",
+   "reason": "Calendar event creation service is a related enhancement, not full local calendar asks.",
+   "shipped": "There is now a service that allows for the creation of calendar events. So, you can now automate events to be added to your calendars! Amazing, @allenporter!",
+   "shipped_on": "2023-02-01",
+   "source": "https://www.home-assistant.io/blog/2023/02/01/release-20232/"
+  },
+  {
+   "app": "homeassistant",
+   "cutoff": "2023-04-01",
+   "deadline": "2023-09-28",
+   "ask": "Shelly feature request",
+   "similar_requests": 12,
+   "verdict": "partial",
+   "reason": "Vague Shelly request; candidate adds Shelly Gas Valve addon, not the listed specifics.",
+   "shipped": "The Shelly integration now supports the Shelly Gas Valve addon. Thanks @bieniu!",
+   "shipped_on": "2023-09-06",
+   "source": "https://www.home-assistant.io/blog/2023/09/06/release-20239/"
+  },
+  {
+   "app": "homeassistant",
+   "cutoff": "2023-04-01",
+   "deadline": "2023-09-28",
+   "ask": "Bluetooth chandelier in HA",
+   "similar_requests": 13,
+   "verdict": "not_shipped",
+   "reason": "Other Bluetooth integrations shipped, but nothing for Bluetooth chandeliers or listed devices.",
+   "shipped": null,
+   "shipped_on": null,
+   "source": null
+  },
+  {
+   "app": "homeassistant",
+   "cutoff": "2023-04-01",
+   "deadline": "2023-09-28",
+   "ask": "NOT condition",
+   "similar_requests": 27,
+   "verdict": "not_shipped",
+   "reason": "A condition selector is not a NOT condition; no negation condition shipped.",
+   "shipped": null,
+   "shipped_on": null,
+   "source": null
+  },
+  {
+   "app": "homeassistant",
+   "cutoff": "2023-04-01",
+   "deadline": "2023-09-28",
+   "ask": "CardDav Calendar Support",
+   "similar_requests": 19,
+   "verdict": "not_shipped",
+   "reason": "No CardDAV calendar support or Google Calendar changes among the candidates.",
+   "shipped": null,
+   "shipped_on": null,
+   "source": null
+  },
+  {
+   "app": "homeassistant",
+   "cutoff": "2023-04-01",
+   "deadline": "2023-09-28",
+   "ask": "Cloud Backup and Thanks",
+   "similar_requests": 1,
+   "verdict": "not_shipped",
+   "reason": "Faster backups and unrelated integration updates; no cloud backup feature delivered.",
+   "shipped": null,
+   "shipped_on": null,
+   "source": null
+  },
+  {
+   "app": "homeassistant",
+   "cutoff": "2023-04-01",
+   "deadline": "2023-09-28",
+   "ask": "Local Calendar Enhancements",
+   "similar_requests": 16,
+   "verdict": "not_shipped",
+   "reason": "No local calendar changes among candidates; only date entities and triggers.",
+   "shipped": null,
+   "shipped_on": null,
+   "source": null
+  },
+  {
+   "app": "homeassistant",
+   "cutoff": "2023-04-01",
+   "deadline": "2023-09-28",
+   "ask": "ISY errors anyone have a resole thanks",
+   "similar_requests": 1,
+   "verdict": "not_shipped",
+   "reason": "Request is a support question about ISY errors; no candidate addresses ISY.",
+   "shipped": null,
+   "shipped_on": null,
+   "source": null
+  },
+  {
+   "app": "homeassistant",
+   "cutoff": "2023-04-01",
+   "deadline": "2023-09-28",
+   "ask": "Add integration for Grundfos (BLE)",
+   "similar_requests": 8,
+   "verdict": "not_shipped",
+   "reason": "BLE additions are Xiaomi MiScale and Sensirion, not Grundfos or requested lamps.",
+   "shipped": null,
+   "shipped_on": null,
+   "source": null
+  },
+  {
+   "app": "homeassistant",
+   "cutoff": "2023-04-01",
+   "deadline": "2023-09-28",
+   "ask": "Matter integration",
+   "similar_requests": 2,
+   "verdict": "partial",
+   "reason": "Matter 1.1, lock and cover support extend Matter but do not clearly introduce the integration.",
+   "shipped": "Matter 1.1",
+   "shipped_on": "2023-06-07",
+   "source": "https://www.home-assistant.io/blog/2023/06/07/release-20236/"
+  },
+  {
+   "app": "homeassistant",
+   "cutoff": "2023-04-01",
+   "deadline": "2023-09-28",
+   "ask": "Add new binary sensor",
+   "similar_requests": 15,
+   "verdict": "not_shipped",
+   "reason": "No new binary sensor or device class delivered; template sensors are not stated binary.",
+   "shipped": null,
+   "shipped_on": null,
+   "source": null
+  },
+  {
+   "app": "homeassistant",
+   "cutoff": "2023-07-01",
+   "deadline": "2023-12-28",
+   "ask": "Bluetooth chandelier in HA",
+   "similar_requests": 15,
+   "verdict": "not_shipped",
+   "reason": "New Bluetooth integrations are Medcom and Gardena, not chandeliers or listed devices.",
+   "shipped": null,
+   "shipped_on": null,
+   "source": null
+  },
+  {
+   "app": "homeassistant",
+   "cutoff": "2023-07-01",
+   "deadline": "2023-12-28",
+   "ask": "Yandex Voice assistant",
+   "similar_requests": 11,
+   "verdict": "not_shipped",
+   "reason": "No Yandex voice assistant integration among the candidates.",
+   "shipped": null,
+   "shipped_on": null,
+   "source": null
+  },
+  {
+   "app": "homeassistant",
+   "cutoff": "2023-07-01",
+   "deadline": "2023-12-28",
+   "ask": "Shelly feature request",
+   "similar_requests": 12,
+   "verdict": "not_shipped",
+   "reason": "Shelly gas valve addon does not deliver the listed Shelly IP, decimals or power factor asks.",
+   "shipped": null,
+   "shipped_on": null,
+   "source": null
+  },
+  {
+   "app": "homeassistant",
+   "cutoff": "2023-07-01",
+   "deadline": "2023-12-28",
+   "ask": "Polite request: Who does not play nice with Home Assistant",
+   "similar_requests": 4,
+   "verdict": "not_shipped",
+   "reason": "Request is a general discussion, not a specific deliverable feature.",
+   "shipped": null,
+   "shipped_on": null,
+   "source": null
+  },
+  {
+   "app": "homeassistant",
+   "cutoff": "2023-07-01",
+   "deadline": "2023-12-28",
+   "ask": "Ability to Hibernate entities",
+   "similar_requests": 1,
+   "verdict": "not_shipped",
+   "reason": "No ability to hibernate entities among the candidates.",
+   "shipped": null,
+   "shipped_on": null,
+   "source": null
+  },
+  {
+   "app": "homeassistant",
+   "cutoff": "2023-07-01",
+   "deadline": "2023-12-28",
+   "ask": "NOT condition",
+   "similar_requests": 26,
+   "verdict": "partial",
+   "reason": "No NOT condition; new conditional card conditions relate to the condition card title.",
+   "shipped": "New conditions for the conditional card",
+   "shipped_on": "2023-11-01",
+   "source": "https://www.home-assistant.io/blog/2023/11/01/release-202311/"
+  },
+  {
+   "app": "homeassistant",
+   "cutoff": "2023-07-01",
+   "deadline": "2023-12-28",
+   "ask": "[Matter integration] display Matter device S/N in the WebUI",
+   "similar_requests": 4,
+   "verdict": "partial",
+   "reason": "Matter updates shipped generally, but nothing shows device serial numbers in the UI.",
+   "shipped": "Matter updates",
+   "shipped_on": "2023-07-05",
+   "source": "https://www.home-assistant.io/blog/2023/07/05/release-20237/"
+  },
+  {
+   "app": "homeassistant",
+   "cutoff": "2023-07-01",
+   "deadline": "2023-12-28",
+   "ask": "CardDav Calendar Support",
+   "similar_requests": 21,
+   "verdict": "not_shipped",
+   "reason": "No CardDAV calendar support; only calendar dashboard and Rain Bird calendar.",
+   "shipped": null,
+   "shipped_on": null,
+   "source": null
+  },
+  {
+   "app": "homeassistant",
+   "cutoff": "2023-07-01",
+   "deadline": "2023-12-28",
+   "ask": "Virtual Devices. Adding main virtual devices",
+   "similar_requests": 4,
+   "verdict": "not_shipped",
+   "reason": "No virtual devices feature for adding virtual switches or sensors.",
+   "shipped": null,
+   "shipped_on": null,
+   "source": null
+  },
+  {
+   "app": "homeassistant",
+   "cutoff": "2023-07-01",
+   "deadline": "2023-12-28",
+   "ask": "New entity: lightgroup",
+   "similar_requests": 1,
+   "verdict": "not_shipped",
+   "reason": "New entity types are event, image, lawn mower; no light group entity.",
+   "shipped": null,
+   "shipped_on": null,
+   "source": null
+  },
+  {
+   "app": "homeassistant",
+   "cutoff": "2023-10-01",
+   "deadline": "2024-03-29",
+   "ask": "HA down service",
+   "similar_requests": 3,
+   "verdict": "not_shipped",
+   "reason": "No service for Home Assistant down events; climate toggle and responses are unrelated.",
+   "shipped": null,
+   "shipped_on": null,
+   "source": null
+  },
+  {
+   "app": "homeassistant",
+   "cutoff": "2023-10-01",
+   "deadline": "2024-03-29",
+   "ask": "Energy dashboard",
+   "similar_requests": 14,
+   "verdict": "partial",
+   "reason": "Vague energy dashboard ask; date range selection and CSV export are partial improvements.",
+   "shipped": "Select any date range in the energy dashboard",
+   "shipped_on": "2023-11-01",
+   "source": "https://www.home-assistant.io/blog/2023/11/01/release-202311/"
+  },
+  {
+   "app": "homeassistant",
+   "cutoff": "2023-10-01",
+   "deadline": "2024-03-29",
+   "ask": "Bluetooth chandelier in HA",
+   "similar_requests": 14,
+   "verdict": "not_shipped",
+   "reason": "New Bluetooth integrations are Medcom and Private BLE, not requested devices.",
+   "shipped": null,
+   "shipped_on": null,
+   "source": null
+  },
+  {
+   "app": "homeassistant",
+   "cutoff": "2023-10-01",
+   "deadline": "2024-03-29",
+   "ask": "Add Functions",
+   "similar_requests": 14,
+   "verdict": "partial",
+   "reason": "Two new template functions partially address the broad request to add functions.",
+   "shipped": "Two brand new template functions have been added this release: median and statistical_mode. Thanks, @TheFes!",
+   "shipped_on": "2024-01-03",
+   "source": "https://www.home-assistant.io/blog/2024/01/03/release-20241/"
+  },
+  {
+   "app": "homeassistant",
+   "cutoff": "2023-10-01",
+   "deadline": "2024-03-29",
+   "ask": "Voice Biometrics",
+   "similar_requests": 13,
+   "verdict": "not_shipped",
+   "reason": "Assist sentence and response improvements shipped, but nothing adds voice biometrics.",
+   "shipped": null,
+   "shipped_on": null,
+   "source": null
+  },
+  {
+   "app": "homeassistant",
+   "cutoff": "2023-10-01",
+   "deadline": "2024-03-29",
+   "ask": "Ability to Hibernate entities",
+   "similar_requests": 1,
+   "verdict": "not_shipped",
+   "reason": "No ability to hibernate entities among the entity-related candidates",
+   "shipped": null,
+   "shipped_on": null,
+   "source": null
+  },
+  {
+   "app": "homeassistant",
+   "cutoff": "2023-10-01",
+   "deadline": "2024-03-29",
+   "ask": "Cloud Backup and Thanks",
+   "similar_requests": 1,
+   "verdict": "not_shipped",
+   "reason": "No cloud backup feature among candidates; only unrelated integration updates.",
+   "shipped": null,
+   "shipped_on": null,
+   "source": null
+  },
+  {
+   "app": "homeassistant",
+   "cutoff": "2023-10-01",
+   "deadline": "2024-03-29",
+   "ask": "New entity: lightgroup",
+   "similar_requests": 1,
+   "verdict": "not_shipped",
+   "reason": "No light group entity type; Valve entity and other entity changes are unrelated",
+   "shipped": null,
+   "shipped_on": null,
+   "source": null
+  },
+  {
+   "app": "homeassistant",
+   "cutoff": "2023-10-01",
+   "deadline": "2024-03-29",
+   "ask": "Integration request",
+   "similar_requests": 2,
+   "verdict": "not_shipped",
+   "reason": "Generic integration request names nothing specific; candidates extend unrelated existing integrations.",
+   "shipped": null,
+   "shipped_on": null,
+   "source": null
+  },
+  {
+   "app": "homeassistant",
+   "cutoff": "2023-10-01",
+   "deadline": "2024-03-29",
+   "ask": "Shopping List enhancement",
+   "similar_requests": 22,
+   "verdict": "partial",
+   "reason": "Shopping lists became to-do lists, a related improvement to a vague enhancement ask.",
+   "shipped": "Shopping lists are now to-do\u2019s too!",
+   "shipped_on": "2023-11-01",
+   "source": "https://www.home-assistant.io/blog/2023/11/01/release-202311/"
+  },
+  {
+   "app": "homeassistant",
+   "cutoff": "2024-01-01",
+   "deadline": "2024-06-29",
+   "ask": "NOT condition",
+   "similar_requests": 28,
+   "verdict": "not_shipped",
+   "reason": "Automation editor improvements listed, but no NOT condition explicitly added",
+   "shipped": null,
+   "shipped_on": null,
+   "source": null
+  },
+  {
+   "app": "homeassistant",
+   "cutoff": "2024-01-01",
+   "deadline": "2024-06-29",
+   "ask": "NationalGridUS uses Opower",
+   "similar_requests": 2,
+   "verdict": "not_shipped",
+   "reason": "Opower adds several utilities, but not National Grid US or PSE&G",
+   "shipped": null,
+   "shipped_on": null,
+   "source": null
+  },
+  {
+   "app": "homeassistant",
+   "cutoff": "2024-01-01",
+   "deadline": "2024-06-29",
+   "ask": "To-do List",
+   "similar_requests": 5,
+   "verdict": "partial",
+   "reason": "Due date support for to-do items delivers datetime ask, not the to-do list itself",
+   "shipped": "Description & due date support for to-do list items",
+   "shipped_on": "2024-01-03",
+   "source": "https://www.home-assistant.io/blog/2024/01/03/release-20241/"
+  },
+  {
+   "app": "homeassistant",
+   "cutoff": "2024-01-01",
+   "deadline": "2024-06-29",
+   "ask": "Shopping List enhancement",
+   "similar_requests": 25,
+   "verdict": "not_shipped",
+   "reason": "Bring integration and to-do details do not clearly enhance the built-in shopping list",
+   "shipped": null,
+   "shipped_on": null,
+   "source": null
+  },
+  {
+   "app": "homeassistant",
+   "cutoff": "2024-01-01",
+   "deadline": "2024-06-29",
+   "ask": "Energy dashboard",
+   "similar_requests": 14,
+   "verdict": "partial",
+   "reason": "Adjusting device names on energy dashboard is one specific improvement of a vague ask",
+   "shipped": "Adjust the device names on the energy dashboard",
+   "shipped_on": "2024-05-01",
+   "source": "https://www.home-assistant.io/blog/2024/05/01/release-20245/"
+  },
+  {
+   "app": "homeassistant",
+   "cutoff": "2024-01-01",
+   "deadline": "2024-06-29",
+   "ask": "\"Temperature\" Selector & Trigger",
+   "similar_requests": 7,
+   "verdict": "not_shipped",
+   "reason": "No temperature selector or trigger among candidates; collapsible blueprint sections differ",
+   "shipped": null,
+   "shipped_on": null,
+   "source": null
+  },
+  {
+   "app": "homeassistant",
+   "cutoff": "2024-01-01",
+   "deadline": "2024-06-29",
+   "ask": "Bluetooth chandelier in HA",
+   "similar_requests": 13,
+   "verdict": "not_shipped",
+   "reason": "No Bluetooth chandelier support; new Bluetooth integrations cover thermostats and blinds.",
+   "shipped": null,
+   "shipped_on": null,
+   "source": null
+  },
+  {
+   "app": "homeassistant",
+   "cutoff": "2024-01-01",
+   "deadline": "2024-06-29",
+   "ask": "HA down service",
+   "similar_requests": 3,
+   "verdict": "not_shipped",
+   "reason": "No service for Home Assistant being down; new services are integration specific.",
+   "shipped": null,
+   "shipped_on": null,
+   "source": null
+  },
+  {
+   "app": "homeassistant",
+   "cutoff": "2024-01-01",
+   "deadline": "2024-06-29",
+   "ask": "To do list",
+   "similar_requests": 4,
+   "verdict": "partial",
+   "reason": "Description and due date for to-do items matches the to-do attributes title, not the list itself.",
+   "shipped": "Description & due date support for to-do list items",
+   "shipped_on": "2024-01-03",
+   "source": "https://www.home-assistant.io/blog/2024/01/03/release-20241/"
+  },
+  {
+   "app": "homeassistant",
+   "cutoff": "2024-01-01",
+   "deadline": "2024-06-29",
+   "ask": "Cloud Backup and Thanks",
+   "similar_requests": 1,
+   "verdict": "not_shipped",
+   "reason": "No cloud backup feature among candidates; only thanks notes for integrations",
+   "shipped": null,
+   "shipped_on": null,
+   "source": null
+  },
+  {
+   "app": "homeassistant",
+   "cutoff": "2024-04-01",
+   "deadline": "2024-09-28",
+   "ask": "NOT condition",
+   "similar_requests": 28,
+   "verdict": "not_shipped",
+   "reason": "No NOT condition added; candidates only touch templates and helpers",
+   "shipped": null,
+   "shipped_on": null,
+   "source": null
+  },
+  {
+   "app": "homeassistant",
+   "cutoff": "2024-04-01",
+   "deadline": "2024-09-28",
+   "ask": "NationalGridUS uses Opower",
+   "similar_requests": 2,
+   "verdict": "not_shipped",
+   "reason": "Opower adds SMUD and Mercury NZ, not National Grid US",
+   "shipped": null,
+   "shipped_on": null,
+   "source": null
+  },
+  {
+   "app": "homeassistant",
+   "cutoff": "2024-04-01",
+   "deadline": "2024-09-28",
+   "ask": "To-do List",
+   "similar_requests": 5,
+   "verdict": "not_shipped",
+   "reason": "Habitica to-do migration does not deliver a to-do list feature itself",
+   "shipped": null,
+   "shipped_on": null,
+   "source": null
+  },
+  {
+   "app": "homeassistant",
+   "cutoff": "2024-04-01",
+   "deadline": "2024-09-28",
+   "ask": "Shopping List enhancement",
+   "similar_requests": 27,
+   "verdict": "not_shipped",
+   "reason": "Mealie shopping list viewing does not enhance the built-in shopping list",
+   "shipped": null,
+   "shipped_on": null,
+   "source": null
+  },
+  {
+   "app": "homeassistant",
+   "cutoff": "2024-04-01",
+   "deadline": "2024-09-28",
+   "ask": "Matter Improvements",
+   "similar_requests": 6,
+   "verdict": "partial",
+   "reason": "Generic Matter updates and Matter 1.3 support partly cover vague Matter improvements ask",
+   "shipped": "Matter updates",
+   "shipped_on": "2024-08-07",
+   "source": "https://www.home-assistant.io/blog/2024/08/07/release-20248/"
+  },
+  {
+   "app": "homeassistant",
+   "cutoff": "2024-04-01",
+   "deadline": "2024-09-28",
+   "ask": "SABnzbd+ Control",
+   "similar_requests": 1,
+   "verdict": "not_shipped",
+   "reason": "No SABnzbd control added; candidates are other device integrations.",
+   "shipped": null,
+   "shipped_on": null,
+   "source": null
+  },
+  {
+   "app": "homeassistant",
+   "cutoff": "2024-04-01",
+   "deadline": "2024-09-28",
+   "ask": "Expander Card",
+   "similar_requests": 1,
+   "verdict": "not_shipped",
+   "reason": "Card visibility and resizing do not add an expander card",
+   "shipped": null,
+   "shipped_on": null,
+   "source": null
+  },
+  {
+   "app": "homeassistant",
+   "cutoff": "2024-04-01",
+   "deadline": "2024-09-28",
+   "ask": "Earthquake monitor",
+   "similar_requests": 2,
+   "verdict": "not_shipped",
+   "reason": "No earthquake monitor integration; new monitoring integrations cover solar, water and plants.",
+   "shipped": null,
+   "shipped_on": null,
+   "source": null
+  },
+  {
+   "app": "homeassistant",
+   "cutoff": "2024-04-01",
+   "deadline": "2024-09-28",
+   "ask": "Blueprint filter",
+   "similar_requests": 19,
+   "verdict": "not_shipped",
+   "reason": "Generic filter panel and collapsible sections do not add a blueprint filter",
+   "shipped": null,
+   "shipped_on": null,
+   "source": null
+  },
+  {
+   "app": "homeassistant",
+   "cutoff": "2024-04-01",
+   "deadline": "2024-09-28",
+   "ask": "FR: To-Do List -> Human integration",
+   "similar_requests": 1,
+   "verdict": "not_shipped",
+   "reason": "Habitica to-do support and Mealie shopping lists do not deliver the requested to-do integration.",
+   "shipped": null,
+   "shipped_on": null,
+   "source": null
+  },
+  {
+   "app": "homeassistant",
+   "cutoff": "2024-07-01",
+   "deadline": "2024-12-28",
+   "ask": "NationalGridUS uses Opower",
+   "similar_requests": 3,
+   "verdict": "not_shipped",
+   "reason": "Opower adds Mercury NZ and APS, not National Grid US",
+   "shipped": null,
+   "shipped_on": null,
+   "source": null
+  },
+  {
+   "app": "homeassistant",
+   "cutoff": "2024-07-01",
+   "deadline": "2024-12-28",
+   "ask": "\"New\" section in Components",
+   "similar_requests": 9,
+   "verdict": "partial",
+   "reason": "Wider sections delivers section width ask, not a New section in components",
+   "shipped": "Wider sections",
+   "shipped_on": "2024-09-04",
+   "source": "https://www.home-assistant.io/blog/2024/09/04/release-20249/"
+  },
+  {
+   "app": "homeassistant",
+   "cutoff": "2024-07-01",
+   "deadline": "2024-12-28",
+   "ask": "Matter Improvements",
+   "similar_requests": 6,
+   "verdict": "partial",
+   "reason": "Matter light configuration entities are one improvement within the broad Matter improvements ask.",
+   "shipped": "The Matter integration now provides number entities that allow you to configure the behavior of your Matter lights, thanks @jvmahon!",
+   "shipped_on": "2024-07-03",
+   "source": "https://www.home-assistant.io/blog/2024/07/03/release-20247/"
+  },
+  {
+   "app": "homeassistant",
+   "cutoff": "2024-07-01",
+   "deadline": "2024-12-28",
+   "ask": "Earthquake monitor",
+   "similar_requests": 2,
+   "verdict": "not_shipped",
+   "reason": "No earthquake monitor integration among the new monitoring integrations",
+   "shipped": null,
+   "shipped_on": null,
+   "source": null
+  },
+  {
+   "app": "homeassistant",
+   "cutoff": "2024-07-01",
+   "deadline": "2024-12-28",
+   "ask": "Expander Card",
+   "similar_requests": 1,
+   "verdict": "not_shipped",
+   "reason": "Card sizing and full span cards do not add an expander card",
+   "shipped": null,
+   "shipped_on": null,
+   "source": null
+  },
+  {
+   "app": "homeassistant",
+   "cutoff": "2024-07-01",
+   "deadline": "2024-12-28",
+   "ask": "SABnzbd+ Control",
+   "similar_requests": 1,
+   "verdict": "not_shipped",
+   "reason": "No SABnzbd control added; candidates are other media and HVAC integrations.",
+   "shipped": null,
+   "shipped_on": null,
+   "source": null
+  },
+  {
+   "app": "homeassistant",
+   "cutoff": "2024-07-01",
+   "deadline": "2024-12-28",
+   "ask": "Dashboard feature request",
+   "similar_requests": 2,
+   "verdict": "not_shipped",
+   "reason": "Unspecified dashboard request; no dashboard templates delivered despite many dashboard changes.",
+   "shipped": null,
+   "shipped_on": null,
+   "source": null
+  },
+  {
+   "app": "homeassistant",
+   "cutoff": "2024-07-01",
+   "deadline": "2024-12-28",
+   "ask": "Blueprint filter",
+   "similar_requests": 19,
+   "verdict": "partial",
+   "reason": "Template entity blueprints deliver sensor blueprints ask, not a blueprint filter",
+   "shipped": "@tetele added blueprints for template entities! This allows for easier re-use and sharing of common blueprints for sets of templated entities. This is an advanced feature and is only available using manual YAML configuration.",
+   "shipped_on": "2024-11-06",
+   "source": "https://www.home-assistant.io/blog/2024/11/06/release-202411/"
+  },
+  {
+   "app": "homeassistant",
+   "cutoff": "2024-07-01",
+   "deadline": "2024-12-28",
+   "ask": "More usefull Voice Assist",
+   "similar_requests": 7,
+   "verdict": "partial",
+   "reason": "LLM fallback makes Assist more capable, partly covering vague more useful ask",
+   "shipped": "Let your voice assistant fall back to an LLM-based agent",
+   "shipped_on": "2024-12-04",
+   "source": "https://www.home-assistant.io/blog/2024/12/04/release-202412/"
+  },
+  {
+   "app": "homeassistant",
+   "cutoff": "2024-07-01",
+   "deadline": "2024-12-28",
+   "ask": "Aquanta Water Heater Controller",
+   "similar_requests": 14,
+   "verdict": "not_shipped",
+   "reason": "Weheat and LG ThinQ added, but no Aquanta water heater controller integration",
+   "shipped": null,
+   "shipped_on": null,
+   "source": null
+  },
+  {
+   "app": "homeassistant",
+   "cutoff": "2024-10-01",
+   "deadline": "2025-03-30",
+   "ask": "\"New\" section in Components",
+   "similar_requests": 10,
+   "verdict": "not_shipped",
+   "reason": "No new section in components or narrower section widths shipped.",
+   "shipped": null,
+   "shipped_on": null,
+   "source": null
+  },
+  {
+   "app": "homeassistant",
+   "cutoff": "2024-10-01",
+   "deadline": "2025-03-30",
+   "ask": "Matter Improvements",
+   "similar_requests": 10,
+   "verdict": "partial",
+   "reason": "Expanded Matter device support is general improvement, not the specific asks.",
+   "shipped": "Also, @lboue! This hero keeps extending the device support for the Matter integration by adding support for more and more devices. Home Assistant is close to reaching full Matter 1.4 device support!",
+   "shipped_on": "2025-02-05",
+   "source": "https://www.home-assistant.io/blog/2025/02/05/release-20252/"
+  },
+  {
+   "app": "homeassistant",
+   "cutoff": "2024-10-01",
+   "deadline": "2025-03-30",
+   "ask": "Data tables improvements",
+   "similar_requests": 6,
+   "verdict": "partial",
+   "reason": "Data tables got a focused search tweak, one small improvement only.",
+   "shipped": "When viewing data tables and using ctrl+f in your browser to search, the search input will now be focused automatically. As native browser searches will not work on data tables. Thanks @jpbede!",
+   "shipped_on": "2025-01-03",
+   "source": "https://www.home-assistant.io/blog/2025/01/03/release-20251/"
+  },
+  {
+   "app": "homeassistant",
+   "cutoff": "2024-10-01",
+   "deadline": "2025-03-30",
+   "ask": "Generic Thermostat on/off",
+   "similar_requests": 13,
+   "verdict": "partial",
+   "reason": "Generic thermostat preset auto-select is an improvement, not on/off control.",
+   "shipped": "When using the Generic thermostat, setting a temperature that matches one of the presets will automatically select that preset as active. Thanks @domingues!",
+   "shipped_on": "2025-02-05",
+   "source": "https://www.home-assistant.io/blog/2025/02/05/release-20252/"
+  },
+  {
+   "app": "homeassistant",
+   "cutoff": "2024-10-01",
+   "deadline": "2025-03-30",
+   "ask": "Dashboard feature request",
+   "similar_requests": 2,
+   "verdict": "not_shipped",
+   "reason": "Unspecified dashboard request; no dashboard templates among background, headers and sections changes.",
+   "shipped": null,
+   "shipped_on": null,
+   "source": null
+  },
+  {
+   "app": "homeassistant",
+   "cutoff": "2024-10-01",
+   "deadline": "2025-03-30",
+   "ask": "Shelly feature request",
+   "similar_requests": 12,
+   "verdict": "not_shipped",
+   "reason": "New Shelly device support does not deliver IP listing, decimals or power factor asks.",
+   "shipped": null,
+   "shipped_on": null,
+   "source": null
+  },
+  {
+   "app": "homeassistant",
+   "cutoff": "2024-10-01",
+   "deadline": "2025-03-30",
+   "ask": "More zone settings",
+   "similar_requests": 22,
+   "verdict": "not_shipped",
+   "reason": "No additional zone settings or zone services in candidates.",
+   "shipped": null,
+   "shipped_on": null,
+   "source": null
+  },
+  {
+   "app": "homeassistant",
+   "cutoff": "2024-10-01",
+   "deadline": "2025-03-30",
+   "ask": "ESPHome suggestion",
+   "similar_requests": 9,
+   "verdict": "not_shipped",
+   "reason": "ESPHome shadowlog option does not deliver selective update-all controls requested.",
+   "shipped": null,
+   "shipped_on": null,
+   "source": null
+  },
+  {
+   "app": "homeassistant",
+   "cutoff": "2024-10-01",
+   "deadline": "2025-03-30",
+   "ask": "SwitchBot Clout",
+   "similar_requests": 8,
+   "verdict": "partial",
+   "reason": "SwitchBot Remote support matches another title; Cloud integration only extended, not introduced.",
+   "shipped": "Support for the Switchbot Remote has been added to the Switchbot integration. Thanks, @awahlig!",
+   "shipped_on": "2025-03-05",
+   "source": "https://www.home-assistant.io/blog/2025/03/05/release-20253/"
+  },
+  {
+   "app": "homeassistant",
+   "cutoff": "2024-10-01",
+   "deadline": "2025-03-30",
+   "ask": "Update All",
+   "similar_requests": 1,
+   "verdict": "not_shipped",
+   "reason": "No update-all action; backup toggle on update is a different change.",
+   "shipped": null,
+   "shipped_on": null,
+   "source": null
+  },
+  {
+   "app": "homeassistant",
+   "cutoff": "2025-01-01",
+   "deadline": "2025-06-30",
+   "ask": "\"New\" section in Components",
+   "similar_requests": 13,
+   "verdict": "not_shipped",
+   "reason": "Section top margin and dashboards; no new section in components or section width.",
+   "shipped": null,
+   "shipped_on": null,
+   "source": null
+  },
+  {
+   "app": "homeassistant",
+   "cutoff": "2025-01-01",
+   "deadline": "2025-06-30",
+   "ask": "Matter Improvements",
+   "similar_requests": 11,
+   "verdict": "partial",
+   "reason": "Broader Matter device support is general improvement, not the specific asks.",
+   "shipped": "Also, @lboue! This hero keeps extending the device support for the Matter integration by adding support for more and more devices. Home Assistant is close to reaching full Matter 1.4 device support!",
+   "shipped_on": "2025-02-05",
+   "source": "https://www.home-assistant.io/blog/2025/02/05/release-20252/"
+  },
+  {
+   "app": "homeassistant",
+   "cutoff": "2025-01-01",
+   "deadline": "2025-06-30",
+   "ask": "Cloud support for HASS",
+   "similar_requests": 13,
+   "verdict": "not_shipped",
+   "reason": "No general cloud support; only Link subscription repair issue added.",
+   "shipped": null,
+   "shipped_on": null,
+   "source": null
+  },
+  {
+   "app": "homeassistant",
+   "cutoff": "2025-01-01",
+   "deadline": "2025-06-30",
+   "ask": "Yandex Voice assistant",
+   "similar_requests": 9,
+   "verdict": "not_shipped",
+   "reason": "No Yandex voice assistant support; voice items are generic improvements.",
+   "shipped": null,
+   "shipped_on": null,
+   "source": null
+  },
+  {
+   "app": "homeassistant",
+   "cutoff": "2025-01-01",
+   "deadline": "2025-06-30",
+   "ask": "Add unit_of_measurement: \"mole\"",
+   "similar_requests": 14,
+   "verdict": "not_shipped",
+   "reason": "No mole unit added; only other units like mWh and reactive energy.",
+   "shipped": null,
+   "shipped_on": null,
+   "source": null
+  },
+  {
+   "app": "homeassistant",
+   "cutoff": "2025-01-01",
+   "deadline": "2025-06-30",
+   "ask": "Shelly feature request",
+   "similar_requests": 12,
+   "verdict": "not_shipped",
+   "reason": "Shelly sub-devices and new models do not deliver IP listing, decimals or power factor.",
+   "shipped": null,
+   "shipped_on": null,
+   "source": null
+  },
+  {
+   "app": "homeassistant",
+   "cutoff": "2025-01-01",
+   "deadline": "2025-06-30",
+   "ask": "NOT condition",
+   "similar_requests": 31,
+   "verdict": "not_shipped",
+   "reason": "No NOT condition added among editor or template changes.",
+   "shipped": null,
+   "shipped_on": null,
+   "source": null
+  },
+  {
+   "app": "homeassistant",
+   "cutoff": "2025-01-01",
+   "deadline": "2025-06-30",
+   "ask": "Cloud Backup and Thanks",
+   "similar_requests": 1,
+   "verdict": "partial",
+   "reason": "Home Assistant Link backups likely offsite backups, cloud not explicitly stated.",
+   "shipped": "Home Assistant Link backups \ud83d\ude0e",
+   "shipped_on": "2025-01-03",
+   "source": "https://www.home-assistant.io/blog/2025/01/03/release-20251/"
+  },
+  {
+   "app": "homeassistant",
+   "cutoff": "2025-01-01",
+   "deadline": "2025-06-30",
+   "ask": "Mobile request",
+   "similar_requests": 10,
+   "verdict": "not_shipped",
+   "reason": "Unspecified mobile request; ntfy notifications and dashboards do not deliver mobile app asks.",
+   "shipped": null,
+   "shipped_on": null,
+   "source": null
+  },
+  {
+   "app": "homeassistant",
+   "cutoff": "2025-01-01",
+   "deadline": "2025-06-30",
+   "ask": "Integrate Developer Tools into Settings",
+   "similar_requests": 26,
+   "verdict": "not_shipped",
+   "reason": "Developer tools not moved into settings; sidebar and filter items unrelated.",
+   "shipped": null,
+   "shipped_on": null,
+   "source": null
+  },
+  {
+   "app": "homeassistant",
+   "cutoff": "2025-04-01",
+   "deadline": "2025-09-28",
+   "ask": "New Backup app",
+   "similar_requests": 2,
+   "verdict": "partial",
+   "reason": "Backup system iterated, but no clearly new backup app is described.",
+   "shipped": "Another iteration of the backup system",
+   "shipped_on": "2025-05-07",
+   "source": "https://www.home-assistant.io/blog/2025/05/07/release-20255/"
+  },
+  {
+   "app": "homeassistant",
+   "cutoff": "2025-04-01",
+   "deadline": "2025-09-28",
+   "ask": "Auto-delete backups",
+   "similar_requests": 1,
+   "verdict": "shipped",
+   "reason": "Backup retention policy settings automatically delete old backups per location.",
+   "shipped": "Per location backup retention policy settings",
+   "shipped_on": "2025-05-07",
+   "source": "https://www.home-assistant.io/blog/2025/05/07/release-20255/"
+  },
+  {
+   "app": "homeassistant",
+   "cutoff": "2025-04-01",
+   "deadline": "2025-09-28",
+   "ask": "Settings Location",
+   "similar_requests": 15,
+   "verdict": "not_shipped",
+   "reason": "No location setting or location entity changes among candidates.",
+   "shipped": null,
+   "shipped_on": null,
+   "source": null
+  },
+  {
+   "app": "homeassistant",
+   "cutoff": "2025-04-01",
+   "deadline": "2025-09-28",
+   "ask": "Tile Card: Hide features when off",
+   "similar_requests": 16,
+   "verdict": "not_shipped",
+   "reason": "Generic new tile card features listed, nothing about hiding features when off.",
+   "shipped": null,
+   "shipped_on": null,
+   "source": null
+  },
+  {
+   "app": "homeassistant",
+   "cutoff": "2025-04-01",
+   "deadline": "2025-09-28",
+   "ask": "Voice Biometrics",
+   "similar_requests": 12,
+   "verdict": "not_shipped",
+   "reason": "No voice biometrics; voice items are wizard, TTS variants and fuzzy matching.",
+   "shipped": null,
+   "shipped_on": null,
+   "source": null
+  },
+  {
+   "app": "homeassistant",
+   "cutoff": "2025-04-01",
+   "deadline": "2025-09-28",
+   "ask": "\"New\" section in Components",
+   "similar_requests": 14,
+   "verdict": "not_shipped",
+   "reason": "No new components section or narrower section widths shipped.",
+   "shipped": null,
+   "shipped_on": null,
+   "source": null
+  },
+  {
+   "app": "homeassistant",
+   "cutoff": "2025-04-01",
+   "deadline": "2025-09-28",
+   "ask": "Add unit_of_measurement: \"mole\"",
+   "similar_requests": 15,
+   "verdict": "not_shipped",
+   "reason": "No mole unit added; only absolute humidity and flow rate units.",
+   "shipped": null,
+   "shipped_on": null,
+   "source": null
+  },
+  {
+   "app": "homeassistant",
+   "cutoff": "2025-04-01",
+   "deadline": "2025-09-28",
+   "ask": "Unifi Protect Crossing Lines Support",
+   "similar_requests": 18,
+   "verdict": "not_shipped",
+   "reason": "No UniFi Protect crossing line detection among the candidate lines.",
+   "shipped": null,
+   "shipped_on": null,
+   "source": null
+  },
+  {
+   "app": "homeassistant",
+   "cutoff": "2025-04-01",
+   "deadline": "2025-09-28",
+   "ask": "Cloud Backup and Thanks",
+   "similar_requests": 1,
+   "verdict": "shipped",
+   "reason": "AWS S3 backup location lets backups go to cloud storage, delivering cloud backup.",
+   "shipped": "AWS S3: Use an Amazon S3 storage bucket as a backup location for your Home Assistant backups.",
+   "shipped_on": "2025-05-07",
+   "source": "https://www.home-assistant.io/blog/2025/05/07/release-20255/"
+  },
+  {
+   "app": "homeassistant",
+   "cutoff": "2025-04-01",
+   "deadline": "2025-09-28",
+   "ask": "SwitchBot Clout",
+   "similar_requests": 8,
+   "verdict": "partial",
+   "reason": "SwitchBot humidifier support matches another title; Cloud integration only gets fan support.",
+   "shipped": "@zerzhang brought evaporative humidifier support to SwitchBot, expanding your climate control options.",
+   "shipped_on": "2025-07-02",
+   "source": "https://www.home-assistant.io/blog/2025/07/02/release-20257/"
+  },
+  {
+   "app": "obsidian",
+   "cutoff": "2023-01-01",
+   "deadline": "2023-06-30",
+   "ask": "New Canvas",
+   "similar_requests": 4,
+   "verdict": "shipped",
+   "reason": "Canvas was introduced as an infinite spatial canvas for notes.",
+   "shipped": "Introducing Canvas. You can now lay your notes out in an infinite, spatial canvas.",
+   "shipped_on": "2023-01-10",
+   "source": "https://obsidian.md/changelog/2023-01-10-mobile-v1.4.2/"
+  },
+  {
+   "app": "obsidian",
+   "cutoff": "2023-01-01",
+   "deadline": "2023-06-30",
+   "ask": "Copy-link command in context menu",
+   "similar_requests": 13,
+   "verdict": "not_shipped",
+   "reason": "No copy-link command in context menu; menu changes are bookmarks and lookup.",
+   "shipped": null,
+   "shipped_on": null,
+   "source": null
+  },
+  {
+   "app": "obsidian",
+   "cutoff": "2023-01-01",
+   "deadline": "2023-06-30",
+   "ask": "Please support paid plugins",
+   "similar_requests": 1,
+   "verdict": "not_shipped",
+   "reason": "No paid plugin support; candidates cover Bookmarks plugin and plugin API changes.",
+   "shipped": null,
+   "shipped_on": null,
+   "source": null
+  },
+  {
+   "app": "obsidian",
+   "cutoff": "2023-01-01",
+   "deadline": "2023-06-30",
+   "ask": "Obsidian-Calendar plugin",
+   "similar_requests": 1,
+   "verdict": "not_shipped",
+   "reason": "No calendar plugin delivered; only Bookmarks core plugin and plugin API notes.",
+   "shipped": null,
+   "shipped_on": null,
+   "source": null
+  },
+  {
+   "app": "obsidian",
+   "cutoff": "2023-01-01",
+   "deadline": "2023-06-30",
+   "ask": "Anki Plugin",
+   "similar_requests": 1,
+   "verdict": "not_shipped",
+   "reason": "No candidate mentions an Anki plugin or Anki integration.",
+   "shipped": null,
+   "shipped_on": null,
+   "source": null
+  },
+  {
+   "app": "obsidian",
+   "cutoff": "2023-01-01",
+   "deadline": "2023-06-30",
+   "ask": "Mobile PDF Export",
+   "similar_requests": 11,
+   "verdict": "not_shipped",
+   "reason": "No mobile PDF export; only export bugfixes and PDF viewer changes.",
+   "shipped": null,
+   "shipped_on": null,
+   "source": null
+  },
+  {
+   "app": "obsidian",
+   "cutoff": "2023-01-01",
+   "deadline": "2023-06-30",
+   "ask": "Canvas: ability to connect all cards on the right to the card on the left with a hotkey",
+   "similar_requests": 4,
+   "verdict": "partial",
+   "reason": "Zoom threshold shows only card titles, not hotkey to connect cards.",
+   "shipped": "Configurable zoom threshold for when cards switch from showing their content to just showing the card title.",
+   "shipped_on": "2023-02-22",
+   "source": "https://obsidian.md/changelog/2023-02-22-desktop-v1.1/"
+  },
+  {
+   "app": "obsidian",
+   "cutoff": "2023-01-01",
+   "deadline": "2023-06-30",
+   "ask": "Improve Interface",
+   "similar_requests": 3,
+   "verdict": "not_shipped",
+   "reason": "System fonts and Canvas tweaks do not deliver independent fonts or multi-folder moves.",
+   "shipped": null,
+   "shipped_on": null,
+   "source": null
+  },
+  {
+   "app": "obsidian",
+   "cutoff": "2023-01-01",
+   "deadline": "2023-06-30",
+   "ask": "Export to PDF in a theme other than the current theme",
+   "similar_requests": 1,
+   "verdict": "not_shipped",
+   "reason": "Adapt to theme applies to PDF viewer, not exporting in another theme.",
+   "shipped": null,
+   "shipped_on": null,
+   "source": null
+  },
+  {
+   "app": "obsidian",
+   "cutoff": "2023-01-01",
+   "deadline": "2023-06-30",
+   "ask": "Toggle File explorer",
+   "similar_requests": 4,
+   "verdict": "partial",
+   "reason": "New file explorer hotkeys added, but no clear toggle for showing or hiding the explorer.",
+   "shipped": "New hotkeys for interacting with the File explorer:",
+   "shipped_on": "2023-05-19",
+   "source": "https://obsidian.md/changelog/2023-05-19-desktop-v1.3.2/"
+  },
+  {
+   "app": "obsidian",
+   "cutoff": "2023-04-01",
+   "deadline": "2023-09-28",
+   "ask": "New Canvas",
+   "similar_requests": 6,
+   "verdict": "not_shipped",
+   "reason": "Window candidates only fix canvas image drop; no new canvas capability.",
+   "shipped": null,
+   "shipped_on": null,
+   "source": null
+  },
+  {
+   "app": "obsidian",
+   "cutoff": "2023-04-01",
+   "deadline": "2023-09-28",
+   "ask": "Option to add in-links within a canvas",
+   "similar_requests": 1,
+   "verdict": "not_shipped",
+   "reason": "Only a canvas image drop fix; no in-links within canvas.",
+   "shipped": null,
+   "shipped_on": null,
+   "source": null
+  },
+  {
+   "app": "obsidian",
+   "cutoff": "2023-04-01",
+   "deadline": "2023-09-28",
+   "ask": "Add magnifying glass feature to Canvas",
+   "similar_requests": 1,
+   "verdict": "not_shipped",
+   "reason": "Only a canvas image drop fix; no magnifying glass for canvas.",
+   "shipped": null,
+   "shipped_on": null,
+   "source": null
+  },
+  {
+   "app": "obsidian",
+   "cutoff": "2023-04-01",
+   "deadline": "2023-09-28",
+   "ask": "Canvas: collapsable groups",
+   "similar_requests": 9,
+   "verdict": "not_shipped",
+   "reason": "Tab group changes unrelated; no collapsible canvas groups.",
+   "shipped": null,
+   "shipped_on": null,
+   "source": null
+  },
+  {
+   "app": "obsidian",
+   "cutoff": "2023-04-01",
+   "deadline": "2023-09-28",
+   "ask": "Mis-labeled command",
+   "similar_requests": 1,
+   "verdict": "not_shipped",
+   "reason": "New property commands, but no fix for a mislabeled command noted.",
+   "shipped": null,
+   "shipped_on": null,
+   "source": null
+  },
+  {
+   "app": "obsidian",
+   "cutoff": "2023-04-01",
+   "deadline": "2023-09-28",
+   "ask": "Support Numeric Keypad (+ / -) Zoom In / Out",
+   "similar_requests": 6,
+   "verdict": "not_shipped",
+   "reason": "No zoom with numeric keypad plus or minus keys mentioned.",
+   "shipped": null,
+   "shipped_on": null,
+   "source": null
+  },
+  {
+   "app": "obsidian",
+   "cutoff": "2023-04-01",
+   "deadline": "2023-09-28",
+   "ask": "Close to tray",
+   "similar_requests": 8,
+   "verdict": "not_shipped",
+   "reason": "Tab close button tweaks only; no option to close the app to tray.",
+   "shipped": null,
+   "shipped_on": null,
+   "source": null
+  },
+  {
+   "app": "obsidian",
+   "cutoff": "2023-04-01",
+   "deadline": "2023-09-28",
+   "ask": "Copy-link command in context menu",
+   "similar_requests": 13,
+   "verdict": "partial",
+   "reason": "Link context menu now opens for links in properties, but no copy-link command noted.",
+   "shipped": "Right-click on links in properties now opens the link context menu.",
+   "shipped_on": "2023-09-22",
+   "source": "https://obsidian.md/changelog/2023-09-22-desktop-v1.4.14/"
+  },
+  {
+   "app": "obsidian",
+   "cutoff": "2023-04-01",
+   "deadline": "2023-09-28",
+   "ask": "Canvas: Plugin Extensibility",
+   "similar_requests": 1,
+   "verdict": "not_shipped",
+   "reason": "No Canvas plugin API; candidates are core plugin renames and YAML fixes.",
+   "shipped": null,
+   "shipped_on": null,
+   "source": null
+  },
+  {
+   "app": "obsidian",
+   "cutoff": "2023-04-01",
+   "deadline": "2023-09-28",
+   "ask": "Labels above the cursor please \ud83d\ude4f",
+   "similar_requests": 3,
+   "verdict": "not_shipped",
+   "reason": "No labels above the cursor; tab and bookmark changes are unrelated.",
+   "shipped": null,
+   "shipped_on": null,
+   "source": null
+  },
+  {
+   "app": "obsidian",
+   "cutoff": "2023-07-01",
+   "deadline": "2023-12-28",
+   "ask": "New Canvas",
+   "similar_requests": 6,
+   "verdict": "not_shipped",
+   "reason": "Only canvas touch focus fix; no new canvas capability or canvas on Publish.",
+   "shipped": null,
+   "shipped_on": null,
+   "source": null
+  },
+  {
+   "app": "obsidian",
+   "cutoff": "2023-07-01",
+   "deadline": "2023-12-28",
+   "ask": "\u5bfc\u51fapdf\u5e26\u4e66\u7b7e\u6216\u8005\u5927\u7eb2\u76ee\u5f55",
+   "similar_requests": 3,
+   "verdict": "not_shipped",
+   "reason": "PDF viewer deep links added, but exported PDFs still lack bookmarks or outline.",
+   "shipped": null,
+   "shipped_on": null,
+   "source": null
+  },
+  {
+   "app": "obsidian",
+   "cutoff": "2023-07-01",
+   "deadline": "2023-12-28",
+   "ask": "Sorting Bookmarks",
+   "similar_requests": 7,
+   "verdict": "not_shipped",
+   "reason": "Bookmarks gain copy, cut and paste, but no sorting of bookmarks.",
+   "shipped": null,
+   "shipped_on": null,
+   "source": null
+  },
+  {
+   "app": "obsidian",
+   "cutoff": "2023-07-01",
+   "deadline": "2023-12-28",
+   "ask": "New Features for Tables",
+   "similar_requests": 11,
+   "verdict": "partial",
+   "reason": "Several table improvements like triple-click selection, but no broad new table feature set or checkboxes.",
+   "shipped": "Triple-click in a table cell to select the whole table.",
+   "shipped_on": "2023-12-12",
+   "source": "https://obsidian.md/changelog/2023-12-12-desktop-v1.5.2/"
+  },
+  {
+   "app": "obsidian",
+   "cutoff": "2023-07-01",
+   "deadline": "2023-12-28",
+   "ask": "Improve the live preview",
+   "similar_requests": 9,
+   "verdict": "partial",
+   "reason": "Headings in Live Preview now better match reading mode; generic Live Preview improvement.",
+   "shipped": "Improved how headings are displayed. Headings in Live Preview and Reading mode should now more closely match in appearan \u2026",
+   "shipped_on": "2023-07-31",
+   "source": "https://obsidian.md/changelog/2023-07-31-desktop-v1.3.7/"
+  },
+  {
+   "app": "obsidian",
+   "cutoff": "2023-07-01",
+   "deadline": "2023-12-28",
+   "ask": "Close to tray",
+   "similar_requests": 11,
+   "verdict": "not_shipped",
+   "reason": "Tab close button tweaks only; no option to close the app to tray.",
+   "shipped": null,
+   "shipped_on": null,
+   "source": null
+  },
+  {
+   "app": "obsidian",
+   "cutoff": "2023-07-01",
+   "deadline": "2023-12-28",
+   "ask": "Canvas: groups snapping by group header",
+   "similar_requests": 9,
+   "verdict": "not_shipped",
+   "reason": "No candidate adds canvas group snapping by header or collapsible groups.",
+   "shipped": null,
+   "shipped_on": null,
+   "source": null
+  },
+  {
+   "app": "obsidian",
+   "cutoff": "2023-07-01",
+   "deadline": "2023-12-28",
+   "ask": "Add Other App Icons",
+   "similar_requests": 7,
+   "verdict": "shipped",
+   "reason": "New Appearance setting lets users apply a custom app icon, giving other app icon options.",
+   "shipped": "New Appearance setting to apply a custom app icon. Supports .ico and .png files.",
+   "shipped_on": "2023-07-31",
+   "source": "https://obsidian.md/changelog/2023-07-31-desktop-v1.3.7/"
+  },
+  {
+   "app": "obsidian",
+   "cutoff": "2023-07-01",
+   "deadline": "2023-12-28",
+   "ask": "Option to add in-links within a canvas",
+   "similar_requests": 1,
+   "verdict": "not_shipped",
+   "reason": "Only Canvas touch focus fixes; no in-links within a canvas.",
+   "shipped": null,
+   "shipped_on": null,
+   "source": null
+  },
+  {
+   "app": "obsidian",
+   "cutoff": "2023-07-01",
+   "deadline": "2023-12-28",
+   "ask": "Feature Request and (possible) Bugs Haul",
+   "similar_requests": 2,
+   "verdict": "not_shipped",
+   "reason": "Only generic version roll-up lines and share menu fix; no specific requested fix.",
+   "shipped": null,
+   "shipped_on": null,
+   "source": null
+  },
+  {
+   "app": "obsidian",
+   "cutoff": "2023-10-01",
+   "deadline": "2024-03-29",
+   "ask": "Properties Plugin Feature request",
+   "similar_requests": 1,
+   "verdict": "not_shipped",
+   "reason": "Request does not specify which properties feature; candidates cannot be matched to it.",
+   "shipped": null,
+   "shipped_on": null,
+   "source": null
+  },
+  {
+   "app": "obsidian",
+   "cutoff": "2023-10-01",
+   "deadline": "2024-03-29",
+   "ask": "Property Pages",
+   "similar_requests": 1,
+   "verdict": "not_shipped",
+   "reason": "Properties view filtering and renaming, but no dedicated pages per property.",
+   "shipped": null,
+   "shipped_on": null,
+   "source": null
+  },
+  {
+   "app": "obsidian",
+   "cutoff": "2023-10-01",
+   "deadline": "2024-03-29",
+   "ask": "\u5bfc\u51fapdf\u5e26\u4e66\u7b7e\u6216\u8005\u5927\u7eb2\u76ee\u5f55",
+   "similar_requests": 3,
+   "verdict": "not_shipped",
+   "reason": "Live Preview tweaks only; exported PDFs still lack bookmarks or outline.",
+   "shipped": null,
+   "shipped_on": null,
+   "source": null
+  },
+  {
+   "app": "obsidian",
+   "cutoff": "2023-10-01",
+   "deadline": "2024-03-29",
+   "ask": "Include a file.name property in the properties plugina",
+   "similar_requests": 1,
+   "verdict": "not_shipped",
+   "reason": "No built-in file.name property is added to the properties plugin.",
+   "shipped": null,
+   "shipped_on": null,
+   "source": null
+  },
+  {
+   "app": "obsidian",
+   "cutoff": "2023-10-01",
+   "deadline": "2024-03-29",
+   "ask": "Add property type for XYZ",
+   "similar_requests": 1,
+   "verdict": "not_shipped",
+   "reason": "No new property type is added; only filtering, renaming and search changes.",
+   "shipped": null,
+   "shipped_on": null,
+   "source": null
+  },
+  {
+   "app": "obsidian",
+   "cutoff": "2023-10-01",
+   "deadline": "2024-03-29",
+   "ask": "Improve the live preview",
+   "similar_requests": 7,
+   "verdict": "partial",
+   "reason": "Live Preview gets indented text and list improvements, a part of broader improvements asked.",
+   "shipped": "Improvements for indented text and lists in Live Preview.",
+   "shipped_on": "2024-02-22",
+   "source": "https://obsidian.md/changelog/2024-02-22-desktop-v1.5.8/"
+  },
+  {
+   "app": "obsidian",
+   "cutoff": "2023-10-01",
+   "deadline": "2024-03-29",
+   "ask": "Search in Settings",
+   "similar_requests": 6,
+   "verdict": "partial",
+   "reason": "No search in Settings; new Search in folder item matches the search within folder title.",
+   "shipped": "New \u201cSearch in folder\u201d menu item when right-clicking on a folder",
+   "shipped_on": "2023-12-12",
+   "source": "https://obsidian.md/changelog/2023-12-12-desktop-v1.5.2/"
+  },
+  {
+   "app": "obsidian",
+   "cutoff": "2023-10-01",
+   "deadline": "2024-03-29",
+   "ask": "New Features for Tables",
+   "similar_requests": 10,
+   "verdict": "shipped",
+   "reason": "Support for the new table editor delivers new table features, matching the table editor title.",
+   "shipped": "Added support for the new table editor.",
+   "shipped_on": "2024-02-06",
+   "source": "https://obsidian.md/changelog/2024-02-06-mobile-v1.5.4/"
+  },
+  {
+   "app": "obsidian",
+   "cutoff": "2023-10-01",
+   "deadline": "2024-03-29",
+   "ask": "Full-pane PDF",
+   "similar_requests": 1,
+   "verdict": "not_shipped",
+   "reason": "No candidate release lines were provided for full-pane PDF.",
+   "shipped": null,
+   "shipped_on": null,
+   "source": null
+  },
+  {
+   "app": "obsidian",
+   "cutoff": "2023-10-01",
+   "deadline": "2024-03-29",
+   "ask": "Better PDF interaction",
+   "similar_requests": 1,
+   "verdict": "not_shipped",
+   "reason": "No candidate release lines were provided for better PDF interaction.",
+   "shipped": null,
+   "shipped_on": null,
+   "source": null
+  },
+  {
+   "app": "obsidian",
+   "cutoff": "2024-01-01",
+   "deadline": "2024-06-29",
+   "ask": "Property Pages",
+   "similar_requests": 1,
+   "verdict": "not_shipped",
+   "reason": "No dedicated property pages; only merge flashing, focus and editing tweaks.",
+   "shipped": null,
+   "shipped_on": null,
+   "source": null
+  },
+  {
+   "app": "obsidian",
+   "cutoff": "2024-01-01",
+   "deadline": "2024-06-29",
+   "ask": "Properties Plugin Feature request",
+   "similar_requests": 1,
+   "verdict": "not_shipped",
+   "reason": "Vague properties request; candidates are small property tweaks that do not clearly deliver it.",
+   "shipped": null,
+   "shipped_on": null,
+   "source": null
+  },
+  {
+   "app": "obsidian",
+   "cutoff": "2024-01-01",
+   "deadline": "2024-06-29",
+   "ask": "New Features for Tables",
+   "similar_requests": 12,
+   "verdict": "partial",
+   "reason": "Vague ask; new table editor and backspace table deletion add some table features.",
+   "shipped": "Added support for the new table editor.",
+   "shipped_on": "2024-02-22",
+   "source": "https://obsidian.md/changelog/2024-02-22-mobile-v1.5.8/"
+  },
+  {
+   "app": "obsidian",
+   "cutoff": "2024-01-01",
+   "deadline": "2024-06-29",
+   "ask": "Search in Settings",
+   "similar_requests": 6,
+   "verdict": "not_shipped",
+   "reason": "No search inside the Settings screen; only property and Publish search changes.",
+   "shipped": null,
+   "shipped_on": null,
+   "source": null
+  },
+  {
+   "app": "obsidian",
+   "cutoff": "2024-01-01",
+   "deadline": "2024-06-29",
+   "ask": "Properties: Support INTERNAL Markdown links",
+   "similar_requests": 2,
+   "verdict": "not_shipped",
+   "reason": "Property list editing tweaks, but no support for internal markdown links in properties.",
+   "shipped": null,
+   "shipped_on": null,
+   "source": null
+  },
+  {
+   "app": "obsidian",
+   "cutoff": "2024-01-01",
+   "deadline": "2024-06-29",
+   "ask": "Include a file.name property in the properties plugina",
+   "similar_requests": 1,
+   "verdict": "not_shipped",
+   "reason": "No file.name property added to the properties plugin.",
+   "shipped": null,
+   "shipped_on": null,
+   "source": null
+  },
+  {
+   "app": "obsidian",
+   "cutoff": "2024-01-01",
+   "deadline": "2024-06-29",
+   "ask": "Command F",
+   "similar_requests": 2,
+   "verdict": "not_shipped",
+   "reason": "New commands for alias, layout and folders do not deliver Command F find.",
+   "shipped": null,
+   "shipped_on": null,
+   "source": null
+  },
+  {
+   "app": "obsidian",
+   "cutoff": "2024-01-01",
+   "deadline": "2024-06-29",
+   "ask": "Allow vault-wide bypass of property change warning",
+   "similar_requests": 1,
+   "verdict": "not_shipped",
+   "reason": "No vault-wide option to bypass property change warnings.",
+   "shipped": null,
+   "shipped_on": null,
+   "source": null
+  },
+  {
+   "app": "obsidian",
+   "cutoff": "2024-01-01",
+   "deadline": "2024-06-29",
+   "ask": "Quiz - type plugin",
+   "similar_requests": 10,
+   "verdict": "not_shipped",
+   "reason": "No quiz type plugin; only property type reloading and property tweaks.",
+   "shipped": null,
+   "shipped_on": null,
+   "source": null
+  },
+  {
+   "app": "obsidian",
+   "cutoff": "2024-01-01",
+   "deadline": "2024-06-29",
+   "ask": "Better GoToFile / Search",
+   "similar_requests": 1,
+   "verdict": "not_shipped",
+   "reason": "Minor search suggestion tweaks do not deliver a better go-to-file experience.",
+   "shipped": null,
+   "shipped_on": null,
+   "source": null
+  },
+  {
+   "app": "obsidian",
+   "cutoff": "2024-04-01",
+   "deadline": "2024-09-28",
+   "ask": "New Features for Tables",
+   "similar_requests": 12,
+   "verdict": "partial",
+   "reason": "Vague table ask; only small additions like selecting table cells by dragging.",
+   "shipped": "Select table cells by dragging the caret.",
+   "shipped_on": "2024-06-07",
+   "source": "https://obsidian.md/changelog/2024-06-07-mobile-v1.6.2/"
+  },
+  {
+   "app": "obsidian",
+   "cutoff": "2024-04-01",
+   "deadline": "2024-09-28",
+   "ask": "Improve the live preview",
+   "similar_requests": 6,
+   "verdict": "partial",
+   "reason": "Vague ask; Live Preview gained footnote hover previews, matching a secondary footnote request.",
+   "shipped": "Added hover preview support for inline footnotes.",
+   "shipped_on": "2024-06-07",
+   "source": "https://obsidian.md/changelog/2024-06-07-desktop-v1.6.2/"
+  },
+  {
+   "app": "obsidian",
+   "cutoff": "2024-04-01",
+   "deadline": "2024-09-28",
+   "ask": "Quick formatting options",
+   "similar_requests": 5,
+   "verdict": "not_shipped",
+   "reason": "Footnote changes only; no quick formatting options for selected text.",
+   "shipped": null,
+   "shipped_on": null,
+   "source": null
+  },
+  {
+   "app": "obsidian",
+   "cutoff": "2024-04-01",
+   "deadline": "2024-09-28",
+   "ask": "Preconfigured \"Scenes\" or \"Layouts\" in Obsidian",
+   "similar_requests": 9,
+   "verdict": "not_shipped",
+   "reason": "No preconfigured workspace layouts; only sidebar and settings layout tweaks.",
+   "shipped": null,
+   "shipped_on": null,
+   "source": null
+  },
+  {
+   "app": "obsidian",
+   "cutoff": "2024-04-01",
+   "deadline": "2024-09-28",
+   "ask": "Auto-format tables (add padding to cells) for easy plain-text reading",
+   "similar_requests": 1,
+   "verdict": "not_shipped",
+   "reason": "No auto-padding of table cells for plain-text reading among these candidates.",
+   "shipped": null,
+   "shipped_on": null,
+   "source": null
+  },
+  {
+   "app": "obsidian",
+   "cutoff": "2024-04-01",
+   "deadline": "2024-09-28",
+   "ask": "Incorporate DataLoom to Obsidian default features",
+   "similar_requests": 1,
+   "verdict": "not_shipped",
+   "reason": "DataLoom features not built in; only table selection and Sync defaults changed.",
+   "shipped": null,
+   "shipped_on": null,
+   "source": null
+  },
+  {
+   "app": "obsidian",
+   "cutoff": "2024-04-01",
+   "deadline": "2024-09-28",
+   "ask": "Columns in live preview",
+   "similar_requests": 1,
+   "verdict": "not_shipped",
+   "reason": "No columns in Live Preview; candidates concern page and footnote previews.",
+   "shipped": null,
+   "shipped_on": null,
+   "source": null
+  },
+  {
+   "app": "obsidian",
+   "cutoff": "2024-04-01",
+   "deadline": "2024-09-28",
+   "ask": "Font size hotkey",
+   "similar_requests": 15,
+   "verdict": "not_shipped",
+   "reason": "No font size hotkey; only REM units syncing with base font size.",
+   "shipped": null,
+   "shipped_on": null,
+   "source": null
+  },
+  {
+   "app": "obsidian",
+   "cutoff": "2024-04-01",
+   "deadline": "2024-09-28",
+   "ask": "[Bug] Optimize app for tablet mode",
+   "similar_requests": 2,
+   "verdict": "not_shipped",
+   "reason": "Generic version roll-ups only; vague bug haul not clearly addressed.",
+   "shipped": null,
+   "shipped_on": null,
+   "source": null
+  },
+  {
+   "app": "obsidian",
+   "cutoff": "2024-04-01",
+   "deadline": "2024-09-28",
+   "ask": "Support for Monaco Editor",
+   "similar_requests": 1,
+   "verdict": "not_shipped",
+   "reason": "Editor performance and parsing; no Monaco editor support.",
+   "shipped": null,
+   "shipped_on": null,
+   "source": null
+  },
+  {
+   "app": "obsidian",
+   "cutoff": "2024-07-01",
+   "deadline": "2024-12-28",
+   "ask": "New Features for Tables",
+   "similar_requests": 13,
+   "verdict": "not_shipped",
+   "reason": "Vague table ask; candidates here contain no table features at all.",
+   "shipped": null,
+   "shipped_on": null,
+   "source": null
+  },
+  {
+   "app": "obsidian",
+   "cutoff": "2024-07-01",
+   "deadline": "2024-12-28",
+   "ask": "Improve Interface",
+   "similar_requests": 4,
+   "verdict": "not_shipped",
+   "reason": "Vague interface request; candidates are sidebar animation and Publish option tweaks.",
+   "shipped": null,
+   "shipped_on": null,
+   "source": null
+  },
+  {
+   "app": "obsidian",
+   "cutoff": "2024-07-01",
+   "deadline": "2024-12-28",
+   "ask": "RTL Support",
+   "similar_requests": 4,
+   "verdict": "not_shipped",
+   "reason": "No RTL support changes in this window; only Android and Publish tweaks.",
+   "shipped": null,
+   "shipped_on": null,
+   "source": null
+  },
+  {
+   "app": "obsidian",
+   "cutoff": "2024-07-01",
+   "deadline": "2024-12-28",
+   "ask": "Feature Request and (possible) Bugs Haul",
+   "similar_requests": 2,
+   "verdict": "not_shipped",
+   "reason": "Generic version roll-ups and debug mode; vague request haul not clearly addressed.",
+   "shipped": null,
+   "shipped_on": null,
+   "source": null
+  },
+  {
+   "app": "obsidian",
+   "cutoff": "2024-07-01",
+   "deadline": "2024-12-28",
+   "ask": "Arabic language support",
+   "similar_requests": 10,
+   "verdict": "not_shipped",
+   "reason": "No Arabic interface language support; only spellcheck scope changes.",
+   "shipped": null,
+   "shipped_on": null,
+   "source": null
+  },
+  {
+   "app": "obsidian",
+   "cutoff": "2024-07-01",
+   "deadline": "2024-12-28",
+   "ask": "Improve the live preview",
+   "similar_requests": 6,
+   "verdict": "not_shipped",
+   "reason": "Footnote and page preview changes do not improve Live Preview as asked.",
+   "shipped": null,
+   "shipped_on": null,
+   "source": null
+  },
+  {
+   "app": "obsidian",
+   "cutoff": "2024-07-01",
+   "deadline": "2024-12-28",
+   "ask": "Mis-labeled command",
+   "similar_requests": 1,
+   "verdict": "not_shipped",
+   "reason": "No fix for a mislabeled command identified; candidates are unrelated tab and command changes.",
+   "shipped": null,
+   "shipped_on": null,
+   "source": null
+  },
+  {
+   "app": "obsidian",
+   "cutoff": "2024-07-01",
+   "deadline": "2024-12-28",
+   "ask": "Live Preview: Support footnotes in tables",
+   "similar_requests": 7,
+   "verdict": "not_shipped",
+   "reason": "Footnote creation and deletion menus, but no footnote rendering inside tables.",
+   "shipped": null,
+   "shipped_on": null,
+   "source": null
+  },
+  {
+   "app": "obsidian",
+   "cutoff": "2024-07-01",
+   "deadline": "2024-12-28",
+   "ask": "Property Pages",
+   "similar_requests": 1,
+   "verdict": "not_shipped",
+   "reason": "No property pages; only property menu sorting and copy changes.",
+   "shipped": null,
+   "shipped_on": null,
+   "source": null
+  },
+  {
+   "app": "obsidian",
+   "cutoff": "2024-07-01",
+   "deadline": "2024-12-28",
+   "ask": "Properties Plugin Feature request",
+   "similar_requests": 1,
+   "verdict": "not_shipped",
+   "reason": "No candidate line delivers the request: Properties Plugin Feature request",
+   "shipped": null,
+   "shipped_on": null,
+   "source": null
+  },
+  {
+   "app": "obsidian",
+   "cutoff": "2024-10-01",
+   "deadline": "2025-03-30",
+   "ask": "Improve Interface",
+   "similar_requests": 4,
+   "verdict": "not_shipped",
+   "reason": "Vague interface improvement ask; minor sidebar animation tweaks do not deliver it.",
+   "shipped": null,
+   "shipped_on": null,
+   "source": null
+  },
+  {
+   "app": "obsidian",
+   "cutoff": "2024-10-01",
+   "deadline": "2025-03-30",
+   "ask": "RTL Support",
+   "similar_requests": 4,
+   "verdict": "not_shipped",
+   "reason": "No candidate adds right-to-left text support on any platform.",
+   "shipped": null,
+   "shipped_on": null,
+   "source": null
+  },
+  {
+   "app": "obsidian",
+   "cutoff": "2024-10-01",
+   "deadline": "2025-03-30",
+   "ask": "Feature Request and (possible) Bugs Haul",
+   "similar_requests": 2,
+   "verdict": "not_shipped",
+   "reason": "Generic bug haul; no candidate fixes Sync deleting desktop-only plugins.",
+   "shipped": null,
+   "shipped_on": null,
+   "source": null
+  },
+  {
+   "app": "obsidian",
+   "cutoff": "2024-10-01",
+   "deadline": "2025-03-30",
+   "ask": "Live Preview: Support footnotes in tables",
+   "similar_requests": 7,
+   "verdict": "partial",
+   "reason": "Insert footnote command delivers a footnote shortcut title, but not footnotes in tables in Live Preview.",
+   "shipped": "Added the \u201cInsert footnote\u201d command. Footnote autocomplete now provides a fallback to create a new footnote if no match \u2026",
+   "shipped_on": "2025-01-30",
+   "source": "https://obsidian.md/changelog/2025-01-30-desktop-v1.8.3/"
+  },
+  {
+   "app": "obsidian",
+   "cutoff": "2024-10-01",
+   "deadline": "2025-03-30",
+   "ask": "New Features for Tables",
+   "similar_requests": 13,
+   "verdict": "not_shipped",
+   "reason": "No candidate adds new table features like filtering, pagination or checkboxes.",
+   "shipped": null,
+   "shipped_on": null,
+   "source": null
+  },
+  {
+   "app": "obsidian",
+   "cutoff": "2024-10-01",
+   "deadline": "2025-03-30",
+   "ask": "Arabic language support",
+   "similar_requests": 10,
+   "verdict": "not_shipped",
+   "reason": "No candidate adds Arabic language support; only frontmatter and spellcheck tweaks listed.",
+   "shipped": null,
+   "shipped_on": null,
+   "source": null
+  },
+  {
+   "app": "obsidian",
+   "cutoff": "2024-10-01",
+   "deadline": "2025-03-30",
+   "ask": "Add Desktop functionality to mobile",
+   "similar_requests": 3,
+   "verdict": "not_shipped",
+   "reason": "Generic mobile catch-up notes do not deliver specific desktop features on mobile.",
+   "shipped": null,
+   "shipped_on": null,
+   "source": null
+  },
+  {
+   "app": "obsidian",
+   "cutoff": "2024-10-01",
+   "deadline": "2025-03-30",
+   "ask": "One Way Syncing",
+   "similar_requests": 3,
+   "verdict": "not_shipped",
+   "reason": "No one-way syncing option; Sync changes cover setup, warnings and activity filters.",
+   "shipped": null,
+   "shipped_on": null,
+   "source": null
+  },
+  {
+   "app": "obsidian",
+   "cutoff": "2024-10-01",
+   "deadline": "2025-03-30",
+   "ask": "Command F",
+   "similar_requests": 2,
+   "verdict": "not_shipped",
+   "reason": "No Command F find feature; new commands cover footnotes, properties and Publish.",
+   "shipped": null,
+   "shipped_on": null,
+   "source": null
+  },
+  {
+   "app": "obsidian",
+   "cutoff": "2024-10-01",
+   "deadline": "2025-03-30",
+   "ask": "Support URI #^",
+   "similar_requests": 9,
+   "verdict": "partial",
+   "reason": "Daily note URI opens or creates a note, but block-reference URI support not delivered.",
+   "shipped": "Daily Notes: New daily Obsidian URI action to automatically open or create your daily note.",
+   "shipped_on": "2024-10-16",
+   "source": "https://obsidian.md/changelog/2024-10-16-desktop-v1.7.4/"
+  },
+  {
+   "app": "obsidian",
+   "cutoff": "2025-01-01",
+   "deadline": "2025-06-30",
+   "ask": "Support URI #^",
+   "similar_requests": 9,
+   "verdict": "not_shipped",
+   "reason": "No candidate adds URI support for block references.",
+   "shipped": null,
+   "shipped_on": null,
+   "source": null
+  },
+  {
+   "app": "obsidian",
+   "cutoff": "2025-01-01",
+   "deadline": "2025-06-30",
+   "ask": "Add Desktop functionality to mobile",
+   "similar_requests": 4,
+   "verdict": "not_shipped",
+   "reason": "Generic mobile catch-up and card layout notes do not deliver specific desktop features.",
+   "shipped": null,
+   "shipped_on": null,
+   "source": null
+  },
+  {
+   "app": "obsidian",
+   "cutoff": "2025-01-01",
+   "deadline": "2025-06-30",
+   "ask": "Feature Request and (possible) Bugs Haul",
+   "similar_requests": 2,
+   "verdict": "not_shipped",
+   "reason": "Generic bug fixes; no candidate fixes Sync deleting desktop-only plugins.",
+   "shipped": null,
+   "shipped_on": null,
+   "source": null
+  },
+  {
+   "app": "obsidian",
+   "cutoff": "2025-01-01",
+   "deadline": "2025-06-30",
+   "ask": "Add Other App Icons",
+   "similar_requests": 11,
+   "verdict": "not_shipped",
+   "reason": "No candidate adds other app icon choices for Obsidian.",
+   "shipped": null,
+   "shipped_on": null,
+   "source": null
+  },
+  {
+   "app": "obsidian",
+   "cutoff": "2025-01-01",
+   "deadline": "2025-06-30",
+   "ask": "A Request For Page Preview Plugin",
+   "similar_requests": 4,
+   "verdict": "not_shipped",
+   "reason": "Vague page preview plugin request; preview button additions do not clearly deliver it.",
+   "shipped": null,
+   "shipped_on": null,
+   "source": null
+  },
+  {
+   "app": "obsidian",
+   "cutoff": "2025-01-01",
+   "deadline": "2025-06-30",
+   "ask": "Animamtion Page preview",
+   "similar_requests": 1,
+   "verdict": "not_shipped",
+   "reason": "Page preview additions do not add animation to page previews.",
+   "shipped": null,
+   "shipped_on": null,
+   "source": null
+  },
+  {
+   "app": "obsidian",
+   "cutoff": "2025-01-01",
+   "deadline": "2025-06-30",
+   "ask": "Copy-link command in context menu",
+   "similar_requests": 11,
+   "verdict": "not_shipped",
+   "reason": "Context menu additions do not include a copy-link command.",
+   "shipped": null,
+   "shipped_on": null,
+   "source": null
+  },
+  {
+   "app": "obsidian",
+   "cutoff": "2025-01-01",
+   "deadline": "2025-06-30",
+   "ask": "Spellcheck in the Status Bar",
+   "similar_requests": 10,
+   "verdict": "partial",
+   "reason": "Edge-to-edge status bar relates to Android status bar transparency, not spellcheck in status bar.",
+   "shipped": "The app is now edge-to-edge, meaning the status bar and navigation bar will always fit in with the rest of the app.",
+   "shipped_on": "2025-05-21",
+   "source": "https://obsidian.md/changelog/2025-05-21-mobile-v1.9.0/"
+  },
+  {
+   "app": "obsidian",
+   "cutoff": "2025-01-01",
+   "deadline": "2025-06-30",
+   "ask": "\"Close other tabs\" should spare pinned tabs",
+   "similar_requests": 3,
+   "verdict": "partial",
+   "reason": "Close current tab now unpins pinned tabs, related protection but not close other tabs sparing pinned.",
+   "shipped": "If the current tab is pinned, the \u201cClose current tab\u201d command will unpin the tab instead of closing it. Repeat the comma \u2026",
+   "shipped_on": "2025-05-21",
+   "source": "https://obsidian.md/changelog/2025-05-21-desktop-v1.9.0/"
+  },
+  {
+   "app": "obsidian",
+   "cutoff": "2025-01-01",
+   "deadline": "2025-06-30",
+   "ask": "Accent-insensitive quick switcher lookup",
+   "similar_requests": 20,
+   "verdict": "not_shipped",
+   "reason": "Fuzzy search in settings does not make quick switcher accent-insensitive.",
+   "shipped": null,
+   "shipped_on": null,
+   "source": null
+  },
+  {
+   "app": "obsidian",
+   "cutoff": "2025-04-01",
+   "deadline": "2025-09-28",
+   "ask": "Toggle File explorer",
+   "similar_requests": 6,
+   "verdict": "not_shipped",
+   "reason": "File Explorer context menu and navigation changes do not add a toggle for it.",
+   "shipped": null,
+   "shipped_on": null,
+   "source": null
+  },
+  {
+   "app": "obsidian",
+   "cutoff": "2025-04-01",
+   "deadline": "2025-09-28",
+   "ask": "Copy-link command in context menu",
+   "similar_requests": 14,
+   "verdict": "partial",
+   "reason": "Link context menu gains copy path options, close to but not exactly a copy-link command.",
+   "shipped": "Added \u201cCopy path\u201d and \u201cCopy relative path\u201d to the link context menu.",
+   "shipped_on": "2025-08-14",
+   "source": "https://obsidian.md/changelog/2025-08-14-desktop-v1.9.8/"
+  },
+  {
+   "app": "obsidian",
+   "cutoff": "2025-04-01",
+   "deadline": "2025-09-28",
+   "ask": "Add Other App Icons",
+   "similar_requests": 11,
+   "verdict": "not_shipped",
+   "reason": "Adaptive app icon does not add alternative app icons as requested.",
+   "shipped": null,
+   "shipped_on": null,
+   "source": null
+  },
+  {
+   "app": "obsidian",
+   "cutoff": "2025-04-01",
+   "deadline": "2025-09-28",
+   "ask": "Add option to remove callout to context menu",
+   "similar_requests": 2,
+   "verdict": "not_shipped",
+   "reason": "Other context menu additions do not show editor menu when right-clicking callouts.",
+   "shipped": null,
+   "shipped_on": null,
+   "source": null
+  },
+  {
+   "app": "obsidian",
+   "cutoff": "2025-04-01",
+   "deadline": "2025-09-28",
+   "ask": "Adding site-specific user created blocklist in Web Viewer",
+   "similar_requests": 11,
+   "verdict": "not_shipped",
+   "reason": "No candidate adds a user-created site blocklist to Web Viewer.",
+   "shipped": null,
+   "shipped_on": null,
+   "source": null
+  },
+  {
+   "app": "obsidian",
+   "cutoff": "2025-04-01",
+   "deadline": "2025-09-28",
+   "ask": "Obsidian Sync: allow for more vaults",
+   "similar_requests": 3,
+   "verdict": "not_shipped",
+   "reason": "Sync vault limit not raised; candidates cover onboarding, encryption and history view.",
+   "shipped": null,
+   "shipped_on": null,
+   "source": null
+  },
+  {
+   "app": "obsidian",
+   "cutoff": "2025-04-01",
+   "deadline": "2025-09-28",
+   "ask": "Per folder sort settings?",
+   "similar_requests": 11,
+   "verdict": "not_shipped",
+   "reason": "Base table sort changes do not add per-folder sort settings in file explorer.",
+   "shipped": null,
+   "shipped_on": null,
+   "source": null
+  },
+  {
+   "app": "obsidian",
+   "cutoff": "2025-04-01",
+   "deadline": "2025-09-28",
+   "ask": "Support URI #^",
+   "similar_requests": 9,
+   "verdict": "not_shipped",
+   "reason": "No candidate adds URI support for block references with caret anchors.",
+   "shipped": null,
+   "shipped_on": null,
+   "source": null
+  },
+  {
+   "app": "obsidian",
+   "cutoff": "2025-04-01",
+   "deadline": "2025-09-28",
+   "ask": "/insert command",
+   "similar_requests": 5,
+   "verdict": "not_shipped",
+   "reason": "No /insert slash command; new commands cover Bases, readable length and unique links.",
+   "shipped": null,
+   "shipped_on": null,
+   "source": null
+  },
+  {
+   "app": "obsidian",
+   "cutoff": "2025-04-01",
+   "deadline": "2025-09-28",
+   "ask": "[Feature] WebDAV sync",
+   "similar_requests": 1,
+   "verdict": "not_shipped",
+   "reason": "No WebDAV sync option; candidates are Obsidian Sync history and conflict settings.",
+   "shipped": null,
+   "shipped_on": null,
+   "source": null
+  },
+  {
+   "app": "obsidian",
+   "cutoff": "2025-07-01",
+   "deadline": "2025-12-28",
+   "ask": "Be able to make links in Bases",
+   "similar_requests": 9,
+   "verdict": "partial",
+   "reason": "Bases Add item command covers creating rows, but making links in Bases not delivered.",
+   "shipped": "Added new commands: \u201cBases: Add item\u201d and \u201cBases: Add view.\u201d",
+   "shipped_on": "2025-07-17",
+   "source": "https://obsidian.md/changelog/2025-07-17-desktop-v1.9.5/"
+  },
+  {
+   "app": "obsidian",
+   "cutoff": "2025-07-01",
+   "deadline": "2025-12-28",
+   "ask": "Adding site-specific user created blocklist in Web Viewer",
+   "similar_requests": 14,
+   "verdict": "not_shipped",
+   "reason": "No candidate adds a user-created site blocklist to Web Viewer.",
+   "shipped": null,
+   "shipped_on": null,
+   "source": null
+  },
+  {
+   "app": "obsidian",
+   "cutoff": "2025-07-01",
+   "deadline": "2025-12-28",
+   "ask": "Copy-link command in context menu",
+   "similar_requests": 14,
+   "verdict": "partial",
+   "reason": "Copy path submenu added to file context menu, close to but not a copy-link command.",
+   "shipped": "Added a \u201cCopy path\u201d submenu to the file context menu.",
+   "shipped_on": "2025-12-10",
+   "source": "https://obsidian.md/changelog/2025-12-10-desktop-v1.11.0/"
+  },
+  {
+   "app": "obsidian",
+   "cutoff": "2025-07-01",
+   "deadline": "2025-12-28",
+   "ask": "Toggle File explorer",
+   "similar_requests": 6,
+   "verdict": "not_shipped",
+   "reason": "File Explorer sort and navigation changes do not add a toggle for it.",
+   "shipped": null,
+   "shipped_on": null,
+   "source": null
+  },
+  {
+   "app": "obsidian",
+   "cutoff": "2025-07-01",
+   "deadline": "2025-12-28",
+   "ask": "Per folder sort settings?",
+   "similar_requests": 11,
+   "verdict": "not_shipped",
+   "reason": "Saving layout after sort does not add per-folder sort settings.",
+   "shipped": null,
+   "shipped_on": null,
+   "source": null
+  },
+  {
+   "app": "obsidian",
+   "cutoff": "2025-07-01",
+   "deadline": "2025-12-28",
+   "ask": "New Features for Tables",
+   "similar_requests": 15,
+   "verdict": "partial",
+   "reason": "Table summaries and selection add table features but not splitting or filtering asked.",
+   "shipped": "Added table summaries. To use use them, right-click a table column and choose \u201cSummarize\u2026\u201d. Choose from the list of built-in summary functions, or write your own. \u2026",
+   "shipped_on": "2025-10-01",
+   "source": "https://obsidian.md/changelog/2025-10-01-desktop-v1.10.0/"
+  },
+  {
+   "app": "obsidian",
+   "cutoff": "2025-07-01",
+   "deadline": "2025-12-28",
+   "ask": "Date Property cannot be filled with \"Insert Date\"",
+   "similar_requests": 6,
+   "verdict": "not_shipped",
+   "reason": "Date comparison and locale display do not let Insert Date fill date properties.",
+   "shipped": null,
+   "shipped_on": null,
+   "source": null
+  },
+  {
+   "app": "obsidian",
+   "cutoff": "2025-07-01",
+   "deadline": "2025-12-28",
+   "ask": "Shortcut for adding footnotes",
+   "similar_requests": 11,
+   "verdict": "not_shipped",
+   "reason": "Footnotes sidebar view does not add a shortcut or hotkey for inserting footnotes.",
+   "shipped": null,
+   "shipped_on": null,
+   "source": null
+  },
+  {
+   "app": "obsidian",
+   "cutoff": "2025-07-01",
+   "deadline": "2025-12-28",
+   "ask": "\"Notepad\" function",
+   "similar_requests": 12,
+   "verdict": "not_shipped",
+   "reason": "Bases list functions do not add a notepad function.",
+   "shipped": null,
+   "shipped_on": null,
+   "source": null
+  },
+  {
+   "app": "obsidian",
+   "cutoff": "2025-07-01",
+   "deadline": "2025-12-28",
+   "ask": "Obsidian and external search",
+   "similar_requests": 13,
+   "verdict": "not_shipped",
+   "reason": "No external search integration; candidates concern properties and search focus.",
+   "shipped": null,
+   "shipped_on": null,
+   "source": null
+  },
+  {
+   "app": "obsidian",
+   "cutoff": "2025-10-01",
+   "deadline": "2026-03-30",
+   "ask": "\"Notepad\" function",
+   "similar_requests": 13,
+   "verdict": "not_shipped",
+   "reason": "New Bases functions only; no notepad function delivered.",
+   "shipped": null,
+   "shipped_on": null,
+   "source": null
+  },
+  {
+   "app": "obsidian",
+   "cutoff": "2025-10-01",
+   "deadline": "2026-03-30",
+   "ask": "Bases: file.backlinks and file.links improvements",
+   "similar_requests": 1,
+   "verdict": "not_shipped",
+   "reason": "Bases API changes listed; nothing improves file.backlinks or file.links.",
+   "shipped": null,
+   "shipped_on": null,
+   "source": null
+  },
+  {
+   "app": "obsidian",
+   "cutoff": "2025-10-01",
+   "deadline": "2026-03-30",
+   "ask": "Please add the \"Add image\" option to the context menu",
+   "similar_requests": 13,
+   "verdict": "not_shipped",
+   "reason": "Copy image menu item added, not an Add image option in context menu.",
+   "shipped": null,
+   "shipped_on": null,
+   "source": null
+  },
+  {
+   "app": "obsidian",
+   "cutoff": "2025-10-01",
+   "deadline": "2026-03-30",
+   "ask": "Bases: Total-Values (Simple-Math-/Excel-Functionality) for Bases-Views",
+   "similar_requests": 1,
+   "verdict": "not_shipped",
+   "reason": "Bases API and grouping changes; no totals or summary values for Bases views.",
+   "shipped": null,
+   "shipped_on": null,
+   "source": null
+  },
+  {
+   "app": "obsidian",
+   "cutoff": "2025-10-01",
+   "deadline": "2026-03-30",
+   "ask": "Breakline support on Bases Formula",
+   "similar_requests": 5,
+   "verdict": "not_shipped",
+   "reason": "Formula evaluation API only; no line break support in Bases formulas.",
+   "shipped": null,
+   "shipped_on": null,
+   "source": null
+  },
+  {
+   "app": "obsidian",
+   "cutoff": "2025-10-01",
+   "deadline": "2026-03-30",
+   "ask": "Bases: Readonly Mode",
+   "similar_requests": 1,
+   "verdict": "not_shipped",
+   "reason": "No read-only mode for Bases; candidates are Bases API and grouping changes.",
+   "shipped": null,
+   "shipped_on": null,
+   "source": null
+  },
+  {
+   "app": "obsidian",
+   "cutoff": "2025-10-01",
+   "deadline": "2026-03-30",
+   "ask": "New Features for Tables",
+   "similar_requests": 15,
+   "verdict": "partial",
+   "reason": "Vague tables ask; new table selection and summaries add some table features.",
+   "shipped": "Added new table selection.",
+   "shipped_on": "2025-11-11",
+   "source": "https://obsidian.md/changelog/2025-11-11-desktop-v1.10.3/"
+  },
+  {
+   "app": "obsidian",
+   "cutoff": "2025-10-01",
+   "deadline": "2026-03-30",
+   "ask": "Export to PDF",
+   "similar_requests": 20,
+   "verdict": "not_shipped",
+   "reason": "CLI and import changes; nothing new about PDF export.",
+   "shipped": null,
+   "shipped_on": null,
+   "source": null
+  },
+  {
+   "app": "obsidian",
+   "cutoff": "2025-10-01",
+   "deadline": "2026-03-30",
+   "ask": "Add Other App Icons",
+   "similar_requests": 11,
+   "verdict": "not_shipped",
+   "reason": "Icons added to settings sections do not provide alternative app icons.",
+   "shipped": null,
+   "shipped_on": null,
+   "source": null
+  },
+  {
+   "app": "obsidian",
+   "cutoff": "2025-10-01",
+   "deadline": "2026-03-30",
+   "ask": "Centralised settings for frequently used values",
+   "similar_requests": 7,
+   "verdict": "partial",
+   "reason": "Duplicate list property values delivered (other title), not centralised settings for frequent values.",
+   "shipped": "Properties: List properties now allow duplicate values.",
+   "shipped_on": "2025-11-11",
+   "source": "https://obsidian.md/changelog/2025-11-11-desktop-v1.10.3/"
+  },
+  {
+   "app": "obsidian",
+   "cutoff": "2026-01-01",
+   "deadline": "2026-06-30",
+   "ask": "\"Notepad\" function",
+   "similar_requests": 13,
+   "verdict": "not_shipped",
+   "reason": "Unique note and search changes; no notepad function.",
+   "shipped": null,
+   "shipped_on": null,
+   "source": null
+  },
+  {
+   "app": "obsidian",
+   "cutoff": "2026-01-01",
+   "deadline": "2026-06-30",
+   "ask": "Please add the \"Add image\" option to the context menu",
+   "similar_requests": 13,
+   "verdict": "not_shipped",
+   "reason": "Copy image menu item added, not an Add image option.",
+   "shipped": null,
+   "shipped_on": null,
+   "source": null
+  },
+  {
+   "app": "obsidian",
+   "cutoff": "2026-01-01",
+   "deadline": "2026-06-30",
+   "ask": "Breakline support on Bases Formula",
+   "similar_requests": 5,
+   "verdict": "not_shipped",
+   "reason": "Bases table menus changed; no line break support in formulas.",
+   "shipped": null,
+   "shipped_on": null,
+   "source": null
+  },
+  {
+   "app": "obsidian",
+   "cutoff": "2026-01-01",
+   "deadline": "2026-06-30",
+   "ask": "New Features for Tables",
+   "similar_requests": 16,
+   "verdict": "partial",
+   "reason": "Vague tables ask; Bases tables gain column resizing and cell menu features.",
+   "shipped": "Bases: New menu item to resize columns in table views.",
+   "shipped_on": "2026-05-28",
+   "source": "https://obsidian.md/changelog/2026-05-28-mobile-v1.13.0/"
+  },
+  {
+   "app": "obsidian",
+   "cutoff": "2026-01-01",
+   "deadline": "2026-06-30",
+   "ask": "Feature Request and (possible) Bugs Haul",
+   "similar_requests": 3,
+   "verdict": "not_shipped",
+   "reason": "Vague bug haul; candidates are generic parity and headless sync notes.",
+   "shipped": null,
+   "shipped_on": null,
+   "source": null
+  },
+  {
+   "app": "obsidian",
+   "cutoff": "2026-01-01",
+   "deadline": "2026-06-30",
+   "ask": "Bases: file.backlinks and file.links improvements",
+   "similar_requests": 1,
+   "verdict": "not_shipped",
+   "reason": "Bases UI changes only; nothing improves file.backlinks or file.links.",
+   "shipped": null,
+   "shipped_on": null,
+   "source": null
+  },
+  {
+   "app": "obsidian",
+   "cutoff": "2026-01-01",
+   "deadline": "2026-06-30",
+   "ask": "Add Desktop functionality to mobile",
+   "similar_requests": 4,
+   "verdict": "not_shipped",
+   "reason": "Generic desktop parity notes; no specific desktop functionality brought to mobile.",
+   "shipped": null,
+   "shipped_on": null,
+   "source": null
+  },
+  {
+   "app": "obsidian",
+   "cutoff": "2026-01-01",
+   "deadline": "2026-06-30",
+   "ask": "Having Future Daily Notes appended to a Daily Note",
+   "similar_requests": 18,
+   "verdict": "not_shipped",
+   "reason": "Daily note housekeeping changes; no appending future daily notes.",
+   "shipped": null,
+   "shipped_on": null,
+   "source": null
+  },
+  {
+   "app": "obsidian",
+   "cutoff": "2026-01-01",
+   "deadline": "2026-06-30",
+   "ask": "Add Other App Icons",
+   "similar_requests": 11,
+   "verdict": "not_shipped",
+   "reason": "Settings section icons and Bookmarks search do not provide alternative app icons.",
+   "shipped": null,
+   "shipped_on": null,
+   "source": null
+  },
+  {
+   "app": "obsidian",
+   "cutoff": "2026-01-01",
+   "deadline": "2026-06-30",
+   "ask": "Bases: Total-Values (Simple-Math-/Excel-Functionality) for Bases-Views",
+   "similar_requests": 1,
+   "verdict": "not_shipped",
+   "reason": "Bases import, resize and copy features; no totals or summary values.",
+   "shipped": null,
+   "shipped_on": null,
+   "source": null
+  },
+  {
+   "app": "obsidian",
+   "cutoff": "2026-04-01",
+   "deadline": "2026-09-28",
+   "ask": "Having Future Daily Notes appended to a Daily Note",
+   "similar_requests": 18,
+   "verdict": "not_shipped",
+   "reason": "Quick Capture and widgets; no appending future daily notes to a daily note.",
+   "shipped": null,
+   "shipped_on": null,
+   "source": null
+  },
+  {
+   "app": "obsidian",
+   "cutoff": "2026-04-01",
+   "deadline": "2026-09-28",
+   "ask": "Add Other App Icons",
+   "similar_requests": 11,
+   "verdict": "not_shipped",
+   "reason": "Settings icons only; no additional or alternative app icons.",
+   "shipped": null,
+   "shipped_on": null,
+   "source": null
+  },
+  {
+   "app": "obsidian",
+   "cutoff": "2026-04-01",
+   "deadline": "2026-09-28",
+   "ask": "Support URI #^",
+   "similar_requests": 8,
+   "verdict": "not_shipped",
+   "reason": "No block anchor support in URIs; only URI confirmation dialog changes.",
+   "shipped": null,
+   "shipped_on": null,
+   "source": null
+  },
+  {
+   "app": "obsidian",
+   "cutoff": "2026-04-01",
+   "deadline": "2026-09-28",
+   "ask": "Feature Request and (possible) Bugs Haul",
+   "similar_requests": 3,
+   "verdict": "not_shipped",
+   "reason": "Vague bug haul; candidates are only generic parity notes.",
+   "shipped": null,
+   "shipped_on": null,
+   "source": null
+  },
+  {
+   "app": "obsidian",
+   "cutoff": "2026-04-01",
+   "deadline": "2026-09-28",
+   "ask": "Toggle off Drag and Drop in obsidian mobile",
+   "similar_requests": 49,
+   "verdict": "not_shipped",
+   "reason": "Drag and drop tweaks and kanban; no toggle to disable drag and drop on mobile.",
+   "shipped": null,
+   "shipped_on": null,
+   "source": null
+  },
+  {
+   "app": "obsidian",
+   "cutoff": "2026-04-01",
+   "deadline": "2026-09-28",
+   "ask": "New Features for Tables",
+   "similar_requests": 16,
+   "verdict": "partial",
+   "reason": "Bases table column resizing adds a table feature but not splitting or filtering.",
+   "shipped": "Bases: New menu item to resize columns in table views.",
+   "shipped_on": "2026-05-28",
+   "source": "https://obsidian.md/changelog/2026-05-28-mobile-v1.13.0/"
+  },
+  {
+   "app": "obsidian",
+   "cutoff": "2026-04-01",
+   "deadline": "2026-09-28",
+   "ask": "Obsidian CLI",
+   "similar_requests": 7,
+   "verdict": "not_shipped",
+   "reason": "Open-file command and settings window; nothing about an Obsidian CLI.",
+   "shipped": null,
+   "shipped_on": null,
+   "source": null
+  },
+  {
+   "app": "obsidian",
+   "cutoff": "2026-04-01",
+   "deadline": "2026-09-28",
+   "ask": "Add option to open today\u2019s daily note in preview mode",
+   "similar_requests": 4,
+   "verdict": "not_shipped",
+   "reason": "Quick Capture and lightbox changes; daily note not opened in preview mode.",
+   "shipped": null,
+   "shipped_on": null,
+   "source": null
+  },
+  {
+   "app": "obsidian",
+   "cutoff": "2026-04-01",
+   "deadline": "2026-09-28",
+   "ask": "Improve Interface",
+   "similar_requests": 4,
+   "verdict": "not_shipped",
+   "reason": "Settings reorganization and text scaling do not deliver the requested interface improvements.",
+   "shipped": null,
+   "shipped_on": null,
+   "source": null
+  },
+  {
+   "app": "obsidian",
+   "cutoff": "2026-04-01",
+   "deadline": "2026-09-28",
+   "ask": "Add Desktop functionality to mobile",
+   "similar_requests": 4,
+   "verdict": "not_shipped",
+   "reason": "Generic desktop parity notes; no specific desktop functionality for mobile.",
+   "shipped": null,
+   "shipped_on": null,
+   "source": null
+  }
+ ],
+ "live": [
+  {
+   "claim": "Obsidian ships at least part of \"New Features for Tables\" by 2027-06-19",
+   "app": "obsidian",
+   "made": "2026-12-21",
+   "deadline": "2027-06-19",
+   "p": 0.284,
+   "requests": 15,
+   "examples": [
+    "New Features for Tables",
+    "Command-Split table"
+   ],
+   "status": "open",
+   "sha256": "326456f7185c"
+  },
+  {
+   "claim": "Obsidian ships at least part of \"Improve the live preview\" by 2027-06-19",
+   "app": "obsidian",
+   "made": "2026-12-21",
+   "deadline": "2027-06-19",
+   "p": 0.277,
+   "requests": 8,
+   "examples": [
+    "Improve the live preview",
+    "Support footnotes in live preview"
+   ],
+   "status": "open",
+   "sha256": "9119b44fd1bd"
+  },
+  {
+   "claim": "Obsidian ships at least part of \"Obsidian CLI\" by 2027-06-19",
+   "app": "obsidian",
+   "made": "2026-12-21",
+   "deadline": "2027-06-19",
+   "p": 0.273,
+   "requests": 12,
+   "examples": [
+    "Obsidian CLI",
+    "Disable cursor blink in CLI"
+   ],
+   "status": "open",
+   "sha256": "d5eb10a33f56"
+  },
+  {
+   "claim": "Obsidian ships at least part of \"Improve on Mobile Image Capture\" by 2027-06-19",
+   "app": "obsidian",
+   "made": "2026-12-21",
+   "deadline": "2027-06-19",
+   "p": 0.271,
+   "requests": 4,
+   "examples": [
+    "Improve on Mobile Image Capture",
+    "Mobile App: Capture images through the future mobile app"
+   ],
+   "status": "open",
+   "sha256": "7434c38526d1"
+  },
+  {
+   "claim": "Obsidian ships at least part of \"Aliases support in Quick switcher\" by 2027-06-19",
+   "app": "obsidian",
+   "made": "2026-12-21",
+   "deadline": "2027-06-19",
+   "p": 0.259,
+   "requests": 23,
+   "examples": [
+    "Aliases support in Quick switcher",
+    "Autocomplete for Quick Switcher"
+   ],
+   "status": "open",
+   "sha256": "7620e9b1f80c"
+  },
+  {
+   "claim": "Obsidian ships at least part of \"Support community plugins in Publish plugin\" by 2027-06-19",
+   "app": "obsidian",
+   "made": "2026-12-21",
+   "deadline": "2027-06-19",
+   "p": 0.256,
+   "requests": 5,
+   "examples": [
+    "Support community plugins in Publish plugin",
+    "Attestation support for community plugins"
+   ],
+   "status": "open",
+   "sha256": "dce2d5bbdcb5"
+  },
+  {
+   "claim": "Obsidian ships at least part of \"MWTemplates / MediaWiki-based {{Templates}}\" by 2027-06-19",
+   "app": "obsidian",
+   "made": "2026-12-21",
+   "deadline": "2027-06-19",
+   "p": 0.256,
+   "requests": 31,
+   "examples": [
+    "MWTemplates / MediaWiki-based {{Templates}}",
+    "Nested Templates"
+   ],
+   "status": "open",
+   "sha256": "da6ba61b1193"
+  },
+  {
+   "claim": "Obsidian ships at least part of \"More options in toolbar context-menu\" by 2027-06-19",
+   "app": "obsidian",
+   "made": "2026-12-21",
+   "deadline": "2027-06-19",
+   "p": 0.249,
+   "requests": 7,
+   "examples": [
+    "More options in toolbar context-menu",
+    "[Mobile] Press-and-hold in toolbar"
+   ],
+   "status": "open",
+   "sha256": "39e2e5391fe9"
+  },
+  {
+   "claim": "Obsidian ships at least part of \"Suggestions about tag\" by 2027-06-19",
+   "app": "obsidian",
+   "made": "2026-12-21",
+   "deadline": "2027-06-19",
+   "p": 0.247,
+   "requests": 6,
+   "examples": [
+    "Suggestions about tag",
+    "Quick add tags / tag suggestion"
+   ],
+   "status": "open",
+   "sha256": "0e23dd543fda"
+  },
+  {
+   "claim": "Obsidian ships at least part of \"Highlight and Pipelink\" by 2027-06-19",
+   "app": "obsidian",
+   "made": "2026-12-21",
+   "deadline": "2027-06-19",
+   "p": 0.246,
+   "requests": 21,
+   "examples": [
+    "Highlight and Pipelink",
+    "Highlight Improvements for Obsidian Publich"
+   ],
+   "status": "open",
+   "sha256": "f2f889675156"
+  },
+  {
+   "claim": "Bitwarden ships at least part of \"SSH Agent: add key to Bitwarden using `ssh-add`\" by 2027-06-19",
+   "app": "bitwarden",
+   "made": "2026-12-21",
+   "deadline": "2027-06-19",
+   "p": 0.186,
+   "requests": 14,
+   "examples": [
+    "SSH Agent: add key to Bitwarden using `ssh-add`",
+    "SSH Agent: Native Support for SSH Agent in WSL"
+   ],
+   "status": "open",
+   "sha256": "1536508c13a9"
+  },
+  {
+   "claim": "Bitwarden ships at least part of \"Add more Vault Items\" by 2027-06-19",
+   "app": "bitwarden",
+   "made": "2026-12-21",
+   "deadline": "2027-06-19",
+   "p": 0.145,
+   "requests": 1,
+   "examples": [
+    "Add more Vault Items"
+   ],
+   "status": "open",
+   "sha256": "07bb675ccf25"
+  },
+  {
+   "claim": "Bitwarden ships at least part of \"Log in only once\" by 2027-06-19",
+   "app": "bitwarden",
+   "made": "2026-12-21",
+   "deadline": "2027-06-19",
+   "p": 0.141,
+   "requests": 15,
+   "examples": [
+    "Log in only once",
+    "Make it harder to Log Out"
+   ],
+   "status": "open",
+   "sha256": "67caa33fb200"
+  },
+  {
+   "claim": "Bitwarden ships at least part of \"List by new\" by 2027-06-19",
+   "app": "bitwarden",
+   "made": "2026-12-21",
+   "deadline": "2027-06-19",
+   "p": 0.137,
+   "requests": 10,
+   "examples": [
+    "List by new",
+    "List of unused accounts"
+   ],
+   "status": "open",
+   "sha256": "697869190c49"
+  },
+  {
+   "claim": "Bitwarden ships at least part of \"Bitwarden password manager practice\" by 2027-06-19",
+   "app": "bitwarden",
+   "made": "2026-12-21",
+   "deadline": "2027-06-19",
+   "p": 0.133,
+   "requests": 8,
+   "examples": [
+    "Bitwarden password manager practice",
+    "Nested folders in password manager"
+   ],
+   "status": "open",
+   "sha256": "f6ac4b324fe8"
+  },
+  {
+   "claim": "Bitwarden ships at least part of \"Integration with OnlyKey\" by 2027-06-19",
+   "app": "bitwarden",
+   "made": "2026-12-21",
+   "deadline": "2027-06-19",
+   "p": 0.125,
+   "requests": 13,
+   "examples": [
+    "Integration with OnlyKey",
+    "privacyIDEA Integration"
+   ],
+   "status": "open",
+   "sha256": "ad776f1f5e3c"
+  },
+  {
+   "claim": "Bitwarden ships at least part of \"SaaS / Hosted Directory Connector + WebGUI\" by 2027-06-19",
+   "app": "bitwarden",
+   "made": "2026-12-21",
+   "deadline": "2027-06-19",
+   "p": 0.124,
+   "requests": 7,
+   "examples": [
+    "SaaS / Hosted Directory Connector + WebGUI",
+    "Better filter options for Directory Connector"
+   ],
+   "status": "open",
+   "sha256": "6cf192fc4ef0"
+  },
+  {
+   "claim": "Bitwarden ships at least part of \"Self-Hosted Bitwarden Server IPv6 support\" by 2027-06-19",
+   "app": "bitwarden",
+   "made": "2026-12-21",
+   "deadline": "2027-06-19",
+   "p": 0.122,
+   "requests": 5,
+   "examples": [
+    "Self-Hosted Bitwarden Server IPv6 support",
+    "Custom network on config.yml for self-hosted server"
+   ],
+   "status": "open",
+   "sha256": "eaa3befd755c"
+  },
+  {
+   "claim": "Bitwarden ships at least part of \"Add support for Passkeys\" by 2027-06-19",
+   "app": "bitwarden",
+   "made": "2026-12-21",
+   "deadline": "2027-06-19",
+   "p": 0.119,
+   "requests": 2,
+   "examples": [
+    "Add support for Passkeys",
+    "Passkeys support for mobile apps"
+   ],
+   "status": "open",
+   "sha256": "1ab408a7c4a2"
+  },
+  {
+   "claim": "Bitwarden ships at least part of \"In-memory encryption\" by 2027-06-19",
+   "app": "bitwarden",
+   "made": "2026-12-21",
+   "deadline": "2027-06-19",
+   "p": 0.118,
+   "requests": 8,
+   "examples": [
+    "In-memory encryption",
+    "Server-side encryption"
+   ],
+   "status": "open",
+   "sha256": "06cb87333a87"
+  }
+ ],
+ "ledger_check": "ok",
+ "coefficients_last": [
+  "2026-04-01",
+  {
+   "intercept": -2.953097685715532,
+   "log_n_total": 0.13899462271364615,
+   "log_n_90d": -0.003343793811576889,
+   "log_n_180d": 0.2620587782367947,
+   "log_n_365d": -0.15110665419231445,
+   "log_momentum": -0.19722066106262545,
+   "log_age_days": -0.0701398160298475,
+   "log_days_since_last": -0.011876543088668118,
+   "team_adjacent": 0.14547692468820336,
+   "team_adjacent_count": 0.3558331585502085,
+   "team_matched_recent": 0.10107979841428442,
+   "log_area_recent": 0.053001588131607914,
+   "log_title_terms": -0.28342352230314977,
+   "app_homeassistant": 0.4165419425846205,
+   "app_obsidian": 0.24793487529033187
+  }
+ ]
+}

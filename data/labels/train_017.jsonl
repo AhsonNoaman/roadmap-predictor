@@ -1,0 +1,60 @@
+{"item_id": "c7306b086674953b", "verdict": "not_shipped", "cid": null, "reason": "Entity-related notes do not introduce a light group entity."}
+{"item_id": "cd5d431ee63ba9c3", "verdict": "not_shipped", "cid": null, "reason": "Update entities for other integrations do not update the Tuya API library."}
+{"item_id": "839576e9eb640871", "verdict": "partial", "cid": 1, "reason": "History panel filter delivers the history filter title, not a slugify template filter."}
+{"item_id": "a27ea90ac30aa18c", "verdict": "not_shipped", "cid": null, "reason": "No candidate addresses ISY errors or the ISY integration."}
+{"item_id": "4a0f024e182fa6d5", "verdict": "not_shipped", "cid": null, "reason": "Assorted UI changes cannot be matched to a vague UI improvements request."}
+{"item_id": "fb3ea66b1776b66d", "verdict": "partial", "cid": 2, "reason": "August lock support via Yale Access Bluetooth delivers another title, not Ces cemo lock."}
+{"item_id": "95b83bc5f98c3e22", "verdict": "not_shipped", "cid": null, "reason": "Media player improvements do not mention OD-11 loudspeakers."}
+{"item_id": "26d14192b323f095", "verdict": "not_shipped", "cid": null, "reason": "Android TV and IP Webcam integrations are not a Home Assistant Android app."}
+{"item_id": "718d62ddfd4d0432", "verdict": "not_shipped", "cid": null, "reason": "No candidate mentions Homematic IP or the HmIP-BSM device."}
+{"item_id": "e6e769ed14397bfe", "verdict": "not_shipped", "cid": null, "reason": "Local backup features do not deliver Nabu Casa cloud configuration backup."}
+{"item_id": "2bc7e01823e80b1c", "verdict": "not_shipped", "cid": null, "reason": "Area card improvements do not add hierarchical areas."}
+{"item_id": "0115026d0a5ca18b", "verdict": "not_shipped", "cid": null, "reason": "No candidate allows configuring scan_interval above 60 seconds for sensors."}
+{"item_id": "df19e29c81c686c1", "verdict": "not_shipped", "cid": null, "reason": "Scene editor and table menu changes do not add scene suggestions or states."}
+{"item_id": "09da7ef65911e059", "verdict": "not_shipped", "cid": null, "reason": "No candidate enhances the shopping list integration or adds a shopping list service."}
+{"item_id": "5224ae2c446142d4", "verdict": "not_shipped", "cid": null, "reason": "Other brands' device support does not add more Tuya components."}
+{"item_id": "ff35ec70384ae99a", "verdict": "not_shipped", "cid": null, "reason": "Timer restore and Sensibo timers do not add a count-up timer."}
+{"item_id": "ec12c5e03a6b1711", "verdict": "partial", "cid": 3, "reason": "Calendar triggers with offsets relate to Google Calendar offset title, not CardDav support."}
+{"item_id": "5a7c5a1e4aced2e9", "verdict": "not_shipped", "cid": null, "reason": "Events YAML and history filter do not add a filter in developer tools states."}
+{"item_id": "5d5b061dbd771882", "verdict": "not_shipped", "cid": null, "reason": "Big Ass Fans and other notes do not mention Midea fan support."}
+{"item_id": "12e9f45cc86a3c95", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds tvheadend connection; Home Connect only gained services."}
+{"item_id": "e3a41e9e15c9f6af", "verdict": "not_shipped", "cid": null, "reason": "Automation editor notes do not add an insert option to the editor."}
+{"item_id": "9d7a5dbeba074b4c", "verdict": "not_shipped", "cid": null, "reason": "Home Assistant Alerts heading does not add alert times to the alert component."}
+{"item_id": "77ce89a57cca2fe0", "verdict": "not_shipped", "cid": null, "reason": "Update entities and logbook notes do not add a Recurrent Auto integration."}
+{"item_id": "3432a788179a3544", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds Bosch Compress heat pump integration."}
+{"item_id": "03250994e4653a94", "verdict": "partial", "cid": 2, "reason": "Lutron RA3 Sunnata keypad support relates to the RA3 title, not TuneIn radio."}
+{"item_id": "9bf12dc8db3d8e95", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds a logger.log service for debugging automations."}
+{"item_id": "08b2e26a6943c3e5", "verdict": "partial", "cid": 1, "reason": "Comparing data in energy dashboard improves it, but the vague dashboard ask is unclear."}
+{"item_id": "75db74dfeb56874f", "verdict": "not_shipped", "cid": null, "reason": "Switch as X and weekly schedule helper do not add generic thermostat on/off."}
+{"item_id": "482dee1dc38cb708", "verdict": "not_shipped", "cid": null, "reason": "Automation table menu and features do not add categories for automations."}
+{"item_id": "0b6035e16bfbd156", "verdict": "partial", "cid": 3, "reason": "backup.create service enables scheduled automatic backups, not /backup/ access from Home Assistant."}
+{"item_id": "2bbbabf4e2556575", "verdict": "partial", "cid": 5, "reason": "Ring ding trigger relates to Ring doorbell control title, not Doorsafe doorbell support."}
+{"item_id": "803cf7567c223655", "verdict": "not_shipped", "cid": null, "reason": "Media browser and repeat controls do not add an option to rescan media players."}
+{"item_id": "0ede3c3da0de51d0", "verdict": "not_shipped", "cid": null, "reason": "Other buttons and Alexa routine triggers do not add Flic.io button support."}
+{"item_id": "e469522f106382b2", "verdict": "not_shipped", "cid": null, "reason": "Media player improvements list other brands; nothing adds a Bbox media player."}
+{"item_id": "614c9f4a94133457", "verdict": "not_shipped", "cid": null, "reason": "Entity naming standardization project does not add multi-language entity_id aliases."}
+{"item_id": "8dbfdb34fe36cfc5", "verdict": "not_shipped", "cid": null, "reason": "Media player improvements list other brands; nothing adds Ericsson Mediaroom support."}
+{"item_id": "810325c7197e494d", "verdict": "not_shipped", "cid": null, "reason": "Vague request to improve media players; generic media improvements cannot be matched."}
+{"item_id": "3f583381bf9a7ca2", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds Skybell as a media player."}
+{"item_id": "85759e27a313d83e", "verdict": "partial", "cid": 2, "reason": "New repeat-mode controls improve media player UI, a smaller part of a better layout."}
+{"item_id": "62fe01bc04522293", "verdict": "not_shipped", "cid": null, "reason": "Template features do not add template support to the MJPEG IP camera."}
+{"item_id": "5ac729c5bc8350c1", "verdict": "not_shipped", "cid": null, "reason": "Android TV integration Android 11 support does not run Home Assistant on Android TV."}
+{"item_id": "f996caf6a6389800", "verdict": "not_shipped", "cid": null, "reason": "Media player improvements list other brands; nothing adds Subsonic as a media player."}
+{"item_id": "312004847fc571cf", "verdict": "not_shipped", "cid": null, "reason": "Alexa routines from buttons is not Google Assistant input_button support."}
+{"item_id": "a44439e5042eb033", "verdict": "not_shipped", "cid": null, "reason": "Media player UI controls and groups do not clearly add a new media player service."}
+{"item_id": "ec2449351a628686", "verdict": "partial", "cid": 1, "reason": "SwitchBot gained contact sensors and hygrometers, delivering sensor titles of an existing integration."}
+{"item_id": "db87fbbd62c3f58e", "verdict": "not_shipped", "cid": null, "reason": "Logbook and automation notes do not add triggered-by display in Lovelace."}
+{"item_id": "95e6e5d8e5d5af50", "verdict": "not_shipped", "cid": null, "reason": "Zones having a state does not add leaving or arriving status."}
+{"item_id": "7a6ccaa39c405776", "verdict": "shipped", "cid": 1, "reason": "Gauge card segment colors allow defining a green segment in the middle."}
+{"item_id": "92ebac7af015b3ee", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds confirmation dialogs for switch or button UI actions."}
+{"item_id": "47aeae731a2b78dc", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds a time-to-live for sensor data."}
+{"item_id": "7454825a5eeece69", "verdict": "not_shipped", "cid": null, "reason": "Lutron RA3 keypads do not add Wiegand keypad or card reader support."}
+{"item_id": "432693226ba075f2", "verdict": "not_shipped", "cid": null, "reason": "Blueprint markdown descriptions do not allow !input in templates."}
+{"item_id": "94e64a28799ba3d4", "verdict": "not_shipped", "cid": null, "reason": "Device and integration notes listed do not mention Fitbit support."}
+{"item_id": "c320be13bfabb6dc", "verdict": "not_shipped", "cid": null, "reason": "Generic UI additions do not add Broadlink base64 code entry via UI."}
+{"item_id": "8629021a4595fff2", "verdict": "not_shipped", "cid": null, "reason": "Nothing gives access to the previous log file before restart."}
+{"item_id": "e1bbb0f0542fcaae", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds a Seneye aquarium monitor integration."}
+{"item_id": "6ede1c106dc97446", "verdict": "not_shipped", "cid": null, "reason": "Template selector and boolean conversion do not add attribute templating."}
+{"item_id": "dab5c5d7ab720ecc", "verdict": "not_shipped", "cid": null, "reason": "Android TV and IP Webcam notes do not add Android Auto support."}
+{"item_id": "6ece0e1ae9a19f5b", "verdict": "not_shipped", "cid": null, "reason": "Awair local control does not allow Home Assistant over HTTP for local IPs."}
+{"item_id": "0d69d04449c7aaf5", "verdict": "partial", "cid": 2, "reason": "Z-Wave firmware updates improve Z-Wave support, but nothing mentions S2."}

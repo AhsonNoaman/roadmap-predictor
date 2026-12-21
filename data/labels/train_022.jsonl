@@ -1,0 +1,60 @@
+{"item_id": "d9617090e6ac3c27", "verdict": "not_shipped", "cid": null, "reason": "Graph animation and API helper functions do not add a relax function to graph view."}
+{"item_id": "cef116ee29d7184e", "verdict": "not_shipped", "cid": null, "reason": "No candidate loads themes from one shared central folder across vaults."}
+{"item_id": "86abb99875a1df44", "verdict": "not_shipped", "cid": null, "reason": "Edit mode changes and Live Preview do not add syntax highlighting in edit mode."}
+{"item_id": "265542c39777e2be", "verdict": "not_shipped", "cid": null, "reason": "No candidate splits the config file into permanent and ephemeral parts."}
+{"item_id": "ce7e2e186b1798bb", "verdict": "not_shipped", "cid": null, "reason": "Link-opening changes do not add a keybind for Open in Default App."}
+{"item_id": "246d4f08b1f1049d", "verdict": "not_shipped", "cid": null, "reason": "Hiding page title headings is not comment-out content for Publish only."}
+{"item_id": "0e3f6e026a82f457", "verdict": "not_shipped", "cid": null, "reason": "Folder stat API and sync fix do not improve mobile folder management."}
+{"item_id": "7fd35d9e08056c68", "verdict": "not_shipped", "cid": null, "reason": "Context menu commands do not add an Open in Obsidian context menu option."}
+{"item_id": "c517cccc77898737", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds analytics consent or analytics for Publish."}
+{"item_id": "5b894ca9f45c8299", "verdict": "partial", "cid": 1, "reason": "Outline pane drag-rearranging of headings partly advances outline mode; no multi-tab model."}
+{"item_id": "0bf8b75b379a059c", "verdict": "not_shipped", "cid": null, "reason": "No candidate appends text dropped onto a page link to that page."}
+{"item_id": "221761c58b65fde4", "verdict": "not_shipped", "cid": null, "reason": "No candidate allows renaming or editing a tag across all notes."}
+{"item_id": "1dbbd627b4118dbc", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds visual placeholders for nested file embeds."}
+{"item_id": "2d692a5172264f9b", "verdict": "not_shipped", "cid": null, "reason": "Image rendering improvements do not add image metadata support."}
+{"item_id": "57b8a156732a5883", "verdict": "not_shipped", "cid": null, "reason": "No candidate shows link direction in graph view or other direction options."}
+{"item_id": "d3bc65787943a8f0", "verdict": "not_shipped", "cid": null, "reason": "No candidates shown for minimizing pinned notes to a floating bubble."}
+{"item_id": "7f3b9ea81f489cd0", "verdict": "not_shipped", "cid": null, "reason": "No candidates shown for drawing or stylus sketching support."}
+{"item_id": "42606f47767ff7ab", "verdict": "not_shipped", "cid": null, "reason": "No candidate makes Home and End keys jump to note top or bottom."}
+{"item_id": "b14ff29fa88eb6e1", "verdict": "not_shipped", "cid": null, "reason": "No candidate lets users choose which tags appear on the graph."}
+{"item_id": "a4fcbf6a80bcff3f", "verdict": "not_shipped", "cid": null, "reason": "No candidate renders search results or backlinks as styled text."}
+{"item_id": "058e0bbfdd0b5e6f", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds an option to not remember search on startup."}
+{"item_id": "49dad0b18c3ffed9", "verdict": "partial", "cid": 2, "reason": "Dropping media files already in vault now links them, a related part of drop-to-link."}
+{"item_id": "33ebc46ec1dd09dc", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds link types or link metadata."}
+{"item_id": "5da5654c3b73c1d2", "verdict": "partial", "cid": 1, "reason": "Commands assignable to pull down menu address another title, not export pulling in links."}
+{"item_id": "ca6f170e21ff3c7d", "verdict": "not_shipped", "cid": null, "reason": "No candidate removes or changes the native title bar."}
+{"item_id": "b929a562b72e9992", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds swiping between images in fullscreen image view."}
+{"item_id": "0df801cc8d69403c", "verdict": "not_shipped", "cid": null, "reason": "List rendering tweaks do not address a Zettelkasten writer wish list."}
+{"item_id": "4307f7b2f04fc7b6", "verdict": "not_shipped", "cid": null, "reason": "No candidate keeps title headers consistent with note names."}
+{"item_id": "eb4488045d3b03bc", "verdict": "not_shipped", "cid": null, "reason": "Paste events API and copy-paste handling do not preserve pasted rich text."}
+{"item_id": "802592efd5ba0902", "verdict": "not_shipped", "cid": null, "reason": "No candidate highlights the shortest path between two notes."}
+{"item_id": "6ee1219fff5383c1", "verdict": "not_shipped", "cid": null, "reason": "No candidate improves selecting new files to publish."}
+{"item_id": "4e53b6e25c6e3f11", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds a toggle to maximize a pane."}
+{"item_id": "997f134af9cf0ec0", "verdict": "not_shipped", "cid": null, "reason": "Editor API and performance changes do not add a multi-note link or tag editor."}
+{"item_id": "711fbb09eac289f9", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds command palette or shortcut for opening a note in new pane."}
+{"item_id": "0ac3a75643b7ec27", "verdict": "not_shipped", "cid": null, "reason": "No candidate makes hotkey settings global and shared across vaults."}
+{"item_id": "e88ac9d94571d1bf", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds CSS for missing pages or mkv video support."}
+{"item_id": "3247936ef1b56ecf", "verdict": "not_shipped", "cid": null, "reason": "No candidate auto-replaces double hyphens with em-dash or adds regex replace."}
+{"item_id": "dccd938208fb96ef", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds a panel showing dangling headers."}
+{"item_id": "1d9ba33e696a5cda", "verdict": "not_shipped", "cid": null, "reason": "Vault switcher changes do not allow focusing or hoisting a folder."}
+{"item_id": "158b35d35545e02f", "verdict": "not_shipped", "cid": null, "reason": "No candidate shows note titles in the file list."}
+{"item_id": "780e60f30d3bd586", "verdict": "not_shipped", "cid": null, "reason": "No candidate lets users view recently changed or pinned hotkeys."}
+{"item_id": "1769edbb234ff345", "verdict": "not_shipped", "cid": null, "reason": "No candidate syncs heading folds across linked edit, preview and outline panes."}
+{"item_id": "e66a7274ae97c345", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds sorting by creation date or preserves creation dates."}
+{"item_id": "3e4ddf2d5fa82829", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds header ids or configurable ID generation."}
+{"item_id": "97244c8605a6b033", "verdict": "not_shipped", "cid": null, "reason": "Graph animation improvements do not add a global graph depth setting."}
+{"item_id": "e5800b52e031c73e", "verdict": "not_shipped", "cid": null, "reason": "No candidate delivers components or connected-component graph coloring."}
+{"item_id": "65a483f9c0ae2c88", "verdict": "not_shipped", "cid": null, "reason": "No candidate excludes template locations from tag counting."}
+{"item_id": "8c0f9b98140cedd0", "verdict": "not_shipped", "cid": null, "reason": "Live Preview improvements do not state availability on iPhone or iPad."}
+{"item_id": "eda0b0f565ff899e", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds a live graph view or link hover tooltips in Live Preview."}
+{"item_id": "70bdb7da8fb6b552", "verdict": "not_shipped", "cid": null, "reason": "Sync sharing and vault switcher changes do not add iOS Shortcuts support."}
+{"item_id": "0614daf24853c8a7", "verdict": "not_shipped", "cid": null, "reason": "Live Preview candidates cover tables, links, callouts, not Dataview rendering."}
+{"item_id": "c1340e5b30254694", "verdict": "not_shipped", "cid": null, "reason": "Editor tweaks do not add Monaco editor support."}
+{"item_id": "bdfd3ef3a1b6569b", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds an option to hide frontmatter in Live Preview."}
+{"item_id": "45da649ca3011129", "verdict": "partial", "cid": 1, "reason": "Code block copy in Live Preview delivers another title, not outgoing link options."}
+{"item_id": "4eb6cace655fe88f", "verdict": "shipped", "cid": 1, "reason": "Live Preview now supports basic Markdown table previewing."}
+{"item_id": "a6af509b9c3881ea", "verdict": "not_shipped", "cid": null, "reason": "Fenced code block newline tweaks do not add code block attributes."}
+{"item_id": "abb835cb315af9e3", "verdict": "not_shipped", "cid": null, "reason": "Plugin pane and debug changes do not add paid plugin support."}
+{"item_id": "296b5669b6a967db", "verdict": "not_shipped", "cid": null, "reason": "Generic version roll-ups and iframe change do not address the haul or iframe height."}
+{"item_id": "494946f2b29104e2", "verdict": "not_shipped", "cid": null, "reason": "Generic plugin changes do not deliver a calendar plugin."}
+{"item_id": "c691b7358fba6d3b", "verdict": "not_shipped", "cid": null, "reason": "Open-in-new-window for views is not virtual desktops or same-window vault switching."}

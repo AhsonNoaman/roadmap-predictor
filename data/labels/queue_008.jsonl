@@ -1,0 +1,49 @@
+{"item_id": "ded7df0c0025d36b", "verdict": "not_shipped", "cid": null, "reason": "No candidate adopts Android BiometricPrompt API; Android notes concern autofill and colors."}
+{"item_id": "0a03f0e55e047fbf", "verdict": "partial", "cid": 2, "reason": "Android app gains Chrome autofill integration, related to but not a Chrome extension on Android."}
+{"item_id": "4e2aea3a62b36d9a", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds display support for WQHD+ resolution."}
+{"item_id": "d62588789c9b0664", "verdict": "not_shipped", "cid": null, "reason": "No candidate makes users log in only once; event logs cover only Secrets Manager."}
+{"item_id": "90c895577a4489f1", "verdict": "not_shipped", "cid": null, "reason": "No candidate changes or adds context menu functionality in clients."}
+{"item_id": "5e9b1c2fec7cf1fb", "verdict": "partial", "cid": 4, "reason": "Improved item view shows favicons and key information at top, partly addressing item UI critiques."}
+{"item_id": "9571017a2448d79d", "verdict": "not_shipped", "cid": null, "reason": "No candidate makes the browser extension folder UI less confusing."}
+{"item_id": "b9e3e1dd3594e049", "verdict": "partial", "cid": 1, "reason": "Warning dialog for advanced match options added, but no option to change default match detection."}
+{"item_id": "6eb0d993bf2f7b1b", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds on-demand autofill for iOS; CXP import is different."}
+{"item_id": "504b9a26c92bf628", "verdict": "not_shipped", "cid": null, "reason": "No candidate brings vault health reports to all apps."}
+{"item_id": "1e9f0c8e1a489249", "verdict": "not_shipped", "cid": null, "reason": "No candidate emails admins about device approval requests in this window."}
+{"item_id": "137cf4366c399e07", "verdict": "not_shipped", "cid": null, "reason": "No candidate offers purchasable extra seats on the Families plan."}
+{"item_id": "0e09d1045d6ae572", "verdict": "not_shipped", "cid": null, "reason": "No candidate lets users remove trusted devices from two-step login."}
+{"item_id": "b36785e6c310a7cb", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds a system administrator portal; provider billing notes are different."}
+{"item_id": "0145c6c4644e1e31", "verdict": "not_shipped", "cid": null, "reason": "Biometric restart change does not let users toggle individual biometric unlock options."}
+{"item_id": "c17d7d3177f5a41d", "verdict": "not_shipped", "cid": null, "reason": "Only candidate is a tax ID reminder, unrelated to an autofill ellipsis button."}
+{"item_id": "dc7db0a69a520f0c", "verdict": "not_shipped", "cid": null, "reason": "No candidates were listed, so nothing changes the community forum text color."}
+{"item_id": "5053d56c0924b28c", "verdict": "not_shipped", "cid": null, "reason": "No candidate makes Bitwarden act as a SAML identity provider."}
+{"item_id": "b49c9b286a63fb94", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds or changes an OTP generator."}
+{"item_id": "671f2f642b50949d", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds an Android keyboard input method for Bitwarden."}
+{"item_id": "6efc7aeb7739a91d", "verdict": "not_shipped", "cid": null, "reason": "No candidates were listed, so nothing delivers new registration capture."}
+{"item_id": "5dde589092f72da8", "verdict": "not_shipped", "cid": null, "reason": "Generator save improvement does not remove arbitrary length restrictions in generator."}
+{"item_id": "9a14dc607695dda7", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds a logout policy setting for browser extensions."}
+{"item_id": "46851dcae03b3c2f", "verdict": "not_shipped", "cid": null, "reason": "No candidate restricts vault item names to be unique."}
+{"item_id": "a49baf7898f37f08", "verdict": "not_shipped", "cid": null, "reason": "Vague ask for autofill like competitors; candidates only tweak inline menu behavior."}
+{"item_id": "35e21272551314aa", "verdict": "not_shipped", "cid": null, "reason": "No candidate makes CLI encrypted_json export respect the session option."}
+{"item_id": "7e90f43245c8bce5", "verdict": "partial", "cid": 1, "reason": "Nested collections now appear in search results, a smaller part of collection search everywhere."}
+{"item_id": "590065819af06916", "verdict": "not_shipped", "cid": null, "reason": "No candidate generates QR codes or NFC sharing for WiFi passwords."}
+{"item_id": "7a8b5746af87b0a4", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds company branding to the vault sign-in screen."}
+{"item_id": "36fad03bbb82b7c7", "verdict": "not_shipped", "cid": null, "reason": "No candidate fixes empty My Vault export when items are shared to organizations."}
+{"item_id": "09d35690e3f7543d", "verdict": "not_shipped", "cid": null, "reason": "Re-prompt update gates fields by master password; biometrics for re-prompt not mentioned."}
+{"item_id": "302905180146d4c5", "verdict": "not_shipped", "cid": null, "reason": "No candidate lets autofill query passwords based on entered username."}
+{"item_id": "704819f5c8f56f81", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds saved presets to the password generator."}
+{"item_id": "5196fb562a3b1f51", "verdict": "not_shipped", "cid": null, "reason": "No candidate opens the browser extension in a new tab instead of dropdown."}
+{"item_id": "1a121e27640f053e", "verdict": "partial", "cid": 8, "reason": "Inline generator now offers saving new login, but no general add-to-vault from extension."}
+{"item_id": "f7bfcde76095e0f0", "verdict": "partial", "cid": 2, "reason": "Manage account recovery permission expands member permissions, not a new permission concept overall."}
+{"item_id": "b40ef8f62249069d", "verdict": "not_shipped", "cid": null, "reason": "No candidate sets a default organization for members of multiple organizations."}
+{"item_id": "360115f05696e7d1", "verdict": "not_shipped", "cid": null, "reason": "No candidate adopts UnifiedPush for push notifications; policy renames and emails differ."}
+{"item_id": "14896d1a3dcd4f83", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds support for the Via browser; Chrome and Brave integrations only."}
+{"item_id": "f9ad3ed7f8058238", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds the responsible user to password history entries."}
+{"item_id": "8776d5fd64f79232", "verdict": "not_shipped", "cid": null, "reason": "No candidate makes logging out harder or changes logout behavior."}
+{"item_id": "2ca13c2ff15a101d", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds a Dracula theme or any new color theme."}
+{"item_id": "c2256e7657137ad7", "verdict": "not_shipped", "cid": null, "reason": "No candidate adopts Android BiometricPrompt API; Android notes concern autofill changes."}
+{"item_id": "9439cca98fe752de", "verdict": "partial", "cid": 3, "reason": "Android app gains Chrome autofill integration, related to but not a Chrome extension on Android."}
+{"item_id": "be5898c6615f4bb6", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds an option to disable the toggle visibility control."}
+{"item_id": "434590cdf084ba6b", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds an OnlyKey integration; Sumo Logic SIEM integration is different."}
+{"item_id": "b1aaff003328570b", "verdict": "not_shipped", "cid": null, "reason": "Premium upgrade sign-up flow is not easier onboarding of new users generally."}
+{"item_id": "b9ea3acaa15d4d62", "verdict": "not_shipped", "cid": null, "reason": "No candidate changes the empty-list message when a filter is applied."}
+{"item_id": "3f401bd4ceaf4c32", "verdict": "not_shipped", "cid": null, "reason": "Only candidate is a tax ID reminder, unrelated to reducing clicks in mobile UI."}

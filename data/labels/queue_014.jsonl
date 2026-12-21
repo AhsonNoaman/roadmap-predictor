@@ -1,0 +1,60 @@
+{"item_id": "5b1f092e51e1af93", "verdict": "partial", "cid": 5, "reason": "No NOT condition; new conditional card conditions relate to the condition card title."}
+{"item_id": "19656184f78e8faa", "verdict": "not_shipped", "cid": null, "reason": "No Homematic IP device support appears among the candidates."}
+{"item_id": "af722b557a263c5d", "verdict": "not_shipped", "cid": null, "reason": "No Airmega or other air purifier integration among the candidates."}
+{"item_id": "94f269e91154ed57", "verdict": "not_shipped", "cid": null, "reason": "No candidate restores scan_interval for the speedtestdotnet integration."}
+{"item_id": "2e909306ef4d9b19", "verdict": "not_shipped", "cid": null, "reason": "No Nabu Casa configuration backup feature among the candidates."}
+{"item_id": "5f99b07f0b8d7270", "verdict": "not_shipped", "cid": null, "reason": "No scene suggestions, states, or scene card features among the candidates."}
+{"item_id": "1ad310d75bca54c6", "verdict": "not_shipped", "cid": null, "reason": "Utility meter now attaches to source device; no change to meter cycles."}
+{"item_id": "802c3e05a3e1b620", "verdict": "not_shipped", "cid": null, "reason": "No candidate changes the min/max helper or adds entities to it."}
+{"item_id": "36b1b84b8b641d99", "verdict": "not_shipped", "cid": null, "reason": "No unique_id support for camera.push or other entities among candidates."}
+{"item_id": "9f5cdf3ce9bbf2a7", "verdict": "partial", "cid": 1, "reason": "SwitchBot Cloud integration adds SwitchBot devices, but the W3400010 meter is not named."}
+{"item_id": "4c400c93685f7cde", "verdict": "not_shipped", "cid": null, "reason": "Network storage gained guest access and older Samba, not SFTP support."}
+{"item_id": "2cddf4df713078ce", "verdict": "not_shipped", "cid": null, "reason": "No Raspberry Pi sound output feature among the candidates."}
+{"item_id": "2b8e91db47f4189c", "verdict": "not_shipped", "cid": null, "reason": "No FRITZ!Box Tools WPS trigger among the candidates."}
+{"item_id": "9d1281296c2a9582", "verdict": "not_shipped", "cid": null, "reason": "Smaller ESPHome backups are not incremental backups; nothing delivers incremental backup."}
+{"item_id": "680dae677b494c10", "verdict": "not_shipped", "cid": null, "reason": "No candidates provided; Philips WelcomeEye support not delivered."}
+{"item_id": "8e1fb6198a6dc3d1", "verdict": "not_shipped", "cid": null, "reason": "New entity types are event, image, lawn mower; no light group entity."}
+{"item_id": "e93633c9b011791d", "verdict": "not_shipped", "cid": null, "reason": "No ability to hibernate entities among the candidates."}
+{"item_id": "bdb34730cafbed91", "verdict": "not_shipped", "cid": null, "reason": "Weather candidates add forecasts and integrations, not weather warnings."}
+{"item_id": "c4ae9b3433dcc7b4", "verdict": "not_shipped", "cid": null, "reason": "No Nextcloud integration, add-on, or backup function appears among the candidates."}
+{"item_id": "6751069ad8d03dfc", "verdict": "not_shipped", "cid": null, "reason": "No database partitioning or database changes among the candidates."}
+{"item_id": "47520923408b4b59", "verdict": "not_shipped", "cid": null, "reason": "No Frontier Silicon unique_id change among the candidates."}
+{"item_id": "8867bcfe15c5d758", "verdict": "not_shipped", "cid": null, "reason": "No EDL21 support for Holley DTZ541 meters among the candidates."}
+{"item_id": "bce751353cbdfe0b", "verdict": "not_shipped", "cid": null, "reason": "Alarm panel support added for ESPHome and EZVIZ, not user handling."}
+{"item_id": "003ab1b5dd7d6508", "verdict": "not_shipped", "cid": null, "reason": "Derivative helper now attaches to device; no built-in filter added."}
+{"item_id": "d443fa5a9f84fc45", "verdict": "not_shipped", "cid": null, "reason": "No conditional Alexa command execution among the candidates."}
+{"item_id": "df39b8d5fcbef0d0", "verdict": "not_shipped", "cid": null, "reason": "No device limit option for the energy devices graph."}
+{"item_id": "59bb622152393857", "verdict": "not_shipped", "cid": null, "reason": "No OctoPrint color sensor or notification change among the candidates."}
+{"item_id": "15b37681093b5c7c", "verdict": "not_shipped", "cid": null, "reason": "No Plugwise cumulative electricity sensor change among the candidates."}
+{"item_id": "54bfb1eb343dd774", "verdict": "not_shipped", "cid": null, "reason": "No Dyson Link action or sensor among the candidates."}
+{"item_id": "e6f87c82fc635c0e", "verdict": "not_shipped", "cid": null, "reason": "No RGBWW light tint or rgbww_color support among the candidates."}
+{"item_id": "ac48e279dd769916", "verdict": "not_shipped", "cid": null, "reason": "Only an integrations dashboard change; no parcel tracking integration."}
+{"item_id": "e13c4ce7fddbb4ec", "verdict": "not_shipped", "cid": null, "reason": "Request is a how-to question about areas; nothing delivers it."}
+{"item_id": "f5d2cac71a5259e4", "verdict": "not_shipped", "cid": null, "reason": "Request asks about Trigger Happy compatibility; no candidate delivers it."}
+{"item_id": "320f37f00677a885", "verdict": "not_shipped", "cid": null, "reason": "No candidate lines were provided, so documentation examples are not delivered."}
+{"item_id": "d854aa3d314bb734", "verdict": "not_shipped", "cid": null, "reason": "Device trackers added for Vodafone Station and BLE, not MYNT."}
+{"item_id": "166ca5de09743f52", "verdict": "not_shipped", "cid": null, "reason": "No OIDC or SSO authentication improvements among the candidates."}
+{"item_id": "4c1b412c7907e207", "verdict": "not_shipped", "cid": null, "reason": "Lock integrations added for LOQED and Schlage, not Level Lock."}
+{"item_id": "b033f9ab59d00b80", "verdict": "not_shipped", "cid": null, "reason": "ESPHome got performance and alarm panel changes, not Zigbee on ESP32-C6."}
+{"item_id": "29d7e446624e9fba", "verdict": "not_shipped", "cid": null, "reason": "No way to change entity_picture through scenes among the candidates."}
+{"item_id": "bb70d3521853eac5", "verdict": "partial", "cid": 1, "reason": "Roborock gained water sensors, but mop or water box attached entities are not stated."}
+{"item_id": "8dbdbf92b03bd1e8", "verdict": "not_shipped", "cid": null, "reason": "No YouTube subscriber or like alerts among the candidates."}
+{"item_id": "a8715e4462507218", "verdict": "not_shipped", "cid": null, "reason": "No candidates provided; Z-Wave central scene support not delivered."}
+{"item_id": "a998cb64de58c642", "verdict": "not_shipped", "cid": null, "reason": "Vague multiple-device request; no candidate clearly delivers it."}
+{"item_id": "0dd4286bb19fe7df", "verdict": "partial", "cid": 2, "reason": "Vague energy dashboard ask; date range selection and CSV export are partial improvements."}
+{"item_id": "49529036df6fab2d", "verdict": "not_shipped", "cid": null, "reason": "New Bluetooth integrations are Medcom and Private BLE, not requested devices."}
+{"item_id": "d86b4bd55c6e0f45", "verdict": "not_shipped", "cid": null, "reason": "Only virtual integrations listed; no solar self-sufficiency gauge in energy dashboard."}
+{"item_id": "f93aa4fb809e511d", "verdict": "not_shipped", "cid": null, "reason": "Assist sentence and response improvements shipped, but nothing adds voice biometrics."}
+{"item_id": "afdda49c653765c0", "verdict": "not_shipped", "cid": null, "reason": "Many new integrations listed, but no Thermotec AeroFlow integration among them."}
+{"item_id": "cb22f1b100f18ef0", "verdict": "not_shipped", "cid": null, "reason": "Tedee locks added, but not Ces cemo locks."}
+{"item_id": "3c8f8b186c813966", "verdict": "not_shipped", "cid": null, "reason": "No cloud backup feature among candidates; only unrelated integration updates."}
+{"item_id": "a9737024c4d0ba70", "verdict": "not_shipped", "cid": null, "reason": "Request is a general discussion, not a specific deliverable feature."}
+{"item_id": "6ae8dd144fbef5e2", "verdict": "partial", "cid": 2, "reason": "Shopping lists became to-do lists, a related improvement to a vague enhancement ask."}
+{"item_id": "b896852f4df56c1a", "verdict": "not_shipped", "cid": null, "reason": "No virtual devices feature for adding virtual switches or sensors."}
+{"item_id": "8a8368a0bf645305", "verdict": "not_shipped", "cid": null, "reason": "Numeric state and user conditions listed, but no NOT condition."}
+{"item_id": "f3076cd9332f4d9a", "verdict": "not_shipped", "cid": null, "reason": "No Homematic IP device support appears among the candidates."}
+{"item_id": "3623d10ce795702f", "verdict": "not_shipped", "cid": null, "reason": "Govee lights local added, but no Govee scenes support stated."}
+{"item_id": "144591ebcc451da4", "verdict": "not_shipped", "cid": null, "reason": "No sub-areas or area hierarchy among the candidates."}
+{"item_id": "7d166492ccc0ad0a", "verdict": "partial", "cid": 2, "reason": "Disabling Remote UI remote activation relates to the disable Nabu Casa title, not backup."}
+{"item_id": "7ebb2679f474e633", "verdict": "not_shipped", "cid": null, "reason": "No candidate restores scan_interval for the speedtestdotnet integration."}
+{"item_id": "5984ef0906e711aa", "verdict": "not_shipped", "cid": null, "reason": "No developer tools statistics enhancements among the candidates."}

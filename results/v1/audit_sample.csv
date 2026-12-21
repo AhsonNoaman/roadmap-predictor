@@ -1,0 +1,61 @@
+app,cutoff,label,keywords,size,p,hit_180,match_score_180,match_text,match_date
+bitwarden,2025-10-01,Import enpass5x needs tweaking and Enpass6 support,"import, export, format, 1password",24,0.2958877256185234,True,0.4601,"Import and export pages renamed: To improve the user experience, the ""Import data"" and ""Export vault"" pages have been renamed simply ""Import"" and ""Export"" on the web app. These pages will be renamed in other clients in a future release.",2025-12-01
+obsidian,2026-04-01,Minimap for the Graph view,"graph, view, graph view, ui",201,0.821297555178045,False,0.2772,,
+obsidian,2024-04-01,Properties Plugin Feature request,"property, plugin, property type, type",39,0.7561621891186207,True,0.635,Merging properties now flashes the new property name in the global property list.,2024-06-07
+obsidian,2026-01-01,Breakline support on Bases Formula,"formula, base formula, base, expansion",5,0.5641056293366264,False,0.1735,,
+obsidian,2023-04-01,Command palette: Ability to type arguments to commands,"command, command palette, palette, command command",26,0.612335450265839,False,0.3738,,
+homeassistant,2024-07-01,SABnzbd+ Control,"control, spa, openai, rgb",11,0.6578632985930456,True,0.4482,Take control of blueprint-based automations,2024-07-03
+obsidian,2023-01-01,Live Preview: Format of Header,"live, preview, live preview, table",33,0.6772857059737524,True,0.5777,Live Preview: Reduce flickering and flashing when selecting text.,2023-05-23
+obsidian,2025-04-01,Command palette: Ability to type arguments to commands,"command, command palette, palette, command command",33,0.6782629537054369,True,0.5392,The “Save file” command now only appears in the Command Palette when a file is active.,2025-05-21
+bitwarden,2023-07-01,Bitwarden for apple watch,"apple watch, watch, apple, unlock desktop",8,0.22264019838200677,False,0.0347,,
+homeassistant,2024-07-01,Energy dashboard,"energy, energy dashboard, dashboard, consumption",139,0.8357555484116712,True,0.5743,Duke Energy: Import your energy usage data from Duke Energy into the Home Assistant energy dashboard.,2024-10-02
+bitwarden,2024-07-01,OAuth accounts,"account, list, switching, multiple",12,0.273649032574562,False,0.3766,,
+obsidian,2023-01-01,Copy-link command in context menu,"context menu, context, menu, menu link",18,0.5995092060808312,True,0.5051,Bookmarks: The file context menu will now say “Edit bookmark” if the bookmark already exists.,2023-04-14
+homeassistant,2023-10-01,Device Class Template,"class, device class, device, cover",34,0.6438920981827232,False,0.2483,,
+bitwarden,2023-04-01,Bitwarden for apple watch,"apple watch, watch, apple, unlock desktop",8,0.24833444685735925,False,0.0355,,
+bitwarden,2025-04-01,✅ Auto-fill TOTP code,"totp code, code, totp, code autofill",10,0.2794123246490378,False,0.2206,,
+bitwarden,2024-04-01,Import enpass5x needs tweaking and Enpass6 support,"import, format, 1password, export",21,0.23615949355566462,False,0.3725,,
+obsidian,2025-10-01,Paste as code block,"code block, code, block, language",28,0.5377600180347832,False,0.0494,,
+obsidian,2023-07-01,Allow more hackability for Obsidian Publish,"publish, custom, site, page",72,0.7411016917221696,False,0.028,,
+bitwarden,2023-10-01,Duress master password,"master password, master, password, password re-prompt",35,0.44414804504076477,False,0.3121,,
+homeassistant,2025-04-01,"Add unit_of_measurement: ""mole""","unit, measurement, unit measurement, change",21,0.674419782426046,False,0.3102,,
+obsidian,2023-01-01,New Canvas,"canva, card, arrow, node",46,0.8905577726073296,True,0.586,Canvas: Added a new Canvas settings tab for configuring Canvas preferences for your entire vault. The currently availabl …,2023-01-10
+obsidian,2024-07-01,Copy-link command in context menu,"context menu, context, menu, menu link",21,0.5796953730932088,True,0.7289,The file explorer context menu now shows:,2024-12-18
+homeassistant,2023-01-01,Energy dashboard,"energy, energy dashboard, dashboard, consumption",93,0.7659366411558657,False,0.3211,,
+obsidian,2025-04-01,Properties Plugin Feature request,"property, plugin, property type, type",38,0.6625227159093466,True,0.5188,“New item” menu now automatically adds a property if there is a filter designating that the property is not empty.,2025-06-27
+homeassistant,2023-04-01,Media Player layout...can we get something better?,"media, player, media player, universal",99,0.8023204132055639,True,0.5761,"The Universal Media Player now supports browsing media! Thanks, @Drafteed!",2023-04-05
+obsidian,2023-10-01,Allow more hackability for Obsidian Publish,"publish, site, custom, page",76,0.6948568752512064,False,0.32,,
+obsidian,2026-04-01,Aliases support in Quick switcher,"switcher, quick, quick switcher, aliase",42,0.6635599571067037,True,0.488,The editor link suggestions (e.g. [[) and the quick switcher no longer switch to a simplified algorithm in vaults with …,2026-09-15
+homeassistant,2025-01-01,Energy dashboard,"energy, energy dashboard, dashboard, consumption",154,0.783932013671996,True,0.535,Dashboards,2025-04-02
+homeassistant,2024-07-01,Open-Meto Air Quality support,"air quality, quality, air, quality monitor",16,0.6187550919097832,False,0.2875,,
+bitwarden,2025-01-01,Autofill menu when more than one item,"autofill menu, autofill, menu, inline autofill",4,0.3161898741907372,True,0.6571,Inline autofill for TOTP codes: The inline autofill menu can now be used to select TOTP codes. Learn more about the inline autofill menu here.,2025-01-15
+obsidian,2024-07-01,Properties Plugin Feature request,"property, plugin, property type, type",37,0.8432935944375065,True,0.4085,Sort options are now available in the properties menu.,2024-12-18
+bitwarden,2025-01-01,Add support for Passkeys,"passkey, sign, prompt, disable",10,0.2711584421042702,True,0.4186,Prevent duplicate passkeys on iOS: Duplicate passkeys cannot be saved on iOS that match an existing username and service already stored in the Bitwarden vault. The existing passkey may be modified or overwritten instead. Learn more about creating passkeys here.,2025-02-15
+bitwarden,2025-01-01,Duress master password,"master, master password, password, password re-prompt",34,0.4125204950809715,True,0.4972,"Master password re-prompt desktop update: When the master password re-prompt option is active for an item, desktop apps will now gate all fields behind successful verification instead of only hidden fields. Learn more here.",2025-04-15
+obsidian,2024-01-01,Search in Settings,"search, folder, dialog, external",21,0.7466834964936788,False,0.2609,,
+obsidian,2025-10-01,Bases: file.backlinks and file.links improvements,"base, view, property, function",65,0.933802033247637,True,0.4494,New APIs for bases views.,2025-10-29
+obsidian,2024-10-01,Command palette: Ability to type arguments to commands,"command, command palette, palette, command command",32,0.6509016384295899,True,0.6766,Recently used commands now appear at the top of the command palette.,2025-01-28
+homeassistant,2024-07-01,Shopping List enhancement,"shopping, shopping list, list, list integration",51,0.6790689665336095,True,0.4127,"@joostlek and @andrew-codechimp have been extending the Mealie integration with a lot of new actions and features. Most notably, the ability to import recipes, set meal plans, and view shopping lists. Thanks!",2024-08-07
+bitwarden,2025-10-01,Password Generator presets,"password generator, generator, password, character",37,0.3227841050704523,True,0.4248,Generator options for password protected Sends: All password generator features are now available when creating password protected Sends.,2026-03-01
+bitwarden,2024-07-01,Activate anti-keylogger for master-password prompt on Browser extension,"browser extension, extension, browser, prompt",10,0.5193687717651572,True,0.4059,Unlock with biometrics - Linux browser extension: Unlock with biometrics for the Bitwarden browser extension is now available for Linux users on Chromium-based browsers. Learn more here.,2024-10-15
+homeassistant,2023-10-01,Device Tracker KADDZ,"tracker, device tracker, device, tracker component",66,0.7408833994289995,False,0.2672,,
+bitwarden,2024-10-01,Ability to add scanned credit card to Bitwarden,"card, credit card, credit, autofill",25,0.23106077199477223,False,0.2194,,
+bitwarden,2023-01-01,GPG-encrypted vault exports,"export, vault, vault export, export vault",15,0.2937093625558256,False,0.3019,,
+bitwarden,2026-01-01,URI match detection for ports,"match, match detection, detection, uri",10,0.3081223026750089,False,0.0696,,
+bitwarden,2025-07-01,✅ Enable Organization-Owned SSH Keys in SSH Agent,"ssh, ssh agent, key, agent",15,0.46962882875887285,True,0.76,Organization SSH keys: SSH keys created with the Bitwarden SSH agent can now be stored and shared in organization collections. Learn more about the Bitwarden SSH agent here.,2025-09-15
+obsidian,2025-01-01,New files folder,"file folder, folder, file, folder name",18,0.48504637655180827,True,0.6781,a folder’s file and folder count,2025-01-30
+homeassistant,2024-07-01,Expander Card,"card, stacked, love, aliase",11,0.6526675931326944,False,0.3395,,
+bitwarden,2026-01-01,Import enpass5x needs tweaking and Enpass6 support,"import, format, 1password, export",23,0.461964594467474,False,0.3556,,
+obsidian,2025-07-01,[Feature] WebDAV sync,"sync, mobile, vault, sync vault",51,0.7440858619091355,False,0.2319,,
+obsidian,2023-07-01,Copy-link command in context menu,"context menu, context, menu, menu link",17,0.5585124971187954,True,0.6085,Right-click on links in properties now opens the link context menu.,2023-09-22
+bitwarden,2023-07-01,OAuth accounts,"account, list, switching, multiple",12,0.23123096052374847,False,0.2685,,
+homeassistant,2023-04-01,"Script on, script off wasn""t supposed to come?","script, automation, automation script, button",26,0.618017137674775,True,0.5319,Unavailable automations and scripts,2023-07-05
+homeassistant,2024-04-01,Media Player layout...can we get something better?,"media, player, media player, universal",110,0.7356465795198701,True,0.658,Improved media player commands,2024-06-05
+homeassistant,2025-01-01,Media Player layout...can we get something better?,"media, player, media player, universal",118,0.7958381712422495,True,0.6244,"Media players now have an action to search using the media_player.search_media action. Thanks, @zweckj!",2025-05-07
+obsidian,2025-07-01,Copy-link command in context menu,"context menu, context, menu, menu link",24,0.7727693245646078,True,0.6836,Canvas: Added ‘Duplicate’ option to the node context menu.,2025-08-14
+bitwarden,2025-01-01,Add more Vault Items,"vault item, item, vault, merge",21,0.3890505229597167,True,0.4532,"Change vault item owner: On the web app, you can now share a vault item directly from the Edit window by changing its owner to any organization you're a member of. Learn more here.",2025-01-15
+bitwarden,2024-04-01,Add support for Passkeys,"passkey, sign, prompt, skipping",10,0.3649411597950591,True,0.5088,Use passkeys on mobile apps: Password Manager mobile apps can now be used to create and sign in with passkeys. This feature is available for iOS and as a beta for Android. Learn more here.,2024-04-15
+bitwarden,2026-04-01,Import enpass5x needs tweaking and Enpass6 support,"import, format, 1password, export",24,0.3668444594737322,True,0.4889,Import from Delinea: You can now import .csv and .xml files from Delinea to quickly transfer your data to Bitwarden.,2026-08-01
+homeassistant,2024-10-01,Media Player layout...can we get something better?,"media, player, media player, universal",115,0.8676804053729689,True,0.52,Media player volume feature for Tile card,2025-01-03
+obsidian,2023-07-01,Sorting Bookmarks,"bookmark, mirror, sorting, copy existing",6,0.5939761252960977,True,0.6645,The “Bookmark this block” command will now pre-populate the bookmark title with the currently selected text.,2023-10-10
+obsidian,2024-01-01,Minimap for the Graph view,"graph, view, graph view, note",164,0.6409499855965138,False,0.1421,,

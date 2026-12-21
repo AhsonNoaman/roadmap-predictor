@@ -1,0 +1,60 @@
+{"item_id": "7fbc3c28cb10396a", "verdict": "not_shipped", "cid": null, "reason": "Templating additions do not expose frontend theme information to templates."}
+{"item_id": "dfb0dd03712c9b37", "verdict": "not_shipped", "cid": null, "reason": "Google Sheets and network items do not add Wii Fit Balance Board connection."}
+{"item_id": "1e801f7d4f4dfa98", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds Eufy groups, cameras or locks to an Eufy integration."}
+{"item_id": "09f09effe6df4b5c", "verdict": "not_shipped", "cid": null, "reason": "No candidate lets Modbus sensors or Volkszaehler set a state_class."}
+{"item_id": "dc3884cbe6d0eda6", "verdict": "not_shipped", "cid": null, "reason": "No candidate moves the daily note button next to the star icon."}
+{"item_id": "6ebf74d789e4b4f3", "verdict": "not_shipped", "cid": null, "reason": "Candidates open links in new panes, not an option to replace the left-most pane."}
+{"item_id": "38d170f33a770033", "verdict": "not_shipped", "cid": null, "reason": "Android crash fix for # in filenames does not make links work for such names."}
+{"item_id": "c48b6c0eec133930", "verdict": "not_shipped", "cid": null, "reason": "Embed and formatting syntax changes do not add a simple note mention syntax."}
+{"item_id": "f475e4f95dc7db47", "verdict": "not_shipped", "cid": null, "reason": "No candidate trims extra whitespace in search results with more context shown."}
+{"item_id": "5e8af030f5d3fda5", "verdict": "not_shipped", "cid": null, "reason": "Block rendering improvements do not add linkable text blocks like Roam or Notion."}
+{"item_id": "a21f42fd3d421e51", "verdict": "not_shipped", "cid": null, "reason": "General code block styling note does not clearly add top margin to code blocks."}
+{"item_id": "ce8ffaa2d6c5e138", "verdict": "not_shipped", "cid": null, "reason": "List visual changes do not make Enter on empty item reduce indent."}
+{"item_id": "605b075d0a01d64e", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds YAML link attributes or treats title field as an alias."}
+{"item_id": "c3a0f982d73761a1", "verdict": "not_shipped", "cid": null, "reason": "Graph view animations and highlighting do not allow removing specific notes from graph."}
+{"item_id": "c3c4aaf90ea7819b", "verdict": "not_shipped", "cid": null, "reason": "Live Preview and editing mode changes do not deliver a Scrivener or Zettlr mode."}
+{"item_id": "89066e83d521e1e4", "verdict": "not_shipped", "cid": null, "reason": "Image handling improvements do not add reference-style local image syntax support."}
+{"item_id": "42e1f27b06450f91", "verdict": "not_shipped", "cid": null, "reason": "Ctrl-click opens graph view in new pane, not the Today daily note button."}
+{"item_id": "deb1771a7b885f2c", "verdict": "not_shipped", "cid": null, "reason": "No candidate fixes search current file differing between edit and preview modes."}
+{"item_id": "1033c793b77c6a3a", "verdict": "not_shipped", "cid": null, "reason": "Copy, paste and context menu commands do not add paste as plaintext option."}
+{"item_id": "b47b4aa770616b16", "verdict": "not_shipped", "cid": null, "reason": "Gutter alignment and active classes do not allow selecting lines by gutter dragging."}
+{"item_id": "4718cdf7a22683d4", "verdict": "not_shipped", "cid": null, "reason": "No candidate introduces hub pages; candidates cover publish titles and help pages."}
+{"item_id": "e9b3520f5a9ee176", "verdict": "not_shipped", "cid": null, "reason": "Graph animation improvements do not change number of steps in local graph."}
+{"item_id": "0d29b302605630de", "verdict": "not_shipped", "cid": null, "reason": "No candidate lets users rearrange items in the starred panel."}
+{"item_id": "0d6059a8cb667c26", "verdict": "partial", "cid": 4, "reason": "Ctrl/Cmd+Click now works on Markdown links, aligning some link-following shortcuts but not all."}
+{"item_id": "9e2983984911fbc0", "verdict": "not_shipped", "cid": null, "reason": "Help vault replaced by sandbox vault, but no light mode for help vault."}
+{"item_id": "ec6b63e1032c393c", "verdict": "not_shipped", "cid": null, "reason": "Hide options concern formatting and publish titles, not hiding files or filetypes."}
+{"item_id": "b618b67bb90e5c07", "verdict": "not_shipped", "cid": null, "reason": "No candidate lets users customize thickness of highlighted graph links."}
+{"item_id": "8e21c2049a65ec05", "verdict": "not_shipped", "cid": null, "reason": "Starred hover preview is not a command to quick-add links to starred files."}
+{"item_id": "1b8b158c3212c24e", "verdict": "not_shipped", "cid": null, "reason": "Electron emoji rendering fix does not add emoji support in title input."}
+{"item_id": "b3f8f5513a449626", "verdict": "not_shipped", "cid": null, "reason": "Publish title hiding and graph animations do not hide folders from graph view."}
+{"item_id": "eafabe0d7571cc5f", "verdict": "not_shipped", "cid": null, "reason": "List and copy-paste changes do not remove list prefix limitation for copied search results."}
+{"item_id": "482df7b1bbc7e13c", "verdict": "not_shipped", "cid": null, "reason": "Startup debug options do not add showing a random note on startup."}
+{"item_id": "beab3b6270848c87", "verdict": "shipped", "cid": 5, "reason": "Embedded images now show a preview in the editor instead of only link text."}
+{"item_id": "28b23df1b5f027e2", "verdict": "not_shipped", "cid": null, "reason": "Query blocks rendering does not stop queries matching other queries or add graph queries."}
+{"item_id": "9f006f82a6c0e71d", "verdict": "not_shipped", "cid": null, "reason": "Vault switcher changes do not add multi-vault graphs or one window for multiple vaults."}
+{"item_id": "4694c10559f6602f", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds a toggle to auto-add pretty links to aliases."}
+{"item_id": "cf740b4221fb821d", "verdict": "not_shipped", "cid": null, "reason": "No candidates listed, so Chinese display optimization is not shown."}
+{"item_id": "7a3a229d09ac6e51", "verdict": "not_shipped", "cid": null, "reason": "Graph animation and editor mode changes do not add graph-based navigation mode."}
+{"item_id": "1c67bdfdcdde4218", "verdict": "not_shipped", "cid": null, "reason": "Quick switcher create-note shortcut does not make it search aliases."}
+{"item_id": "2c68e33e56bb0c4b", "verdict": "not_shipped", "cid": null, "reason": "No candidate shows sibling notes in a panel alongside backlinks."}
+{"item_id": "bd41ee05694bc729", "verdict": "partial", "cid": 8, "reason": "Window title now includes active file name, covering window labeling but not dragging or editing button."}
+{"item_id": "a151aea84293192c", "verdict": "not_shipped", "cid": null, "reason": "Publish collaboration and exclusion features do not add multilingual pages."}
+{"item_id": "f0c9838ab9f16aa2", "verdict": "not_shipped", "cid": null, "reason": "Tag pane keyboard navigation does not provide a quick way to delete tags."}
+{"item_id": "eb803262e8ef6cb3", "verdict": "not_shipped", "cid": null, "reason": "Plugin name in error logs is not plugin name as command palette subtitle."}
+{"item_id": "d9c6fc4e8ad6ec2f", "verdict": "not_shipped", "cid": null, "reason": "Keyboard navigation of panes does not add multi-cursor creation via keyboard."}
+{"item_id": "10a8a6d1ca883be8", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds a clear-search X button for graph view or search results."}
+{"item_id": "7897d9735894c10f", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds a spaced repetition review feature for notes."}
+{"item_id": "d6344403dafb4602", "verdict": "not_shipped", "cid": null, "reason": "No candidate makes hotkey settings shared globally across all vaults."}
+{"item_id": "6f40290048215fa9", "verdict": "not_shipped", "cid": null, "reason": "No candidate changes scroll wheel behavior at embedded note boundaries."}
+{"item_id": "9cd772f6823a117a", "verdict": "not_shipped", "cid": null, "reason": "Plugin DOM API changes do not provide a template showing all UI elements."}
+{"item_id": "61d530681187f848", "verdict": "not_shipped", "cid": null, "reason": "No candidate finishes renaming Preview mode to Reading view in settings."}
+{"item_id": "0a815266b9fbe1a2", "verdict": "not_shipped", "cid": null, "reason": "Publish dialog and theme changes do not hide unpublished notes from graph view."}
+{"item_id": "8694ee69f55ddd1a", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds a setting for list indent width in the editor."}
+{"item_id": "6eb71ac91c09fe7e", "verdict": "not_shipped", "cid": null, "reason": "Automatic startup behaviors do not auto-capitalize the start of sentences."}
+{"item_id": "f450d3623b471e2a", "verdict": "not_shipped", "cid": null, "reason": "Open in default app moved to core, but no default to open PDFs externally."}
+{"item_id": "ec41a8bdb3b5f3a5", "verdict": "not_shipped", "cid": null, "reason": "Inline title and open locally do not make blank links suggest recent notes."}
+{"item_id": "830783e7c8b39dd7", "verdict": "not_shipped", "cid": null, "reason": "Workspace and zoom saving do not save graph view state."}
+{"item_id": "5e2d2c951f6234f3", "verdict": "not_shipped", "cid": null, "reason": "Library version updates listed; nothing notifies users the app updated on start."}
+{"item_id": "419fa4faa51bae5d", "verdict": "not_shipped", "cid": null, "reason": "Folder ignore filters do not create a note embedding all files in a folder."}
+{"item_id": "d3cd83cff2b936da", "verdict": "partial", "cid": 10, "reason": "Window title now includes active file name, covering window labeling but not file dragging."}

@@ -1,0 +1,59 @@
+{"item_id": "04b3b5ed8a5b8d97", "verdict": "not_shipped", "cid": null, "reason": "Media browser and repeat controls do not add an option to rescan media players."}
+{"item_id": "1479b8cb8bf075d2", "verdict": "not_shipped", "cid": null, "reason": "Button helpers and other button entities do not add Flic.io button support."}
+{"item_id": "833f143bb9b53ceb", "verdict": "not_shipped", "cid": null, "reason": "Media player improvements list other brands; nothing adds a Bbox media player."}
+{"item_id": "e0968a999fe7f50e", "verdict": "not_shipped", "cid": null, "reason": "Script features and unique IDs do not clearly deliver script on/off control."}
+{"item_id": "5aaf2fbf84251f5e", "verdict": "not_shipped", "cid": null, "reason": "Media player improvements list other brands; nothing adds Ericsson Mediaroom support."}
+{"item_id": "9e725b40e44c99b8", "verdict": "not_shipped", "cid": null, "reason": "Vague request to improve media players; generic media improvements cannot be matched."}
+{"item_id": "409f1753fe7758fa", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds Skybell as a media player."}
+{"item_id": "f0e0f87810f50fc5", "verdict": "partial", "cid": 4, "reason": "New repeat-mode controls improve media player UI, a smaller part of a better layout."}
+{"item_id": "b3c1561a1c642570", "verdict": "not_shipped", "cid": null, "reason": "Energy dashboard comparisons do not deliver energy management by Home Assistant."}
+{"item_id": "1d0a7a9e98b0aac6", "verdict": "not_shipped", "cid": null, "reason": "Media player improvements list other brands; nothing adds Subsonic as a media player."}
+{"item_id": "118f53279e05ab2a", "verdict": "not_shipped", "cid": null, "reason": "No candidate mentions a BMW Connected Drive integration or its sensors."}
+{"item_id": "19a98e94c099893e", "verdict": "not_shipped", "cid": null, "reason": "Uptime heading is a different sensor, not an Uptime Robot integration."}
+{"item_id": "f874d4f8aff5ca1c", "verdict": "not_shipped", "cid": null, "reason": "Media player UI controls do not clearly add a new media player service."}
+{"item_id": "6cd0794f90af2ed0", "verdict": "not_shipped", "cid": null, "reason": "No candidate mentions U by Moen faucets or showers."}
+{"item_id": "8f87ae7e58d1b47b", "verdict": "not_shipped", "cid": null, "reason": "Trigger features are generic; nothing adds a FRITZ!Box new-device trigger."}
+{"item_id": "b752cfafc60e431c", "verdict": "not_shipped", "cid": null, "reason": "No candidate release notes exist for receiving SMS on Huawei surf sticks."}
+{"item_id": "b0574e65982fa64b", "verdict": "not_shipped", "cid": null, "reason": "Gauge and statistics card changes do not make Lovelace cards movable."}
+{"item_id": "ecbbcb7662a54f45", "verdict": "not_shipped", "cid": null, "reason": "Google Calendar and Assistant updates do not add Google Fit support."}
+{"item_id": "2b98da92028f62a1", "verdict": "not_shipped", "cid": null, "reason": "Switch as X and selectors do not update an RF switch from receiver input."}
+{"item_id": "27a89dac2a55acf6", "verdict": "not_shipped", "cid": null, "reason": "Zone persons attribute and door sensors do not deliver person/house/door component ideas."}
+{"item_id": "dc35ee13ab40371c", "verdict": "not_shipped", "cid": null, "reason": "Nothing lets dimmer brightness change without turning the light on or off."}
+{"item_id": "75c86a7adf250a8f", "verdict": "not_shipped", "cid": null, "reason": "Media browser improvements do not add a Next button to Spotify browsing."}
+{"item_id": "ba808d5dc1489402", "verdict": "not_shipped", "cid": null, "reason": "MQTT light templates and sirens do not add automatic_add with topic-based names."}
+{"item_id": "47779da7966f2052", "verdict": "not_shipped", "cid": null, "reason": "No candidate release notes exist for iOS accessibility."}
+{"item_id": "a5f54f55052eb0cf", "verdict": "partial", "cid": 1, "reason": "Adjusting sensor unit of measurement relates to unit options title, not state_with_unit template."}
+{"item_id": "bb3beed3ad1a9313", "verdict": "not_shipped", "cid": null, "reason": "Device tracker handling improvement does not prefix entries with integration names."}
+{"item_id": "68a9bf55504a1b8c", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds state_filter to the picture-entity card."}
+{"item_id": "c78e054c5dd8da55", "verdict": "not_shipped", "cid": null, "reason": "Tuya alarm support does not add IESS or ELMO alarm integration."}
+{"item_id": "9cf791ad85da9571", "verdict": "not_shipped", "cid": null, "reason": "Fibaro garage doors and scene states do not add scene controller events."}
+{"item_id": "eacefcefd76bf793", "verdict": "not_shipped", "cid": null, "reason": "Switch as X and entity UI updates do not add virtual devices."}
+{"item_id": "d9e4cbe2e6ee4678", "verdict": "not_shipped", "cid": null, "reason": "YAML tab placement does not let Home Assistant start despite invalid YAML."}
+{"item_id": "ecec97d3c08f4af9", "verdict": "not_shipped", "cid": null, "reason": "No candidate release notes exist for NordicTrack treadmill support."}
+{"item_id": "2f8ec10687ed4ccb", "verdict": "not_shipped", "cid": null, "reason": "Play media improvements do not add Google Play Music playback."}
+{"item_id": "66dee57d0b733c7d", "verdict": "not_shipped", "cid": null, "reason": "Hide entities and other entity features do not add exclude-all-except-X control."}
+{"item_id": "4019decdc691205b", "verdict": "not_shipped", "cid": null, "reason": "Listed device support covers other brands; no candidate mentions Tendomi devices."}
+{"item_id": "eb743da370969c04", "verdict": "not_shipped", "cid": null, "reason": "Nothing adds presence simulation or an away mode."}
+{"item_id": "525570678d1321ec", "verdict": "not_shipped", "cid": null, "reason": "Groups in UI and Hue groups do not add control based on a specific entity."}
+{"item_id": "465755091526ac7f", "verdict": "not_shipped", "cid": null, "reason": "System Health database info does not add ReSpeaker mic array drivers."}
+{"item_id": "4f98325bd5ef2fdc", "verdict": "not_shipped", "cid": null, "reason": "Automation features listed do not preserve automation state on reload."}
+{"item_id": "d6100c709b19b8d8", "verdict": "not_shipped", "cid": null, "reason": "No candidate release notes exist for TRIM on external SSDs."}
+{"item_id": "1bc504209aaca09c", "verdict": "not_shipped", "cid": null, "reason": "Multiple-entity triggers do not add support for multiple API keys."}
+{"item_id": "566093b69fd18edf", "verdict": "not_shipped", "cid": null, "reason": "SSL analytics data does not reload new SSL certificates automatically."}
+{"item_id": "02891af5a21b0269", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds a linked browser-based editor for scripts and automations."}
+{"item_id": "502e95c40ea8eeed", "verdict": "not_shipped", "cid": null, "reason": "Template additions like is_number and this variable do not add attributes_template."}
+{"item_id": "baf9988e8a41d6c5", "verdict": "not_shipped", "cid": null, "reason": "Generic new selectors note does not clearly add a duration selector."}
+{"item_id": "737da05545d8229b", "verdict": "not_shipped", "cid": null, "reason": "MQTT light templates and sirens do not address MQTT disconnect."}
+{"item_id": "0a4507efb80015d9", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds POST requests with file payloads."}
+{"item_id": "648d5127d8e43ba4", "verdict": "not_shipped", "cid": null, "reason": "Bluesound gained media browser support, not Qobuz or TIDAL sources."}
+{"item_id": "ee79f1628eb05875", "verdict": "not_shipped", "cid": null, "reason": "Android TV updates do not add Android widgets showing sensor values."}
+{"item_id": "9f25d8eb70d02107", "verdict": "not_shipped", "cid": null, "reason": "ESPHome locks and disabling automation steps do not disable device communication."}
+{"item_id": "8747f78e0d760c09", "verdict": "not_shipped", "cid": null, "reason": "Z-Wave JS server discovery does not add optimistic mode for Z-Wave."}
+{"item_id": "c26739e4af551b3b", "verdict": "not_shipped", "cid": null, "reason": "Entity UI features do not add a change_entity service."}
+{"item_id": "f72d7108c4d7e0a7", "verdict": "not_shipped", "cid": null, "reason": "Backup heading does not show cloud backup delivered."}
+{"item_id": "23ccd89b11f07db8", "verdict": "not_shipped", "cid": null, "reason": "Garage door and other device lines do not answer vague compatibility question."}
+{"item_id": "d79d351568b7522c", "verdict": "not_shipped", "cid": null, "reason": "Media browser support for more players does not make it a standalone integration."}
+{"item_id": "93a829d898fad070", "verdict": "partial", "cid": 4, "reason": "UI binary sensor appearance editing relates to icon/display titles, not a new sensor."}
+{"item_id": "59a2fa07868cc3d0", "verdict": "not_shipped", "cid": null, "reason": "Logical condition shorthand and any-match states do not clearly add a NOT condition."}
+{"item_id": "1b9b36ae0f918b22", "verdict": "not_shipped", "cid": null, "reason": "Media player and other sensor notes do not add HDHomerun sensors."}
+{"item_id": "21cf03f0287b341a", "verdict": "partial", "cid": 1, "reason": "Adjusting sensor units in UI delivers the devices UI unit title, not unit templates."}

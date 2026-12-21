@@ -1,0 +1,60 @@
+{"item_id": "e26b08786da4c8eb", "verdict": "not_shipped", "cid": null, "reason": "Biometric and PIN unlock changes do not make the extension Unlock button more visible."}
+{"item_id": "da5392f179ff81cc", "verdict": "not_shipped", "cid": null, "reason": "No candidate shows users what changed after a client sync."}
+{"item_id": "da53b852c88e3556", "verdict": "not_shipped", "cid": null, "reason": "No option to hide card and identity entries from the extension's top menu."}
+{"item_id": "9e81b7ebc91baf51", "verdict": "not_shipped", "cid": null, "reason": "No candidates offered; nothing about a document scanner feature."}
+{"item_id": "4e808c501efb3b70", "verdict": "not_shipped", "cid": null, "reason": "Credential Exchange import on iOS does not remove the Face ID popup."}
+{"item_id": "008062f74a7789fa", "verdict": "not_shipped", "cid": null, "reason": "Key Connector confirmation is not a prompt confirming item or TOTP key changes."}
+{"item_id": "04c68c525ff623af", "verdict": "not_shipped", "cid": null, "reason": "Export page and policy renames do not export enterprise user metadata."}
+{"item_id": "d32e8883499d4bcf", "verdict": "not_shipped", "cid": null, "reason": "No candidate fixes TOTP copy failing when the vault times out immediately."}
+{"item_id": "454c60e9c5869a98", "verdict": "not_shipped", "cid": null, "reason": "Access Intelligence and iOS import do not make all tasks available on mobile."}
+{"item_id": "d26ae97d3d68d722", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds hostname security options to bw serve."}
+{"item_id": "cdd676be8ace1326", "verdict": "not_shipped", "cid": null, "reason": "Tax ID reminder and SIEM integration do not detect ID or financial leaks."}
+{"item_id": "fec9451a981ec301", "verdict": "not_shipped", "cid": null, "reason": "No candidate makes Enter after searching open the matching entry."}
+{"item_id": "3727fdb768a66a76", "verdict": "not_shipped", "cid": null, "reason": "Importing SSH keys from 1Password does not add native SSH agent support in WSL."}
+{"item_id": "ec7cb07c123ed273", "verdict": "not_shipped", "cid": null, "reason": "Vague practice request; candidates are unrelated alerts, imports and logs."}
+{"item_id": "f8647e8f56d57219", "verdict": "not_shipped", "cid": null, "reason": "SSH import and archiving do not add new vault item types."}
+{"item_id": "7b5a65be8f36f59d", "verdict": "not_shipped", "cid": null, "reason": "No candidate changes the inline autofill menu itself."}
+{"item_id": "89989d954f13cedd", "verdict": "not_shipped", "cid": null, "reason": "Flatpak biometrics and UI updates do not support autofill for desktop applications."}
+{"item_id": "6bc33eb8549fe999", "verdict": "partial", "cid": 4, "reason": "Importing passkeys from Bitwarden JSON is related passkey work, not full passkey support."}
+{"item_id": "b6cc537dcf2a0c4f", "verdict": "partial", "cid": 2, "reason": "More session timeout policy options relate to the vault-timeout policy title, not a broad policy ask."}
+{"item_id": "b2bc0734a09aa1d9", "verdict": "partial", "cid": 5, "reason": "Vault health alerts and password coaching relate to hygiene, but no hygiene report is delivered."}
+{"item_id": "4c4d80303cd0c8db", "verdict": "not_shipped", "cid": null, "reason": "Policy renames and new policies do not add a clear clipboard policy."}
+{"item_id": "9ccd3b5a733f814a", "verdict": "not_shipped", "cid": null, "reason": "SSO and policy notes do not provide a hosted Directory Connector with web GUI."}
+{"item_id": "25cf630faf382239", "verdict": "not_shipped", "cid": null, "reason": "Unlock and KDF changes do not require master password re-prompt for all logins."}
+{"item_id": "e5df899ac23f7d3c", "verdict": "not_shipped", "cid": null, "reason": "Generic desktop UI update does not mention fixing scroll reset after entry updates."}
+{"item_id": "838f134bcd976872", "verdict": "not_shipped", "cid": null, "reason": "More attachment storage does not add previews of attachments."}
+{"item_id": "13378b421159a2eb", "verdict": "partial", "cid": 1, "reason": "Passkeys can be imported from Bitwarden JSON, a small slice of general JSON import and export."}
+{"item_id": "9232417172cfff96", "verdict": "partial", "cid": 1, "reason": "SSH keys can be imported from 1Password's .1pux format, a smaller part of full 1pux import."}
+{"item_id": "6ef68f37a83a1d39", "verdict": "not_shipped", "cid": null, "reason": "No candidates offered; nothing adds a software license item type."}
+{"item_id": "5894765c5080dfd7", "verdict": "not_shipped", "cid": null, "reason": "Android Authenticator timeout does not add a PIN or pattern fallback to biometric prompt."}
+{"item_id": "f38052c42494d1da", "verdict": "not_shipped", "cid": null, "reason": "Archiving and item transfer have nothing to do with NATO phonetic alphabet support."}
+{"item_id": "9d2717210c5db8dd", "verdict": "not_shipped", "cid": null, "reason": "No candidates offered; nothing lets entries be excluded from reports."}
+{"item_id": "9aba8bee2ef06652", "verdict": "not_shipped", "cid": null, "reason": "No candidate moves child items to No Folder when deleting a folder."}
+{"item_id": "0e3804b2b303cbef", "verdict": "not_shipped", "cid": null, "reason": "Organization and member notes do not tie emergency access to Family plans."}
+{"item_id": "5b0801209a0b7687", "verdict": "not_shipped", "cid": null, "reason": "Extension width and passkey login do not keep filters after losing focus."}
+{"item_id": "ce8ddc9ae8708f52", "verdict": "not_shipped", "cid": null, "reason": "Password coaching and Send generator options do not segregate passwords from TOTP."}
+{"item_id": "215474a06ae07598", "verdict": "not_shipped", "cid": null, "reason": "Passkey login and autofill tweaks do not deliver system-wide seamless vault access."}
+{"item_id": "11e216b7274c526c", "verdict": "partial", "cid": 1, "reason": "Importing passkeys from Bitwarden JSON is related passkey work, not full passkey support."}
+{"item_id": "0c6932bdffba3a33", "verdict": "partial", "cid": 4, "reason": "New automatic confirmation policy adds to enterprise policies but none of the specific requested ones."}
+{"item_id": "14b731fc75e0e5c1", "verdict": "not_shipped", "cid": null, "reason": "1Password SSH import and other notes do not add SSH agent support in WSL."}
+{"item_id": "ff702a0c3923945e", "verdict": "not_shipped", "cid": null, "reason": "Click-to-autofill and fill assist concern the popup, not the inline autofill menu."}
+{"item_id": "55c9b39b068f3d35", "verdict": "not_shipped", "cid": null, "reason": "Arm64 builds and clipboard defaults do not add new vault item types."}
+{"item_id": "7721b3b9eb191544", "verdict": "not_shipped", "cid": null, "reason": "Desktop UI and devices list updates do not support autofill for desktop applications."}
+{"item_id": "d03789c43682194f", "verdict": "not_shipped", "cid": null, "reason": "Keeper import and Send verification do not add in-memory encryption."}
+{"item_id": "0d700efa5622197d", "verdict": "not_shipped", "cid": null, "reason": "Desktop settings UI updates do not add an option to launch minimized."}
+{"item_id": "80c390635edbbce2", "verdict": "not_shipped", "cid": null, "reason": "Authenticator Android lock timeout is not an advanced timeout schedule."}
+{"item_id": "16d5bd73af685690", "verdict": "not_shipped", "cid": null, "reason": "No candidate formats card numbers or changes card expiry date format."}
+{"item_id": "7dfb4e78841ee6da", "verdict": "not_shipped", "cid": null, "reason": "Automatic confirmation policy does not minimize the mobile window after copying."}
+{"item_id": "2015a1f3ea75b2f4", "verdict": "not_shipped", "cid": null, "reason": "Send view screen and quick actions do not add Edit to the item three-dot menu."}
+{"item_id": "3bc8470f9e53c06c", "verdict": "not_shipped", "cid": null, "reason": "Changing the master password on more clients does not rename the master password term."}
+{"item_id": "e7b9b9b1dbdff575", "verdict": "not_shipped", "cid": null, "reason": "Autofill button on View Login does not visualize cycling through multiple logins."}
+{"item_id": "7c88bdef5adad356", "verdict": "not_shipped", "cid": null, "reason": "No candidate closes Bitwarden when the browser exits."}
+{"item_id": "6cb7f24f43fa1ba6", "verdict": "not_shipped", "cid": null, "reason": "No candidates offered; nothing in the release notes adds donation options."}
+{"item_id": "38c86a2d3be03bf4", "verdict": "not_shipped", "cid": null, "reason": "No candidate hides the Register button when registration is disabled."}
+{"item_id": "115c9ea03791e99c", "verdict": "not_shipped", "cid": null, "reason": "Policy rename does not add Docker swarm or compose support."}
+{"item_id": "8a8368904f5646ed", "verdict": "not_shipped", "cid": null, "reason": "Policy and master password changes do not allow different settings per password."}
+{"item_id": "c656e25028a40116", "verdict": "not_shipped", "cid": null, "reason": "No candidate makes analytics or anonymous statistics opt-in."}
+{"item_id": "5d23d379d59d3ded", "verdict": "not_shipped", "cid": null, "reason": "No candidate fills a generated password directly into the password field."}
+{"item_id": "996bd04cd0e2cc2e", "verdict": "not_shipped", "cid": null, "reason": "Devices lists and Android credential exchange do not add passkey support."}
+{"item_id": "5fa5739eb917487b", "verdict": "partial", "cid": 1, "reason": "New vault banner enterprise policy adds to policies but none of the specific requested ones."}
+{"item_id": "f34c6c38c0e0ceda", "verdict": "not_shipped", "cid": null, "reason": "SSH autofill and Keeper import do not add a time delay for vault export."}

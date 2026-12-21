@@ -1,0 +1,23 @@
+{"item_id": "ba0422d097c910bf", "verdict": "not_shipped", "cid": null, "reason": "No candidate raises the five FIDO2/WebAuthn key limit or adds more security keys."}
+{"item_id": "bb9eeeb8c84044f9", "verdict": "not_shipped", "cid": null, "reason": "No candidate disables autofill on page load in private windows; only inline menu and TOTP capture."}
+{"item_id": "8a283777d07bb064", "verdict": "not_shipped", "cid": null, "reason": "Only candidate is TOTP QR capture, not an inline autofill menu in fields."}
+{"item_id": "4075f5bafecf432e", "verdict": "not_shipped", "cid": null, "reason": "Member access report is enterprise access monitoring, not a password hygiene report."}
+{"item_id": "257def36ca5f0118", "verdict": "not_shipped", "cid": null, "reason": "Generator changes cover exports and inline menu; nothing adds pronounceable password generation."}
+{"item_id": "e665d965fcde1b54", "verdict": "partial", "cid": 3, "reason": "No streaming-device app; new device login verification matches the other title's 2FA-for-new-devices ask."}
+{"item_id": "40cb9ba0998348cc", "verdict": "partial", "cid": 4, "reason": "No entry coloring; blocking autofill on chosen domains matches the other title on excluding autofill."}
+{"item_id": "1e0aee2dc859e23e", "verdict": "not_shipped", "cid": null, "reason": "No candidate lets users mark data breach report items as done."}
+{"item_id": "9a0018912eafbba7", "verdict": "not_shipped", "cid": null, "reason": "No native ChromeOS app; candidates are FIDO2 two-step login and PIN changes."}
+{"item_id": "a7df7b8821bf8612", "verdict": "not_shipped", "cid": null, "reason": "No candidate mentions dark mode or theme changes for iOS 18."}
+{"item_id": "ad4ca0ea2dbb78c9", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds username or email alias support; only email notifications and policies."}
+{"item_id": "5a97e1fb76583025", "verdict": "not_shipped", "cid": null, "reason": "No system administrator portal; candidates are billing banners, policies and Terraform provider."}
+{"item_id": "7f352d8a869d1dba", "verdict": "not_shipped", "cid": null, "reason": "Autofill button on View Login adds a feature but does not fix inconsistent view behavior."}
+{"item_id": "25a7aecb67d20e61", "verdict": "partial", "cid": 1, "reason": "Admins can set default URI match detection for organization members, not a personal default setting."}
+{"item_id": "3fac8cd3b87e3113", "verdict": "not_shipped", "cid": null, "reason": "No atomberg fan support; candidates cover humidifiers, thermostat card and other devices."}
+{"item_id": "3d71ebbad94b5078", "verdict": "partial", "cid": 1, "reason": "Cloud integration only gains locks; Meter Pro support delivers the other title's new SwitchBot meter ask."}
+{"item_id": "014d62a19f78a0e9", "verdict": "not_shipped", "cid": null, "reason": "No tvheadend integration; candidates are Home Connect brands and Zimi Cloud Connect."}
+{"item_id": "4c56d02f1162cefe", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds attachment options; lines cover tables, backlinks, properties and templates."}
+{"item_id": "18ce8d40c8c8f747", "verdict": "not_shipped", "cid": null, "reason": "No new-file location option; file explorer hotkeys and move command do not deliver it."}
+{"item_id": "714bd7adb7d81980", "verdict": "not_shipped", "cid": null, "reason": "No candidate lets commands take typed arguments in the command palette."}
+{"item_id": "38a0de98b1384065", "verdict": "not_shipped", "cid": null, "reason": "No ebook-style reading view; reading mode only gains error messages and media rendering."}
+{"item_id": "5c13e820f2553e4b", "verdict": "not_shipped", "cid": null, "reason": "No footnote insertion shortcut; candidates are mobile app shortcuts and submenu changes."}
+{"item_id": "17a2ed439801721a", "verdict": "not_shipped", "cid": null, "reason": "Settings search and labels do not provide centralised reusable values for properties."}

@@ -1,0 +1,60 @@
+{"item_id": "040be5886b53b913", "verdict": "not_shipped", "cid": null, "reason": "Candidates add sensors for other integrations; no YouTube stream or upload sensor."}
+{"item_id": "5f13f1b79db262ef", "verdict": "not_shipped", "cid": null, "reason": "No candidates at all; colour blind accessibility options are not delivered."}
+{"item_id": "96dbc2ebb500ffe6", "verdict": "not_shipped", "cid": null, "reason": "MQTT select entities and area suggestions do not format MQTT JSON fields."}
+{"item_id": "c7ba992bc3364ec0", "verdict": "not_shipped", "cid": null, "reason": "Script debugging and selectors do not add sleep functionality to python_script."}
+{"item_id": "2dc264b467611e25", "verdict": "not_shipped", "cid": null, "reason": "No candidates at all; Squeezebox favorites support is not delivered."}
+{"item_id": "867a2f955888f3e5", "verdict": "not_shipped", "cid": null, "reason": "KNX color and select additions do not add shutter position or stop support."}
+{"item_id": "87e45e4aa918d6d1", "verdict": "partial", "cid": 3, "reason": "AdGuard multiple instances delivers another title, not the blocked services feature asked."}
+{"item_id": "08a1c603cd012ad5", "verdict": "not_shipped", "cid": null, "reason": "Trigger conditions and new sensors do not add moonPhase to DarkSky conditions."}
+{"item_id": "99b31db4063d80e3", "verdict": "not_shipped", "cid": null, "reason": "No candidates at all; Awox smart light support is not delivered."}
+{"item_id": "39a7dbef60f88d4c", "verdict": "not_shipped", "cid": null, "reason": "Template cover opening state is not an opening device_class for regular sensors."}
+{"item_id": "1e92957c383f1b00", "verdict": "not_shipped", "cid": null, "reason": "Supervisor version entities do not let users specify add-on install version."}
+{"item_id": "20fa39d7f1def0c1", "verdict": "not_shipped", "cid": null, "reason": "Template functions do not expose as_timestamp inside python_script component."}
+{"item_id": "b7fddc34a7a5b59f", "verdict": "not_shipped", "cid": null, "reason": "No candidate lets the logbook card show last X events instead of period."}
+{"item_id": "3929e96d4ba2d7f4", "verdict": "not_shipped", "cid": null, "reason": "Z-Wave JS node status and ping do not add wake up capability configuration."}
+{"item_id": "612a9b76cff6ab57", "verdict": "not_shipped", "cid": null, "reason": "No Keba P30 EVSE integration among generic integration improvements."}
+{"item_id": "9ac1733eb952a509", "verdict": "not_shipped", "cid": null, "reason": "No candidate mentions extending or improving the Pi-hole integration in any way."}
+{"item_id": "972713a5aa50f4de", "verdict": "not_shipped", "cid": null, "reason": "Shelly light transitions do not add input state binary sensors."}
+{"item_id": "b509d8fcf3d677b8", "verdict": "partial", "cid": 1, "reason": "Z-Wave JS node status sensor and ping help detect dead nodes, not full alerts."}
+{"item_id": "07042cf216d72127", "verdict": "not_shipped", "cid": null, "reason": "HomeKit event forwarding and device classes do not add cover hold_position."}
+{"item_id": "248f51d120c37b49", "verdict": "not_shipped", "cid": null, "reason": "Shelly light transitions do not add roller shutter cover mode."}
+{"item_id": "a4d0e37300660884", "verdict": "not_shipped", "cid": null, "reason": "MusicCast media browser and grouping do not add a source_enable option."}
+{"item_id": "bc6e311b5e103e28", "verdict": "not_shipped", "cid": null, "reason": "CO2 sensors and climate platforms do not add target CO2 level to climate."}
+{"item_id": "6f2094d8a132410d", "verdict": "not_shipped", "cid": null, "reason": "FRITZ!Box sensors unrelated to running hassio from an external disk on Pi."}
+{"item_id": "3f1403497d53e406", "verdict": "not_shipped", "cid": null, "reason": "Device and area template functions do not add an is_service function."}
+{"item_id": "a46ad8085679fa25", "verdict": "not_shipped", "cid": null, "reason": "Network integration settings do not add network protocol support for Zigbee or Z-Wave."}
+{"item_id": "5e01f335f9c21075", "verdict": "not_shipped", "cid": null, "reason": "Sidebar view and integration disabling do not remove Google Calendar sidebar button."}
+{"item_id": "b4dbb62791c2a6c9", "verdict": "not_shipped", "cid": null, "reason": "Automation improvements do not add Uber arrival automation support."}
+{"item_id": "ae07dd052e105720", "verdict": "not_shipped", "cid": null, "reason": "No candidate links OctoPrint entities to a device."}
+{"item_id": "2634c8cca2b03c77", "verdict": "not_shipped", "cid": null, "reason": "Jinja min/max functions are unrelated to a Min Renovasjon integration."}
+{"item_id": "3e377baf1781431c", "verdict": "not_shipped", "cid": null, "reason": "USB discovery and Bosch shutters do not add Elero USB transmitter support."}
+{"item_id": "387b0a9f4dc05ea2", "verdict": "not_shipped", "cid": null, "reason": "Login checkbox and Sonos snapshots do not keep last N hassio snapshots."}
+{"item_id": "5f0c645ecce11d07", "verdict": "partial", "cid": 1, "reason": "Statistics quantiles improve statistics sensor, another title, not a history statistics component."}
+{"item_id": "e51c7f2b82976016", "verdict": "not_shipped", "cid": null, "reason": "Rainbird rain delay service is not native negative delay support."}
+{"item_id": "61dbe704c39b1445", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds sun high point or low point data for covers."}
+{"item_id": "3cd66a54782ccf45", "verdict": "not_shipped", "cid": null, "reason": "Number entity changes do not allow terminating a running automation."}
+{"item_id": "1768f7e5138ccefa", "verdict": "not_shipped", "cid": null, "reason": "Generic cast issue fixes do not deliver Plex casting on hassio."}
+{"item_id": "3702a08d6ae72cad", "verdict": "not_shipped", "cid": null, "reason": "Broadlink voltage sensors are not a BloomSky voltage sensor."}
+{"item_id": "6482c3123db60b37", "verdict": "partial", "cid": 1, "reason": "Velux light support improves the Velux integration but not KLF200 specifically."}
+{"item_id": "1f4b0c6fb5d65880", "verdict": "not_shipped", "cid": null, "reason": "Service additions do not create a hardware abstraction layer."}
+{"item_id": "b5f44fd3c26fa0b8", "verdict": "not_shipped", "cid": null, "reason": "No candidates at all; weblinks inside packages are not delivered."}
+{"item_id": "05af6fb50251fc95", "verdict": "not_shipped", "cid": null, "reason": "Icon picker and icon updates do not add custom icons for views."}
+{"item_id": "7b813fbb56399d88", "verdict": "not_shipped", "cid": null, "reason": "Hue v2 API change does not extend SABnzbd with history API."}
+{"item_id": "ba8115b846aada1f", "verdict": "not_shipped", "cid": null, "reason": "No KADDZ device tracker support among the device candidates."}
+{"item_id": "8cc1043fed3af136", "verdict": "not_shipped", "cid": null, "reason": "No candidates at all; user identification feature is not delivered."}
+{"item_id": "41fc1d924db97689", "verdict": "not_shipped", "cid": null, "reason": "Eagle pricing and Modbus changes do not allow resizing graph timelines."}
+{"item_id": "0806a8be9b98aedb", "verdict": "shipped", "cid": 2, "reason": "Candidate 2 adds notifications for Android TV and Fire TV as requested."}
+{"item_id": "f2fe49d86d6b0cd7", "verdict": "not_shipped", "cid": null, "reason": "Area panel redesign and covers do not add a New section in components."}
+{"item_id": "afc09aeef66c41c6", "verdict": "partial", "cid": 1, "reason": "Series version Docker tags relate to tagging but not a latest RPi3 tag."}
+{"item_id": "af439a6332d615a5", "verdict": "not_shipped", "cid": null, "reason": "No candidates at all; configurator last edit mark is not delivered."}
+{"item_id": "99efd9249cf5417f", "verdict": "not_shipped", "cid": null, "reason": "Z-Wave JS updates listed do not add inverting covers."}
+{"item_id": "14c57f7cecb933e5", "verdict": "not_shipped", "cid": null, "reason": "Integration updates do not add a mobile intent or scheme component."}
+{"item_id": "30cb12bf33402170", "verdict": "not_shipped", "cid": null, "reason": "Weather and trip sensors do not report connected clients' IP addresses."}
+{"item_id": "4d4398910c4fb8f2", "verdict": "not_shipped", "cid": null, "reason": "No candidates at all; VRR public transport component is not delivered."}
+{"item_id": "ff67a6a9874f414c", "verdict": "not_shipped", "cid": null, "reason": "VLC and HEOS media player changes do not add a Bbox media player."}
+{"item_id": "eb928d0c897c22af", "verdict": "not_shipped", "cid": null, "reason": "REST headers and Lovelace card changes do not make the header bar transparent."}
+{"item_id": "089ec7f7650f1a7f", "verdict": "not_shipped", "cid": null, "reason": "No MAX7219 dot matrix display integration among the candidates."}
+{"item_id": "6d0d31be4ec1a04b", "verdict": "not_shipped", "cid": null, "reason": "Statistics card period option does not deliver HighCharts style better graphs."}
+{"item_id": "1518cc86b9d108f0", "verdict": "not_shipped", "cid": null, "reason": "Entity ID autocompletion is not AppDaemon lookup of entity_id by friendly name."}
+{"item_id": "11c514c858758e6e", "verdict": "not_shipped", "cid": null, "reason": "Azure Event Hub and Hue changes do not add a Hubitat Elevation integration."}
+{"item_id": "ee52758c3aec1909", "verdict": "not_shipped", "cid": null, "reason": "Unique ID options for InfluxDB and Filter do not add a KNX internal id option."}

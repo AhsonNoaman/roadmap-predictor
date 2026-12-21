@@ -1,0 +1,60 @@
+{"item_id": "1dcbb770e55b1b09", "verdict": "not_shipped", "cid": null, "reason": "No candidates; nothing about conflict detection during sync."}
+{"item_id": "dd16ee04109eafdd", "verdict": "not_shipped", "cid": null, "reason": "No candidates; nothing about integrated disposable credit cards."}
+{"item_id": "435e517927cdd34d", "verdict": "not_shipped", "cid": null, "reason": "No candidate fills credentials immediately after unlocking on mobile."}
+{"item_id": "47aa773165c1f05b", "verdict": "shipped", "cid": 1, "reason": "Mobile apps can now create and sign in with passkeys, delivering passkey support."}
+{"item_id": "d33aa388d6f2f3c4", "verdict": "partial", "cid": 1, "reason": "No event log filters, but Splunk Cloud integration delivers sending event logs to remote servers."}
+{"item_id": "bed0cde9382dcf44", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds user creation via CLI; Linux desktop biometrics is not CLI biometrics."}
+{"item_id": "42c47ac10a3a9747", "verdict": "partial", "cid": 3, "reason": "No mobile collection management, but Can manage permission lets users manage assigned collections."}
+{"item_id": "0d427469a86ebcdf", "verdict": "not_shipped", "cid": null, "reason": "No candidate improves account switching or raises the account limit."}
+{"item_id": "4f538358ffdad132", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds autofill into desktop applications or single-instance options."}
+{"item_id": "11ef51e13910ca59", "verdict": "partial", "cid": 2, "reason": "Inline autofill menu extended to cards and identities; related enhancement of inline autofill."}
+{"item_id": "cebde5c0ed2174b1", "verdict": "not_shipped", "cid": null, "reason": "Firefox private window fix is not an auto-login cookie feature."}
+{"item_id": "9577d6484bef9f4d", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds a partial master lock, fuzzy search, or screenshot obscuring."}
+{"item_id": "37990d2d38efd2a3", "verdict": "not_shipped", "cid": null, "reason": "No candidate lets admins force lock option to On System Lock."}
+{"item_id": "7b304ad5df802f71", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds the Mir card type or custom card types."}
+{"item_id": "f54179fbc8d66b38", "verdict": "not_shipped", "cid": null, "reason": "No candidate shows favorites on top or opens the extension to favorites."}
+{"item_id": "fb9790e0ddf0e910", "verdict": "not_shipped", "cid": null, "reason": "No candidate preserves URL letter case on import or lowers the Unlock button."}
+{"item_id": "f24fa825cdbdb4ab", "verdict": "not_shipped", "cid": null, "reason": "No candidate lets one vault entry be shared across multiple apps or sites."}
+{"item_id": "964dee6740915e95", "verdict": "not_shipped", "cid": null, "reason": "No candidates; nothing about Never URLs matching behavior."}
+{"item_id": "0d909cf3c7b753d7", "verdict": "not_shipped", "cid": null, "reason": "No candidates; nothing about close buttons on toast notifications."}
+{"item_id": "68834e96ad965507", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds configurable automatic sync intervals for clients."}
+{"item_id": "3e9e5da1d6c29e04", "verdict": "not_shipped", "cid": null, "reason": "No candidate improves the notification bar shown after a password change is detected."}
+{"item_id": "ad616c4d7efcbbd5", "verdict": "not_shipped", "cid": null, "reason": "No candidates; nothing fixing lost keystrokes in the vault search field."}
+{"item_id": "02b0cf6c945fec79", "verdict": "partial", "cid": 3, "reason": "No in-memory encryption, but per-item vault keys deliver the other title improving data encryption."}
+{"item_id": "cc36b99fdb46f126", "verdict": "partial", "cid": 2, "reason": "Core passkey support predates window; inline autofill for passkeys improves the passkey system."}
+{"item_id": "830acc532c6909f6", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds nested folders, iPad shortcuts, default manager setting, or Android icons."}
+{"item_id": "18cf74334eb09e3b", "verdict": "not_shipped", "cid": null, "reason": "No candidate improves account switching or raises the account limit."}
+{"item_id": "83dc5c587937bdae", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds new item types such as crypto wallet or Mir card."}
+{"item_id": "14fa2f831f0549a0", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds autofill into desktop applications; IdP auto-login policy is different."}
+{"item_id": "c55d1fc68bf0d961", "verdict": "not_shipped", "cid": null, "reason": "No candidate supports streaming devices or HarmonyOS; device approval changes are different."}
+{"item_id": "2f44db628c3b351b", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds Apple Watch support; iOS TOTP keyboard autofill is different."}
+{"item_id": "a6e38fa327a06e36", "verdict": "partial", "cid": 1, "reason": "Per-item vault encryption keys are a related encryption improvement, though Argon2 not mentioned."}
+{"item_id": "a1038ca06a02bc3f", "verdict": "partial", "cid": 1, "reason": "Member access report shows members' collection access, related but not a per-collection option."}
+{"item_id": "f223eda617ada978", "verdict": "not_shipped", "cid": null, "reason": "No candidate autofills specific substring positions of a password."}
+{"item_id": "1cad230c710e57e9", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds a permissions auditor role; only permission restrictions changed."}
+{"item_id": "b47925eab7f0e8e0", "verdict": "not_shipped", "cid": null, "reason": "No candidate lets users reorder 2FA methods or suggested logins."}
+{"item_id": "c9546fc12c247c2d", "verdict": "not_shipped", "cid": null, "reason": "Restricting a CLI command is not a new command line client or background launch option."}
+{"item_id": "68d00b014f7cd6e0", "verdict": "not_shipped", "cid": null, "reason": "SCIM and SIEM integrations do not add federated domains for organizations."}
+{"item_id": "b7714d47bc7d50c3", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds country restrictions or user account controls for cloud hosting."}
+{"item_id": "4deae138618bf2d9", "verdict": "partial", "cid": 2, "reason": "No event log filters, but Sentinel SIEM integration delivers sending event logs to remote servers."}
+{"item_id": "66ad3ae00a5c0ec6", "verdict": "partial", "cid": 1, "reason": "Core passkey support not shown; preventing duplicate iOS passkeys improves the passkey system."}
+{"item_id": "18b05c873d28618f", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds nested folders, iPad shortcuts, default manager setting, or Android icons."}
+{"item_id": "2407e6f19c36777d", "verdict": "not_shipped", "cid": null, "reason": "No Terraform provider; Provider Portal and iOS TOTP keyboard changes do not deliver other titles."}
+{"item_id": "1927ba7077c782be", "verdict": "partial", "cid": 1, "reason": "Inline autofill menu extended to TOTP codes and generation; related inline autofill enhancements."}
+{"item_id": "6d05fcc28dabfeb5", "verdict": "not_shipped", "cid": null, "reason": "No in-memory or server-side encryption; legacy key migration and FIDO2 2FA are different."}
+{"item_id": "cce04f5a19c5c206", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds GPG-encrypted, delayed, or attachment-inclusive vault exports."}
+{"item_id": "5e219749fbff0553", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds autofill into desktop applications or single-instance options."}
+{"item_id": "e21315a678fae719", "verdict": "not_shipped", "cid": null, "reason": "No native ChromeOS or Swift app; macOS FIDO2 two-step login is different."}
+{"item_id": "ec7b46a483b62f4f", "verdict": "not_shipped", "cid": null, "reason": "No iPad fullscreen item view; vague iOS copy and paste updates do not clearly restore it."}
+{"item_id": "e32b232e77606d72", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds Apple Watch support; device approval and biometric changes differ."}
+{"item_id": "11681cfb8d937d2a", "verdict": "not_shipped", "cid": null, "reason": "Desktop generator UI refresh is a restyle, not improved password generation capability."}
+{"item_id": "b5591e2ed01a9753", "verdict": "not_shipped", "cid": null, "reason": "SSH agent key storage is not private key management for nostr accounts."}
+{"item_id": "ee66f14b5e1b6d03", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds copying 2FA codes or showing all fields in the main window."}
+{"item_id": "47b2b2ad42d27ad9", "verdict": "not_shipped", "cid": null, "reason": "No candidate sets a preferred autofill login when opening a site from the popup."}
+{"item_id": "0c14e4e0a069ca89", "verdict": "not_shipped", "cid": null, "reason": "Request is vague; UI refresh and iOS updates do not clearly add simple iOS delete."}
+{"item_id": "77f1f565d0d879e5", "verdict": "not_shipped", "cid": null, "reason": "No candidate makes close button placement uniform across the interface."}
+{"item_id": "9676f5dcf2391980", "verdict": "partial", "cid": 2, "reason": "Blocking autofill on specific domains is a related, smaller autofill filtering control."}
+{"item_id": "46318aa803a00893", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds separate options to disable passkey save and use popups."}
+{"item_id": "c250779c7bbe80fc", "verdict": "partial", "cid": 1, "reason": "Organization vault health reports now list unassigned items, a related admin report addition."}
+{"item_id": "d804f018fb7c8bac", "verdict": "not_shipped", "cid": null, "reason": "No candidate lets users change the database location for Dropbox sync."}
+{"item_id": "0a031ae0f99a808f", "verdict": "not_shipped", "cid": null, "reason": "No candidate improves multi-word search result relevancy ordering."}

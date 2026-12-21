@@ -1,0 +1,60 @@
+{"item_id": "0666b3f85aae7f51", "verdict": "not_shipped", "cid": null, "reason": "Trace storage and editor tweaks do not add sorting or folders for automations."}
+{"item_id": "493cbbfd23aea2b4", "verdict": "not_shipped", "cid": null, "reason": "Tradfri stability and sensors do not add color temperature to script actions."}
+{"item_id": "44ce3cc9fadba0df", "verdict": "not_shipped", "cid": null, "reason": "No candidates at all; Narwal self cleaning robot support is not delivered."}
+{"item_id": "ef5b3fb777c362a8", "verdict": "not_shipped", "cid": null, "reason": "No candidates at all; iRobot cloud support is not delivered."}
+{"item_id": "2ea520278009651e", "verdict": "not_shipped", "cid": null, "reason": "Entity categories for Hyperion do not add adjustable priority setting."}
+{"item_id": "bd10707128cb95c5", "verdict": "not_shipped", "cid": null, "reason": "Scene states and trigger changes do not add a SABnzbd shutdown state."}
+{"item_id": "59547163fd4ca907", "verdict": "not_shipped", "cid": null, "reason": "MusicCast entities do not allow adding Yamaha receivers explicitly by IP."}
+{"item_id": "0fc92393b014f9a6", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds missing main pollutant values to the AirVisual integration."}
+{"item_id": "a51ffacd75892f56", "verdict": "not_shipped", "cid": null, "reason": "Tuya updates add other devices but never mention Stitch by Monoprice support."}
+{"item_id": "4622f708ccd1007c", "verdict": "not_shipped", "cid": null, "reason": "ESPHome locks and MQTT changes do not add a separate MQTT lock open topic."}
+{"item_id": "e90240f29e60c747", "verdict": "not_shipped", "cid": null, "reason": "Update announcements do not make Nettigo Air Monitor update interval configurable."}
+{"item_id": "641d34abd8f079a8", "verdict": "not_shipped", "cid": null, "reason": "Single device navigation is unrelated to Tidal music playback support."}
+{"item_id": "3f70001476f5ce21", "verdict": "not_shipped", "cid": null, "reason": "UI upgrades and add-on sensors do not let users add add-ons to sidebar."}
+{"item_id": "0adfa8b41d3d2a35", "verdict": "not_shipped", "cid": null, "reason": "Camera additions and speed sliders do not add PTZ to the camera platform."}
+{"item_id": "2398df4d940516b2", "verdict": "not_shipped", "cid": null, "reason": "Tuya pet feeder, breaker and alarm support does not include Eurom humidifiers."}
+{"item_id": "3ccd1aea78400140", "verdict": "not_shipped", "cid": null, "reason": "No Netro irrigation integration among the integration improvements listed."}
+{"item_id": "6b31d5134a571c8a", "verdict": "not_shipped", "cid": null, "reason": "Statistics and area card changes do not add Alexa standard card support."}
+{"item_id": "6ee4cd91597923a1", "verdict": "not_shipped", "cid": null, "reason": "Thermostat presets and media player changes do not add music player presets."}
+{"item_id": "fc55a2f323c1e62d", "verdict": "not_shipped", "cid": null, "reason": "Device tracker handling changes do not make MQTT room a device tracker."}
+{"item_id": "166e3fa99c3879b5", "verdict": "not_shipped", "cid": null, "reason": "New media sources do not add Bluetooth or AUX input source to SoundTouch."}
+{"item_id": "e574c898becee234", "verdict": "not_shipped", "cid": null, "reason": "Device tracker handling improvements do not add Mictrack GPS tracker support."}
+{"item_id": "12e8f9c73a5008b1", "verdict": "not_shipped", "cid": null, "reason": "Area and entity card changes do not add a title to the grid card."}
+{"item_id": "dcc3559f8ebd4549", "verdict": "partial", "cid": 4, "reason": "Radio Browser covers radio streams, but not network shares or playlists as media sources."}
+{"item_id": "a7cdc120ee9a8112", "verdict": "not_shipped", "cid": null, "reason": "No candidates at all; Klik aan klik uit support is not delivered."}
+{"item_id": "9e3fb54e79c06bd8", "verdict": "not_shipped", "cid": null, "reason": "Tradfri stability and battery sensors do not add transitions and moods."}
+{"item_id": "3c31bae338c2d413", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds a consider_home entry inside known_device.yaml."}
+{"item_id": "bb61d320362d3bd2", "verdict": "partial", "cid": 1, "reason": "Generic thermostat presets extend its features, a smaller part of broad ask."}
+{"item_id": "bbdbffc31658d03d", "verdict": "not_shipped", "cid": null, "reason": "Bare LG webOS heading does not show channel list functionality was added."}
+{"item_id": "2aa13974ad3994b2", "verdict": "not_shipped", "cid": null, "reason": "UI upgrades and helpers do not add cloud support for Home Assistant."}
+{"item_id": "a4d55b93b81ae449", "verdict": "not_shipped", "cid": null, "reason": "No Homematic IP HmIP-BROLL or other Homematic IP device support among candidates."}
+{"item_id": "ec6c0738f5b4234e", "verdict": "not_shipped", "cid": null, "reason": "Energy comparison and statistics card period do not make history graph customisable."}
+{"item_id": "ab6c640404f104ab", "verdict": "not_shipped", "cid": null, "reason": "DLNA server and Z-Wave JS discovery do not add server management to start HA."}
+{"item_id": "fa613738ccc321a1", "verdict": "not_shipped", "cid": null, "reason": "Date picker and gauge segment colors are not a better color picker."}
+{"item_id": "9bae4a5894b5bd29", "verdict": "not_shipped", "cid": null, "reason": "No candidates at all; Radarr integration support is not delivered."}
+{"item_id": "88ada1b8d8d74efe", "verdict": "not_shipped", "cid": null, "reason": "Z-Wave JS server discovery does not add Harmony 890 Z-Wave integration."}
+{"item_id": "b7eb670537b2585f", "verdict": "not_shipped", "cid": null, "reason": "RTL language UI support does not add new languages to cloud TTS."}
+{"item_id": "f2f535da187a51b4", "verdict": "not_shipped", "cid": null, "reason": "No candidate allows configuring Z-Wave parameters in configuration files."}
+{"item_id": "02a7c1c4751f295e", "verdict": "not_shipped", "cid": null, "reason": "Device and integration changes do not add AirPlay support to Spotify Connect."}
+{"item_id": "0aa9998b18b21033", "verdict": "not_shipped", "cid": null, "reason": "Renaming Lovelace to dashboards does not deliver the AVV Lovelace request."}
+{"item_id": "ef1cefb8838b2ee5", "verdict": "not_shipped", "cid": null, "reason": "Apple TV tvOS 15 and app launch do not add remote long press."}
+{"item_id": "0dbe6767dd672b75", "verdict": "not_shipped", "cid": null, "reason": "Multi-entity triggers do not add multiple network adapter settings to HassOS."}
+{"item_id": "bf33e0e3263ace4c", "verdict": "not_shipped", "cid": null, "reason": "Template features elsewhere do not add value_template support to Bayesian sensor."}
+{"item_id": "b9fba37bba4c0bd5", "verdict": "not_shipped", "cid": null, "reason": "Device link navigation change does not add configurable graph grouping on History."}
+{"item_id": "28fa567b877a7ccd", "verdict": "not_shipped", "cid": null, "reason": "No candidate lets ASUSWRT sensor specify a network interface name."}
+{"item_id": "77777fdf8780c1f7", "verdict": "not_shipped", "cid": null, "reason": "No candidate turns binary lights on at end of transition time."}
+{"item_id": "048251b6097289aa", "verdict": "not_shipped", "cid": null, "reason": "Update entities and diagnostics do not warn about insecurely configured components."}
+{"item_id": "30e9f685e90e30ab", "verdict": "not_shipped", "cid": null, "reason": "Switch as X and gauge colors do not fix switch color when off."}
+{"item_id": "24cc909b41d08ccf", "verdict": "not_shipped", "cid": null, "reason": "Duration sensor device class does not let SwitchBot press duration be defined."}
+{"item_id": "f366b4b5bfd94cef", "verdict": "not_shipped", "cid": null, "reason": "Hide entities and state changes do not make state_color true by default globally."}
+{"item_id": "dcfee628100d174a", "verdict": "not_shipped", "cid": null, "reason": "Binary sensor appearance editing does not create binary sensors from device events."}
+{"item_id": "64ab0548749bc3d1", "verdict": "not_shipped", "cid": null, "reason": "Groups in the UI and Hue groups do not collapse groups on mobile."}
+{"item_id": "1110f81402b1ed9c", "verdict": "not_shipped", "cid": null, "reason": "Generic templating enhancements do not specifically add icon templating in customize."}
+{"item_id": "0e655b11b8795749", "verdict": "not_shipped", "cid": null, "reason": "Templating enhancements and LL-HLS do not add templating to the ffmpeg component."}
+{"item_id": "1f63e622d22d9f51", "verdict": "not_shipped", "cid": null, "reason": "Script features and as_timedelta do not expose as_timestamp in python_script."}
+{"item_id": "afde484601ff4fdf", "verdict": "not_shipped", "cid": null, "reason": "Local Google Assistant fulfillment is not a local default text-to-speech engine."}
+{"item_id": "e5a6f538fd282d3e", "verdict": "not_shipped", "cid": null, "reason": "Switch as X and light changes do not add Plum light switch support."}
+{"item_id": "eb77a441ba583d34", "verdict": "not_shipped", "cid": null, "reason": "Insteon control panel does not provide brighten and dim events from remotes."}
+{"item_id": "33b95b9b613d0c2d", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds an ip_ban_whitelist option to the HTTP integration."}
+{"item_id": "33ab5bbab5b928ed", "verdict": "not_shipped", "cid": null, "reason": "No MAX7219 dot matrix display integration among the candidates."}
+{"item_id": "2de41fdbfb8f96c2", "verdict": "not_shipped", "cid": null, "reason": "No candidates at all; Arilux or Smartlife component is not delivered."}

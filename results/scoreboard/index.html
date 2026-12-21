@@ -1,0 +1,193 @@
+<meta name="dash-one-writer">
+<meta name="dash-form" content="freeform">
+<style>
+.rp { max-width: 980px; font-family: var(--font-anthropic-sans); color: var(--color-fg); }
+.rp h1 { font-family: var(--font-anthropic-serif); font-weight: 400; font-size: var(--cds-font-size-title); margin: 0 0 var(--cds-gap-sm); }
+.rp h2 { font-size: var(--cds-font-size-heading); font-weight: var(--cds-font-weight-medium); margin: var(--cds-gap-xl) 0 var(--cds-gap-xs); }
+.rp .lede { font-size: var(--cds-font-size-heading); line-height: 1.45; margin: 0 0 var(--cds-gap-md); }
+.rp .lede b { font-family: var(--font-anthropic-serif); font-weight: 400; font-variant-numeric: tabular-nums; }
+.rp .muted { color: var(--color-fg-muted); font-size: var(--cds-font-size-caption); }
+.rp .card { background: var(--color-panel); border: 1px solid var(--color-border-line); border-radius: var(--cds-radius); padding: var(--cds-pad-lg); }
+.rp .row { display: flex; gap: var(--cds-gap-sm); align-items: center; flex-wrap: wrap; margin: var(--cds-gap-xs) 0 var(--cds-gap-sm); }
+.rp .bars { position: relative; min-height: 230px; }
+.rp .bars svg text { font-size: var(--cds-font-size-caption); fill: var(--cds-text-secondary); }
+.rp .bars svg text.lab { fill: var(--color-fg); }
+.rp .tip { position: absolute; pointer-events: none; background: var(--cds-surface-popover); border: 1px solid var(--cds-border); box-shadow: var(--cds-shadow-popover); border-radius: var(--cds-radius); padding: var(--cds-pad-xs) var(--cds-pad-sm); font-size: var(--cds-font-size-caption); max-width: 260px; }
+.rp .tablewrap { overflow-x: auto; }
+.rp table { border-collapse: collapse; width: 100%; font-size: var(--cds-font-size-caption); }
+.rp th, .rp td { text-align: left; padding: 6px 8px; border-bottom: 1px solid var(--color-border-line); vertical-align: top; }
+.rp td.num, .rp th.num { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.rp td.nowrap { white-space: nowrap; }
+.rp .v-Shipped { color: var(--color-ok); font-weight: var(--cds-font-weight-medium); }
+.rp .v-In-part { color: var(--color-warn); }
+.rp .v-Not-shipped { color: var(--color-fg-muted); }
+.rp details { margin-top: var(--cds-gap-xl); }
+.rp details p, .rp details li { line-height: 1.5; }
+</style>
+
+<div class="rp">
+  <h1 id="title">roadmap-predictor</h1>
+  <p class="muted" id="subtitle">Predicting what Obsidian, Bitwarden and Home Assistant ship next from what their users ask for, then checking.</p>
+
+  <p class="lede" id="takeaway" data-embeddable>From 2023 to 2026 the model's top picks shipped, in full or in part, within six months <b data-draw="m-rate" data-source="verified" data-field="progress_pct" data-where="app=All three apps&amp;method=This model">—</b>% of the time. Picking the most-requested asks managed <b data-draw="mr-rate" data-source="verified" data-field="progress_pct" data-where="app=All three apps&amp;method=Most requested, all time">—</b>%, and a random request <b data-draw="rnd-rate" data-source="verified" data-field="progress_pct" data-where="app=All three apps&amp;method=A random request">—</b>%.</p>
+
+  <section class="card" id="methods" data-embeddable>
+    <h2 id="methods-title" style="margin-top:0">How each way of picking did</h2>
+    <p class="muted">Share of picks (top 10 per app per quarter, 2023 to 2026, held out) where a blind judge found the ask shipped in full or in part within 180 days. Lines show 95% intervals; the exact-ask rate is in brackets.</p>
+    <div class="row">
+      <label class="muted" for="app-pick">App</label>
+      <select class="dash-select" id="app-pick" aria-label="App">
+        <option value="All three apps">All three apps</option>
+        <option value="Obsidian">Obsidian</option>
+        <option value="Bitwarden">Bitwarden</option>
+        <option value="Home Assistant">Home Assistant</option>
+      </select>
+    </div>
+    <div class="bars" data-draw="bars" data-source="verified"></div>
+  </section>
+
+  <h2 id="open-title">Open predictions, made Dec 21, 2026</h2>
+  <p class="muted" id="open-note">Each is the model's top 10 for the app on that day. The chance is calibrated to the judged backtest: "ships at least part of this ask by the deadline". Each record is hash-chained in the repo's ledger, so none can be edited after the fact.</p>
+  <div class="tablewrap" id="open-table" data-embeddable>
+    <table data-source="live" data-row-key="hash">
+      <thead><tr><th data-field="app">App</th><th data-field="ask">Ask</th><th class="num" data-field="probability_pct">Chance (%)</th><th class="num" data-field="exact_pct">Exact ask (%)</th><th class="num" data-field="requests">Requests</th><th data-field="deadline">Deadline</th><th data-field="status">Status</th><th data-field="hash">Hash</th></tr></thead>
+      <tbody data-draw="live-rows"></tbody>
+    </table>
+  </div>
+
+  <h2 id="calls-title">What the model called, 2023 to 2026</h2>
+  <p class="muted">Every top pick in the held-out years, with the blind judge's verdict and the release-note line it pointed to.</p>
+  <div class="row">
+    <label class="muted" for="verdict-pick">Show</label>
+    <select class="dash-select" id="verdict-pick" aria-label="Verdict">
+      <option value="hits">Shipped or in part</option>
+      <option value="all">All picks</option>
+    </select>
+    <span class="muted" data-draw="calls-count"></span>
+  </div>
+  <div class="tablewrap" id="calls-table">
+    <table data-source="picks" data-row-key="pick_id">
+      <thead><tr><th data-field="app">App</th><th data-field="predicted_on">Predicted on</th><th data-field="ask">Ask</th><th class="num" data-field="similar_requests">Requests</th><th data-field="verdict">Verdict</th><th data-field="what_shipped">What shipped</th><th data-field="shipped_on">On</th></tr></thead>
+      <tbody data-draw="calls-rows"></tbody>
+    </table>
+  </div>
+
+  <details id="method">
+    <summary>How this was tested</summary>
+    <ul>
+      <li>About 28,000 public feature requests and 10,500 release-note lines, Obsidian and Bitwarden 2020 to 2026, Home Assistant 2016 to mid-2025.</li>
+      <li>At each quarter the model sees only requests posted before that day and release notes published before it. Vote and view counts are never used, since forums show only today's totals. Titles edited after a launch ("✅", "[SOLVED]") are cleaned first.</li>
+      <li>Duplicate requests are grouped into specific asks. The model ranks asks by recent demand and closeness to what the team just shipped, trained only on quarters whose outcome window had already closed.</li>
+      <li>Settings were tuned on 2021 to 2022 and frozen before 2023.</li>
+      <li>Each pick, plus 20 random asks per quarter, went to a judge that saw only the request titles and that window's release notes, never which method picked it.</li>
+      <li>Word overlap alone would have scored the model at 50%; the judge is stricter. Fewer than 3 in 100 picks shipped exactly as asked.</li>
+    </ul>
+  </details>
+</div>
+
+<script>
+(function () {
+  const fmtDate = d3.utcFormat('%b %-d, %Y');
+  const parseDay = d3.utcParse('%Y-%m-%d');
+  const day = (s) => { const d = parseDay(String(s || '')); return d ? fmtDate(d) : String(s || ''); };
+  window.rpDay = day;
+
+  function rate(el, method) {
+    const v = dash.data('verified');
+    if (v.status !== 'ok') { el.textContent = '—'; return; }
+    const r = v.data.find((x) => x.app === 'All three apps' && x.method === method);
+    el.textContent = r ? String(Number(r.progress_pct)) : '—';
+  }
+  dash.draw('m-rate', (el) => rate(el, 'This model'));
+  dash.draw('mr-rate', (el) => rate(el, 'Most requested, all time'));
+  dash.draw('rnd-rate', (el) => rate(el, 'A random request'));
+
+  document.querySelectorAll('#app-pick').forEach((s) => s.addEventListener('change', () => dash.draw('bars')));
+  document.querySelectorAll('#verdict-pick').forEach((s) => s.addEventListener('change', () => { dash.draw('calls-rows'); dash.draw('calls-count'); }));
+
+  dash.draw('bars', (el) => {
+    const v = dash.data('verified');
+    el.replaceChildren();
+    if (v.status === 'error') { el.textContent = 'The results file could not be loaded.'; return; }
+    if (v.status !== 'ok') { el.textContent = '—'; return; }
+    const pick = document.querySelector('#app-pick');
+    const app = pick ? pick.value : 'All three apps';
+    const rows = v.data.filter((r) => r.app === app);
+    const W = Math.max(280, el.clientWidth || 600);
+    const rowH = 38, top = 6, labelW = Math.min(230, W * 0.42), right = 92;
+    const H = top + rows.length * rowH + 22;
+    const x = d3.scaleLinear().domain([0, Math.max(30, d3.max(rows, (r) => +r.ci_high_pct) || 30)]).range([labelW, W - right]);
+    const svg = d3.select(el).append('svg').attr('width', W).attr('height', H)
+      .attr('role', 'img').attr('aria-label', 'Share of picks shipped in full or in part, by way of picking, for ' + app);
+    svg.append('g').attr('transform', `translate(0,${H - 20})`).call(d3.axisBottom(x).ticks(W < 480 ? 3 : 6).tickFormat((d) => d + '%'))
+      .call((g) => g.select('.domain').style('stroke', 'var(--cds-chart-axis)'))
+      .call((g) => g.selectAll('line').style('stroke', 'var(--cds-chart-grid)'));
+    const tip = d3.select(el).append('div').attr('class', 'tip').style('display', 'none');
+    const g = svg.append('g').selectAll('g').data(rows).join('g').attr('transform', (d, i) => `translate(0,${top + i * rowH})`);
+    g.append('text').attr('class', 'lab').attr('x', 0).attr('y', rowH / 2 - 2).attr('dominant-baseline', 'middle')
+      .text((d) => d.method).each(function () {
+        const t = d3.select(this);
+        while (this.getComputedTextLength() > labelW - 10 && t.text().length > 4) t.text(t.text().slice(0, -2) + '…');
+      });
+    g.append('rect').attr('x', x(0)).attr('y', 6).attr('height', rowH - 16)
+      .attr('width', (d) => Math.max(0, x(+d.progress_pct) - x(0)))
+      .style('fill', (d) => d.method === 'This model' ? dash.colors[0] : 'var(--cds-chart-muted)');
+    g.append('line').attr('x1', (d) => x(+d.ci_low_pct)).attr('x2', (d) => x(+d.ci_high_pct))
+      .attr('y1', rowH / 2 - 2).attr('y2', rowH / 2 - 2).style('stroke', 'var(--color-fg)').style('stroke-width', 1.5);
+    g.append('text').attr('x', (d) => x(+d.ci_high_pct) + 6).attr('y', rowH / 2 - 2).attr('dominant-baseline', 'middle')
+      .text((d) => `${(+d.progress_pct).toFixed(1)}% (${(+d.exact_pct).toFixed(1)}%)`);
+    g.append('rect').attr('x', 0).attr('y', 0).attr('width', W).attr('height', rowH).style('fill', 'transparent')
+      .on('mousemove', function (ev, d) {
+        const [mx, my] = d3.pointer(ev, el);
+        tip.style('display', 'block').style('left', Math.min(mx + 12, W - 270) + 'px').style('top', (my + 12) + 'px');
+        tip.text(`${d.method}: ${(+d.progress_pct).toFixed(1)}% in full or in part (95% interval ${(+d.ci_low_pct).toFixed(1)} to ${(+d.ci_high_pct).toFixed(1)}%), ${(+d.exact_pct).toFixed(1)}% exactly as asked, out of ${d.picks} picks.`);
+      })
+      .on('mouseleave', () => tip.style('display', 'none'));
+  });
+
+  function cell(tr, text, cls) { const td = document.createElement('td'); td.textContent = text; if (cls) td.className = cls; tr.appendChild(td); return td; }
+
+  dash.draw('live-rows', (tb) => {
+    const v = dash.data('live');
+    tb.replaceChildren();
+    if (v.status !== 'ok') { const tr = document.createElement('tr'); cell(tr, v.status === 'error' ? 'The predictions file could not be loaded.' : '—').colSpan = 8; tb.appendChild(tr); return; }
+    v.data.slice().sort((a, b) => (+b.probability_pct) - (+a.probability_pct)).forEach((r) => {
+      const tr = document.createElement('tr');
+      cell(tr, r.app, 'nowrap'); cell(tr, r.ask); cell(tr, String(r.probability_pct), 'num'); cell(tr, String(r.exact_pct), 'num');
+      cell(tr, String(r.requests), 'num'); cell(tr, day(r.deadline), 'nowrap'); cell(tr, r.status); cell(tr, r.hash, 'nowrap');
+      tb.appendChild(tr);
+    });
+  });
+
+  function callRows() {
+    const v = dash.data('picks');
+    if (v.status !== 'ok') return null;
+    const pick = document.querySelector('#verdict-pick');
+    const all = pick && pick.value === 'all';
+    return v.data.filter((r) => all || r.verdict !== 'Not shipped')
+      .sort((a, b) => d3.descending(a.predicted_on, b.predicted_on) || d3.ascending(a.app, b.app));
+  }
+
+  dash.draw('calls-count', (el) => {
+    const rows = callRows();
+    const v = dash.data('picks');
+    el.textContent = rows ? `${rows.length} of ${v.data.length} picks` : '';
+  });
+
+  dash.draw('calls-rows', (tb) => {
+    const v = dash.data('picks');
+    tb.replaceChildren();
+    if (v.status !== 'ok') { const tr = document.createElement('tr'); cell(tr, v.status === 'error' ? 'The picks file could not be loaded.' : '—').colSpan = 7; tb.appendChild(tr); return; }
+    callRows().forEach((r) => {
+      const tr = document.createElement('tr');
+      tr.setAttribute('data-key', r.pick_id);
+      cell(tr, r.app, 'nowrap'); cell(tr, day(r.predicted_on), 'nowrap'); cell(tr, r.ask); cell(tr, String(r.similar_requests), 'num');
+      cell(tr, r.verdict, 'nowrap v-' + String(r.verdict).replace(/\s+/g, '-'));
+      const w = cell(tr, r.what_shipped || '');
+      if (r.judge_reason) w.title = 'Judge: ' + r.judge_reason;
+      cell(tr, r.shipped_on ? day(r.shipped_on) : '', 'nowrap');
+      tb.appendChild(tr);
+    });
+  });
+})();
+</script>

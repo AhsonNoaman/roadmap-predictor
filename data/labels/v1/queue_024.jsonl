@@ -1,0 +1,60 @@
+{"item_id": "dd88fedfda35710f", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds a share sheet extension on iOS or macOS."}
+{"item_id": "76ad957551fb7d9a", "verdict": "not_shipped", "cid": null, "reason": "No candidate uses the first line of a file as its filename or title."}
+{"item_id": "2e8ebb960ad75cea", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds arrow direction reversal in graph view or canvas."}
+{"item_id": "0e4bd1e914b0c7f0", "verdict": "not_shipped", "cid": null, "reason": "No candidate deletes notes together with their attachments or from graph view."}
+{"item_id": "4b871912b1e24f1b", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds an option to hide tags in preview or properties."}
+{"item_id": "61611cb19078bcd9", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds an option to disable hardware acceleration."}
+{"item_id": "d057a842d66e64c7", "verdict": "not_shipped", "cid": null, "reason": "No candidate makes metadata blocks or graph panes collapsed by default."}
+{"item_id": "108974cc89c2a2bc", "verdict": "not_shipped", "cid": null, "reason": "No candidate changes moving or indenting folded lines."}
+{"item_id": "b689c2250de1b6ef", "verdict": "not_shipped", "cid": null, "reason": "Only sidebar animation speed and tab fixes; no auto-hide, buttons, or reordering."}
+{"item_id": "5a2f959494d1bb80", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds quick theme switching, a theme hub, or theme failure feedback."}
+{"item_id": "a7293fb01054b05b", "verdict": "not_shipped", "cid": null, "reason": "No candidate changes Ctrl+C line copying or shows full lines in backlinks."}
+{"item_id": "e698fc917e8da613", "verdict": "not_shipped", "cid": null, "reason": "Only minor tag spellcheck and sidebar fixes; nothing makes comments, links or tags first class."}
+{"item_id": "63d1c9191244dc53", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds angle bracket syntax support for internal links."}
+{"item_id": "36e0bd3833aa37f2", "verdict": "not_shipped", "cid": null, "reason": "No candidate changes piping or adds backwards search within a note."}
+{"item_id": "0428af6b398cd572", "verdict": "not_shipped", "cid": null, "reason": "No candidate cancels automatic lists or adds actionable lists."}
+{"item_id": "756cc74eb84a35d3", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds search in settings or the requested search behaviours."}
+{"item_id": "3aef4ff571cb9627", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds PIN or biometric protection for the app or vault."}
+{"item_id": "3aad18916024fc14", "verdict": "not_shipped", "cid": null, "reason": "Sync view and log changes only; no syncing of additional file types."}
+{"item_id": "a040d339e253b37c", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds the requested reading mode features like undo or line numbers."}
+{"item_id": "3a207c97e2ea03ad", "verdict": "not_shipped", "cid": null, "reason": "Only a download attachments command; no new attachment folder options."}
+{"item_id": "9a81b5d62c26bd4e", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds multi-term searches or saving searches as tags."}
+{"item_id": "afbdb4f3721e8883", "verdict": "not_shipped", "cid": null, "reason": "Keyboard suggestions for inputs do not set outline or default input modes."}
+{"item_id": "a3f0ecfa21e0827d", "verdict": "not_shipped", "cid": null, "reason": "Property menu and sort tweaks only; no tab navigation, file.name, or property pages."}
+{"item_id": "e2a8e6f4ac245c9f", "verdict": "not_shipped", "cid": null, "reason": "Sync view changes only; no WebDAV, wifi-only, polling fallback, or blocking sync."}
+{"item_id": "1651180246349b86", "verdict": "not_shipped", "cid": null, "reason": "Quick switcher only got URL rendering tweaks; no accent, alias, or sorting features."}
+{"item_id": "6ffce8a01721fd08", "verdict": "partial", "cid": 1, "reason": "Recently used commands at top is related to, but not, favorites or aliases."}
+{"item_id": "e59163c408cada4f", "verdict": "shipped", "cid": 1, "reason": "New Insert footnote command provides a bindable shortcut for adding footnotes."}
+{"item_id": "2445e54cbafcecfb", "verdict": "not_shipped", "cid": null, "reason": "Generic bug fix roll-ups do not address the specific reported bugs."}
+{"item_id": "edab3d46c207d12d", "verdict": "not_shipped", "cid": null, "reason": "Only an Open in live site command; no Publish hackability, intranet, or canvas."}
+{"item_id": "9e8561bbb0ea2d4c", "verdict": "shipped", "cid": 6, "reason": "Clicking inside a page preview now lets you edit it, delivering hover preview editing."}
+{"item_id": "10c9bcfd53c908c4", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds table pagination, filtering, or checkboxes."}
+{"item_id": "081e77aafc49436a", "verdict": "not_shipped", "cid": null, "reason": "Only improved connect screen and warnings; no deleting, renaming or buying remote vaults."}
+{"item_id": "e4f761d85e4bba44", "verdict": "not_shipped", "cid": null, "reason": "No candidate changes graph view layout, minimap, or UI."}
+{"item_id": "c570f11b4152956d", "verdict": "not_shipped", "cid": null, "reason": "HTML media rendering does not deliver header formats, inline footnotes, or Dataview in Live Preview."}
+{"item_id": "aafe9a653e6d6494", "verdict": "not_shipped", "cid": null, "reason": "Empty canvas group labels do not add magnification, font size, or nested editing."}
+{"item_id": "dec3c767e801d323", "verdict": "not_shipped", "cid": null, "reason": "No candidate touches PDF printing, export outlines, or page order."}
+{"item_id": "265b9046a09bec4b", "verdict": "not_shipped", "cid": null, "reason": "Tags view search filter does not add cascading tags or tag variations."}
+{"item_id": "5a6c48e3d108d078", "verdict": "not_shipped", "cid": null, "reason": "No candidate groups, sorts, or otherwise improves unlinked mentions in any way."}
+{"item_id": "7896fb51281054a6", "verdict": "not_shipped", "cid": null, "reason": "Footnote command and palette tweaks do not add the requested keyboard shortcuts."}
+{"item_id": "6450544a0fceb6a1", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds passcode, HarmonyOS, vibration toggle, or mobile folder handling."}
+{"item_id": "5e7f4197e9e87386", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds Windows taskbar jump lists or vault pinning."}
+{"item_id": "db15ef833e45ddf2", "verdict": "not_shipped", "cid": null, "reason": "Vague URI improvements do not address block reference URIs or background launching."}
+{"item_id": "f33c2a646a4b68af", "verdict": "shipped", "cid": 1, "reason": "Close all other tabs command no longer closes pinned tabs, exactly the ask."}
+{"item_id": "3244462a180711a0", "verdict": "not_shipped", "cid": null, "reason": "Creating a folder from selected items is not a hotkey, alias, or link-based folder creation."}
+{"item_id": "9e8426fbeb384321", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds moment.js locales or a British English spellcheck locale."}
+{"item_id": "dbab7a6c9172f188", "verdict": "partial", "cid": 1, "reason": "Status bar now matches app background, related to Android status bar transparency, not reordering."}
+{"item_id": "d8ec9969150403f7", "verdict": "not_shipped", "cid": null, "reason": "Numbered list renumbering changes do not address bullet list behaviour or styling."}
+{"item_id": "7917f422321f475c", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds a share sheet extension on iOS or macOS."}
+{"item_id": "80119c91ea92d619", "verdict": "not_shipped", "cid": null, "reason": "Daily note URI action does not add canvas daily notes, extra folders, or subfolders."}
+{"item_id": "680f41942612efb0", "verdict": "not_shipped", "cid": null, "reason": "Folder file counts are not word or line counts."}
+{"item_id": "e55e45ba32712ba1", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds custom paragraph spacing or paragraph break options."}
+{"item_id": "2e68bdeb5910f099", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds media time offset links or ISO time offset parsing."}
+{"item_id": "101987dcf8eb5398", "verdict": "not_shipped", "cid": null, "reason": "No candidate creates links via right-click or through the graph."}
+{"item_id": "5ba5e841c12bfb26", "verdict": "not_shipped", "cid": null, "reason": "No candidate improves Chinese input method handling or bracket conversion."}
+{"item_id": "ec0ed68efebfa83b", "verdict": "not_shipped", "cid": null, "reason": "No candidate links title headers to note names or adds header search categories."}
+{"item_id": "92a38f8fcc4f169e", "verdict": "partial", "cid": 1, "reason": "Android can now use an existing folder as vault, a smaller step toward external storage."}
+{"item_id": "46c2afd99b66aa7d", "verdict": "not_shipped", "cid": null, "reason": "Canvas mounting and performance changes do not add note composer or card merging."}
+{"item_id": "ce6b22a635ebb3f6", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds native flashcards, spaced repetition, or active recall features."}
+{"item_id": "d1c7ab5bb7c2f746", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds inline code language highlighting, code files, or copying inline code."}
+{"item_id": "078278639814aedc", "verdict": "not_shipped", "cid": null, "reason": "Tab switcher and sidebar tweaks do not add tabs to mobile sidebars."}

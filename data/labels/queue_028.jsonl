@@ -1,0 +1,60 @@
+{"item_id": "47244388d203f0e5", "verdict": "partial", "cid": 2, "reason": "Close current tab now unpins pinned tabs, related protection but not close other tabs sparing pinned."}
+{"item_id": "451f0d599b92945b", "verdict": "not_shipped", "cid": null, "reason": "Page preview additions do not add animation to page previews."}
+{"item_id": "d621b8946698487f", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds a toggle to disable drag and drop on mobile."}
+{"item_id": "f55740ae53b5f55d", "verdict": "not_shipped", "cid": null, "reason": "No candidate changes unlinked mentions behavior, grouping or clickability."}
+{"item_id": "95d1ce20051a8658", "verdict": "not_shipped", "cid": null, "reason": "Template sorting by path does not add MediaWiki-style transclusion templates."}
+{"item_id": "679b533377e72f6b", "verdict": "not_shipped", "cid": null, "reason": "Outline auto-scroll option does not render mermaid diagrams in the outline."}
+{"item_id": "38983865bb969733", "verdict": "not_shipped", "cid": null, "reason": "New context menu items do not add pane integration options to right-click menus."}
+{"item_id": "bcd32245d6e6fc1c", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds highlight pipelink or other highlight features."}
+{"item_id": "e47c165687d45ccc", "verdict": "not_shipped", "cid": null, "reason": "Keyboard focus on export button does not add new PDF export capability."}
+{"item_id": "b246bb66af99439d", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds vim key-binding configuration in Settings."}
+{"item_id": "8cb9a24d931da61f", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds a hotkey to change font size."}
+{"item_id": "83eed5b2c357429d", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds OpenQASM or other new language syntax highlighting."}
+{"item_id": "ba2ba838b6245b47", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds other app icon choices for Obsidian."}
+{"item_id": "56244670dad5e899", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds a paragraph paraphrase or rewording feature."}
+{"item_id": "cabf0002cc1c66b8", "verdict": "partial", "cid": 9, "reason": "Outline auto-scroll syncs with document position, but scroll position is not remembered across reopenings."}
+{"item_id": "b4d5b0883a17918b", "verdict": "not_shipped", "cid": null, "reason": "iCloud config sync change does not let iOS open an existing iCloud vault."}
+{"item_id": "f8438e0078313c1a", "verdict": "not_shipped", "cid": null, "reason": "Ribbon setting storage change does not allow rearranging or hiding mobile ribbon items."}
+{"item_id": "8ffcb67659115381", "verdict": "partial", "cid": 2, "reason": "Developers can bypass Web viewer to default browser, but webcam and microphone support not added."}
+{"item_id": "6c4acc1e90c8a5cd", "verdict": "not_shipped", "cid": null, "reason": "Mermaid version upgrades do not add alias links inside mermaid diagrams."}
+{"item_id": "036c6971614cbff9", "verdict": "not_shipped", "cid": null, "reason": "No candidate changes iOS status bar tap to scroll the sidebar to top."}
+{"item_id": "f302e936f4d0e691", "verdict": "partial", "cid": 1, "reason": "Mermaid was upgraded to newer version, but Mermaid updates were not separated from Obsidian releases."}
+{"item_id": "62ad3d5d5c209eb7", "verdict": "partial", "cid": 1, "reason": "Callout context menu gains remove-callout option, but editor context menu on callouts not clearly added."}
+{"item_id": "82348a414af2b95e", "verdict": "not_shipped", "cid": null, "reason": "Vague atomic additions ask; no candidate delivers anything matching it."}
+{"item_id": "2e2b2e83d8c3393d", "verdict": "not_shipped", "cid": null, "reason": "No candidate lets Obsidian Publish present daily notes as a blog."}
+{"item_id": "abc82238fe498c6e", "verdict": "not_shipped", "cid": null, "reason": "Electron version updates do not submit Obsidian to the Electron apps listing."}
+{"item_id": "ea58f36137fa5b3f", "verdict": "not_shipped", "cid": null, "reason": "No candidate fixes Hook links breaking when a file is renamed."}
+{"item_id": "fc9dbce5500f5d41", "verdict": "not_shipped", "cid": null, "reason": "No candidate previews Canvas node placement during creation."}
+{"item_id": "ee24cee7c3802a97", "verdict": "not_shipped", "cid": null, "reason": "No candidate prevents hyphenated tags from splitting across line wraps."}
+{"item_id": "7274bdc6e1b41d8d", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds citations, Pandoc citekeys or bibliography support."}
+{"item_id": "b71e7fb6c6aa9798", "verdict": "not_shipped", "cid": null, "reason": "No candidate makes folded and unfolded markers more visually distinct."}
+{"item_id": "bfb4e2dc773d9bdf", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds alt-click on file links to open system explorer."}
+{"item_id": "89b82236d247725c", "verdict": "not_shipped", "cid": null, "reason": "No candidate keeps live preview active while editing a callout."}
+{"item_id": "75a413853d14368c", "verdict": "not_shipped", "cid": null, "reason": "Generic release notes do not add OS-like file exploration mode with keyboard functionality."}
+{"item_id": "ba566fbc66140dc2", "verdict": "not_shipped", "cid": null, "reason": "No candidate jumps to the currently selected slide in presentation mode."}
+{"item_id": "634714200a209a4d", "verdict": "not_shipped", "cid": null, "reason": "No candidates listed; nothing keeps graph physics running continuously."}
+{"item_id": "63876f2560d0810f", "verdict": "not_shipped", "cid": null, "reason": "Vague request about saving status; settings storage changes do not clearly deliver it."}
+{"item_id": "55cfc65afce1628e", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds Pandoc or LaTeX customization for preview or PDF output."}
+{"item_id": "8cb5c092b939b73e", "verdict": "not_shipped", "cid": null, "reason": "Displaying block IDs in links does not make them clickable to search block refs."}
+{"item_id": "cbdbd50d20d95544", "verdict": "not_shipped", "cid": null, "reason": "No candidate makes debug startup time a per-vault setting."}
+{"item_id": "f69c6acaea4d2c24", "verdict": "not_shipped", "cid": null, "reason": "New file.embeds property does not make embeds searchable in find in file."}
+{"item_id": "9cc0cd64af28de88", "verdict": "not_shipped", "cid": null, "reason": "No candidate changes tab focus behavior when deleting a note."}
+{"item_id": "df4358f3f66ef196", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds scrolling through images or path scrolling."}
+{"item_id": "d4e7e44056c52944", "verdict": "not_shipped", "cid": null, "reason": "List numbering fixes do not add Notion-style toggle lists."}
+{"item_id": "fc3ae7fd950499f4", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds a view displaying all links in the vault."}
+{"item_id": "18f4ab2be5c3c0e7", "verdict": "not_shipped", "cid": null, "reason": "No candidate converts real-time handwriting notes into typed text."}
+{"item_id": "5bf2ef8787fb7033", "verdict": "partial", "cid": 6, "reason": "Link context menu gains copy path options, close to but not exactly a copy-link command."}
+{"item_id": "4f0840b618966ea4", "verdict": "not_shipped", "cid": null, "reason": "File Explorer context menu and navigation changes do not add a toggle for it."}
+{"item_id": "e43659d7cce26967", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds a user-created site blocklist to Web Viewer."}
+{"item_id": "3e57029c16130ce6", "verdict": "not_shipped", "cid": null, "reason": "Fuzzy search in settings does not make quick switcher accent-insensitive."}
+{"item_id": "75e48ae4150f7298", "verdict": "not_shipped", "cid": null, "reason": "Other context menu additions do not show editor menu when right-clicking callouts."}
+{"item_id": "4197bb7e31398c0a", "verdict": "not_shipped", "cid": null, "reason": "No candidate lets users type arguments to commands in command palette."}
+{"item_id": "a6f301de1e5e4c3a", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds MediaWiki-style transclusion templates or nested templates."}
+{"item_id": "f39d50f4d9f473cc", "verdict": "not_shipped", "cid": null, "reason": "Base table sort changes do not add per-folder sort settings in file explorer."}
+{"item_id": "bce1c0c619fd4378", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds Select All to the editor right-click menu."}
+{"item_id": "8ab059dedc97ec45", "verdict": "partial", "cid": 3, "reason": "Ctrl plus arrow keys navigates and opens files, partly covering File Explorer navigation hotkeys."}
+{"item_id": "470eafefe62dc876", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds a toggle to disable drag and drop on mobile."}
+{"item_id": "b921f2707f86377d", "verdict": "not_shipped", "cid": null, "reason": "No candidate changes unlinked mentions behavior or grouping."}
+{"item_id": "d8634a2fc5bf517b", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds highlight pipelink or other highlight features."}
+{"item_id": "e9b14d3be865c619", "verdict": "not_shipped", "cid": null, "reason": "No candidate renders mermaid diagrams within the outline pane."}
+{"item_id": "6a938c3163f870eb", "verdict": "not_shipped", "cid": null, "reason": "Keyboard focus on export button does not add new PDF export capability."}

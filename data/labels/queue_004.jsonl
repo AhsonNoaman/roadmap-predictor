@@ -1,0 +1,53 @@
+{"item_id": "d134250074521a8f", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds web vault session timeout or lock options."}
+{"item_id": "bd1b430e30144816", "verdict": "partial", "cid": 1, "reason": "Password-protected exports address the passphrase part, but no time-based export delay."}
+{"item_id": "fb22d2071e548e1a", "verdict": "not_shipped", "cid": null, "reason": "Settings reorganization does not change the extension tabs row."}
+{"item_id": "43ee52ee4f89bab4", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds MSP-friendly context choices to browser extensions."}
+{"item_id": "85cf444783564771", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds sections or field groups within vault entries."}
+{"item_id": "1e2974e9f28aca5d", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds Send templates or default settings."}
+{"item_id": "9f20e8f1273736c5", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds JSON backups inside the client."}
+{"item_id": "bfff3e4139479071", "verdict": "not_shipped", "cid": null, "reason": "No candidate lets users change default URI field names."}
+{"item_id": "26c2a1ab6ebc8bc0", "verdict": "not_shipped", "cid": null, "reason": "Self-hosted updates cover passkeys and Kubernetes, not IPv6 support."}
+{"item_id": "e7551d60c63adcda", "verdict": "not_shipped", "cid": null, "reason": "Deleting stored passkeys is not easier deletion of vault items."}
+{"item_id": "ede0a952654bbf20", "verdict": "not_shipped", "cid": null, "reason": "Web app redesign does not mention internationalizing the web vault."}
+{"item_id": "d2df9a42cc4fcd28", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds a PIN field to card items."}
+{"item_id": "c7f11fb3b8e75d99", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds SSH key authentication for the CLI."}
+{"item_id": "8843f3c42f0988a8", "verdict": "not_shipped", "cid": null, "reason": "Import quantity increase is not a larger maximum attachment size."}
+{"item_id": "f36c850995b4e989", "verdict": "not_shipped", "cid": null, "reason": "No candidate makes logging out harder or adds confirmation."}
+{"item_id": "191f6d51064a63af", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds a login prompt from the browser extension."}
+{"item_id": "506333f3937a3a64", "verdict": "not_shipped", "cid": null, "reason": "Passkey changes shown do not skip the choose-a-passkey selection prompt."}
+{"item_id": "6ce1f1356d4d2593", "verdict": "not_shipped", "cid": null, "reason": "Member access report is an enterprise admin report, not managers viewing group members."}
+{"item_id": "6cddbf28a629b2f2", "verdict": "not_shipped", "cid": null, "reason": "Self-hosted updates cover collections and device approval, not IPv6 support."}
+{"item_id": "e415d4042f12e6ca", "verdict": "shipped", "cid": 1, "reason": "Splunk Cloud and Rapid7 integrations forward Bitwarden event logs to external systems."}
+{"item_id": "e4596ff8ea29ca46", "verdict": "not_shipped", "cid": null, "reason": "Listed integrations are Splunk, Rapid7, Secrets Manager; none is OnlyKey."}
+{"item_id": "f3610d94e5a8b3bf", "verdict": "not_shipped", "cid": null, "reason": "No candidate records which user changed a password in history."}
+{"item_id": "3242a1a09ad60079", "verdict": "not_shipped", "cid": null, "reason": "API changes shown do not add BiometricPrompt API support."}
+{"item_id": "736b5c8c5bcf4497", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds WQHD+ high-resolution display support to the clients."}
+{"item_id": "8138bb31ea82e731", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds new color themes such as Dracula or Catppuccin."}
+{"item_id": "df5062f1dd3d0e98", "verdict": "not_shipped", "cid": null, "reason": "No candidate makes the save-login bar less intrusive."}
+{"item_id": "b6ed43a2563f1249", "verdict": "partial", "cid": 5, "reason": "Password-protected encrypted exports added, but not GPG-encrypted exports specifically."}
+{"item_id": "072680117b456ea6", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds sorting the item list by newest."}
+{"item_id": "1724c150421b2ba2", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds or changes secure notes; listed changes are extension and export."}
+{"item_id": "54d728a6280cadfb", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds a Qupzilla/Falkon browser plugin for Bitwarden."}
+{"item_id": "c0204368e057a672", "verdict": "not_shipped", "cid": null, "reason": "Card/identity autofill methods do not add pinpoint-form or add-form features."}
+{"item_id": "cae6c0adb093f86a", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds more vault timeout options such as hours or seconds."}
+{"item_id": "ab78ae6dfd426719", "verdict": "not_shipped", "cid": null, "reason": "No candidate lets users change the default URI match detection."}
+{"item_id": "8916ea34f6aab746", "verdict": "not_shipped", "cid": null, "reason": "Custom role permissions via API are not custom field options for items."}
+{"item_id": "13868237f401ec95", "verdict": "not_shipped", "cid": null, "reason": "No candidate brings vault health reports to all apps."}
+{"item_id": "971c45ff53616da0", "verdict": "not_shipped", "cid": null, "reason": "No candidates were listed; nothing adds non-scripted deployment options."}
+{"item_id": "9611e794444c9c67", "verdict": "not_shipped", "cid": null, "reason": "CLI changes are Docker image and bulk approvals, not human-friendly output."}
+{"item_id": "7b021135a0d8538e", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds master-password-less sign in by scanning a QR code."}
+{"item_id": "97b41dd04918eccd", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds or extends context menu functionality."}
+{"item_id": "fbe3e55b80eeaf70", "verdict": "not_shipped", "cid": null, "reason": "SIEM integrations do not relabel unknown actor as SCIM in event logs."}
+{"item_id": "12bb636fad391746", "verdict": "not_shipped", "cid": null, "reason": "No candidate fixes auto-sync; listed changes are new autofill methods."}
+{"item_id": "0cbb951868b0da02", "verdict": "not_shipped", "cid": null, "reason": "Card/identity keyboard shortcuts do not make search launchable by keyboard."}
+{"item_id": "1ea3482412b89a97", "verdict": "shipped", "cid": 1, "reason": "Items can now be bulk assigned to an organization's collections, the former move-to-organization."}
+{"item_id": "f71c7ae111f5622a", "verdict": "not_shipped", "cid": null, "reason": "No candidate lets users choose any vault item when autofilling."}
+{"item_id": "e440c9aeea486dcf", "verdict": "not_shipped", "cid": null, "reason": "Fixed shortcuts for card/identity autofill are not configurable keyboard shortcuts."}
+{"item_id": "2fad9ff1819379f9", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds tree display of collections across multiple organizations."}
+{"item_id": "3fa9ccac26c09be5", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds autocomplete of username and password inputs."}
+{"item_id": "f9c21e64cbc0ebf6", "verdict": "not_shipped", "cid": null, "reason": "No candidate requires master password or security key re-prompt for chosen entries."}
+{"item_id": "85a6fc23b06f674b", "verdict": "not_shipped", "cid": null, "reason": "Secrets Manager CLI Docker image is not Docker swarm/compose support for server."}
+{"item_id": "591777a214264b17", "verdict": "not_shipped", "cid": null, "reason": "No candidates were listed; nothing changes the red and blue lock icon colors."}
+{"item_id": "a145b4db9439564f", "verdict": "not_shipped", "cid": null, "reason": "No candidates were listed; nothing adds KeePassXC-style custom item icons."}
+{"item_id": "2a3e002507f5af1f", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds location-based vault locking or new locking options."}
+{"item_id": "ede91a3ec79ed5fa", "verdict": "not_shipped", "cid": null, "reason": "Provider billing change does not let users remove stored credit card info."}

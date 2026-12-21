@@ -1,0 +1,59 @@
+{"item_id": "11264ee5fc7028ee", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds automatic login; changes cover SIEM, quick copy, SSH autofill."}
+{"item_id": "d698892e36f8b624", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds a change-password option in the extension menu."}
+{"item_id": "4272b6ffe1c417ff", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds arrow-key navigation of filtered results in the extension."}
+{"item_id": "f167465a0746878e", "verdict": "not_shipped", "cid": null, "reason": "Action bar assigns items to collections but nothing displays an item's assigned collections."}
+{"item_id": "dc02eb5acf48b5b4", "verdict": "not_shipped", "cid": null, "reason": "SCIM staging delays invitations; nothing lets admins skip email verification."}
+{"item_id": "852c9731a8b3170e", "verdict": "not_shipped", "cid": null, "reason": "Faster backups is not a cloud backup feature; no candidate delivers it."}
+{"item_id": "50e3cadc92986e20", "verdict": "not_shipped", "cid": null, "reason": "Other Bluetooth integrations shipped, none for the Projecta PM300-BT device."}
+{"item_id": "1f0126c7986a44f4", "verdict": "not_shipped", "cid": null, "reason": "Request is a support question about ISY errors; no candidate addresses ISY."}
+{"item_id": "7fc3d356184edf1b", "verdict": "not_shipped", "cid": null, "reason": "No candidate changes the min/max sensor; grouping sensors line is unclear."}
+{"item_id": "16100cee34696a52", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds Bluetooth speaker support; only other Bluetooth device integrations."}
+{"item_id": "27225f2e6b2901d6", "verdict": "not_shipped", "cid": null, "reason": "No CardDAV calendar support; calendar event creation service does not deliver it."}
+{"item_id": "2f5b9bb4efd97ee9", "verdict": "not_shipped", "cid": null, "reason": "New BLE integrations are Mopeka, LD2410, not Grundfos or other requested lamps."}
+{"item_id": "7030725078bf7211", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds Bluetooth proxy support on ESP8266."}
+{"item_id": "b3584e03930e2661", "verdict": "partial", "cid": 2, "reason": "Vague Shelly request; candidates add new Shelly device support, not the specific asks."}
+{"item_id": "f42f1ce18ed3a48a", "verdict": "not_shipped", "cid": null, "reason": "Nothing exposes which Bluetooth proxy an iBeacon is connected to."}
+{"item_id": "b5fe09e7357c6666", "verdict": "not_shipped", "cid": null, "reason": "No NOT condition added; only templates in state condition for parameter."}
+{"item_id": "7999586a96b2cace", "verdict": "not_shipped", "cid": null, "reason": "No Homematic IP device support appears among the candidates."}
+{"item_id": "026957f0c74a55e2", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds a configurable scan_interval above 60 seconds for sensors."}
+{"item_id": "0ac219c5752b5d73", "verdict": "not_shipped", "cid": null, "reason": "Lock support added for SwitchBot, Matter, Dormakaba, not Loqed."}
+{"item_id": "91aa8d692b6cf6e9", "verdict": "not_shipped", "cid": null, "reason": "No scene-related feature such as scene suggestions or states shipped."}
+{"item_id": "6d717911ebe9f2aa", "verdict": "not_shipped", "cid": null, "reason": "No Airmega or other air purifier integration among candidates."}
+{"item_id": "ff5dadc93f24e3b9", "verdict": "partial", "cid": 1, "reason": "Shopping list gained a sort service; a narrow part of a vague enhancement ask."}
+{"item_id": "281327cdba8cd795", "verdict": "not_shipped", "cid": null, "reason": "No Tuya component additions appear among the candidates."}
+{"item_id": "241bf323e0208ddb", "verdict": "not_shipped", "cid": null, "reason": "No Nabu Casa configuration backup feature among candidates."}
+{"item_id": "216648e60882ea5d", "verdict": "partial", "cid": 1, "reason": "Calendar event creation service is a related enhancement, not full local calendar asks."}
+{"item_id": "611475a5f67efbbd", "verdict": "not_shipped", "cid": null, "reason": "Tile card got new features generically; no media player tile feature stated."}
+{"item_id": "5666fed819db88af", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds a polling-rate option to the FRITZ!Box Tools integration."}
+{"item_id": "84094614e6aeccc6", "verdict": "not_shipped", "cid": null, "reason": "No Laundrify energy or power consumption support among candidates."}
+{"item_id": "ed5f469699de3099", "verdict": "not_shipped", "cid": null, "reason": "Android TV Remote integration is not the Home Assistant Android app request."}
+{"item_id": "b77030893c4a6586", "verdict": "not_shipped", "cid": null, "reason": "No folders for organizing automations; only new create-automation dialog."}
+{"item_id": "9404e104d429529b", "verdict": "not_shipped", "cid": null, "reason": "Nothing makes script.turn_on usable in the visual editor."}
+{"item_id": "ed929c97bbf44448", "verdict": "not_shipped", "cid": null, "reason": "No Google Sheets integration; only other Google services shipped."}
+{"item_id": "38a394ca4c8c29dc", "verdict": "not_shipped", "cid": null, "reason": "No Volvo On Call changes appear among candidates."}
+{"item_id": "f5741f20a3cd5023", "verdict": "not_shipped", "cid": null, "reason": "No Bose SoundTouch library update or feature among candidates."}
+{"item_id": "7af4f5e39fc99b57", "verdict": "not_shipped", "cid": null, "reason": "No schedule helper or schedule-based automation improvements shipped."}
+{"item_id": "93d525f614e7dcdc", "verdict": "not_shipped", "cid": null, "reason": "No Rhasspy integration or collaboration appears among the candidate release lines."}
+{"item_id": "4296246b19df9bae", "verdict": "partial", "cid": 1, "reason": "Google Assistant SDK integration relates to Google Home but is not a Home API."}
+{"item_id": "9c05e03a01b71552", "verdict": "shipped", "cid": 2, "reason": "Release notes show Matter integration progress and device support in Home Assistant."}
+{"item_id": "6a7d1a5c110ecd0f", "verdict": "not_shipped", "cid": null, "reason": "Statistic graph legend hiding does not add statistics card for increasing sensors."}
+{"item_id": "09614dae10c6792a", "verdict": "not_shipped", "cid": null, "reason": "Unit changes for energy and power sensors; no therms gas unit."}
+{"item_id": "31c03d99fb3924db", "verdict": "not_shipped", "cid": null, "reason": "No Broadlink MP1 seconds timer or switch support shipped."}
+{"item_id": "25d737c81f012e99", "verdict": "not_shipped", "cid": null, "reason": "No Jewish calendar changes; generic calendar extensions are unrelated."}
+{"item_id": "4edde8593e9cd8ff", "verdict": "not_shipped", "cid": null, "reason": "No HSB color setting for lights; only favorite colors and white mode."}
+{"item_id": "dfd9ad56b6d825e0", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds a triggered_by attribute to switch entities for automations."}
+{"item_id": "faad48a0e5bfd919", "verdict": "not_shipped", "cid": null, "reason": "No !include directive support in the UI editor."}
+{"item_id": "0cc94dbcff560a04", "verdict": "not_shipped", "cid": null, "reason": "No option to hide a dashboard header among candidates."}
+{"item_id": "89379acefb21ac1d", "verdict": "not_shipped", "cid": null, "reason": "No candidate release lines were provided, so two-factor auth is not delivered."}
+{"item_id": "4642a32ce5639f8f", "verdict": "not_shipped", "cid": null, "reason": "No Recurrent Auto integration appears; candidates cover lights, backups and Google services."}
+{"item_id": "3062934734e59f18", "verdict": "not_shipped", "cid": null, "reason": "State-based color theming is not a state_icon option for Lovelace."}
+{"item_id": "0610e6b85a300747", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds deCONZ DDF file management through Home Assistant configuration."}
+{"item_id": "793db70791b3eebc", "verdict": "partial", "cid": 1, "reason": "New data size device class relates to file size display, not the sensor itself."}
+{"item_id": "bee82690c6d95bba", "verdict": "not_shipped", "cid": null, "reason": "Streaming history does not let users turn off Nest camera streaming."}
+{"item_id": "0ec8b9241a319575", "verdict": "not_shipped", "cid": null, "reason": "No filter integration option to ignore values and keep previous."}
+{"item_id": "ec436cec9cd83436", "verdict": "not_shipped", "cid": null, "reason": "Reolink binary sensors are integration-specific, not a generic option instead of events."}
+{"item_id": "4673202d126b539c", "verdict": "not_shipped", "cid": null, "reason": "No candidates; Mosaic Palette and Canva hub component not delivered."}
+{"item_id": "473c6bbc9652d531", "verdict": "not_shipped", "cid": null, "reason": "Nothing among the candidates addresses initial WiFi setup and access for devices."}
+{"item_id": "3a7ca920f47b8c24", "verdict": "not_shipped", "cid": null, "reason": "No ZoneMinder switch, streaming, or authentication updates shipped."}
+{"item_id": "cc17ff4454b4a554", "verdict": "not_shipped", "cid": null, "reason": "No Transmission error torrents sensor appears among the three candidate lines."}
+{"item_id": "283af60b2202edbf", "verdict": "not_shipped", "cid": null, "reason": "No gauge card changes such as tappable gauge among candidates."}

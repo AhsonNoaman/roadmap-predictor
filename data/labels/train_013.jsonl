@@ -1,0 +1,60 @@
+{"item_id": "623154fc9a1ece9c", "verdict": "not_shipped", "cid": null, "reason": "No SimpliSafe temperature or related temperature sensors from other titles delivered."}
+{"item_id": "0f37d9487fe0d8ff", "verdict": "not_shipped", "cid": null, "reason": "Xiaomi Miio humidifier and fan updates, but no dmaker.airfresh.t2017 support."}
+{"item_id": "ae699c6a3c33cb86", "verdict": "not_shipped", "cid": null, "reason": "MusicCast media browser support, not media browser as a standalone integration."}
+{"item_id": "ce8fe9a99294f1d7", "verdict": "not_shipped", "cid": null, "reason": "No Velbus integration support in the automation-related candidates."}
+{"item_id": "68c68a86db931c46", "verdict": "not_shipped", "cid": null, "reason": "No automation evaluation feature; only debugging traces and HomeKit forwarding."}
+{"item_id": "f93d6d156c60303c", "verdict": "not_shipped", "cid": null, "reason": "No self-destructing or run-once automations appear among the candidate lines."}
+{"item_id": "b0aa8f1a85252c60", "verdict": "not_shipped", "cid": null, "reason": "No when-and-then automation syntax; candidates are traces and UI setup changes."}
+{"item_id": "bba35dda777bfe45", "verdict": "not_shipped", "cid": null, "reason": "Honeywell Total Connect Comfort is a different service, not Lyric support."}
+{"item_id": "0ad9e213862d0d68", "verdict": "not_shipped", "cid": null, "reason": "VeSync adds an air purifier only; no Etekcity bulbs or scale."}
+{"item_id": "c83d788287b54d5e", "verdict": "not_shipped", "cid": null, "reason": "No Pentair Intelliconnect or ScreenLogic integration among candidates."}
+{"item_id": "cb72e33194338ce4", "verdict": "not_shipped", "cid": null, "reason": "Template functions added, but nothing enhances trigger-based template sensors."}
+{"item_id": "a5799cad181e96e1", "verdict": "partial", "cid": 3, "reason": "Xiaomi and Google Assistant fan percentage speeds partly cover numeric fan speeds."}
+{"item_id": "61155ca0ad7e89fd", "verdict": "not_shipped", "cid": null, "reason": "Blueprint scripts added, but no list or dictionary blueprint selectors."}
+{"item_id": "e9c782aa42fb47fa", "verdict": "not_shipped", "cid": null, "reason": "No universal media player changes; only media player groups and VLC."}
+{"item_id": "0e37d101071cd9ce", "verdict": "not_shipped", "cid": null, "reason": "Long-term statistics features, not more analytics for the analytics portal."}
+{"item_id": "4060d824e2b1b968", "verdict": "not_shipped", "cid": null, "reason": "No Lutron Caseta device, outdoor switch or Pico remote support."}
+{"item_id": "83cce6df6da04492", "verdict": "not_shipped", "cid": null, "reason": "Blueprint scripts exist but no automation, script and scene marketplace."}
+{"item_id": "a02d0ec10c9a9068", "verdict": "not_shipped", "cid": null, "reason": "No Worx, Kress, Landxcape or Bosch Indego lawn mower support."}
+{"item_id": "1f2d7f9930ace4f6", "verdict": "not_shipped", "cid": null, "reason": "No dicts and lists in python_script nor other python script items."}
+{"item_id": "43127c1f473d028b", "verdict": "not_shipped", "cid": null, "reason": "No lightning strike detection or tracker among candidates."}
+{"item_id": "71342d1c2ce42469", "verdict": "not_shipped", "cid": null, "reason": "Template function additions; no automation builder ELSE or sandbox improvements."}
+{"item_id": "d6a6a79a26e73c15", "verdict": "not_shipped", "cid": null, "reason": "No Samsung TV model support appears among the candidates."}
+{"item_id": "0c026f7e1260bd98", "verdict": "not_shipped", "cid": null, "reason": "No option for log views to auto-refresh appears among the candidate lines."}
+{"item_id": "0dea1c169ae385e4", "verdict": "not_shipped", "cid": null, "reason": "deCONZ gains siren, not a tamper binary sensor; nothing for ZHA tamper."}
+{"item_id": "2a61ff45d30ce6ab", "verdict": "not_shipped", "cid": null, "reason": "No state_with_unit trigger variable or unit option changes requested."}
+{"item_id": "3a98d88e9b02e42f", "verdict": "not_shipped", "cid": null, "reason": "No real-time, interactive or trend charts among the candidates."}
+{"item_id": "9c4813c443017af9", "verdict": "not_shipped", "cid": null, "reason": "Nest battery cameras added, not Nest Protect smoke alarms."}
+{"item_id": "6a1b32536328410a", "verdict": "not_shipped", "cid": null, "reason": "Number slider display, no leading zero or plus/minus input_number mode."}
+{"item_id": "720153425ced1bc7", "verdict": "not_shipped", "cid": null, "reason": "No dedicated remote automation feature; Sony remote entity is unrelated."}
+{"item_id": "803f388ea4c9eeef", "verdict": "not_shipped", "cid": null, "reason": "No json_attributes_path option for the command line sensor."}
+{"item_id": "b7192afceb001159", "verdict": "not_shipped", "cid": null, "reason": "No rsyslog or remote log offloading among candidates."}
+{"item_id": "abb55e1b7907eaea", "verdict": "not_shipped", "cid": null, "reason": "USB discovery and Z-Wave updates, but no mounting USB storage in HassOS."}
+{"item_id": "5c0eff1040b3d95f", "verdict": "partial", "cid": 2, "reason": "New button entity delivers the add button component title, not the first ask."}
+{"item_id": "e745f914528d42df", "verdict": "not_shipped", "cid": null, "reason": "No change skipping state history load in more-info dialog."}
+{"item_id": "92ef08348d356672", "verdict": "not_shipped", "cid": null, "reason": "No IMAP authentication or adjustable update time among candidates."}
+{"item_id": "90f9d6200561f6e1", "verdict": "not_shipped", "cid": null, "reason": "Z-Wave JS transitions added, but no preserving brightness when toggled off."}
+{"item_id": "e245784b810e3556", "verdict": "not_shipped", "cid": null, "reason": "No candidate release notes shown for Ratio thermostat hold."}
+{"item_id": "ea08e7f3288f25ab", "verdict": "not_shipped", "cid": null, "reason": "No Piper NV alarm integration; only vacation mode for alarm panels."}
+{"item_id": "9ff22b767dddc13f", "verdict": "partial", "cid": 1, "reason": "USB Discovery relates to detecting Z-Wave sticks, not clearly auto-enabling Z-Wave."}
+{"item_id": "0d577d042703ced2", "verdict": "partial", "cid": 4, "reason": "Local-network-only users is a related security option, not improved defaults."}
+{"item_id": "44045a2f09d3feb3", "verdict": "not_shipped", "cid": null, "reason": "No candidate release notes shown for the LYTKO 101 thermostat."}
+{"item_id": "027837751fe0bff4", "verdict": "not_shipped", "cid": null, "reason": "No ability to set attributes from scripts among candidates."}
+{"item_id": "abb126c3afdfcd89", "verdict": "shipped", "cid": 3, "reason": "Users that can only log in from the local network restricts external logins."}
+{"item_id": "1858fd8ff84bed01", "verdict": "not_shipped", "cid": null, "reason": "No SD card clone utility nor myusage integration in candidates."}
+{"item_id": "55dd84090a07fa25", "verdict": "not_shipped", "cid": null, "reason": "No password confirmation for protected snapshots; only Sonos snapshots."}
+{"item_id": "80a62a408f58ea6c", "verdict": "not_shipped", "cid": null, "reason": "Nothing addresses page loading when Home Assistant is not running."}
+{"item_id": "9326e04b4801431b", "verdict": "not_shipped", "cid": null, "reason": "Only entity categories appear; nothing improves or hides community forum categories."}
+{"item_id": "2a8b2202a05180a7", "verdict": "not_shipped", "cid": null, "reason": "No Nest hot water boost or Remeha boiler support."}
+{"item_id": "960aae76b5ce9b88", "verdict": "not_shipped", "cid": null, "reason": "No CardDAV calendar or Google Calendar improvements among candidates."}
+{"item_id": "c90c8fe41874b3b2", "verdict": "not_shipped", "cid": null, "reason": "Only Nuki enable/disable service; nothing for Rfxtrx RFY wind and sun."}
+{"item_id": "e04e32ecfb094178", "verdict": "not_shipped", "cid": null, "reason": "USB and Kasa discovery additions, but no discovery ignore option."}
+{"item_id": "b8137302fe8e6311", "verdict": "not_shipped", "cid": null, "reason": "Sonos snapshots and EQ services, but no clearing the queue."}
+{"item_id": "56ea78d6e68b3064", "verdict": "partial", "cid": 1, "reason": "Nest battery cameras add Nest product support, a part of the vague ask."}
+{"item_id": "0d241c988a3eafd4", "verdict": "not_shipped", "cid": null, "reason": "VLC TTS through Pi speakers, not Bluetooth speaker support."}
+{"item_id": "3cc543bc54d14729", "verdict": "not_shipped", "cid": null, "reason": "Generic select entities added; nothing for Tado select badges."}
+{"item_id": "a81fa0f88c9e8801", "verdict": "not_shipped", "cid": null, "reason": "No Narwal robot support; Uptime Robot is unrelated."}
+{"item_id": "dc0ef40da210ded6", "verdict": "not_shipped", "cid": null, "reason": "No gaming platform or other requested platforms among candidates."}
+{"item_id": "1748cb32ca5792b5", "verdict": "not_shipped", "cid": null, "reason": "Generic integration request; no specific matching integration delivered."}
+{"item_id": "bc92c1d0d563aa1e", "verdict": "not_shipped", "cid": null, "reason": "Shorthand condition notation added, but no NOT or state_not condition."}
+{"item_id": "fa460d7af9225e16", "verdict": "not_shipped", "cid": null, "reason": "New template filters, but no multi-value template support."}

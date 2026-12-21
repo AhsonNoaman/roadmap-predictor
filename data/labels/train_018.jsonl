@@ -1,0 +1,60 @@
+{"item_id": "6489001e88c4b30a", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds timestamp formatting to the notify file platform output."}
+{"item_id": "330e0ecd61097300", "verdict": "not_shipped", "cid": null, "reason": "Switch as X converts existing switches; no way to create virtual devices or sensors."}
+{"item_id": "b31906f99afbc6a2", "verdict": "not_shipped", "cid": null, "reason": "Nothing adds sound mode selection for Anthem AVR receivers; siren items unrelated."}
+{"item_id": "5cf90bb1dfb4365d", "verdict": "not_shipped", "cid": null, "reason": "Home Connect gained program option services, but nothing about controlling the exhaust hood light."}
+{"item_id": "7d88ae75e2035bcc", "verdict": "not_shipped", "cid": null, "reason": "Sensor additions are for other integrations; nothing new for Asuswrt-Merlin routers."}
+{"item_id": "cb172bc9e1022199", "verdict": "not_shipped", "cid": null, "reason": "Icon updates and Awair local control do not add a cloud/local indicator on integrations page."}
+{"item_id": "c06c8a6db820fd65", "verdict": "not_shipped", "cid": null, "reason": "Condition testing and template variables do not resolve variables in automation trace view."}
+{"item_id": "8347c87c0586d016", "verdict": "not_shipped", "cid": null, "reason": "No candidate mentions a Miele@home integration being added."}
+{"item_id": "383bef02e630d086", "verdict": "not_shipped", "cid": null, "reason": "Icon set updates do not add a secondary overlay icon on entities."}
+{"item_id": "a0965213b7d00cfe", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds a NodeID column to the Z-Wave JS devices page."}
+{"item_id": "cdf6414c74b469eb", "verdict": "not_shipped", "cid": null, "reason": "Nothing ties wifi device tracking to rooms; candidates cover unrelated device features."}
+{"item_id": "4546d952b5ceb2ea", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds an AliExpress order or tracking sensor."}
+{"item_id": "9ffe13560342afa5", "verdict": "not_shipped", "cid": null, "reason": "August lock support via Yale Bluetooth is not the integrated Doorman L3 doorbell asked."}
+{"item_id": "40d3e814d4008e26", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds a page listing newly discovered devices with first-seen dates."}
+{"item_id": "dc63de9b5093c768", "verdict": "not_shipped", "cid": null, "reason": "Automation editor improvements do not show related automations on device pages."}
+{"item_id": "ac514870a1cdf10a", "verdict": "not_shipped", "cid": null, "reason": "No candidates listed; no Siemens OZW672 webserver integration delivered."}
+{"item_id": "239c7bd3e7c30d1c", "verdict": "not_shipped", "cid": null, "reason": "Sending Telegram polls is unrelated to downloading attachments received by the bot."}
+{"item_id": "149c565fbf7d284b", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds AdGuard Home service blocking or other AdGuard controls."}
+{"item_id": "2ac26ea056d04a73", "verdict": "not_shipped", "cid": null, "reason": "Database and history filter changes do not add a time-based filter sensor."}
+{"item_id": "30529d1e4776ac3c", "verdict": "not_shipped", "cid": null, "reason": "No candidate supports POST requests with file payloads or templated REST payloads."}
+{"item_id": "9b5a870ad6b79c80", "verdict": "not_shipped", "cid": null, "reason": "Switch as X does not skip switching when the switch is already in state."}
+{"item_id": "979f7902fb2e6c3b", "verdict": "not_shipped", "cid": null, "reason": "Energy comparison features do not show per-device PV usage in the energy dashboard."}
+{"item_id": "b3f969ef831460fb", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds a Lyfco robotic lawnmower integration."}
+{"item_id": "6f95149674bf747f", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds a triggered_by attribute to switch entities."}
+{"item_id": "6ecbe02809d0b408", "verdict": "not_shipped", "cid": null, "reason": "No candidates listed; Levoit Classic humidifier support in VeSync not delivered."}
+{"item_id": "922b48c1b0a58f39", "verdict": "not_shipped", "cid": null, "reason": "Sun condition tweak and alerts do not add a NOT condition to automations."}
+{"item_id": "8ae5c86609787577", "verdict": "not_shipped", "cid": null, "reason": "No candidate delivers cloud backup; listed items are device integrations and thanks notes."}
+{"item_id": "d7ba606e3f78c271", "verdict": "not_shipped", "cid": null, "reason": "Zigbee backup is unrelated to exposing the /backup folder within Home Assistant."}
+{"item_id": "74b5ddcc000dbf14", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds more zone settings; iBeacon tracker and map colors are different."}
+{"item_id": "2e98a693fa463aac", "verdict": "not_shipped", "cid": null, "reason": "Local calendar is not CardDav or CalDAV calendar support as requested."}
+{"item_id": "465e7ee6d5cc4d18", "verdict": "not_shipped", "cid": null, "reason": "Generic UI improvements ask is not clearly delivered by menu icons or unit changes."}
+{"item_id": "f542f20887900fa7", "verdict": "not_shipped", "cid": null, "reason": "No candidate allows using variables inside settings; template helpers are different."}
+{"item_id": "21616089bf26798a", "verdict": "not_shipped", "cid": null, "reason": "Media browser support in specific integrations does not make it a standalone integration."}
+{"item_id": "56aaa085a71fc91a", "verdict": "not_shipped", "cid": null, "reason": "Question about incompatible products is not delivered by any integration release note."}
+{"item_id": "3c11468bb61a4d3a", "verdict": "not_shipped", "cid": null, "reason": "Weekly schedule and Min/Max helpers do not add helper states as requested."}
+{"item_id": "7e75935ad93501f5", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds support for OD-11 loudspeakers; media player items are for others."}
+{"item_id": "ec2959c9763e85c8", "verdict": "not_shipped", "cid": null, "reason": "Humidifier card on/off controls do not add on/off to the generic thermostat."}
+{"item_id": "ebbc4a30e928b303", "verdict": "not_shipped", "cid": null, "reason": "No candidate introduces a light group entity type; text entity is different."}
+{"item_id": "7d2c8e3e4002d074", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds database partitioning or related recorder database changes."}
+{"item_id": "0bcfde3ecedcc6ee", "verdict": "not_shipped", "cid": null, "reason": "No tvheadend integration delivered; Home Connect services do not address this ask."}
+{"item_id": "304c433e98a6df79", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds Homematic IP HmIP-BROLL or other Homematic device support."}
+{"item_id": "2f776b70836a1e46", "verdict": "not_shipped", "cid": null, "reason": "Area card improvements do not add hierarchical or nested areas."}
+{"item_id": "3083f23f52efebc4", "verdict": "not_shipped", "cid": null, "reason": "Xiaomi purifier support does not add Airmega air purifier integration."}
+{"item_id": "6edc0e48909dbb90", "verdict": "not_shipped", "cid": null, "reason": "Zigbee backup is not a Nabu Casa cloud configuration backup feature."}
+{"item_id": "10a21e22f4ee4589", "verdict": "not_shipped", "cid": null, "reason": "No candidate allows sensor scan_interval above sixty seconds or configurable intervals."}
+{"item_id": "4a211429f556cae1", "verdict": "not_shipped", "cid": null, "reason": "Lock support added for August and YoLink, not for Loqed locks."}
+{"item_id": "36016beca48ad4b9", "verdict": "not_shipped", "cid": null, "reason": "No candidate enhances the shopping list integration or adds new list features."}
+{"item_id": "62a258211c0bab91", "verdict": "not_shipped", "cid": null, "reason": "Events tool switched to YAML, but no filter added to developer tools."}
+{"item_id": "625ca90d8cae06af", "verdict": "not_shipped", "cid": null, "reason": "No candidate provides a Snap package distribution of Home Assistant."}
+{"item_id": "e721673ea53fa492", "verdict": "not_shipped", "cid": null, "reason": "Sensibo split timers do not add a count-up timer helper."}
+{"item_id": "6e0963cb0872278c", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds friendly name configuration for Modbus entities."}
+{"item_id": "add7ee1d78538c1c", "verdict": "not_shipped", "cid": null, "reason": "UniFi Network PoE and updates do not add UniFi Protect CloudKey Plus camera support."}
+{"item_id": "c7211c667f7def4a", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds new cloud support; listed items are local integrations and UI tweaks."}
+{"item_id": "ea8b2eb66d94dbb8", "verdict": "not_shipped", "cid": null, "reason": "Question about discontinuing YAML is not delivered by YAML viewing or unique_id changes."}
+{"item_id": "2c33e2f24ccdf4e1", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds a WebSSH2 add-on or other requested add-ons."}
+{"item_id": "ea150cbf9e811574", "verdict": "not_shipped", "cid": null, "reason": "No candidate allows templating device_class; water usage insights is a different feature."}
+{"item_id": "7e7c2a758348baf0", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds extra attributes to the Volumio integration."}
+{"item_id": "8a95fb3aa98674aa", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds a FRITZ!OS version sensor to AVM FRITZ!Box Tools."}
+{"item_id": "f239aa8e07f696e0", "verdict": "partial", "cid": 2, "reason": "Z-Wave firmware updates match another title, but no heal network service was added."}
+{"item_id": "fd3d56d8f9d1158e", "verdict": "not_shipped", "cid": null, "reason": "No candidate restores the customize.yaml UI editor that users asked back."}

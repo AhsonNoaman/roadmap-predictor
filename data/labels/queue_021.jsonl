@@ -1,0 +1,60 @@
+{"item_id": "9e0893fc14c4d792", "verdict": "partial", "cid": 1, "reason": "New file explorer hotkeys added, but no clear toggle for showing or hiding the explorer."}
+{"item_id": "6f7a9fc72c95f7aa", "verdict": "not_shipped", "cid": null, "reason": "Publish theme and metadata changes do not add required CSS metadata for themes."}
+{"item_id": "89eae6ead41cb5c8", "verdict": "not_shipped", "cid": null, "reason": "No candidate mentions an Anki plugin or Anki integration."}
+{"item_id": "d352f12f6c87135f", "verdict": "not_shipped", "cid": null, "reason": "Ctrl/Command drag behavior is configurable, but no option to disable drag and drop on mobile."}
+{"item_id": "493224e57f076e30", "verdict": "not_shipped", "cid": null, "reason": "Outline changes cover formatting and keyboard navigation, not rendering mermaid diagrams."}
+{"item_id": "4fcdba8e9a2dc752", "verdict": "not_shipped", "cid": null, "reason": "Bookmarks appear in quick switcher, but aliases support in quick switcher is not mentioned."}
+{"item_id": "0928077354e1be88", "verdict": "not_shipped", "cid": null, "reason": "Template and canvas changes do not provide sample vaults or vault templates."}
+{"item_id": "e6cea80465e50fa9", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds highlight with pipelink support; only unrelated editor and command changes."}
+{"item_id": "5366184950c053d2", "verdict": "partial", "cid": 2, "reason": "Keyboard navigation added to outline view, but nothing for navigating settings."}
+{"item_id": "f633593bb25102a9", "verdict": "not_shipped", "cid": null, "reason": "No candidate offers an option to disable hardware acceleration."}
+{"item_id": "ee197ec7efbc812e", "verdict": "not_shipped", "cid": null, "reason": "No candidate changes vim mode or adds vim key-bindings in settings."}
+{"item_id": "680fe7545e25eeee", "verdict": "not_shipped", "cid": null, "reason": "No candidate enables editing multiple notes together in one view or pane."}
+{"item_id": "8cfa10990719587d", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds callouts without a title bar."}
+{"item_id": "c82270cf67908378", "verdict": "not_shipped", "cid": null, "reason": "No command to create a new note from selected text; canvas convert is different."}
+{"item_id": "9eb8a19c22155c8a", "verdict": "not_shipped", "cid": null, "reason": "Canvas settings and modes added, but no way to set or find canvas center."}
+{"item_id": "779bb2514a77e7a4", "verdict": "not_shipped", "cid": null, "reason": "No candidate shows canvas connections inside the graph view."}
+{"item_id": "3c846accf06ba482", "verdict": "not_shipped", "cid": null, "reason": "Canvas updates do not add rectangular or straighter arrow shapes."}
+{"item_id": "b100bdf88104034a", "verdict": "not_shipped", "cid": null, "reason": "Tab group close commands added, but tab groups are not made draggable."}
+{"item_id": "c8d03d2cbbf262f7", "verdict": "not_shipped", "cid": null, "reason": "Tree redesign and hotkeys, but no Collapse All button for file explorer."}
+{"item_id": "6e92c9cfcfa309d2", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds exporting a canvas as an image file."}
+{"item_id": "61d230e3437a5678", "verdict": "not_shipped", "cid": null, "reason": "No visual block-based programming editor for building plugins."}
+{"item_id": "231a4c229e84a67e", "verdict": "not_shipped", "cid": null, "reason": "Only tab group closing and open-to-right revert; no split below/right commands added."}
+{"item_id": "93ee7fdf7efc16e0", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds a clock to the calendar plugin."}
+{"item_id": "3cfba3814862d528", "verdict": "not_shipped", "cid": null, "reason": "No change to color picker or arrow-key number adjustment mentioned."}
+{"item_id": "5d8c206892e6af27", "verdict": "not_shipped", "cid": null, "reason": "No candidate release notes were provided for placing panes vertically."}
+{"item_id": "287196837bd736e0", "verdict": "not_shipped", "cid": null, "reason": "No candidate makes starring notes easier; ribbon and canvas changes are unrelated."}
+{"item_id": "bad063ae97f807d0", "verdict": "not_shipped", "cid": null, "reason": "Tab-related changes only; no tag recommendations when searching."}
+{"item_id": "ff71d22cafb60a7b", "verdict": "not_shipped", "cid": null, "reason": "No new block or inline comment syntax is introduced."}
+{"item_id": "f0c1317845127e45", "verdict": "not_shipped", "cid": null, "reason": "Hiding canvas card labels is different from hiding specific files."}
+{"item_id": "d2a4d42ef4cc1b45", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds meta-tags from the tag pane."}
+{"item_id": "d8400cdb93890b51", "verdict": "not_shipped", "cid": null, "reason": "No password protection for notes or mobile app in candidates."}
+{"item_id": "e7734e7fd761b7ba", "verdict": "not_shipped", "cid": null, "reason": "No Google Drive integration or storage access framework support mentioned."}
+{"item_id": "4e85fc3ff5f53ff4", "verdict": "not_shipped", "cid": null, "reason": "No candidate release notes were provided for daily note workspace updates."}
+{"item_id": "08feac65e0df2b20", "verdict": "not_shipped", "cid": null, "reason": "Folder changes are about sync and publish, not coloring folders."}
+{"item_id": "4ab757436d748e5a", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds a way to annotate selected text with tags."}
+{"item_id": "99d801365e405998", "verdict": "not_shipped", "cid": null, "reason": "Block bookmarking added, but Ctrl+A selecting whole block not mentioned."}
+{"item_id": "f3bfc637a861bf00", "verdict": "not_shipped", "cid": null, "reason": "Hotkey settings filters do not limit selection inside link brackets."}
+{"item_id": "1f08e19278819e1f", "verdict": "not_shipped", "cid": null, "reason": "Sync warns about cloud folders, not about merge conflicts."}
+{"item_id": "c117479577529027", "verdict": "not_shipped", "cid": null, "reason": "PDF deep linking added, but no linking pages across other vaults."}
+{"item_id": "4ed920876e7a319a", "verdict": "not_shipped", "cid": null, "reason": "No include operator for search or graph filters is added."}
+{"item_id": "ae56085c4d314d91", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds a way to unlink an existing linked mention."}
+{"item_id": "22e73c18a97381a0", "verdict": "not_shipped", "cid": null, "reason": "No setting for characters per line or line width adjustment."}
+{"item_id": "729be615c23b9812", "verdict": "not_shipped", "cid": null, "reason": "Tab opening changes only; no open references panel added."}
+{"item_id": "0b3508dc975facff", "verdict": "not_shipped", "cid": null, "reason": "Bookmarks plugin unrelated; no per-note toggle for backlinks in document."}
+{"item_id": "4132981e305e52ba", "verdict": "not_shipped", "cid": null, "reason": "Hover preview tweaks for bookmarks, not less snappy page preview popovers."}
+{"item_id": "b22835393e10fb73", "verdict": "not_shipped", "cid": null, "reason": "Sync casing fix and cloud warning do not improve new machine sync onboarding."}
+{"item_id": "c685d3a6a2b35f67", "verdict": "not_shipped", "cid": null, "reason": "No support added for invalid or any characters in filenames."}
+{"item_id": "c7aea3e74731506b", "verdict": "not_shipped", "cid": null, "reason": "Window candidates only fix canvas image drop; no new canvas capability."}
+{"item_id": "76dd43005165c023", "verdict": "not_shipped", "cid": null, "reason": "Only a canvas image drop fix; no in-links within canvas."}
+{"item_id": "d5c9be6ab5ad8c1a", "verdict": "not_shipped", "cid": null, "reason": "Only a canvas image drop fix; no magnifying glass for canvas."}
+{"item_id": "453a187979eed6be", "verdict": "not_shipped", "cid": null, "reason": "Tab group changes unrelated; no collapsible canvas groups."}
+{"item_id": "38978aa2aaab1150", "verdict": "partial", "cid": 2, "reason": "Link context menu now opens for links in properties, but no copy-link command noted."}
+{"item_id": "d408652bf5679517", "verdict": "not_shipped", "cid": null, "reason": "No zoom with numeric keypad plus or minus keys mentioned."}
+{"item_id": "c266a0404ec0e6c8", "verdict": "not_shipped", "cid": null, "reason": "Only a canvas image drop fix; no toggle to disable drag and drop on mobile."}
+{"item_id": "6376235b3a5233e4", "verdict": "not_shipped", "cid": null, "reason": "Tab close button tweaks only; no option to close the app to tray."}
+{"item_id": "5957b3c0263f8688", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds a way to turn canvas cards into groups."}
+{"item_id": "e8b54f32b661eebf", "verdict": "not_shipped", "cid": null, "reason": "New property commands, but no fix for a mislabeled command noted."}
+{"item_id": "4db2f0aeb32d5aea", "verdict": "not_shipped", "cid": null, "reason": "Outline changes cover formatting and navigation but do not render mermaid diagrams."}
+{"item_id": "130295e971be007b", "verdict": "not_shipped", "cid": null, "reason": "Bookmarks in quick switcher, but no aliases support in quick switcher."}
+{"item_id": "d35ffcfab7fa08c9", "verdict": "not_shipped", "cid": null, "reason": "Properties and checkbox changes; nothing for vim key-bindings in settings."}

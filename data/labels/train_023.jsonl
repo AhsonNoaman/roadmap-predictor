@@ -1,0 +1,60 @@
+{"item_id": "64de15ccda417756", "verdict": "not_shipped", "cid": null, "reason": "No candidate lets users copy or export rendered preview output."}
+{"item_id": "f5b80870d8e49b54", "verdict": "not_shipped", "cid": null, "reason": "Code block newline and copy tweaks do not add prismjs-compatible code blocks."}
+{"item_id": "f0ab564f697caf97", "verdict": "not_shipped", "cid": null, "reason": "Pane drag-and-drop across windows does not let users drag images within notes."}
+{"item_id": "9abd89f08c52894a", "verdict": "not_shipped", "cid": null, "reason": "Search highlight removal on Escape does not add highlight pipelinks or annotations."}
+{"item_id": "793560583ccfc2e8", "verdict": "partial", "cid": 5, "reason": "Context menu under cursor now shows spellcheck options, related to spellcheck in right-click menu."}
+{"item_id": "8096cb659d7ae91f", "verdict": "not_shipped", "cid": null, "reason": "Sidebar tab and tag pane changes do not add mermaid diagrams or search in outlines."}
+{"item_id": "38d01ca7ac826070", "verdict": "not_shipped", "cid": null, "reason": "Starred files hover preview does not allow editing inside hover preview."}
+{"item_id": "0b324680977fa726", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds or extends URL scheme actions."}
+{"item_id": "36591f25e4989151", "verdict": "not_shipped", "cid": null, "reason": "Vim multiple cursors and editor tweaks do not enable multi-note editing."}
+{"item_id": "e9fcb290d935f760", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds graph view filtering, search, defaults, or note creation."}
+{"item_id": "c22f9fec991b6312", "verdict": "partial", "cid": 1, "reason": "Vim mode gains search highlighting and multiple cursors, improving vim, not settings keybindings."}
+{"item_id": "6607fd1e08f66360", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds per-folder sort settings or other sorting options."}
+{"item_id": "808e0968c29fd421", "verdict": "not_shipped", "cid": null, "reason": "Folder ignore filter and tag pane keyboard navigation do not add filtering everywhere."}
+{"item_id": "b633b8da56617709", "verdict": "shipped", "cid": 1, "reason": "Ctrl/Cmd+Shift+Enter in quick switcher now creates a new note."}
+{"item_id": "95b5385eec67276a", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds slash autocomplete or other autocompletion."}
+{"item_id": "c2ba8e49fcdc041a", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds new attachment folder options or per-note attachment folders."}
+{"item_id": "45c73867e0ccf6b0", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds or improves PDF export; generic includes lines ignored."}
+{"item_id": "809a96ab0f0ea6e2", "verdict": "partial", "cid": 10, "reason": "Settings checkboxes now take keyboard focus, a small part of keyboard navigation in settings."}
+{"item_id": "e426436e923584b6", "verdict": "not_shipped", "cid": null, "reason": "Block ID renaming and vault renaming do not add F2 file renaming."}
+{"item_id": "028c32090b822429", "verdict": "not_shipped", "cid": null, "reason": "No candidate extracts tags from YAML front matter."}
+{"item_id": "34b92c1fc378746a", "verdict": "not_shipped", "cid": null, "reason": "File explorer improvements cannot be matched to the unspecified important file explorer issue."}
+{"item_id": "f95ab51f200a9b6a", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds line comments or a comment feature."}
+{"item_id": "b6fe75e0a88c7473", "verdict": "not_shipped", "cid": null, "reason": "Context menu changes do not add an Open in Obsidian option."}
+{"item_id": "20516971db4f6da6", "verdict": "not_shipped", "cid": null, "reason": "Theme style tag changes do not add CSS snippets support for Publish."}
+{"item_id": "effe0c50f3da9c53", "verdict": "not_shipped", "cid": null, "reason": "cssclass frontmatter support does not add suggestions or autocomplete in YAML frontmatter."}
+{"item_id": "743952b6df274027", "verdict": "not_shipped", "cid": null, "reason": "Sync vault sharing does not let vaults share one .obsidian config folder."}
+{"item_id": "2dcbb3580f0f5715", "verdict": "not_shipped", "cid": null, "reason": "Sync changes do not raise the 100 MB file size limit."}
+{"item_id": "f00f0a5dfe8911fa", "verdict": "shipped", "cid": 1, "reason": "MathJax upgraded to v3.2.1, delivering the requested 3.2 upgrade."}
+{"item_id": "7e0947eabfef247d", "verdict": "not_shipped", "cid": null, "reason": "Saving zoom level per vault does not add numeric keypad zoom shortcuts."}
+{"item_id": "9cf1325b281b5171", "verdict": "not_shipped", "cid": null, "reason": "Opus support and attachment sharing do not add WebP or JXL image support."}
+{"item_id": "601211537f0b4c09", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds inline LaTeX support or a mobile toolbar LaTeX button."}
+{"item_id": "3cd5e3a7f625efd8", "verdict": "not_shipped", "cid": null, "reason": "Embed rendering improvements do not allow detaching embeds."}
+{"item_id": "cb693253845d6a24", "verdict": "not_shipped", "cid": null, "reason": "Only Obsidian Sync features; no WebDAV sync support."}
+{"item_id": "f76c9bf8dfcc2fcd", "verdict": "not_shipped", "cid": null, "reason": "Moving Open in default app into core does not state a new keybind for it."}
+{"item_id": "ef629c8fe1cc2f59", "verdict": "not_shipped", "cid": null, "reason": "Publish collaboration and theme toggles do not add hackability like custom code."}
+{"item_id": "ca08120c494195da", "verdict": "not_shipped", "cid": null, "reason": "No candidate offers Publish hosting on an intranet."}
+{"item_id": "000ecaabcbfe4609", "verdict": "not_shipped", "cid": null, "reason": "Per-note publish flag and exclusion lists do not comment out text only for Publish."}
+{"item_id": "0717eeeaf5428e0b", "verdict": "not_shipped", "cid": null, "reason": "Workspace window events do not add opening files from within saved workspaces."}
+{"item_id": "ecaff8e75a9ff21d", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds syntax highlighting for code blocks in the editor."}
+{"item_id": "2fb7952931f25579", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds CSS classes for graph edges to unresolved notes."}
+{"item_id": "238ecdb91f6e4bba", "verdict": "partial", "cid": 1, "reason": "Open in New Window delivers pop-out windows, another title, not better pop ups."}
+{"item_id": "fdf103df23c24f1d", "verdict": "not_shipped", "cid": null, "reason": "Search hotkeys and performance do not make search case-independent."}
+{"item_id": "60e03d5e02788ef0", "verdict": "partial", "cid": 2, "reason": "Dropping media files already in vault now links them, a related part of drop-to-link."}
+{"item_id": "e2531a92ffdeee93", "verdict": "not_shipped", "cid": null, "reason": "Unlinked mention exclusions do not change the Zettelkasten prefixer."}
+{"item_id": "de9480ed6ce7cc7d", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds a Zettlr-like picture import method."}
+{"item_id": "d089a3b244e26158", "verdict": "not_shipped", "cid": null, "reason": "No candidate shows full text per mention in linked mentions pane."}
+{"item_id": "1693b6ff5a9decc1", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds a toggle to treat searches as regex."}
+{"item_id": "6650a3122e5189bb", "verdict": "not_shipped", "cid": null, "reason": "Sync sharing and exclusions do not restore the whole vault to a date."}
+{"item_id": "50e8b2a8a3fff88e", "verdict": "not_shipped", "cid": null, "reason": "Block ID renaming and pane dragging do not add drag-drop heading or block references."}
+{"item_id": "c29d28fccbb911e3", "verdict": "not_shipped", "cid": null, "reason": "Menu API changes do not improve Chinese input method handling."}
+{"item_id": "b35aae1cc92c3b7b", "verdict": "not_shipped", "cid": null, "reason": "No candidate supports viewing org or txt plain text files."}
+{"item_id": "a5a489acb563cd23", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds image scrolling or infinite scroll across notes."}
+{"item_id": "778b8cd92c7a2578", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds a folding toggle for the footnotes section."}
+{"item_id": "ae6dcf56f55a63e1", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds search operators for creation or modification date."}
+{"item_id": "0ce76b2300376e55", "verdict": "not_shipped", "cid": null, "reason": "No candidate lets users paste link text without the bracket syntax."}
+{"item_id": "ad66a9b917ad102e", "verdict": "partial", "cid": 1, "reason": "Moving multiple selected items via File Explorer context menu partly eases moving files."}
+{"item_id": "c3265d7dbe8af648", "verdict": "not_shipped", "cid": null, "reason": "No candidate changes the graph view layout algorithm with annealing."}
+{"item_id": "a2448f27c8bf52c2", "verdict": "not_shipped", "cid": null, "reason": "No candidate allows re-ordering groups after they have been created."}
+{"item_id": "3e172330be16c159", "verdict": "not_shipped", "cid": null, "reason": "Block ID renaming does not allow custom parent/child length in block references."}
+{"item_id": "8fcfd60e168d1799", "verdict": "not_shipped", "cid": null, "reason": "No candidate saves embedded search query results into a file."}

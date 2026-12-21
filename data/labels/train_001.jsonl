@@ -1,0 +1,45 @@
+{"item_id": "dc9dde01bfca98e5", "verdict": "partial", "cid": 1, "reason": "Cleaned-up import error message is related, but nothing about stable or copyable long-note errors"}
+{"item_id": "afad6610043c0a08", "verdict": "not_shipped", "cid": null, "reason": "File size increase does not add offline syncing of attachments"}
+{"item_id": "1261b6224e79b7a1", "verdict": "not_shipped", "cid": null, "reason": "No candidate replaces Launch with View button in vault search results"}
+{"item_id": "fc0f6cb7f08fcec3", "verdict": "partial", "cid": 1, "reason": "Bulk confirm of accepted users is smaller than automatic confirmation of new users"}
+{"item_id": "92bf44fbc46fa867", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds email magic link logins for organization websites"}
+{"item_id": "494e3327b66997b8", "verdict": "not_shipped", "cid": null, "reason": "Browser autofill exclusion does not restrict Android autofill for certain apps"}
+{"item_id": "b419b82b273370a0", "verdict": "not_shipped", "cid": null, "reason": "Bulk user management handles users, not moving or deleting vault items in bulk"}
+{"item_id": "1e731ac4222566c0", "verdict": "not_shipped", "cid": null, "reason": "No candidates listed for an online list of site password complexity"}
+{"item_id": "e5387f3d2ce91ef3", "verdict": "not_shipped", "cid": null, "reason": "No candidate displays the current folder path under My Vault header"}
+{"item_id": "3471fefb7d4d2a50", "verdict": "not_shipped", "cid": null, "reason": "No candidate enforces unique item names in the vault"}
+{"item_id": "8aea98b449834208", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds hide, eye or copy icons to Identity cards"}
+{"item_id": "b2b1782acf3ec935", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds OpenPGP based access to the vault contents"}
+{"item_id": "f0b141fe88ec8d94", "verdict": "not_shipped", "cid": null, "reason": "Import error message cleanup does not add Enpass 6 import support"}
+{"item_id": "442813e75d378b3d", "verdict": "partial", "cid": 2, "reason": "Send enables secure sharing outside organisation, the second title, not sharing within organisation"}
+{"item_id": "7676ada1395cc60e", "verdict": "not_shipped", "cid": null, "reason": "No candidate reduces memory usage of Bitwarden apps"}
+{"item_id": "f7fd596bbb17a2dd", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds Bitwarden apps for streaming devices"}
+{"item_id": "196ef0b998657aa3", "verdict": "not_shipped", "cid": null, "reason": "Extension features listed do not address the vague Android and Chrome extension ask"}
+{"item_id": "a8814ee565866304", "verdict": "not_shipped", "cid": null, "reason": "No candidate delivers desktop autofill or the vague desktop request"}
+{"item_id": "280fbd76519407c7", "verdict": "shipped", "cid": 1, "reason": "Biometrics for Safari adds Touch ID unlock for Safari 14 and later"}
+{"item_id": "a3109d85b095d9ac", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds autofill or support for desktop applications"}
+{"item_id": "31ad2655fbb87e12", "verdict": "not_shipped", "cid": null, "reason": "No candidate prompts login from the browser extension when locked"}
+{"item_id": "c39934ce397fca34", "verdict": "not_shipped", "cid": null, "reason": "No candidate restricts registration to specific email domains"}
+{"item_id": "715d2b97ffecfd7a", "verdict": "not_shipped", "cid": null, "reason": "No candidate autofills automatically when only one login is available"}
+{"item_id": "134a6dd1c1f8b854", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds change history for all fields"}
+{"item_id": "f81b009b9b724f29", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds themes to any Bitwarden client"}
+{"item_id": "e40b23276ae155b6", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds auto-type of username and password"}
+{"item_id": "fa108a63053ba206", "verdict": "not_shipped", "cid": null, "reason": "No candidate improves the collection view in the vault"}
+{"item_id": "20fe9e34c350d3fb", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds mnemonic password generation to the generator"}
+{"item_id": "80a65d278c0336f9", "verdict": "not_shipped", "cid": null, "reason": "Folder selection in save bar does not make the save topbar non-intrusive"}
+{"item_id": "4cf835e8f6f059d7", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds extra Escape key behaviour in clients"}
+{"item_id": "054818bfcf1ca92e", "verdict": "not_shipped", "cid": null, "reason": "No candidate adopts the Android BiometricPrompt API for unlock"}
+{"item_id": "c11ed40ea0a5b8a7", "verdict": "not_shipped", "cid": null, "reason": "No candidate fixes iOS vault timeout not being honored"}
+{"item_id": "ac18548535a6acf7", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds drag and drop support anywhere"}
+{"item_id": "ba33be06f74a9654", "verdict": "partial", "cid": 1, "reason": "Custom field values now hold 5000 characters, a smaller improvement to custom field options"}
+{"item_id": "98167547d3b7ff75", "verdict": "partial", "cid": 2, "reason": "Share renamed to Move to Organization delivers the copy/move title, not Weblate translations"}
+{"item_id": "beddb01d0c40eebb", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds login tip notifications or any new notification type"}
+{"item_id": "61707a92d609eb4d", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds an option to remember password in the extension"}
+{"item_id": "5f623d5734605b1e", "verdict": "not_shipped", "cid": null, "reason": "No candidate auto-adds https:// to URL fields in the extension"}
+{"item_id": "baf8e9c72ad5c9b2", "verdict": "not_shipped", "cid": null, "reason": "FIDO update does not deliver a unified desktop experience"}
+{"item_id": "a1121e4f307e5994", "verdict": "not_shipped", "cid": null, "reason": "No candidate makes CLI encrypted export respect the session option"}
+{"item_id": "2010e0e442bec255", "verdict": "not_shipped", "cid": null, "reason": "No candidate fixes empty personal export when items are shared"}
+{"item_id": "7153302236fc6cae", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds the extension to Chromium-based Edge"}
+{"item_id": "27f0693abf3d2a5f", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds customizable default settings for the password generator"}
+{"item_id": "1959dc9eb22ce476", "verdict": "not_shipped", "cid": null, "reason": "Share wording change is unrelated to changing Firefox keyboard shortcuts"}
+{"item_id": "f4969d596108b2a3", "verdict": "not_shipped", "cid": null, "reason": "No candidates listed for batch editing saved logins"}

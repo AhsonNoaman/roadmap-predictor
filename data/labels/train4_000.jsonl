@@ -1,0 +1,60 @@
+{"item_id": "f09c7f72f879b917", "verdict": "partial", "cid": 1, "reason": "New Personal Ownership enterprise policy added; generic enterprise policies ask, vault-timeout policy not shown"}
+{"item_id": "9cf0a99df8b51b8e", "verdict": "not_shipped", "cid": null, "reason": "No candidate brings Bitwarden autofill to desktop applications; only browser extension biometric unlock"}
+{"item_id": "4fc7836b0ade09ac", "verdict": "not_shipped", "cid": null, "reason": "No candidate syncs settings or options across all devices"}
+{"item_id": "0bbc52474eb69c37", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds password history on mobile apps"}
+{"item_id": "239b6e01f79d24c7", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds a right-click context menu option for Safari"}
+{"item_id": "bab738e912af9451", "verdict": "partial", "cid": 8, "reason": "Biometric unlock for Chromium browser extensions via desktop app, not general Windows Hello unlocking"}
+{"item_id": "85e40f832f9adb01", "verdict": "not_shipped", "cid": null, "reason": "Only attachment size increase; no attachment preview feature shipped"}
+{"item_id": "c07470fe27933ea4", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds option to disable the Toggle Visibility control"}
+{"item_id": "23179b9309ce5714", "verdict": "partial", "cid": 1, "reason": "Personal Ownership enterprise policy added; vague company policies ask only partly addressed"}
+{"item_id": "58399396b9d5ea04", "verdict": "not_shipped", "cid": null, "reason": "File size increase unrelated to large notification icon on Android"}
+{"item_id": "80e25d0a1705da80", "verdict": "not_shipped", "cid": null, "reason": "No online-only folders, selective sync or travel mode in candidates"}
+{"item_id": "62c64acc6aa7ed50", "verdict": "not_shipped", "cid": null, "reason": "Weak password report sorting is not a duplicate removal or merge tool"}
+{"item_id": "d40f3c52b2272664", "verdict": "not_shipped", "cid": null, "reason": "No candidates; time-delayed 2FA recovery not shipped in the listed release notes"}
+{"item_id": "c9d980ceb1981c96", "verdict": "not_shipped", "cid": null, "reason": "Domain exclusion for save prompts does not deliver ignoring autocomplete attributes"}
+{"item_id": "75be5fc336bd7334", "verdict": "not_shipped", "cid": null, "reason": "Search internationalization does not enlarge the clear-search clickable area"}
+{"item_id": "27a8b036c62e11cd", "verdict": "not_shipped", "cid": null, "reason": "No candidates; card brand auto-detection not shipped in the listed release notes"}
+{"item_id": "888f2368f2721c81", "verdict": "not_shipped", "cid": null, "reason": "No candidates; live chat for administration not shipped"}
+{"item_id": "b865898f45436bb5", "verdict": "shipped", "cid": 1, "reason": "Master Password re-prompt requires verification before accessing designated sensitive items, covering password copying"}
+{"item_id": "8a749af89dc045bb", "verdict": "not_shipped", "cid": null, "reason": "No candidate addresses autofill on Bitwarden password fields"}
+{"item_id": "41cc458b96d13a5a", "verdict": "not_shipped", "cid": null, "reason": "No candidate lets users share a whole folder into an organization"}
+{"item_id": "545caa69dd0eefa7", "verdict": "not_shipped", "cid": null, "reason": "Custom role unrelated to locking when remote control mode changes"}
+{"item_id": "d51fc84fa8ed3465", "verdict": "partial", "cid": 1, "reason": "Biometric unlock for browser extensions via desktop integration, not full Windows Hello integration"}
+{"item_id": "27780ae489287f60", "verdict": "not_shipped", "cid": null, "reason": "Directory Connector sync limit unrelated to showing active session count"}
+{"item_id": "bf35c8e346a14cb8", "verdict": "not_shipped", "cid": null, "reason": "No Qupzilla or Falkon browser plugin in candidates"}
+{"item_id": "b96e34ed22e7633d", "verdict": "not_shipped", "cid": null, "reason": "No candidate allows separate fingerprints for unlocking the vault"}
+{"item_id": "b7263adab4cc6f20", "verdict": "partial", "cid": 1, "reason": "Send can hide sender email (another title), but no choice of sender email"}
+{"item_id": "c17e244e02f1d60d", "verdict": "not_shipped", "cid": null, "reason": "No candidate delivers emergency access; only custom fields, CLI and re-prompt changes"}
+{"item_id": "8c7b0d12cb162e09", "verdict": "partial", "cid": 2, "reason": "New enterprise policy for Send hide-email option; generic enterprise policies ask, no vault-timeout policy"}
+{"item_id": "ee78edae64c093b3", "verdict": "not_shipped", "cid": null, "reason": "No candidate routes CLI error messages to stderr"}
+{"item_id": "7fe9b08d94c00546", "verdict": "partial", "cid": 1, "reason": "FIDO upgraded to WebAuthn for more extensions, but Safari support not stated"}
+{"item_id": "aad2bcabb5ffb25e", "verdict": "not_shipped", "cid": null, "reason": "No candidate makes settings apply across all devices"}
+{"item_id": "a20fa7f537426f4f", "verdict": "not_shipped", "cid": null, "reason": "No macOS CMD+W shortcut support in candidates in the listed release notes"}
+{"item_id": "39619f5be40e8442", "verdict": "not_shipped", "cid": null, "reason": "No import changes for Enpass in candidates in the listed release notes"}
+{"item_id": "443b3c37d750da7b", "verdict": "not_shipped", "cid": null, "reason": "No candidate associates identities with top-level domains in the listed release notes"}
+{"item_id": "beb4108e40a27d84", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds option to disable Toggle Visibility"}
+{"item_id": "6bdf3ae18546b008", "verdict": "not_shipped", "cid": null, "reason": "No credit card field optimizations among candidates in the listed release notes"}
+{"item_id": "7c96cfc898e9c6e1", "verdict": "not_shipped", "cid": null, "reason": "FIDO update unrelated to ARM desktop app support"}
+{"item_id": "7b9d4598ee90ca67", "verdict": "not_shipped", "cid": null, "reason": "No encrypted emails from Bitwarden; candidates cover Send privacy and logs"}
+{"item_id": "7ca7cfa396078e3a", "verdict": "not_shipped", "cid": null, "reason": "No password generator option for unique characters in the listed release notes"}
+{"item_id": "f6099b5377351efc", "verdict": "partial", "cid": 1, "reason": "Master password re-prompt on designated items resembles a partial master lock"}
+{"item_id": "4e7413333a686888", "verdict": "not_shipped", "cid": null, "reason": "No search within notes field; only one-character search and CLI notes retrieval"}
+{"item_id": "a17a7a02fc6ebfaa", "verdict": "not_shipped", "cid": null, "reason": "Send privacy option unrelated to hiding trash for read-only accounts"}
+{"item_id": "7e56e92bfdbb9cfe", "verdict": "not_shipped", "cid": null, "reason": "No collection sync between different Bitwarden servers in the listed release notes"}
+{"item_id": "29c08aa1f7175c44", "verdict": "not_shipped", "cid": null, "reason": "No candidate remembers the last used entry in the listed release notes"}
+{"item_id": "a8e196ce18137a4b", "verdict": "not_shipped", "cid": null, "reason": "Longer custom field values, not better mobile custom field editing"}
+{"item_id": "f13cb1056ea21127", "verdict": "not_shipped", "cid": null, "reason": "No option to hide a collection from All Items"}
+{"item_id": "3e6e8d2f81da1733", "verdict": "not_shipped", "cid": null, "reason": "No option to pin browser extension window always on top"}
+{"item_id": "f4c146fb15601291", "verdict": "not_shipped", "cid": null, "reason": "No candidates; grid view option not shipped in the listed release notes"}
+{"item_id": "965a8967105be11c", "verdict": "not_shipped", "cid": null, "reason": "Send privacy option unrelated to eye and copy icons on identities"}
+{"item_id": "83c632fde2934b74", "verdict": "not_shipped", "cid": null, "reason": "No centralized auto-lock value across apps in candidates"}
+{"item_id": "14ab25567ffbd35c", "verdict": "not_shipped", "cid": null, "reason": "No candidate copies a complete identity's content in the listed release notes"}
+{"item_id": "2116f9a00f20ba6a", "verdict": "partial", "cid": 1, "reason": "Weak Passwords Report now sorted by severity, a small report improvement"}
+{"item_id": "bba9889cce23b55f", "verdict": "not_shipped", "cid": null, "reason": "No saved position for Firefox add-on; context menu item is for field names"}
+{"item_id": "5aa2c32bc8e14ee7", "verdict": "not_shipped", "cid": null, "reason": "No arrow-key selection of filtered passwords in extension"}
+{"item_id": "81a20c5bca92b16d", "verdict": "not_shipped", "cid": null, "reason": "Share wording change is not soft delete to trash"}
+{"item_id": "c9612f1927d1ee9d", "verdict": "not_shipped", "cid": null, "reason": "Search internationalization does not change OR to AND term matching"}
+{"item_id": "ccff38f4701595ed", "verdict": "not_shipped", "cid": null, "reason": "No expiration reminders for vault items in candidates"}
+{"item_id": "0d197ee2a2329452", "verdict": "not_shipped", "cid": null, "reason": "No dark mode for the web vault among candidates"}
+{"item_id": "2d44bb3c1428160c", "verdict": "not_shipped", "cid": null, "reason": "FIDO login upgrades are not per-item 2FA token fields"}
+{"item_id": "75ca4437eebd507c", "verdict": "not_shipped", "cid": null, "reason": "Custom field changes do not add custom URL labels"}

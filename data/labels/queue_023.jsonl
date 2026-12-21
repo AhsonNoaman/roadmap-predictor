@@ -1,0 +1,60 @@
+{"item_id": "27ccce4792bb7d62", "verdict": "not_shipped", "cid": null, "reason": "Tab menu cleanup only; links in pinned tabs still not routed to the right pane."}
+{"item_id": "34b5fc8e50ee61d1", "verdict": "not_shipped", "cid": null, "reason": "File explorer menu and drop changes, but no toggle or toggle hotkey for it."}
+{"item_id": "9c87cdef909ecfde", "verdict": "shipped", "cid": 8, "reason": "New Appearance setting lets users apply a custom app icon, giving other app icon options."}
+{"item_id": "9812189174776cd7", "verdict": "not_shipped", "cid": null, "reason": "Table and heading changes only; no narrow column mode for notes."}
+{"item_id": "a57324d3e3730c7f", "verdict": "partial", "cid": 2, "reason": "New --p-spacing CSS variable allows custom paragraph spacing, but not paragraph breaks themselves."}
+{"item_id": "9aef9209bfe30af4", "verdict": "not_shipped", "cid": null, "reason": "Live Preview changes do not allow selecting text inside transcluded blocks."}
+{"item_id": "eebd0b5da70b163a", "verdict": "not_shipped", "cid": null, "reason": "No way to disable hover page preview for specific markdown links."}
+{"item_id": "10ef5fbea8cb7ab0", "verdict": "not_shipped", "cid": null, "reason": "Folder menu gains search in folder, but no note created for a folder."}
+{"item_id": "3595586013289a60", "verdict": "not_shipped", "cid": null, "reason": "Tags view rename and tag rules; no closable tag filter boxes in graph view."}
+{"item_id": "7bddacf4595e3d85", "verdict": "not_shipped", "cid": null, "reason": "Backlink property display fixes do not fully transclude backlinks."}
+{"item_id": "1082c41792cbeb77", "verdict": "not_shipped", "cid": null, "reason": "PDF deep link changes; no new option for where new notes are created."}
+{"item_id": "60a005f27c67f647", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds filtering the graph view by tag."}
+{"item_id": "f06a4083bc5c2534", "verdict": "not_shipped", "cid": null, "reason": "No hotkey or button for going to the previous note."}
+{"item_id": "7cd2decc56e9d1db", "verdict": "not_shipped", "cid": null, "reason": "Property tooltips added, but side panes do not auto-collapse on hover."}
+{"item_id": "c8a524a237b7e822", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds renaming plugins or new rename shortcuts."}
+{"item_id": "bcd224103a9b4471", "verdict": "not_shipped", "cid": null, "reason": "Formatting command changes do not convert pasted rich text to markdown."}
+{"item_id": "c13a55905db79749", "verdict": "not_shipped", "cid": null, "reason": "Tag suggestion changes do not add hotkey-click insertion of tags at cursor."}
+{"item_id": "809ffc38396f7ccc", "verdict": "not_shipped", "cid": null, "reason": "No option to list a note's tags at the bottom of the note."}
+{"item_id": "e9c56ccab7c856ab", "verdict": "not_shipped", "cid": null, "reason": "Search syntax and focus changes, but search UI not made more prominent like quick switcher."}
+{"item_id": "b168777567681492", "verdict": "not_shipped", "cid": null, "reason": "Table row dragging only; no command to move selected lines to new location."}
+{"item_id": "b156351d038345cf", "verdict": "not_shipped", "cid": null, "reason": "Bookmark tweaks only; canvas groups and cards still cannot be bookmarked."}
+{"item_id": "382636c4eea23953", "verdict": "not_shipped", "cid": null, "reason": "Sync loading and storage changes; no easier recovery of accidentally deleted files."}
+{"item_id": "495219fb2a095d35", "verdict": "not_shipped", "cid": null, "reason": "No candidate release notes were provided for a Mica window effect."}
+{"item_id": "8f7e647a4cd09a5c", "verdict": "not_shipped", "cid": null, "reason": "Sync screen tweaks do not add Termux support on Android."}
+{"item_id": "63b10feed83e3d1f", "verdict": "not_shipped", "cid": null, "reason": "Autocomplete and menu changes do not add extended bullet point features."}
+{"item_id": "069a236d92580c03", "verdict": "not_shipped", "cid": null, "reason": "Table drag-indicator selection only; no selecting list items by clicking left margin."}
+{"item_id": "b8cd828006c67b19", "verdict": "not_shipped", "cid": null, "reason": "No camel case autocorrect or title casing behavior change is mentioned."}
+{"item_id": "f918ffe29d51b8f8", "verdict": "not_shipped", "cid": null, "reason": "Only a canvas touch focus fix; no faster way to add canvas cards."}
+{"item_id": "217c9826e4b410a5", "verdict": "not_shipped", "cid": null, "reason": "Request does not specify which properties feature; candidates cannot be matched to it."}
+{"item_id": "f44c4f309b3fb4cb", "verdict": "not_shipped", "cid": null, "reason": "Properties view filtering and renaming, but no dedicated pages per property."}
+{"item_id": "ab8e7beb1f5cdf5d", "verdict": "not_shipped", "cid": null, "reason": "No built-in file.name property is added to the properties plugin."}
+{"item_id": "633f9dd8490d9f2d", "verdict": "not_shipped", "cid": null, "reason": "Menu cleanups only; no copy-link command in a link context menu."}
+{"item_id": "36194f7152a13db5", "verdict": "not_shipped", "cid": null, "reason": "No option to hide the Add Property button or properties in reading view."}
+{"item_id": "0636e43df4e38dff", "verdict": "partial", "cid": 1, "reason": "Live Preview gets indented text and list improvements, a part of broader improvements asked."}
+{"item_id": "0925150680cde2fa", "verdict": "not_shipped", "cid": null, "reason": "Callout type and property changes do not add a quiz-type plugin."}
+{"item_id": "4e4ea1f54f57d7b8", "verdict": "not_shipped", "cid": null, "reason": "Live Preview tweaks only; exported PDFs still lack bookmarks or outline."}
+{"item_id": "d715f43a620386fe", "verdict": "not_shipped", "cid": null, "reason": "No new property type is added; only filtering, renaming and search changes."}
+{"item_id": "2a2546281542675c", "verdict": "not_shipped", "cid": null, "reason": "Bookmark copy/paste and drag tweaks; no revealing bookmarks for an element."}
+{"item_id": "dbe1c31b1cc60648", "verdict": "not_shipped", "cid": null, "reason": "Drag into table cells added, but no option to disable drag and drop on mobile."}
+{"item_id": "d8dc141b4e2de870", "verdict": "not_shipped", "cid": null, "reason": "No candidate improves unlinked mentions in the backlinks pane or editor."}
+{"item_id": "fb658e354b974ada", "verdict": "partial", "cid": 3, "reason": "Outline gets collapse all and heading search, but no mermaid diagrams in outlines."}
+{"item_id": "8878c97a18276d15", "verdict": "not_shipped", "cid": null, "reason": "No accent-insensitive matching added to the quick switcher."}
+{"item_id": "bd4ec8115d6b7b2d", "verdict": "not_shipped", "cid": null, "reason": "Only generic mobile version roll-ups; nothing about copying daily notes."}
+{"item_id": "7e04bae69304fe69", "verdict": "not_shipped", "cid": null, "reason": "No candidate changes the local graph view or its saved settings."}
+{"item_id": "c0a5e8caa05f5b3b", "verdict": "not_shipped", "cid": null, "reason": "Font slider and font options changed, but no font size hotkey added."}
+{"item_id": "1166512322baf646", "verdict": "partial", "cid": 2, "reason": "Vim mode improvements like restyled command panel, but no vim key-bindings in settings."}
+{"item_id": "d805f8eabe6de1ca", "verdict": "not_shipped", "cid": null, "reason": "Table editing fixes do not enable editing multiple notes together."}
+{"item_id": "1a14df1418808ae6", "verdict": "not_shipped", "cid": null, "reason": "No highlight with pipelink support; only RTL and UI highlighting changes."}
+{"item_id": "8ad24423e69f8e8f", "verdict": "not_shipped", "cid": null, "reason": "Vault and property changes unrelated to how internal links depend on names."}
+{"item_id": "627b2e38d94ec3b0", "verdict": "not_shipped", "cid": null, "reason": "Table and live preview changes do not add a Scrintal format converter."}
+{"item_id": "145514082c3fba4a", "verdict": "not_shipped", "cid": null, "reason": "Tab autocomplete behavior changes, but no tag autocomplete sort order setting."}
+{"item_id": "50a104b37bf6b86d", "verdict": "not_shipped", "cid": null, "reason": "Property and vault changes do not add external search integration."}
+{"item_id": "d866d35e8acac050", "verdict": "not_shipped", "cid": null, "reason": "CSS variable and font changes do not add StackExchange-style links."}
+{"item_id": "fa4a01660ba138d1", "verdict": "not_shipped", "cid": null, "reason": "No PDF viewer changes appear among these candidates."}
+{"item_id": "4942e0ee0091978c", "verdict": "not_shipped", "cid": null, "reason": "File explorer menu and drop changes, but no toggle or toggle hotkey for it."}
+{"item_id": "ecb2a3f9e731be85", "verdict": "not_shipped", "cid": null, "reason": "No mermaid link handling for non-English characters is mentioned."}
+{"item_id": "f28afea1dec4de71", "verdict": "not_shipped", "cid": null, "reason": "Tab menu and mobile navbar changes; pinned tab links still not opened in right pane."}
+{"item_id": "4e9c18c33ad0a4e9", "verdict": "not_shipped", "cid": null, "reason": "Sync loading status only; no loading icon on slow mobile connections."}
+{"item_id": "cc10605307f69918", "verdict": "partial", "cid": 1, "reason": "Formatting commands now recognize underscores, but no option to insert underscores via hotkeys."}
+{"item_id": "0be74421812f1c82", "verdict": "partial", "cid": 3, "reason": "Bookmark icon updated for clarity, related to star icons, but no other app icons."}

@@ -1,0 +1,60 @@
+{"item_id": "c885dd9eafa50ba0", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds filtering to event logs; Splunk SIEM integration is a different capability."}
+{"item_id": "893418fe3d57ec1c", "verdict": "not_shipped", "cid": null, "reason": "No candidate lets an item store multiple usernames; candidates cover master password and KDF changes."}
+{"item_id": "e04bd4447bba6268", "verdict": "not_shipped", "cid": null, "reason": "No candidate brings Bitwarden to streaming devices; log in with device is not that."}
+{"item_id": "b63ca4f2d7639f9a", "verdict": "partial", "cid": 1, "reason": "No Terraform provider, but cid 1 delivers another title: Bitwarden as iOS verification code provider."}
+{"item_id": "d8af86b6bf2134ae", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds autofill into desktop applications or the other application-level asks."}
+{"item_id": "49176f47bc978413", "verdict": "not_shipped", "cid": null, "reason": "No candidate changes emergency access; candidates cover Secrets Manager, billing, Apple Watch."}
+{"item_id": "f0a696510e2498a0", "verdict": "not_shipped", "cid": null, "reason": "Desktop master password on app start is not per-login master password re-prompt."}
+{"item_id": "04ee6ca8f43b88c2", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds a dark theme to the mobile app; only in-app language change."}
+{"item_id": "165e0e21f9f61004", "verdict": "shipped", "cid": 1, "reason": "Candidate 1 explicitly adds Apple Watch support for accessing TOTP codes."}
+{"item_id": "43ac3c3d3b126eb8", "verdict": "partial", "cid": 4, "reason": "Vault timeout policy update adds timeout actions, a related enhancement to the requested enterprise policy."}
+{"item_id": "1e204eead9a29085", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds DuckDuckGo or Fastmail username generators on mobile."}
+{"item_id": "f5410c54acb1987f", "verdict": "not_shipped", "cid": null, "reason": "German HTML autofill fields are not new fields in Identity item types."}
+{"item_id": "5ad38da215c325ec", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds SMS, voice, or push 2FA options; only domain verification shown."}
+{"item_id": "2ce280e5ae83e132", "verdict": "not_shipped", "cid": null, "reason": "No candidate offers a smaller Raspberry Pi capable core server."}
+{"item_id": "63c3ea6557bb14f0", "verdict": "not_shipped", "cid": null, "reason": "No candidate saves generated username history; candidates concern master password rules."}
+{"item_id": "8e76602a593ff182", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds a label to exclude entries from reports."}
+{"item_id": "1c4f6e783803e06c", "verdict": "not_shipped", "cid": null, "reason": "No candidate makes the extension open to My Vault by default."}
+{"item_id": "9a8d32725e823b01", "verdict": "not_shipped", "cid": null, "reason": "No candidates offered; nothing about reducing memory usage."}
+{"item_id": "94beb5b9e5ab6e50", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds an option to hide the registered email on desktop."}
+{"item_id": "f33689a342c3e9ed", "verdict": "not_shipped", "cid": null, "reason": "No candidates; nothing about pasting clipboard images into notes."}
+{"item_id": "8431d532a19b63aa", "verdict": "not_shipped", "cid": null, "reason": "No candidate fixes entering password length in the generator; only master password rules."}
+{"item_id": "539b983281369c09", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds social or third-party login; SSO domain verification is different."}
+{"item_id": "e3b411a46afff7da", "verdict": "not_shipped", "cid": null, "reason": "No candidate addresses hidden services or Android accessibility autofill service changes."}
+{"item_id": "26b895516ea4e565", "verdict": "not_shipped", "cid": null, "reason": "No candidate extends excluded domains to subdomains; domain verification is an SSO feature."}
+{"item_id": "dd980e63c96c516d", "verdict": "not_shipped", "cid": null, "reason": "No candidate supports streaming devices; login with device and trusted SSO devices are different."}
+{"item_id": "e1fff98c4088fe09", "verdict": "not_shipped", "cid": null, "reason": "No candidate in this window adds Apple Watch support or complications."}
+{"item_id": "d47b02abf9ac06a0", "verdict": "partial", "cid": 1, "reason": "Locked-vault unlock by device not delivered; cid 1 extends Log in with Device, another title."}
+{"item_id": "6e31c77b048cacb7", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds autofill into Windows applications or single-instance desktop options."}
+{"item_id": "e05d27e864583d6e", "verdict": "not_shipped", "cid": null, "reason": "No GPG-encrypted export; export update only adds password history to JSON exports."}
+{"item_id": "540872b3fcb6afc3", "verdict": "not_shipped", "cid": null, "reason": "Request is a vague UI issue; no candidate clearly delivers a matching interface fix."}
+{"item_id": "fa8a55ad15de6579", "verdict": "shipped", "cid": 1, "reason": "Vault timeout policy now lets organizations designate the vault timeout action, as requested."}
+{"item_id": "617f00b353434276", "verdict": "not_shipped", "cid": null, "reason": "Only the desktop dark theme was updated; nothing about a mobile dark theme."}
+{"item_id": "dd2e175faf9e907c", "verdict": "partial", "cid": 1, "reason": "Low KDF alert prompts users below 600,000 iterations; related but does not raise iterations."}
+{"item_id": "5a9740e23a31c52f", "verdict": "not_shipped", "cid": null, "reason": "No candidate makes Bitwarden the iOS verification code provider; extension TOTP autofill differs."}
+{"item_id": "c949cf7e29bbe2cf", "verdict": "partial", "cid": 2, "reason": "JSON export update adds password history, a related improvement to the JSON export ask."}
+{"item_id": "0c06f26e10aeb0d1", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds a customer ID item type; reseller billing is unrelated."}
+{"item_id": "96b54fecc4a4a853", "verdict": "not_shipped", "cid": null, "reason": "No candidates; nothing about soft deleting items to trash."}
+{"item_id": "de478e753da4d901", "verdict": "not_shipped", "cid": null, "reason": "Generic form detection improvements do not clearly fix change-password form detection."}
+{"item_id": "90428a49019549ff", "verdict": "not_shipped", "cid": null, "reason": "No candidates were offered; nothing about changing lock icon colors."}
+{"item_id": "b8e0af9bec56614c", "verdict": "not_shipped", "cid": null, "reason": "Import to folder and ProtonPass importer do not fix LastPass CSV expiry mapping."}
+{"item_id": "372c635d5dda3d5e", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds browser extension icon options; TOTP autofill and form detection differ."}
+{"item_id": "2b6e6ef2591b9028", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds master password re-prompt for all logins; desktop app start option differs."}
+{"item_id": "17bead6e357ff5e1", "verdict": "partial", "cid": 1, "reason": "Desktop app can require master password on start; analogous, but not the browser open prompt."}
+{"item_id": "d1fd9d4f175afd20", "verdict": "not_shipped", "cid": null, "reason": "CLI generator flags are not a separate shortcut for passwords and passphrases in apps."}
+{"item_id": "491d71840d0f8b6c", "verdict": "not_shipped", "cid": null, "reason": "No candidate moves Android unlock and log in buttons into the body."}
+{"item_id": "dc739d991437cf2c", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds Yahoo login special handling or case-insensitive item search."}
+{"item_id": "c42baedc9015dd16", "verdict": "not_shipped", "cid": null, "reason": "No candidates; nothing about clearing the search term with an X in Firefox."}
+{"item_id": "c7d872f7fda21ef1", "verdict": "not_shipped", "cid": null, "reason": "No candidate raises KDF iterations or lets admins set them in this window."}
+{"item_id": "f0b06c8e24dd7506", "verdict": "not_shipped", "cid": null, "reason": "No candidate in this window adds Apple Watch support or complications."}
+{"item_id": "e57760b07d8517dd", "verdict": "shipped", "cid": 1, "reason": "Candidate 1 delivers log in by sending an authentication request to a registered device."}
+{"item_id": "3ed6882bfd986763", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds autofill into desktop applications; inline menu is for web browsing."}
+{"item_id": "a0f4f9458ff265d2", "verdict": "not_shipped", "cid": null, "reason": "No GPG-encrypted, delayed, or attachment exports; only password history added to JSON export."}
+{"item_id": "bb57ef350d98cc22", "verdict": "not_shipped", "cid": null, "reason": "No candidate supports streaming devices; device login and trusted SSO devices are different."}
+{"item_id": "e43335c48bf72e98", "verdict": "not_shipped", "cid": null, "reason": "No candidate associates identities with TLDs or adds identity copy or export options."}
+{"item_id": "a23095e77e05d632", "verdict": "not_shipped", "cid": null, "reason": "No candidate in this window adds a policy forcing the vault timeout action."}
+{"item_id": "f6afe02831709e9f", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds Windows Hello unlock support; candidates cover imports, passkeys, themes."}
+{"item_id": "3bdeda9249769edc", "verdict": "partial", "cid": 3, "reason": "Extension now auto-fills TOTP codes automatically; related, though not via context menu."}
+{"item_id": "3a8ffd328553e129", "verdict": "partial", "cid": 2, "reason": "JSON export update adds password history, a related improvement to the JSON export ask."}
+{"item_id": "a661ff979278e547", "verdict": "not_shipped", "cid": null, "reason": "No candidates; nothing about Send timers starting after opening."}
+{"item_id": "436eb852bce316fa", "verdict": "not_shipped", "cid": null, "reason": "CLI generator options do not change timeout behavior requiring a double password."}

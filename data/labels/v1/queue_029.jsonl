@@ -1,0 +1,52 @@
+{"item_id": "f3fded3a24ef55d4", "verdict": "partial", "cid": 7, "reason": "Alt-click adds to File Explorer selection; no Ctrl/Shift or keyboard multi-select and clipboard moves."}
+{"item_id": "fddf739bc99c3d98", "verdict": "shipped", "cid": 3, "reason": "Siri integration added with capture, open daily note, and search actions."}
+{"item_id": "166f765c819ed869", "verdict": "not_shipped", "cid": null, "reason": "No candidate makes search results refresh when files change."}
+{"item_id": "ed953dd023aa92ec", "verdict": "not_shipped", "cid": null, "reason": "Quick Capture locations do not add daily note subfolders, canvas daily notes, or appending."}
+{"item_id": "01a4da496bce610d", "verdict": "not_shipped", "cid": null, "reason": "No candidate improves graph view layout, minimap, or UI."}
+{"item_id": "99ad6315ea62767c", "verdict": "not_shipped", "cid": null, "reason": "No Bases totals, readonly mode, typeOf, tasks, or backlink improvements."}
+{"item_id": "bc60e328a790b0d6", "verdict": "not_shipped", "cid": null, "reason": "Escape and drag tweaks do not add base views, toggle, hotkeys, or non-md files."}
+{"item_id": "3191c4c2485d1a8b", "verdict": "not_shipped", "cid": null, "reason": "Sync view context menu items do not add image, comment, or link menu options."}
+{"item_id": "bde6005f690877b5", "verdict": "partial", "cid": 2, "reason": "Keyboard navigation improved in Global Properties view, not tab navigation in note properties."}
+{"item_id": "3143cd35ec41a02b", "verdict": "not_shipped", "cid": null, "reason": "Sync warning and view tweaks do not add WebDAV, wifi-only, or wipe options."}
+{"item_id": "1bc08c53b3419c40", "verdict": "not_shipped", "cid": null, "reason": "Quick switcher fixes do not add alias support, natural sorting, or initialism weighting."}
+{"item_id": "54ecef9e0a6b1c06", "verdict": "not_shipped", "cid": null, "reason": "Settings search and plugin list tweaks are not new or removable core plugins."}
+{"item_id": "62275721e985e1df", "verdict": "not_shipped", "cid": null, "reason": "No Markdown link suggestions, copy link, collapsing, or external links in properties."}
+{"item_id": "404f53abf73c97b6", "verdict": "not_shipped", "cid": null, "reason": "No candidate concerns the Obsidian Publish features requested in these titles."}
+{"item_id": "d2295a19a05c7e10", "verdict": "not_shipped", "cid": null, "reason": "Image and math rendering changes do not add header formatting, Dataview, Elixir, or footnotes."}
+{"item_id": "97709f31a162e7bb", "verdict": "not_shipped", "cid": null, "reason": "No canvas magnifier, infinite zoom, nested editing, or font size control."}
+{"item_id": "4668dacf4b649b34", "verdict": "not_shipped", "cid": null, "reason": "No candidate concerns PDF printing, outlines, or page order."}
+{"item_id": "9f7109ba11d35ada", "verdict": "not_shipped", "cid": null, "reason": "No candidate improves, groups, or extends unlinked mentions in any way."}
+{"item_id": "66f6cae16f28c480", "verdict": "not_shipped", "cid": null, "reason": "Note Composer link rewriting does not add autorename option, aliased headings, or weak links."}
+{"item_id": "b11b9af6c4480520", "verdict": "not_shipped", "cid": null, "reason": "No candidate changes tags, cascading tags, or tag characters."}
+{"item_id": "7f1963e807ac69cb", "verdict": "not_shipped", "cid": null, "reason": "No candidate here adds a CLI, stdin piping, or JSON output."}
+{"item_id": "1317e0bf83081028", "verdict": "partial", "cid": 8, "reason": "Open Note widget improved, implying widgets, but no Android widget launch or other Android asks."}
+{"item_id": "96ecefcf34b45124", "verdict": "not_shipped", "cid": null, "reason": "Abbreviated download counts do not add recent downloads, velocity, or changelog links."}
+{"item_id": "4d12696dfb80a454", "verdict": "not_shipped", "cid": null, "reason": "No user-customizable snippet variables, foldable snippets, JS snippets, or in-app editing."}
+{"item_id": "29b7b218769dff87", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds spellcheck dictionaries or language options."}
+{"item_id": "fe77ae394e6e8740", "verdict": "not_shipped", "cid": null, "reason": "RTL workspace flip does not add requested translations or translation build process."}
+{"item_id": "449fa300ac43b990", "verdict": "not_shipped", "cid": null, "reason": "Accent color slider tweaks do not add light/dark toggles or system mode adherence."}
+{"item_id": "fb4b7998ec18b161", "verdict": "not_shipped", "cid": null, "reason": "Startup stats do not change open-daily-note-on-startup behavior or add hotkeys."}
+{"item_id": "4252862004e50e20", "verdict": "not_shipped", "cid": null, "reason": "No candidate changes how Open today's daily note opens."}
+{"item_id": "9f42e8faccd86ab5", "verdict": "not_shipped", "cid": null, "reason": "No Copy As, paste-from formatting, or canvas read-only copy-paste added."}
+{"item_id": "8229607d5af1ba4e", "verdict": "shipped", "cid": 3, "reason": "New iOS Share Sheet with configurable Locations delivers the iOS share extension."}
+{"item_id": "117b817a87da8d5c", "verdict": "not_shipped", "cid": null, "reason": "No plugin update notifications, automatic updates, or changelogs among candidates."}
+{"item_id": "8501bcd2cea8ba3c", "verdict": "not_shipped", "cid": null, "reason": "URI dialog changes do not add ID links, create-note URIs, or open-in-default-app."}
+{"item_id": "e58860f274f85205", "verdict": "not_shipped", "cid": null, "reason": "Bookmarks and settings search do not add an omnipresent main search box or pins."}
+{"item_id": "ce475501f7f80326", "verdict": "not_shipped", "cid": null, "reason": "No granular sync controls by file type or size added."}
+{"item_id": "ef26757c8d654e24", "verdict": "not_shipped", "cid": null, "reason": "No sharing installed plugins across vaults or easier settings import."}
+{"item_id": "b41f49ca5d0aec5e", "verdict": "not_shipped", "cid": null, "reason": "No CJK table autoformatting or language differentiation changes."}
+{"item_id": "8c8e21a6ac94ec45", "verdict": "not_shipped", "cid": null, "reason": "No candidate fixes Windows acrylic or thin font rendering."}
+{"item_id": "6495971db37ab8b4", "verdict": "not_shipped", "cid": null, "reason": "No local graph depth hotkeys or controls changed."}
+{"item_id": "79e48fee47d35238", "verdict": "not_shipped", "cid": null, "reason": "Sync and Bookmarks search additions do not add context menu search in preview mode."}
+{"item_id": "84b8c715ae80a4e4", "verdict": "not_shipped", "cid": null, "reason": "No candidate changes help vault language, sandbox, or light mode."}
+{"item_id": "26452b1190eeef1a", "verdict": "not_shipped", "cid": null, "reason": "No phone/tablet interface toggle or delete confirmation checkbox added."}
+{"item_id": "68d15d9b51ec2992", "verdict": "not_shipped", "cid": null, "reason": "Camera button in toolbar does not add mobile paste or drag-and-drop attachments."}
+{"item_id": "4375833c4086d0ae", "verdict": "not_shipped", "cid": null, "reason": "No shortcut for jumping to headings within the open note added."}
+{"item_id": "3b4947ab09962e43", "verdict": "not_shipped", "cid": null, "reason": "No Copy Obsidian URL changes for bookmarks, headings, or links."}
+{"item_id": "c8d5922ce2bd55a2", "verdict": "not_shipped", "cid": null, "reason": "No web app, cost preview, team plans, or payment method editing added."}
+{"item_id": "2a87f095a4efed4f", "verdict": "not_shipped", "cid": null, "reason": "No tag pages or tag view filter added."}
+{"item_id": "e08b062a59a99d57", "verdict": "not_shipped", "cid": null, "reason": "No global graph highlighting of the active note."}
+{"item_id": "e62f3fd2116dd6c3", "verdict": "not_shipped", "cid": null, "reason": "No candidate makes Obsidian Publish serve static content without JavaScript."}
+{"item_id": "e27604a97ceaf1f4", "verdict": "not_shipped", "cid": null, "reason": "Share Sheet locations across vaults is not linking files between vaults."}
+{"item_id": "9647644a0762dac1", "verdict": "not_shipped", "cid": null, "reason": "No sync or access support for dot-prefixed hidden files and folders."}
+{"item_id": "84b780566d012b63", "verdict": "not_shipped", "cid": null, "reason": "No PDF export page numbers or PDF viewer page selection."}

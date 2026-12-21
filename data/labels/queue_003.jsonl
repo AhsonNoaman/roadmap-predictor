@@ -1,0 +1,47 @@
+{"item_id": "b87946e76581d539", "verdict": "not_shipped", "cid": null, "reason": "No candidate makes reset-password generator follow master password policy requirements."}
+{"item_id": "f0911795ffbe02a5", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds admin password reset for Families organizations."}
+{"item_id": "49f9d516d55b7cc2", "verdict": "not_shipped", "cid": null, "reason": "No candidate lets users change default URI field names."}
+{"item_id": "653e9a63620d2b05", "verdict": "not_shipped", "cid": null, "reason": "Duo prompt update does not let users reorder two-step login methods."}
+{"item_id": "0b957b87a71589eb", "verdict": "not_shipped", "cid": null, "reason": "Save-new-login prompt still lacks organization/collection choice; collection changes are admin-side."}
+{"item_id": "158fd0345270c6ad", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds custom sort order for organizations or vaults."}
+{"item_id": "4af46bb07a3d56d7", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds NATO phonetic alphabet display for passwords."}
+{"item_id": "13016e16329bea3c", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds pinpoint form or add-form autofill features."}
+{"item_id": "d805a83f23eca7ad", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds insurance card item type or related biometric access."}
+{"item_id": "7986c34b3967a6a3", "verdict": "not_shipped", "cid": null, "reason": "No candidates; nothing adds sorting logins by last updated."}
+{"item_id": "73429acaf580362f", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds key bindings to the Windows desktop app."}
+{"item_id": "4d41b3c730c95a78", "verdict": "partial", "cid": 1, "reason": "Identities can be filled via context menu, but no hotkey for default identity."}
+{"item_id": "55e4ea7710a6ef5c", "verdict": "not_shipped", "cid": null, "reason": "No candidates; nothing changes URI matching preference order."}
+{"item_id": "21d0d1acb83aec1c", "verdict": "not_shipped", "cid": null, "reason": "No candidate changes Enter key behavior in item edit panel."}
+{"item_id": "58e1110387419fe0", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds resizable column widths in desktop UI."}
+{"item_id": "7cd7bddbd6bd334a", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds folder assignment UI elements like tags."}
+{"item_id": "b3910e52c9a9c565", "verdict": "not_shipped", "cid": null, "reason": "No candidates; nothing lets users relocate the database to Dropbox."}
+{"item_id": "f1556f8300233af0", "verdict": "not_shipped", "cid": null, "reason": "Vault health report update is unrelated to a button for reporting autofill issues."}
+{"item_id": "1bf6e122151218eb", "verdict": "not_shipped", "cid": null, "reason": "No candidates; nothing remembers port numbers for website domains."}
+{"item_id": "f2a22c5164ea5267", "verdict": "not_shipped", "cid": null, "reason": "No candidate changes the Firefox add-on icon design."}
+{"item_id": "2ef8d576d55996da", "verdict": "not_shipped", "cid": null, "reason": "Vague practice request; getting-started module does not clearly deliver it."}
+{"item_id": "cb9740dba11f1bd6", "verdict": "not_shipped", "cid": null, "reason": "Extension settings and passkey changes do not add a new add-to-vault capability."}
+{"item_id": "9c4cbd9ca3917602", "verdict": "not_shipped", "cid": null, "reason": "No candidate sets a default organization for multi-organization members."}
+{"item_id": "3fb18f855c33821b", "verdict": "not_shipped", "cid": null, "reason": "Manager role deprecation does not let managers view group members."}
+{"item_id": "f41ddbbd25496d38", "verdict": "not_shipped", "cid": null, "reason": "No candidate makes logging out harder or adds confirmation."}
+{"item_id": "df5b671504122b5a", "verdict": "not_shipped", "cid": null, "reason": "No candidate enables card autofill from My Vault."}
+{"item_id": "de76733231a7ffd6", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds website name to SimpleLogin aliases."}
+{"item_id": "610374866f8b260e", "verdict": "not_shipped", "cid": null, "reason": "No candidate records which user changed a password in history."}
+{"item_id": "81fc9aebaa1193d2", "verdict": "not_shipped", "cid": null, "reason": "Public API collection changes do not add BiometricPrompt API support."}
+{"item_id": "bd32108832b28123", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds sorting the item list by newest."}
+{"item_id": "137398b4c65063cb", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds new color themes such as Dracula or Catppuccin."}
+{"item_id": "41fe807687495117", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds or changes secure notes; listed changes are extension and export."}
+{"item_id": "bfe6dfc9b7656036", "verdict": "not_shipped", "cid": null, "reason": "No candidate changes autofill behavior toward 1Password/Apple style."}
+{"item_id": "fd23eac76b44a75d", "verdict": "not_shipped", "cid": null, "reason": "Listed integrations are Ansible, Splunk, Secrets Manager; none is OnlyKey."}
+{"item_id": "d4b9ae6d606e9ed4", "verdict": "not_shipped", "cid": null, "reason": "No candidate improves autosave handling of new logins."}
+{"item_id": "80f4845474796c90", "verdict": "not_shipped", "cid": null, "reason": "No candidate changes the Remember Me login option."}
+{"item_id": "9a14569e0556da81", "verdict": "not_shipped", "cid": null, "reason": "No candidate auto-adds URIs to items based on use."}
+{"item_id": "ee59b602764aaa13", "verdict": "not_shipped", "cid": null, "reason": "No candidate brings vault health reports to all apps."}
+{"item_id": "785130fcbc5289ae", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds pronounceable password generation to the password generator."}
+{"item_id": "2e3cac45c930a6b8", "verdict": "not_shipped", "cid": null, "reason": "CLI changes are Docker image and bulk approvals, not human-friendly output."}
+{"item_id": "2a21a429d3b00ce5", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds ImprovMX to the username generator."}
+{"item_id": "04345807309a156b", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds or extends context menu functionality."}
+{"item_id": "cd539468bcf7e869", "verdict": "not_shipped", "cid": null, "reason": "Standalone authenticator app does not add new MFA support for Bitwarden itself."}
+{"item_id": "ce266dbb583ee7f9", "verdict": "not_shipped", "cid": null, "reason": "No candidate auto-focuses PIN field in Firefox sidebar."}
+{"item_id": "64f26cd8822e2eb0", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds an autofill keybind for the desktop app."}
+{"item_id": "7b1f6e4bce02551f", "verdict": "not_shipped", "cid": null, "reason": "No candidate periodically prompts for master password re-entry."}
+{"item_id": "7b5fc31a41456b11", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds Firefox auto-login cookie behavior on Windows or Linux."}

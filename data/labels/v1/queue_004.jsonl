@@ -1,0 +1,60 @@
+{"item_id": "d5c7573c0cbc5661", "verdict": "not_shipped", "cid": null, "reason": "Only authenticator imports and export changes; no new password importers or mobile vault import."}
+{"item_id": "798c7561d62012d6", "verdict": "not_shipped", "cid": null, "reason": "No candidate localizes, removes, or relocates the web vault as asked."}
+{"item_id": "a9d30efd36c53c97", "verdict": "not_shipped", "cid": null, "reason": "No candidate changes the browser context menu or adds an iOS context menu."}
+{"item_id": "71c6ffb00fcac83a", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds new custom field types or custom field options."}
+{"item_id": "da3cf3f4d0ff46fd", "verdict": "not_shipped", "cid": null, "reason": "Generator for export passwords does not add presets or more generator options."}
+{"item_id": "72f2bd506a1b6d3b", "verdict": "not_shipped", "cid": null, "reason": "Extension card autofill shortcuts do not provide desktop or global keyboard shortcuts."}
+{"item_id": "a32b211bc71bfa45", "verdict": "partial", "cid": 1, "reason": "More autofill methods for cards is related, but no mobile autofill, scanning, or postal code."}
+{"item_id": "be0281ec3cd820d6", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds new item types, merging, templates, or item counts."}
+{"item_id": "ed12bd0fd3f1ff0d", "verdict": "not_shipped", "cid": null, "reason": "No candidate changes secure notes, note types, templates, or history."}
+{"item_id": "0ac199b4d647a543", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds new vault timeout durations or sleep-based timeout options."}
+{"item_id": "702c3a22b679b35c", "verdict": "not_shipped", "cid": null, "reason": "No candidate changes password history display, deletion, or CLI access."}
+{"item_id": "00f22cf3c5140e2d", "verdict": "not_shipped", "cid": null, "reason": "No candidate addresses the listed Android app requests or Material design."}
+{"item_id": "89bdc44526ce6386", "verdict": "not_shipped", "cid": null, "reason": "No candidate addresses the listed browser extension popout, search, or notification asks."}
+{"item_id": "970679d040473265", "verdict": "partial", "cid": 2, "reason": "Inline menu extended to cards and identities, but no filtering or option limits."}
+{"item_id": "8f0957cb33a50ec9", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds messenger support, global search changes, or global config."}
+{"item_id": "ca7e36fcec460c92", "verdict": "not_shipped", "cid": null, "reason": "No candidate improves account switching speed or adds switching during mobile autofill."}
+{"item_id": "ee0f821a3c4cb3e4", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds Apple login, more login passkeys, or multi-account keyboard autofill."}
+{"item_id": "d6ceced0bcf025a1", "verdict": "partial", "cid": 2, "reason": "Inline menu extended to cards and identities, but no add-item or obfuscation setting."}
+{"item_id": "d7fb1035876ca13e", "verdict": "not_shipped", "cid": null, "reason": "Linux biometrics is not extension auto-unlock with desktop or autofill tiles."}
+{"item_id": "6cddbf28a629b2f2", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds IPv6, custom networks, REST API, or recovery for self-hosting."}
+{"item_id": "589e11561679ba2f", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds exporting cards and identities or attachment risk handling."}
+{"item_id": "4e80cefdfe0357b3", "verdict": "not_shipped", "cid": null, "reason": "No candidates were offered for this request theme."}
+{"item_id": "b8f07a26f3c8ec22", "verdict": "not_shipped", "cid": null, "reason": "Provider portal color change is not a switch-user button, dead man switch, or colors."}
+{"item_id": "7dc08a9713d2273d", "verdict": "not_shipped", "cid": null, "reason": "No candidate changes fingerprint phrase display or uses it for recovery."}
+{"item_id": "b2850ca8ee8f49a0", "verdict": "not_shipped", "cid": null, "reason": "No candidate changes the browser extension toolbar icon design or lock color."}
+{"item_id": "590e6a9c6e436753", "verdict": "not_shipped", "cid": null, "reason": "Candidates change collection permissions, not collection filters or hiding collections."}
+{"item_id": "d64ba07a996d0cd4", "verdict": "not_shipped", "cid": null, "reason": "No candidate copies or autofills TOTP codes after autofill."}
+{"item_id": "22e03d76d965e890", "verdict": "not_shipped", "cid": null, "reason": "Card and identity autofill methods do not make login autofill detection smarter."}
+{"item_id": "7b6b81a164c4f2dc", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds Windows app autofill, restartability, or single-instance options."}
+{"item_id": "9c6308f7acee4579", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds bulk breach scanning or wildcard breach searches."}
+{"item_id": "597f5b6239eba04e", "verdict": "not_shipped", "cid": null, "reason": "No candidate changes vault icons, offline edits, or locked icon color."}
+{"item_id": "ebbad341d94676ee", "verdict": "not_shipped", "cid": null, "reason": "No candidates were offered for this request theme."}
+{"item_id": "f4f0b7f43f358220", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds selected item counts or bulk URI match rule changes."}
+{"item_id": "e151f64b683015f3", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds desktop autofill, autofill keybinds, or Hermit browser support."}
+{"item_id": "1881ad40f04eb33d", "verdict": "not_shipped", "cid": null, "reason": "No candidate fixes iOS URL matching or adds URL filters for add-site prompts."}
+{"item_id": "ee3f8375d689d4ad", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds a bank or custom login item type to the vault."}
+{"item_id": "08c458dcaa19d110", "verdict": "partial", "cid": 1, "reason": "Additional card and identity autofill methods partially cover identity autofill, not mobile specifically."}
+{"item_id": "85395d4c8f52cce3", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds default usernames, default logins, password length, or filters."}
+{"item_id": "09fb819cf32338c8", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds automatic password changing or one-click unlock."}
+{"item_id": "b202b3f135509a56", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds sorting by role or last-access tracking for items."}
+{"item_id": "462048f3066326e4", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds substring or delayed autofill for specific pages."}
+{"item_id": "cf7f9e70ca780f54", "verdict": "not_shipped", "cid": null, "reason": "Extension redesign and Linux biometrics do not deliver the listed extension requests."}
+{"item_id": "d3ebcf57f22b5b12", "verdict": "partial", "cid": 2, "reason": "Inline autofill menu for passkeys is a smaller improvement to passkey support."}
+{"item_id": "866fa00f698db848", "verdict": "not_shipped", "cid": null, "reason": "Mixed resource and onboarding requests; candidates are importers and UI refresh only."}
+{"item_id": "9cb79cf30e167534", "verdict": "not_shipped", "cid": null, "reason": "No candidate reduces log-outs, simplifies Bitwarden login, or logs item deletions."}
+{"item_id": "55326bf70edb6e8d", "verdict": "not_shipped", "cid": null, "reason": "New PasswordXP and Netwrix importers do not add the requested Enpass, Password Hub, passwork.me."}
+{"item_id": "cfade39528a52690", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds OAuth accounts, unused account lists, or multiple usernames."}
+{"item_id": "cda1061a857eb20d", "verdict": "not_shipped", "cid": null, "reason": "Candidates restrict existing permissions; no new permission model or custom permissions."}
+{"item_id": "27767ccaa84ea1ff", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds duress, multiple, or key-file master passwords."}
+{"item_id": "2d7f1e62df970b72", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds libsecret, BiometricPrompt, Python API, or collection-level API keys."}
+{"item_id": "e653c333003dee57", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds IPv6, custom networks, REST API, or recovery for self-hosting."}
+{"item_id": "48e9089d24f924f9", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds new custom field types or custom field options."}
+{"item_id": "fd043c8a3fa02648", "verdict": "not_shipped", "cid": null, "reason": "Generator for export passwords does not add presets or more generator options."}
+{"item_id": "06d84e478d48be45", "verdict": "not_shipped", "cid": null, "reason": "Web app UI refresh does not localize, remove, or relocate the web vault."}
+{"item_id": "1ca005ba296dac39", "verdict": "not_shipped", "cid": null, "reason": "Extension card autofill shortcuts do not provide desktop or global keyboard shortcuts."}
+{"item_id": "cb0894e6336089b7", "verdict": "partial", "cid": 1, "reason": "More autofill methods for cards is related, but no mobile autofill, scanning, or postal code."}
+{"item_id": "5461dcb2658b852a", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds new item types, merging, templates, or item counts."}
+{"item_id": "e40e67a54c193c19", "verdict": "not_shipped", "cid": null, "reason": "Member access report is not a vault health report improvement."}
+{"item_id": "c250762f55d9f0f8", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds custom icons, icon packs, or app icon changes."}
+{"item_id": "948c784430735813", "verdict": "not_shipped", "cid": null, "reason": "No candidate changes Bitwarden Send behavior, logging, expiry, or purging."}

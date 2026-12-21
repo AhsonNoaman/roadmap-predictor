@@ -1,0 +1,48 @@
+{"item_id": "e8169ce3c9d928ae", "verdict": "not_shipped", "cid": null, "reason": "No candidate changes the color scheme or restores the old dark mode."}
+{"item_id": "eb527b23656a2842", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds new vault item types; archiving and My items are different."}
+{"item_id": "9efd91d8695c395d", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds new payment methods such as UPI or SEPA."}
+{"item_id": "fc7445f3e0d0cb31", "verdict": "not_shipped", "cid": null, "reason": "Privacy question; no candidate delivers a specific anti-spying feature."}
+{"item_id": "eb998872243b55e2", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds searching inside a selected item's notes field."}
+{"item_id": "99595c0e5d6f1b17", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds maintenance or release announcement notifications."}
+{"item_id": "3b5655b303621f3b", "verdict": "not_shipped", "cid": null, "reason": "No candidate addresses save race conditions or data loss prevention."}
+{"item_id": "bfbee66136828a14", "verdict": "not_shipped", "cid": null, "reason": "No candidates listed; nothing adds coloring for vault entries."}
+{"item_id": "93b4280919034f59", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds multi-word usernames or separate username and email storage."}
+{"item_id": "5e9131205ac21967", "verdict": "not_shipped", "cid": null, "reason": "No candidate changes the Security Readiness Kit or adds an emergency kit."}
+{"item_id": "73eff1950601d654", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds account handover on death or disability."}
+{"item_id": "26cd58b939653682", "verdict": "not_shipped", "cid": null, "reason": "No candidate retires the web vault; web app gains features instead."}
+{"item_id": "a3a700af7571d1bd", "verdict": "not_shipped", "cid": null, "reason": "Only an Authenticator app icon change; no password history icon added."}
+{"item_id": "80427d15420f70df", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds detection or warnings for phishing websites."}
+{"item_id": "aadcff84d6d51df3", "verdict": "not_shipped", "cid": null, "reason": "No candidate makes analytics or anonymous statistics opt-in."}
+{"item_id": "dbe8568567e6febe", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds account links between vault items."}
+{"item_id": "363b600eadba2baa", "verdict": "not_shipped", "cid": null, "reason": "No candidates listed; nothing adds a TOTP placeholder in password field."}
+{"item_id": "7422470d0ec5b478", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds Azure managed identity support for accessing resources."}
+{"item_id": "110578095ca2be1f", "verdict": "not_shipped", "cid": null, "reason": "No candidate allows changing an existing custom field's type."}
+{"item_id": "b35514c241b93a5a", "verdict": "not_shipped", "cid": null, "reason": "No candidates listed; nothing adds GPG keychain sync."}
+{"item_id": "1ccd3fb7af220276", "verdict": "not_shipped", "cid": null, "reason": "No candidate changes MFA checks to use UTC time."}
+{"item_id": "39f017ca110673a5", "verdict": "partial", "cid": 2, "reason": "Item archiving excludes items from autofill, a related but broader way to stop suggestions."}
+{"item_id": "276c7d6ac135a54e", "verdict": "not_shipped", "cid": null, "reason": "No candidate makes logging out harder or adds logout confirmation."}
+{"item_id": "4997395cd1f971d3", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds an OnlyKey integration; integrations listed are SIEM and Jenkins."}
+{"item_id": "451270f8edae589a", "verdict": "partial", "cid": 2, "reason": "SIEM integrations deliver event log forwarding (another title), but no event log filters."}
+{"item_id": "6eefa2c85a91d4a1", "verdict": "not_shipped", "cid": null, "reason": "No candidate lets users change the default URI match detection."}
+{"item_id": "52c25ecd7194e5f8", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds Enpass 6 import; only a Keeper JSON importer."}
+{"item_id": "d2ff3a9d887b3c3f", "verdict": "not_shipped", "cid": null, "reason": "No candidate lets members set a default organization across multiple organizations."}
+{"item_id": "fa1bd31450672d55", "verdict": "not_shipped", "cid": null, "reason": "No candidate records which user changed a password in password history."}
+{"item_id": "46fa8b34a3491af0", "verdict": "not_shipped", "cid": null, "reason": "No candidate adopts the Android BiometricPrompt API for unlock."}
+{"item_id": "4792fd1974c9f68d", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds a Dracula or any new theme."}
+{"item_id": "2662a648ed1e7650", "verdict": "not_shipped", "cid": null, "reason": "Web app hover quick actions are not a context menu; no context menu changes."}
+{"item_id": "787c608964832c5e", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds an option to disable the toggle visibility control."}
+{"item_id": "fcaaace3470d39d8", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds user invitation through the CLI."}
+{"item_id": "4b5b834876dd64c5", "verdict": "not_shipped", "cid": null, "reason": "No candidate lets users choose PIN unlock on relogin."}
+{"item_id": "b7ce888617052a99", "verdict": "not_shipped", "cid": null, "reason": "No candidates listed; nothing stops disabling Chrome's built-in address and card autofill."}
+{"item_id": "62552e902fb4f6b7", "verdict": "partial", "cid": 1, "reason": "Removing the at-risk banner eases the dismissal title, but warnings still give no reason."}
+{"item_id": "d91ca4ba79c472ee", "verdict": "not_shipped", "cid": null, "reason": "No candidate lets users hide selected logins from view."}
+{"item_id": "da5f3103e56eba1a", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds or changes OTP code generation features."}
+{"item_id": "f73edec73693d89e", "verdict": "not_shipped", "cid": null, "reason": "No candidate increases storage for paid subscriptions in this window."}
+{"item_id": "67175ad8c098b8bf", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds web vault session timeout options; only Authenticator Android timeout."}
+{"item_id": "d3cd104fb4a5e5c3", "verdict": "partial", "cid": 1, "reason": "Raised minimum PBKDF2 iterations relates to KDF settings but no algorithm change."}
+{"item_id": "542d1e15f01dd346", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds any new vault item types in this window."}
+{"item_id": "1b23ef14bc780cdf", "verdict": "not_shipped", "cid": null, "reason": "No candidate hides other login options on the SSO login screen."}
+{"item_id": "0734bd1175974025", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds new payment methods such as UPI or SEPA."}
+{"item_id": "f0b18c4423ce1a05", "verdict": "not_shipped", "cid": null, "reason": "No candidate improves search results or attachment search on mobile."}
+{"item_id": "fbe15ea770350bcf", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds a website name option to the catch-all username generator."}
+{"item_id": "fc84ca8b1b2f0c28", "verdict": "not_shipped", "cid": null, "reason": "No candidate sets a maximum period between master password unlocks."}

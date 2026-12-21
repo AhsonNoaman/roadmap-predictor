@@ -1,0 +1,60 @@
+{"item_id": "a824b4be97ff6160", "verdict": "not_shipped", "cid": null, "reason": "No mobile autofill for unregistered websites or apps among candidates"}
+{"item_id": "1efdc505d8adf235", "verdict": "not_shipped", "cid": null, "reason": "No master password re-prompt for items among candidates"}
+{"item_id": "2d55e28ac23de0cc", "verdict": "not_shipped", "cid": null, "reason": "No auto-generate password pop-up among candidates in the listed release notes"}
+{"item_id": "944688809434eb45", "verdict": "not_shipped", "cid": null, "reason": "No switch from Google Analytics to Matomo among candidates"}
+{"item_id": "54ce7ad5489835af", "verdict": "not_shipped", "cid": null, "reason": "No candidates; quick-copy TOTP code not shipped in the listed release notes"}
+{"item_id": "ba3d0c7c78a37198", "verdict": "partial", "cid": 1, "reason": "Firefox private mode support delivers second title, not the Android mobile extension fix"}
+{"item_id": "9bf334b1980f9848", "verdict": "not_shipped", "cid": null, "reason": "No U2F emulation among candidates in the listed release notes"}
+{"item_id": "5c18759251051f45", "verdict": "not_shipped", "cid": null, "reason": "Export event logging is not GPG-encrypted vault export"}
+{"item_id": "34c06470c2170d33", "verdict": "partial", "cid": 1, "reason": "Only account switching during mobile auto-fill; general account switching not announced here"}
+{"item_id": "41f98493947e1cb6", "verdict": "not_shipped", "cid": null, "reason": "No option to view entire password on mobile among candidates"}
+{"item_id": "7cf3e44a9a905228", "verdict": "not_shipped", "cid": null, "reason": "No identity-to-TLD association among candidates in the listed release notes"}
+{"item_id": "00d7d3a2dc32b28c", "verdict": "not_shipped", "cid": null, "reason": "No Bitwarden support for streaming devices among candidates"}
+{"item_id": "0af7adbdf40df574", "verdict": "not_shipped", "cid": null, "reason": "No autofill for desktop applications among candidates in the listed release notes"}
+{"item_id": "6aac602740963d37", "verdict": "not_shipped", "cid": null, "reason": "No emergency access feature among candidates in the listed release notes"}
+{"item_id": "789f2cf44e9f7e29", "verdict": "not_shipped", "cid": null, "reason": "Web vault UI updates mention no dark mode"}
+{"item_id": "6774e4386dfaaa57", "verdict": "partial", "cid": 1, "reason": "SCIM provisioning delivers third title, but no hosted Directory Connector with web GUI"}
+{"item_id": "4354cf1ce0b6c407", "verdict": "not_shipped", "cid": null, "reason": "No context menu login prompt when vault is locked"}
+{"item_id": "43f2d048e849e27f", "verdict": "not_shipped", "cid": null, "reason": "No required fields by item type among candidates"}
+{"item_id": "6eb706cce3bce637", "verdict": "not_shipped", "cid": null, "reason": "Authenticator screen unrelated to soft password and PIN code"}
+{"item_id": "6d01e887ff4544fb", "verdict": "not_shipped", "cid": null, "reason": "No candidates; combined autofill search not shipped in the listed release notes"}
+{"item_id": "e329d0e8054c3290", "verdict": "not_shipped", "cid": null, "reason": "Settings renames do not auto-update display names via SSO"}
+{"item_id": "7452b6b2f3b2fa33", "verdict": "not_shipped", "cid": null, "reason": "No contactless NFC payment support among candidates in the listed release notes"}
+{"item_id": "571aa917c19a9f7f", "verdict": "not_shipped", "cid": null, "reason": "No login prompt on fill shortcut when locked among these candidates"}
+{"item_id": "47bf9f7c4b963773", "verdict": "not_shipped", "cid": null, "reason": "No change making unlock button easier to reach on large screens"}
+{"item_id": "e2f569647abd289f", "verdict": "not_shipped", "cid": null, "reason": "No custom field autofill by input id attribute among candidates"}
+{"item_id": "e9f89cf544a3185a", "verdict": "not_shipped", "cid": null, "reason": "No user email shown on lock screen among candidates"}
+{"item_id": "524391ff776ffa88", "verdict": "not_shipped", "cid": null, "reason": "Safari importer fixes are not a Safari export protocol"}
+{"item_id": "671b05a32276fa69", "verdict": "not_shipped", "cid": null, "reason": "No candidates; KDF iteration increase not shipped in the listed release notes"}
+{"item_id": "19212a0af116fc20", "verdict": "not_shipped", "cid": null, "reason": "No removal of trusted 2FA devices among candidates"}
+{"item_id": "460a182942e59c7e", "verdict": "not_shipped", "cid": null, "reason": "No favourites-only cards option on extension Tab page"}
+{"item_id": "cd32cd41f150f958", "verdict": "not_shipped", "cid": null, "reason": "No candidates; MFA support request not shipped in the listed release notes"}
+{"item_id": "170c1b477e60202d", "verdict": "not_shipped", "cid": null, "reason": "No YubiCloud login alternative among candidates in the listed release notes"}
+{"item_id": "63984ffc33e3aa71", "verdict": "not_shipped", "cid": null, "reason": "No viewing or editing items in a browser tab"}
+{"item_id": "d5cd938a609c321f", "verdict": "not_shipped", "cid": null, "reason": "No candidates; delimiter-free passphrases not shipped in the listed release notes"}
+{"item_id": "b391c1b3626eb932", "verdict": "not_shipped", "cid": null, "reason": "No NTP server item or software license type among candidates"}
+{"item_id": "07e87b83d31a66cf", "verdict": "partial", "cid": 1, "reason": "Mobile Verification Codes screen delivers dedicated TOTP screen, not cryptocurrency item type"}
+{"item_id": "743880dea6744b3b", "verdict": "not_shipped", "cid": null, "reason": "No custom field name suggestions among candidates in the listed release notes"}
+{"item_id": "05be12f769f7a993", "verdict": "not_shipped", "cid": null, "reason": "No candidates; adding photos to items not shipped"}
+{"item_id": "a274dfec4450c8cb", "verdict": "not_shipped", "cid": null, "reason": "No master password change in all apps among candidates"}
+{"item_id": "bd16a7233decdc88", "verdict": "not_shipped", "cid": null, "reason": "No candidates; pre-defined custom fields not shipped in the listed release notes"}
+{"item_id": "70ceb7ff96e7ebc8", "verdict": "not_shipped", "cid": null, "reason": "No sorting by most recent usage among candidates"}
+{"item_id": "27c98fecc3ab3dd7", "verdict": "not_shipped", "cid": null, "reason": "No renaming of Social Security Number field among candidates"}
+{"item_id": "539c52dcf3247787", "verdict": "not_shipped", "cid": null, "reason": "Username generator unrelated to redirecting users to SSO sign-in"}
+{"item_id": "f69997cdfc6b67c5", "verdict": "not_shipped", "cid": null, "reason": "No per-option biometric unlock toggles among candidates in the listed release notes"}
+{"item_id": "0ca60e616c50c114", "verdict": "shipped", "cid": 1, "reason": "Username generator now available on mobile apps, with alias integrations"}
+{"item_id": "5ab8cbf71602e2e0", "verdict": "not_shipped", "cid": null, "reason": "No account switching among these candidates; log in with device differs"}
+{"item_id": "e6841e8c58e52028", "verdict": "not_shipped", "cid": null, "reason": "No No-Collections filter in web UI among candidates"}
+{"item_id": "d4149107c24b8bc3", "verdict": "not_shipped", "cid": null, "reason": "No smarter auto-fill change among candidates; Apple Watch TOTP differs"}
+{"item_id": "57b1c135ce87c374", "verdict": "shipped", "cid": 1, "reason": "Encrypted json exports can now be protected with a chosen password"}
+{"item_id": "28beb9653f202815", "verdict": "partial", "cid": 1, "reason": "bw serve gains Origin header protection, but no hostname option"}
+{"item_id": "e2d30f4c8588e8f1", "verdict": "not_shipped", "cid": null, "reason": "No identity-to-TLD association among candidates in the listed release notes"}
+{"item_id": "eb0674374d0779a3", "verdict": "not_shipped", "cid": null, "reason": "No autofill for desktop applications among candidates in the listed release notes"}
+{"item_id": "bd236a26f60d003b", "verdict": "not_shipped", "cid": null, "reason": "No emergency access feature among candidates in the listed release notes"}
+{"item_id": "1db50ad9cddedd98", "verdict": "not_shipped", "cid": null, "reason": "No fingerprint phrase shown at unlock among candidates"}
+{"item_id": "ab75d56887a9fe44", "verdict": "partial", "cid": 2, "reason": "SCIM provisioning delivers third title, but no hosted Directory Connector with web GUI"}
+{"item_id": "a84b04b7a1a83d99", "verdict": "not_shipped", "cid": null, "reason": "No community forum login with Bitwarden account among candidates"}
+{"item_id": "89f803db6e609fc9", "verdict": "not_shipped", "cid": null, "reason": "No Google Play credit payment option among candidates"}
+{"item_id": "5b8d22368f017927", "verdict": "not_shipped", "cid": null, "reason": "No notification when a Send is accessed among candidates"}
+{"item_id": "7cedcdabaf9adaf4", "verdict": "not_shipped", "cid": null, "reason": "No candidates; 2FA overview chart not shipped in the listed release notes"}
+{"item_id": "4b0449492ef64a30", "verdict": "not_shipped", "cid": null, "reason": "No candidates; PIN unlock appearance change not shipped"}

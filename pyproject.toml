@@ -1,0 +1,19 @@
+[project]
+name = "roadmap-predictor"
+version = "0.1.0"
+description = "Predicts what apps ship next from what their users keep asking for, and keeps score."
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.24", "pandas>=2.0"]
+
+[project.optional-dependencies]
+dev = ["pytest>=7"]
+live = ["requests>=2.28"]
+
+[project.scripts]
+roadmap-predictor = "roadmap_predictor.cli:main"
+
+[tool.setuptools]
+packages = ["roadmap_predictor"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

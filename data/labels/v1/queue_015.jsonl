@@ -1,0 +1,60 @@
+{"item_id": "d188ce38766d7de8", "verdict": "not_shipped", "cid": null, "reason": "No foldable or expander card; collapsible sections are for blueprint inputs, section layout tweaks only."}
+{"item_id": "47e7e12c967945fe", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds drag and drop for dashboards, groups, automation blocks, or media uploads."}
+{"item_id": "71aeaaf5c8debfaf", "verdict": "not_shipped", "cid": null, "reason": "Only a mower integration device tracker; none of the requested trackers or tracker fixes appear."}
+{"item_id": "2d3cef5021976534", "verdict": "not_shipped", "cid": null, "reason": "An add filter shipped, but not mapattr, multi-value, persistent, color or scene templates."}
+{"item_id": "c315b1873185e861", "verdict": "not_shipped", "cid": null, "reason": "Only integration-specific diagnostic binary sensors; no new device class, SNMP, EnOcean, or icon options."}
+{"item_id": "6f78b1686e5d552f", "verdict": "not_shipped", "cid": null, "reason": "No WhatsApp, Viber, per-sensor or one-time notification support among candidates."}
+{"item_id": "5949bc543b2f523a", "verdict": "not_shipped", "cid": null, "reason": "MQTT broker auto-install and quality scale do not deliver lock.open, Sparkplug B or device info."}
+{"item_id": "650c1c4d5a3875c5", "verdict": "not_shipped", "cid": null, "reason": "No new UV, formaldehyde, water or level device classes appear in candidates."}
+{"item_id": "ed6be1bd608f1724", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds native to-do lists, reminders, or to-do list permissions."}
+{"item_id": "6de1dcc360f1113c", "verdict": "not_shipped", "cid": null, "reason": "No backup-related candidate; nothing on auto-delete, compression, versions or backup naming."}
+{"item_id": "fe231073129df370", "verdict": "not_shipped", "cid": null, "reason": "Generic Voice and Assist items; no Yandex, biometrics, follow-up, service call, or location awareness."}
+{"item_id": "7244363db7b9444a", "verdict": "not_shipped", "cid": null, "reason": "Mobile timer support is unrelated to swipe, SSH, re-registration or background sensor updates."}
+{"item_id": "eb812472879dc155", "verdict": "partial", "cid": 1, "reason": "UniFi Protect animal detection sensors added; crossing lines, notifications, credentials, raw data not delivered."}
+{"item_id": "3640fe1cfc8ac998", "verdict": "not_shipped", "cid": null, "reason": "Creating helpers from automation editor is not copy-paste, dropdowns, or for-in conditions."}
+{"item_id": "5fea1cec4f89849b", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds a for duration option to the numeric_state condition."}
+{"item_id": "e4232b49ab2969a1", "verdict": "not_shipped", "cid": null, "reason": "SwitchBot Lock Pro and lock UI changes do not cover Keymitt, Eufy, MyQ or ajar sensing."}
+{"item_id": "040d455a0b43b741", "verdict": "not_shipped", "cid": null, "reason": "No CalDAV editing, event creation, travel time or iCloud auth among candidates."}
+{"item_id": "52c94f10da809ef0", "verdict": "not_shipped", "cid": null, "reason": "No Velux or KLF200 integration improvement or tilt support in candidates."}
+{"item_id": "27ad440202f25268", "verdict": "not_shipped", "cid": null, "reason": "Energy dashboard device names are unrelated to proximity bearing or naming options."}
+{"item_id": "75d3d555d8555d59", "verdict": "not_shipped", "cid": null, "reason": "Device monitor integrations only; no System Monitor hostname, WiFi strength or CPU temperature."}
+{"item_id": "2a759d744712dd1c", "verdict": "partial", "cid": 4, "reason": "Matter light configuration entities added; occupancy attributes, serial display and bridge support not delivered."}
+{"item_id": "9f2c517d7527414d", "verdict": "not_shipped", "cid": null, "reason": "Renaming energy dashboard devices is not hiding devices or empty elements."}
+{"item_id": "b044e0a67770b8de", "verdict": "not_shipped", "cid": null, "reason": "No window_size template support or macOS companion window memory in candidates."}
+{"item_id": "992b77fd9624a91c", "verdict": "not_shipped", "cid": null, "reason": "UI thermostat helper is not general GUI configuration or a GUI scheduler."}
+{"item_id": "4c96476244ce5f1c", "verdict": "not_shipped", "cid": null, "reason": "No conditions or initial/restore variables for trigger-based template sensors in this window."}
+{"item_id": "4279c4f1999a2fd3", "verdict": "not_shipped", "cid": null, "reason": "Home zone radius change does not add current zone to person or zone from location."}
+{"item_id": "80a901c75570e9be", "verdict": "partial", "cid": 2, "reason": "Webpage dashboard embeds pages, but no iframe sizing, scrollbar, flicker or auth fixes."}
+{"item_id": "84f8efff55912302", "verdict": "not_shipped", "cid": null, "reason": "No REST API integration, snapshot management, POST trigger or hashed password candidate."}
+{"item_id": "cbfaeee8872b78de", "verdict": "not_shipped", "cid": null, "reason": "Default alarm code setting does not add Securenet or Risco alarm components."}
+{"item_id": "c04c8ff2da6d0a89", "verdict": "not_shipped", "cid": null, "reason": "Integration crash debug mode is not CPU/memory sensors, add-on limits or PSI metrics."}
+{"item_id": "db7e4fa8df7fb030", "verdict": "not_shipped", "cid": null, "reason": "Organizing automations and repair issues do not provide an always-on automation option."}
+{"item_id": "3461668f4b7b52b0", "verdict": "partial", "cid": 2, "reason": "ZHA visualization graph improved; network backup, nightly backup and energy scan not delivered."}
+{"item_id": "5a465025001e986e", "verdict": "not_shipped", "cid": null, "reason": "Map dashboard is unrelated to mapping entity states to icons."}
+{"item_id": "ffb83b0c501b544b", "verdict": "not_shipped", "cid": null, "reason": "iotty outlets do not deliver TP-Link KP200 or Insteon outlet support."}
+{"item_id": "44876f089d511ca7", "verdict": "not_shipped", "cid": null, "reason": "No candidate lines were provided for Eurotronic Comet support."}
+{"item_id": "81bc1bd60287bb60", "verdict": "not_shipped", "cid": null, "reason": "Device firmware updates are unrelated to a force_update option or forced GPS updates."}
+{"item_id": "e94ea8942f6ce8b5", "verdict": "not_shipped", "cid": null, "reason": "Event entities and calendars added, but no listing of next X calendar events."}
+{"item_id": "e80ebc7cee47fbb6", "verdict": "not_shipped", "cid": null, "reason": "Xiaomi purifiers, humidifiers and locks added, not the Xiaomi tower fan models."}
+{"item_id": "0a7c5f746b32b30d", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds Eufy or Qardio smart scale support."}
+{"item_id": "e4a9b71684548ed3", "verdict": "not_shipped", "cid": null, "reason": "Reolink PIR sensors are not mmWave sector maps or Yeelight presence sensor support."}
+{"item_id": "de1dae6f3d5b692a", "verdict": "partial", "cid": 2, "reason": "Untracked energy tracking adds a dashboard feature; off-grid and reconfiguration asks not clearly met."}
+{"item_id": "a5c48b50cd7c31a1", "verdict": "not_shipped", "cid": null, "reason": "New media integrations do not cover requested players, rescan, or better media player layout."}
+{"item_id": "2c75a2c92c81e9dd", "verdict": "not_shipped", "cid": null, "reason": "ESPHome project update entities do not deliver ESPHome blueprints, update all, or new UI."}
+{"item_id": "a8b4f4fc8a0012cb", "verdict": "not_shipped", "cid": null, "reason": "None of Vu+, FarmBot, PlantLink, Myalarm or HeaterMeter integrations appear."}
+{"item_id": "e8ffd51fec4acdc2", "verdict": "not_shipped", "cid": null, "reason": "Mealie shopping list viewing is not an enhancement of the native shopping list."}
+{"item_id": "9fd0a7fd1494457a", "verdict": "not_shipped", "cid": null, "reason": "No Aquanta, A. O. Smith, Bradford White, MQTT or LG water heater support."}
+{"item_id": "114c4e375caa374c", "verdict": "not_shipped", "cid": null, "reason": "Graph color changes and other remotes do not deliver requested SABnzbd, Arcam, Harmony, Verisure control."}
+{"item_id": "210be5e7c121e3ae", "verdict": "not_shipped", "cid": null, "reason": "Section sizing and layout changes, but no expander or foldable card."}
+{"item_id": "1a33b3f62f36fc58", "verdict": "not_shipped", "cid": null, "reason": "No Open-Meteo, OpenAQ, Airly or web air quality integration in candidates."}
+{"item_id": "847b36ef1bd681d0", "verdict": "not_shipped", "cid": null, "reason": "No automation editor copy-paste, dropdown or custom screen; scene editor is separate."}
+{"item_id": "462ea4f124acd102", "verdict": "not_shipped", "cid": null, "reason": "MQTT discovery and other items do not add requested device trackers or fixes."}
+{"item_id": "5c7f0206b3775e4b", "verdict": "not_shipped", "cid": null, "reason": "Trigger-template conditions do not deliver multi-value, persistent, mapattr, colors or scene templates."}
+{"item_id": "afd55e955adf5b03", "verdict": "not_shipped", "cid": null, "reason": "Only integration-specific diagnostic binary sensors; no new device class or SNMP sensor."}
+{"item_id": "e2e8da944eb7f806", "verdict": "not_shipped", "cid": null, "reason": "HTML5 push notifications are not WhatsApp, Viber, per-sensor or one-time notifications."}
+{"item_id": "2bc26933c8a1a8c3", "verdict": "not_shipped", "cid": null, "reason": "MQTT device discovery is not lock.open, Sparkplug B, irrigator or device information display."}
+{"item_id": "e1f481d58068a800", "verdict": "not_shipped", "cid": null, "reason": "New units of measurement added, but not the requested sensor device classes."}
+{"item_id": "224535a7293d2c00", "verdict": "not_shipped", "cid": null, "reason": "No label logic, inheritance, recorder use or table hiding among candidates."}
+{"item_id": "383ce30d56bbcff2", "verdict": "not_shipped", "cid": null, "reason": "Renaming service calls to actions does not add delete, feedback, group targets or interlocks."}
+{"item_id": "53d5646e87c493a5", "verdict": "not_shipped", "cid": null, "reason": "No sub-areas, area energy, area state sensors or area connections in candidates."}
+{"item_id": "057ff2e9e37c7a32", "verdict": "not_shipped", "cid": null, "reason": "No search in settings, automations, blueprints or logbook among candidates."}

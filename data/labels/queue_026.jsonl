@@ -1,0 +1,60 @@
+{"item_id": "e183baa937c734b7", "verdict": "partial", "cid": 1, "reason": "Word count now updates for selected text, matching a secondary request; general ask vague."}
+{"item_id": "5cd9b1c637ef7735", "verdict": "not_shipped", "cid": null, "reason": "No extra space in the left editing panel; candidates are footnote and property tweaks."}
+{"item_id": "d04935bcd476e8af", "verdict": "not_shipped", "cid": null, "reason": "No alternative to # for linking EndNote record numbers."}
+{"item_id": "1061ae264bcad14f", "verdict": "not_shipped", "cid": null, "reason": "No way to set specific canvas node sizes among candidates."}
+{"item_id": "aaf1f39e8303087a", "verdict": "not_shipped", "cid": null, "reason": "No cssclass rendering in Live Preview; only page preview and footnote changes."}
+{"item_id": "982b3667684f6237", "verdict": "not_shipped", "cid": null, "reason": "No breadcrumb or navigation path display among candidates."}
+{"item_id": "b853c8b44bfcefa6", "verdict": "not_shipped", "cid": null, "reason": "No select-all command added; only alias, folder and activity log commands."}
+{"item_id": "ce02392a24fac7b4", "verdict": "not_shipped", "cid": null, "reason": "No candidate release notes were provided for processFrontMatter return data."}
+{"item_id": "4d2355adb83fa7b9", "verdict": "not_shipped", "cid": null, "reason": "Vague table ask; candidates here contain no table features at all."}
+{"item_id": "e2f98dcfe755d009", "verdict": "not_shipped", "cid": null, "reason": "No table cell auto-padding; candidates concern links, previews and web viewer."}
+{"item_id": "baee726c9e5f7915", "verdict": "not_shipped", "cid": null, "reason": "Footnote creation and deletion menus, but no footnote rendering inside tables."}
+{"item_id": "f7261ce7ffc73b84", "verdict": "not_shipped", "cid": null, "reason": "Drag over collapsed folders expands them; no toggle to disable mobile drag and drop."}
+{"item_id": "dea811a8afd00d96", "verdict": "not_shipped", "cid": null, "reason": "No preconfigured workspace layouts or scenes among candidates."}
+{"item_id": "40b431b401059fe7", "verdict": "not_shipped", "cid": null, "reason": "Vague interface request; candidates are sidebar animation and Publish option tweaks."}
+{"item_id": "7e6f6469a5e5ffff", "verdict": "not_shipped", "cid": null, "reason": "No Arabic interface language support; only spellcheck scope changes."}
+{"item_id": "8be843a5642845cc", "verdict": "not_shipped", "cid": null, "reason": "No RTL support changes in this window; only Android and Publish tweaks."}
+{"item_id": "3126a426a4deba10", "verdict": "not_shipped", "cid": null, "reason": "Generic version roll-ups and mobile tab switcher; no clear desktop parity delivered."}
+{"item_id": "ea9e7ee6b80446f5", "verdict": "not_shipped", "cid": null, "reason": "Generic version roll-ups and debug mode; vague request haul not clearly addressed."}
+{"item_id": "0e266f1e0d6899a4", "verdict": "not_shipped", "cid": null, "reason": "No unlinked mentions improvements; candidates concern Sync and properties."}
+{"item_id": "f492368aacf2822d", "verdict": "not_shipped", "cid": null, "reason": "No MediaWiki-style templates; candidates are properties and load time tweaks."}
+{"item_id": "0082e37bcbda6670", "verdict": "not_shipped", "cid": null, "reason": "No mermaid diagrams in outline; only page preview and web viewer changes."}
+{"item_id": "b3a737abf696207f", "verdict": "not_shipped", "cid": null, "reason": "New tab switcher added, but quick switcher lookup still not accent-insensitive."}
+{"item_id": "fcf7918620b499cd", "verdict": "not_shipped", "cid": null, "reason": "Daily note URI action added, but no daily note copy capability."}
+{"item_id": "9a690dd6daeb50ed", "verdict": "not_shipped", "cid": null, "reason": "No highlight-plus-pipelink feature appears among candidates; only footnote and sidebar tweaks."}
+{"item_id": "3a547342755ed7a1", "verdict": "not_shipped", "cid": null, "reason": "File explorer and callout context menus added, but no new pane options in right-click."}
+{"item_id": "64b721189d850b3d", "verdict": "not_shipped", "cid": null, "reason": "No PDF export changes appear among candidates; only properties and tab switcher items."}
+{"item_id": "418b2ecf3633046f", "verdict": "not_shipped", "cid": null, "reason": "No vim key-binding settings; candidates are spellcheck and tab changes."}
+{"item_id": "57b56f30fce1b52e", "verdict": "not_shipped", "cid": null, "reason": "No collapse-all-only option; only file explorer context menu changes."}
+{"item_id": "880040f8ae102a42", "verdict": "not_shipped", "cid": null, "reason": "No open-and-split-below or split-right open actions; only tab switcher changes."}
+{"item_id": "5e36fffe9060170a", "verdict": "not_shipped", "cid": null, "reason": "No pay-ahead subscription renewal; candidates are Sync and Publish features."}
+{"item_id": "9227d986042790b8", "verdict": "not_shipped", "cid": null, "reason": "No Windows high-contrast theme support among candidates; only spellcheck and performance items."}
+{"item_id": "6064a779d6ab46fe", "verdict": "not_shipped", "cid": null, "reason": "No keyboard navigation through Backlinks pane search results; only mobile keyboard tweaks."}
+{"item_id": "227873aa56e0f372", "verdict": "not_shipped", "cid": null, "reason": "No Typora-like table editor; candidates concern frontmatter and link dragging."}
+{"item_id": "4222861748d5cdb6", "verdict": "not_shipped", "cid": null, "reason": "Sidebar animation faster, but no option to disable animations on mobile."}
+{"item_id": "64bcb8f5cf799b71", "verdict": "not_shipped", "cid": null, "reason": "No mixed RTL and LTR text support changes in this window."}
+{"item_id": "a80c1be2980f923e", "verdict": "shipped", "cid": 5, "reason": "You can now click inside a page preview to edit in-place."}
+{"item_id": "4579be80b7ad4a00", "verdict": "not_shipped", "cid": null, "reason": "No moment.js locale support changes; only generic version roll-ups."}
+{"item_id": "47af10d64823322c", "verdict": "not_shipped", "cid": null, "reason": "No GUI table editor option; candidates concern frontmatter and link dragging."}
+{"item_id": "7ae3ea7cea07af4f", "verdict": "not_shipped", "cid": null, "reason": "No translucent window in macOS fullscreen among candidates."}
+{"item_id": "06b3cd7d5d337601", "verdict": "not_shipped", "cid": null, "reason": "Status bar styling tweaks only; no spellcheck toggle in the status bar."}
+{"item_id": "a4027f826d718938", "verdict": "not_shipped", "cid": null, "reason": "No iOS share sheet extension; only load time and iCloud tweaks."}
+{"item_id": "af95a6077ba84fd6", "verdict": "not_shipped", "cid": null, "reason": "No built-in LLM or AI support among candidates."}
+{"item_id": "ac235196db468c1d", "verdict": "not_shipped", "cid": null, "reason": "Sync views and filters added, but no syncing of files over 100 MB."}
+{"item_id": "096a69ac9a87d81c", "verdict": "not_shipped", "cid": null, "reason": "No vault-wide file watcher expansion; only rename speed and iCloud loading."}
+{"item_id": "fbed87d42c34b63a", "verdict": "not_shipped", "cid": null, "reason": "Only external image download command; no EPS image support."}
+{"item_id": "4d50d72120c89477", "verdict": "not_shipped", "cid": null, "reason": "No multi-action master hotkey; only tab switcher command and daily URI."}
+{"item_id": "b43da1e2df71b387", "verdict": "not_shipped", "cid": null, "reason": "No candidate release notes were provided for the wider pane slider arrow field."}
+{"item_id": "ed815c16af603563", "verdict": "not_shipped", "cid": null, "reason": "No graph view containers; candidates are web viewer and Sync views."}
+{"item_id": "e6cf06f0cf4c8bbb", "verdict": "not_shipped", "cid": null, "reason": "No candidate release notes were provided for nested embed visual placeholders."}
+{"item_id": "76cdfb514c85ebec", "verdict": "not_shipped", "cid": null, "reason": "Nothing removes deleted vaults from the macOS dock menu."}
+{"item_id": "e262b2a642e2069d", "verdict": "not_shipped", "cid": null, "reason": "No Tab key completion for tag dropdown; candidates are tab switcher changes."}
+{"item_id": "42d461f316bbd31f", "verdict": "not_shipped", "cid": null, "reason": "No go-to-heading shortcut within a note among candidates."}
+{"item_id": "4841c41360aa96d8", "verdict": "not_shipped", "cid": null, "reason": "No relative heading levels for embedded notes; only frontmatter hiding in embeds."}
+{"item_id": "8190b1ca86df49c6", "verdict": "not_shipped", "cid": null, "reason": "No candidate release notes were provided for searching untagged notes."}
+{"item_id": "7cfaba64275296c2", "verdict": "not_shipped", "cid": null, "reason": "No PDF viewer improvements; web viewer is for external links, not PDFs."}
+{"item_id": "557606256f4a7c8e", "verdict": "not_shipped", "cid": null, "reason": "No option to exclude attachments from link completion."}
+{"item_id": "34c156e2b15d5808", "verdict": "not_shipped", "cid": null, "reason": "Sync views and filters added, but no disconnect-and-wipe option."}
+{"item_id": "ba4cb0fcf6bb38c8", "verdict": "not_shipped", "cid": null, "reason": "No automatic folder creation when creating notes from links."}
+{"item_id": "4aada1ed1bbf92f4", "verdict": "not_shipped", "cid": null, "reason": "No backlink indicator on linked source blocks among candidates."}
+{"item_id": "ddf1758abcebb16b", "verdict": "not_shipped", "cid": null, "reason": "No handling of filenames with leading or trailing whitespace."}

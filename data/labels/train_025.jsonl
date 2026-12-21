@@ -1,0 +1,59 @@
+{"item_id": "31ca6b0b570a76d0", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds WebP image support; only opus audio and Publish changes."}
+{"item_id": "471e367e070faad9", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds a word count feature; count mentions concern vaults and Publish."}
+{"item_id": "d48e0f3a2faac99c", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds inline LaTeX support; only inline note titles mentioned."}
+{"item_id": "ab7b35dbad8636f3", "verdict": "not_shipped", "cid": null, "reason": "No candidates were listed, so nothing delivers detaching embeds."}
+{"item_id": "419efcb1e99220e4", "verdict": "not_shipped", "cid": null, "reason": "File recovery diffs and Sync history do not make recovering deleted files easier."}
+{"item_id": "21cf9cb4037ea38e", "verdict": "not_shipped", "cid": null, "reason": "No candidate mentions updating Electron or submitting to Electron apps."}
+{"item_id": "cec0267e919ca83d", "verdict": "not_shipped", "cid": null, "reason": "No candidate offers the help vault in light mode."}
+{"item_id": "0541392e4ec046f1", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds syntax highlighting inside editor code blocks."}
+{"item_id": "00596ca2769a8b04", "verdict": "not_shipped", "cid": null, "reason": "Tabs and workspace API changes do not deliver opening files from within workspaces."}
+{"item_id": "0f649ac996d6e416", "verdict": "not_shipped", "cid": null, "reason": "CSS classes added elsewhere, but none for edges to unresolved notes."}
+{"item_id": "43a172f6a8df9e1c", "verdict": "shipped", "cid": 1, "reason": "An extensive interface redesign directly delivers the request to improve the interface."}
+{"item_id": "79cec451e2851e5c", "verdict": "not_shipped", "cid": null, "reason": "No candidate makes search ignore markdown formatting such as bold or links."}
+{"item_id": "a2c1525b829e854c", "verdict": "not_shipped", "cid": null, "reason": "Video support in plugin READMEs is unrelated to embedded video timestamp links."}
+{"item_id": "7f7dbd4b680c13ca", "verdict": "not_shipped", "cid": null, "reason": "Search hotkeys and saved workspace files do not implement a saved search concept."}
+{"item_id": "0c8815f355956a7a", "verdict": "not_shipped", "cid": null, "reason": "Search hotkeys only; nothing makes embedded search results formatted like links."}
+{"item_id": "17c772cdb0765f30", "verdict": "not_shipped", "cid": null, "reason": "Sidebar focus and ordering changes do not create a Roam-like working list sidebar."}
+{"item_id": "745cf19c84786a0a", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds searching within the text of PDF files in the vault."}
+{"item_id": "3c8069a55f375fdd", "verdict": "not_shipped", "cid": null, "reason": "No candidate enlarges the hashtag autocomplete popup window."}
+{"item_id": "59fb2739529c4014", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds OneBox-style rich previews for links pasted into notes."}
+{"item_id": "f5d0278ff5eff14f", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds arbitrary file types to the database."}
+{"item_id": "357c71017b115024", "verdict": "partial", "cid": 6, "reason": "An is-focused class on the focused window helps clearer focus, not a focus hotkey."}
+{"item_id": "2335dec10e1fb9da", "verdict": "not_shipped", "cid": null, "reason": "Publish updates do not add publishing via GitHub Pages or similar."}
+{"item_id": "8cc0fc1e5e38fa84", "verdict": "not_shipped", "cid": null, "reason": "No candidate visually distinguishes link descriptions or aliases."}
+{"item_id": "15458be082b5ad79", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds CSS text properties for the file explorer list."}
+{"item_id": "a478fc53e7126a1f", "verdict": "not_shipped", "cid": null, "reason": "No candidate makes default search cover filenames, content and tags together."}
+{"item_id": "42ed01197c18bf75", "verdict": "not_shipped", "cid": null, "reason": "Tag pane tweaks do not replicate the requested Gwern-style setup."}
+{"item_id": "dc93af7acc638cbe", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds a hotkey for creating a new folder."}
+{"item_id": "007d4ec425b0e80d", "verdict": "not_shipped", "cid": null, "reason": "No candidate automatically switches between viewing and editing modes."}
+{"item_id": "e987f3f59923c194", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds selection and editing within graph view."}
+{"item_id": "189916c8aa57c88a", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds links that are excluded from the graph."}
+{"item_id": "5bbd6c89e361da39", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds CSS styling for missing pages or mkv extension here."}
+{"item_id": "9d0b43509f53704f", "verdict": "not_shipped", "cid": null, "reason": "No candidate lets users specify the display size of embedded images."}
+{"item_id": "e9cc61420aac5ff9", "verdict": "not_shipped", "cid": null, "reason": "No candidate fixes YAML parsing of comma values within quotes."}
+{"item_id": "5c8c4c00aa34b145", "verdict": "not_shipped", "cid": null, "reason": "Publish collaborators can publish, but no subscriber authentication or reader management."}
+{"item_id": "f9cfb295ea68373f", "verdict": "not_shipped", "cid": null, "reason": "Pane dragging added, but no drag handle indicator on groups."}
+{"item_id": "6bedee5afd448e7d", "verdict": "not_shipped", "cid": null, "reason": "No candidate renders search results or backlinks as styled text."}
+{"item_id": "848a8606e4808a48", "verdict": "not_shipped", "cid": null, "reason": "Title changes concern notes and windows, not graph node labels."}
+{"item_id": "327eb3939763c1e4", "verdict": "not_shipped", "cid": null, "reason": "No candidate allows selecting text from transcluded blocks in Live Preview."}
+{"item_id": "98433c0db0f5519d", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds logging out of password-protected Publish sites."}
+{"item_id": "386f31b177ce0eef", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds a file name format option for templates."}
+{"item_id": "7b1358376cdc47e8", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds file path auto-complete inside the settings screens."}
+{"item_id": "203e179df076820a", "verdict": "not_shipped", "cid": null, "reason": "No candidate makes automatic backlinking to page titles case-insensitive in any way."}
+{"item_id": "d45ce251a1c90368", "verdict": "partial", "cid": 1, "reason": "Title bar is now 2px taller, matching the other title, not a wider resize bar."}
+{"item_id": "4f41c008f1951f6f", "verdict": "not_shipped", "cid": null, "reason": "Live Preview and live site lines do not add a live-updating graph view."}
+{"item_id": "baf415667f190123", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds pasting text without link brackets."}
+{"item_id": "ee4ad0df73231eb6", "verdict": "not_shipped", "cid": null, "reason": "No candidate changes default new note title behaviour."}
+{"item_id": "73ddfed13d204c77", "verdict": "not_shipped", "cid": null, "reason": "Folder ignore filters do not provide sticky or starred folders."}
+{"item_id": "2b9944c601482cc6", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds a temporary fullscreen or focus mode for individual notes."}
+{"item_id": "0f1168772e9b9d3d", "verdict": "not_shipped", "cid": null, "reason": "New video and audio formats supported, but no bookmarking or linking within media."}
+{"item_id": "94599326fe87e18b", "verdict": "not_shipped", "cid": null, "reason": "Only a show-theme URI action added; no URI support for block references."}
+{"item_id": "aec198734bb0d274", "verdict": "not_shipped", "cid": null, "reason": "Live Preview tweaks do not add toggles for partial Live Preview."}
+{"item_id": "4520bb16fd7a2f88", "verdict": "not_shipped", "cid": null, "reason": "Long-press context menu on links is not a hover tooltip in Live Preview."}
+{"item_id": "d52d78b37da98659", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds Dataview support in Live Preview."}
+{"item_id": "89ec1145a7116d4c", "verdict": "partial", "cid": 1, "reason": "Larger sidebar font sizes relate to file explorer font, not font sizes over 30px."}
+{"item_id": "31595d6d6fdd5237", "verdict": "not_shipped", "cid": null, "reason": "No candidate supports code or math blocks inside quotes in Live Preview."}
+{"item_id": "37a45419567f7520", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds a site logo for Obsidian Publish."}
+{"item_id": "c4950ed061b1065e", "verdict": "partial", "cid": 1, "reason": "Clicking to edit Live Preview tables now scrolls correctly, a small table-handling improvement."}
+{"item_id": "f6930c726afcdeb2", "verdict": "partial", "cid": 2, "reason": "Long-press links shows a context menu, matching link context menu, not a copy-link command."}
+{"item_id": "0761c4217621c5f4", "verdict": "not_shipped", "cid": null, "reason": "Editor engine fixes mentioned, but nothing adopts the Monaco editor."}

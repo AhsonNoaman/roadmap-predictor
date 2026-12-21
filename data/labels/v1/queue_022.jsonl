@@ -1,0 +1,60 @@
+{"item_id": "5572686e2c6ee400", "verdict": "partial", "cid": 2, "reason": "Search in folder via right-click delivers folder-scoped search, but folder exclusion is not delivered"}
+{"item_id": "67b677cd049a88bb", "verdict": "not_shipped", "cid": null, "reason": "No candidate delivers property pages, Tab navigation, file.name or property embedding; lines cover other features"}
+{"item_id": "88e14176651395d2", "verdict": "not_shipped", "cid": null, "reason": "No candidate delivers the Live Preview asks like footnotes, syntax highlighting or Dataview; lines cover other features"}
+{"item_id": "7b741e53d3f4ea44", "verdict": "not_shipped", "cid": null, "reason": "No candidate delivers settings search, case-insensitive or untagged search; lines cover other features"}
+{"item_id": "19d7b0549f8009e5", "verdict": "not_shipped", "cid": null, "reason": "No candidate delivers link context menu items or copy-link command; lines cover other features"}
+{"item_id": "4a04e6123d3544e3", "verdict": "partial", "cid": 3, "reason": "Deleting tables via backspace covers the delete table ask; pagination, checkboxes, alignment not delivered"}
+{"item_id": "44ed4125c9882b99", "verdict": "not_shipped", "cid": null, "reason": "No candidate delivers tag hierarchy, ampersands or tag view improvements; lines cover other features"}
+{"item_id": "6098573de08faf7d", "verdict": "not_shipped", "cid": null, "reason": "No candidate delivers canvas zoom, nesting or in-link features; lines cover other features"}
+{"item_id": "a149c99bbc84de54", "verdict": "not_shipped", "cid": null, "reason": "No candidate delivers graph view improvements; lines cover other features"}
+{"item_id": "94199391b28ab126", "verdict": "not_shipped", "cid": null, "reason": "No candidate delivers new core plugins or outline plugin options; lines cover other features"}
+{"item_id": "6c7b3611a3b26315", "verdict": "not_shipped", "cid": null, "reason": "No candidate delivers reading mode ebook view, undo or line numbers; lines cover other features"}
+{"item_id": "0dafc62df3add145", "verdict": "not_shipped", "cid": null, "reason": "No candidate delivers Publish hackability, intranet hosting or canvas support; lines cover other features"}
+{"item_id": "cefb6cd92836c419", "verdict": "partial", "cid": 1, "reason": "Tab completes path segments in Quick switcher, a limited autocomplete; aliases, accents, sorting not delivered"}
+{"item_id": "76ea0820fbd5966c", "verdict": "not_shipped", "cid": null, "reason": "No candidate delivers WebDAV sync, wifi-only sync or sync blocking; lines cover other features"}
+{"item_id": "e402d59c19744f84", "verdict": "not_shipped", "cid": null, "reason": "No candidate delivers unlinked mentions improvements; lines cover other features"}
+{"item_id": "53443696e0f4fec2", "verdict": "not_shipped", "cid": null, "reason": "No candidate delivers search result ordering, filtering or embedding; lines cover other features"}
+{"item_id": "383478ecb4b79cd6", "verdict": "not_shipped", "cid": null, "reason": "No candidate delivers PDF viewer, printing or paste from PDF; lines cover other features"}
+{"item_id": "86fa43a557727dab", "verdict": "not_shipped", "cid": null, "reason": "No candidate delivers mobile passcode, vibration toggle or homepage; lines cover other features"}
+{"item_id": "d5c09c7e06fadf1e", "verdict": "partial", "cid": 7, "reason": "Improved Sync connection loading experience is a related loading indicator, not a general loading screen"}
+{"item_id": "34e398ac164d4d7e", "verdict": "not_shipped", "cid": null, "reason": "No candidate delivers Mermaid internal links; lines cover other features"}
+{"item_id": "c2cb7d1b8d64f261", "verdict": "not_shipped", "cid": null, "reason": "No candidate delivers internal link handling options; lines cover other features"}
+{"item_id": "80367fe192856bd2", "verdict": "not_shipped", "cid": null, "reason": "No candidate delivers automatic system light/dark switching or toggles; lines cover other features"}
+{"item_id": "ccfb2d36e9e13c90", "verdict": "not_shipped", "cid": null, "reason": "No candidate delivers dropping files into properties or merging property panels; lines cover other features"}
+{"item_id": "0e3f674e6926c6d9", "verdict": "partial", "cid": 1, "reason": "Formatting commands recognize underscores for bold/italic; not an explicit option to insert underscores"}
+{"item_id": "a0c86863fb83ae34", "verdict": "not_shipped", "cid": null, "reason": "No candidate delivers custom paragraph spacing; lines cover other features"}
+{"item_id": "1eb111ba53c53fa2", "verdict": "not_shipped", "cid": null, "reason": "No candidate delivers date and time format customization; lines cover other features"}
+{"item_id": "71da36202a25aab7", "verdict": "not_shipped", "cid": null, "reason": "No candidate delivers iOS app on macOS or Files integration; lines cover other features"}
+{"item_id": "fd8b1424d3de6bf4", "verdict": "not_shipped", "cid": null, "reason": "No candidate delivers deleting backlinks when deleting a link; lines cover other features"}
+{"item_id": "1fcc31ec6caefd0e", "verdict": "not_shipped", "cid": null, "reason": "No candidate delivers link-from-clipboard or new unique note shortcuts; lines cover other features"}
+{"item_id": "bdcdd1c553ed2d4d", "verdict": "not_shipped", "cid": null, "reason": "No candidate delivers long-press or long-drag quick actions on mobile; lines cover other features"}
+{"item_id": "8af21725502eb4be", "verdict": "not_shipped", "cid": null, "reason": "No candidate delivers searching canvas content or PDFs in global search; lines cover other features"}
+{"item_id": "da63f34eb6e494db", "verdict": "not_shipped", "cid": null, "reason": "No candidate delivers property search or value selection; lines cover other features"}
+{"item_id": "51b01a7adf9a3bc9", "verdict": "not_shipped", "cid": null, "reason": "No candidate delivers finding commands by hotkey or platform hotkeys; lines cover other features"}
+{"item_id": "2a2f2e6847c3aace", "verdict": "not_shipped", "cid": null, "reason": "No candidate delivers folder and file colors or icons; lines cover other features"}
+{"item_id": "b4ff485cb4d484d9", "verdict": "not_shipped", "cid": null, "reason": "No candidate delivers vault picker on app launch; lines cover other features"}
+{"item_id": "0488e265a8023b0b", "verdict": "not_shipped", "cid": null, "reason": "No candidate delivers copy link to block or search results; lines cover other features"}
+{"item_id": "d70dea7e27143b6c", "verdict": "partial", "cid": 1, "reason": "App adds interface language to html lang attribute, but not for Publish; HTML-tag search not delivered"}
+{"item_id": "5ca00e46018207bf", "verdict": "not_shipped", "cid": null, "reason": "No candidate delivers draggable, collapsible or maximizable tab groups; lines cover other features"}
+{"item_id": "a39f7a640a990e1e", "verdict": "not_shipped", "cid": null, "reason": "No candidate delivers multi-cursor hotkeys or mouse-drag cursors; lines cover other features"}
+{"item_id": "6d1e34b8c2e82256", "verdict": "not_shipped", "cid": null, "reason": "No candidate delivers vault import modules or AI modules; lines cover other features"}
+{"item_id": "cde7e4664a1db38f", "verdict": "not_shipped", "cid": null, "reason": "No candidate delivers multi-note editing or note locking; lines cover other features"}
+{"item_id": "d95d9dd5e1c1c0c3", "verdict": "not_shipped", "cid": null, "reason": "No candidate delivers pinned tab links opening in the right tab group; lines cover other features"}
+{"item_id": "e10ec412a3e7b12b", "verdict": "not_shipped", "cid": null, "reason": "No candidate delivers headings or blocks shown in graph view; lines cover other features"}
+{"item_id": "c12f1c86cb78e14e", "verdict": "not_shipped", "cid": null, "reason": "No candidate delivers F2 rename hotkey in sidebar; lines cover other features"}
+{"item_id": "308034b018d1c384", "verdict": "not_shipped", "cid": null, "reason": "No candidate delivers editor context submenus or callout right-click menu; lines cover other features"}
+{"item_id": "8fd2fd2ed75c7107", "verdict": "not_shipped", "cid": null, "reason": "No candidate delivers hotkeys to navigate between headings or panels; lines cover other features"}
+{"item_id": "1f775cc96b890f74", "verdict": "not_shipped", "cid": null, "reason": "No candidate delivers table pagination, checkboxes or DataLoom features; lines cover other features"}
+{"item_id": "9b2753816cf08231", "verdict": "partial", "cid": 2, "reason": "Hover preview for inline footnotes adds limited footnote support; other Live Preview asks not delivered"}
+{"item_id": "46ba0649f578a75a", "verdict": "not_shipped", "cid": null, "reason": "No candidate delivers property pages, Tab navigation or file.name property; lines cover other features"}
+{"item_id": "41f094fb23869d16", "verdict": "not_shipped", "cid": null, "reason": "No candidate delivers canvas zoom, nesting or in-link features; lines cover other features"}
+{"item_id": "cdc238bddbe06750", "verdict": "not_shipped", "cid": null, "reason": "No candidate delivers graph view improvements; lines cover other features"}
+{"item_id": "18b250035155173f", "verdict": "not_shipped", "cid": null, "reason": "No candidate delivers file explorer toggle, hotkeys or custom sort; lines cover other features"}
+{"item_id": "297249573dabfbd3", "verdict": "not_shipped", "cid": null, "reason": "No candidate delivers font size hotkeys or per-area font sizes; lines cover other features"}
+{"item_id": "ca73a0238d207fa6", "verdict": "not_shipped", "cid": null, "reason": "No candidate delivers link context menu items or copy-link command; lines cover other features"}
+{"item_id": "c11e4fb1b0c8662e", "verdict": "not_shipped", "cid": null, "reason": "No candidate delivers bookmark sorting, path editing or renaming; lines cover other features"}
+{"item_id": "de1693a1649b52b2", "verdict": "not_shipped", "cid": null, "reason": "No candidate delivers WebDAV sync, wifi-only sync or sync blocking; lines cover other features"}
+{"item_id": "36f48abd3bdf294b", "verdict": "not_shipped", "cid": null, "reason": "No candidate delivers Publish hackability, intranet hosting or canvas support; lines cover other features"}
+{"item_id": "22e2c609287fb108", "verdict": "partial", "cid": 2, "reason": "Tab completes path segments in Quick switcher, a limited autocomplete; aliases, accents, sorting not delivered"}
+{"item_id": "575d437b417f2ce5", "verdict": "not_shipped", "cid": null, "reason": "No candidate delivers unlinked mentions improvements; lines cover other features"}
+{"item_id": "81a91aa3be5989b9", "verdict": "not_shipped", "cid": null, "reason": "No candidate delivers new text manipulation shortcuts or keybindings file; lines cover other features"}

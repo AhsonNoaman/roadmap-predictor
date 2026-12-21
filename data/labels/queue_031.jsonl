@@ -1,0 +1,60 @@
+{"item_id": "69f284dce70f4d50", "verdict": "not_shipped", "cid": null, "reason": "ISO 8601 timezone parsing added, but no ISO week functions for Bases."}
+{"item_id": "8a59d16bb4ba420f", "verdict": "not_shipped", "cid": null, "reason": "No candidate changes syntax highlighting in code blocks."}
+{"item_id": "94a35faf6f2fbbfd", "verdict": "not_shipped", "cid": null, "reason": "Link-related changes shown, but no nested links inside other links."}
+{"item_id": "80bc6cd7d360e852", "verdict": "not_shipped", "cid": null, "reason": "CSS variable changes only; internal link parsing for CSS hiding not improved."}
+{"item_id": "3a0348a57142ffc9", "verdict": "not_shipped", "cid": null, "reason": "Generic parity notes and headless sync; no syncing of heading fold state."}
+{"item_id": "13f4ce9281b8629b", "verdict": "not_shipped", "cid": null, "reason": "Canvas zoom and backlink changes; no canvas group sizing or arrangement manager."}
+{"item_id": "d6ccb766eea731dc", "verdict": "not_shipped", "cid": null, "reason": "UI refresh and external-app dialogs; nothing fixes empty iframes of external PDF files."}
+{"item_id": "f2a4f4c467e25c2e", "verdict": "not_shipped", "cid": null, "reason": "Navigation changes but no .has-children class on folders or list items."}
+{"item_id": "31694e302750bb6c", "verdict": "not_shipped", "cid": null, "reason": "Property changes shown; no editing tags or list values in the sidebar."}
+{"item_id": "0eca986a146d61ee", "verdict": "not_shipped", "cid": null, "reason": "Vault switching commands only; no single window holding multiple vaults."}
+{"item_id": "0eb8c53baf2fea13", "verdict": "not_shipped", "cid": null, "reason": "iOS share and vault manager changes; no pointing Obsidian at an arbitrary vault location."}
+{"item_id": "a9eb1f1d8cdc2dcb", "verdict": "not_shipped", "cid": null, "reason": "Bases search toolbar filters results; global search does not cover .base files."}
+{"item_id": "68bde7d47949acbb", "verdict": "not_shipped", "cid": null, "reason": "Keyboard and shortcut changes only; no candidate adds paragraph indentation to notes."}
+{"item_id": "26c938dc6b22514e", "verdict": "not_shipped", "cid": null, "reason": "Selection-related changes for tables and links; nothing on one-direction mobile text selection."}
+{"item_id": "c8f883e8690eee72", "verdict": "not_shipped", "cid": null, "reason": "Tab and sidebar changes; no option to hide tab bar with one tab."}
+{"item_id": "f1962e645194a09f", "verdict": "not_shipped", "cid": null, "reason": "Property changes shown; no option to hide empty property fields."}
+{"item_id": "65a55c63e7f4d503", "verdict": "not_shipped", "cid": null, "reason": "Context menus added elsewhere; not for right-clicking blank space in file tree."}
+{"item_id": "2827d0904d15f546", "verdict": "not_shipped", "cid": null, "reason": "File explorer time display only; created-time sorting issue not addressed."}
+{"item_id": "4d75acc377132855", "verdict": "not_shipped", "cid": null, "reason": "New appearance settings, but no front-matter override of appearance."}
+{"item_id": "ed6469f9914c488b", "verdict": "not_shipped", "cid": null, "reason": "No candidate offers an easy way to move blocks of text."}
+{"item_id": "60952106a85ee3d8", "verdict": "not_shipped", "cid": null, "reason": "Context menu additions; nothing makes Esc close right-click menus."}
+{"item_id": "46fa0e998f8d7bf5", "verdict": "not_shipped", "cid": null, "reason": "Sidebar navigation redesign; no hotkey to cycle sidebar tabs."}
+{"item_id": "ee1c3f6252bfd0a1", "verdict": "not_shipped", "cid": null, "reason": "Unique note and search changes; no notepad function."}
+{"item_id": "ab7b23fc206c1a0b", "verdict": "not_shipped", "cid": null, "reason": "Copy image menu item added, not an Add image option."}
+{"item_id": "721962ed4cd1750f", "verdict": "not_shipped", "cid": null, "reason": "Daily note housekeeping changes; no appending future daily notes."}
+{"item_id": "45ddf4fdb1bbc3fc", "verdict": "not_shipped", "cid": null, "reason": "Bases table menus changed; no line break support in formulas."}
+{"item_id": "af2c2d20ac9f7220", "verdict": "not_shipped", "cid": null, "reason": "Generic desktop parity notes; no specific desktop functionality brought to mobile."}
+{"item_id": "5e9a544f6ede4128", "verdict": "not_shipped", "cid": null, "reason": "Vague bug haul; candidates are generic parity and headless sync notes."}
+{"item_id": "ee109f694112680c", "verdict": "not_shipped", "cid": null, "reason": "Settings labels and fuzzy search tweaks; no duplicate values in list properties."}
+{"item_id": "824f220538d544ad", "verdict": "not_shipped", "cid": null, "reason": "Bases import, resize and copy features; no totals or summary values."}
+{"item_id": "8949016829b46889", "verdict": "not_shipped", "cid": null, "reason": "Bases UI changes only; nothing improves file.backlinks or file.links."}
+{"item_id": "668a8748caed20cd", "verdict": "partial", "cid": 1, "reason": "Vague tables ask; Bases tables gain column resizing and cell menu features."}
+{"item_id": "8d30571d6efb3f40", "verdict": "not_shipped", "cid": null, "reason": "Drag and drop tweaks only; no toggle to disable drag and drop on mobile."}
+{"item_id": "016ad7fcf1e27268", "verdict": "not_shipped", "cid": null, "reason": "Mermaid banner and menu changes only; no candidate improves unlinked mentions."}
+{"item_id": "20d5ab820afe9751", "verdict": "not_shipped", "cid": null, "reason": "Font and CSS changes only; no MediaWiki-style templates or other template features delivered."}
+{"item_id": "4bb69f3795654c95", "verdict": "not_shipped", "cid": null, "reason": "Quick switcher dragging and escape fixes; no alias support in quick switcher."}
+{"item_id": "af7c1c88c2bc43a6", "verdict": "not_shipped", "cid": null, "reason": "Settings search and sidebar changes; no Mermaid diagrams in outline pane."}
+{"item_id": "c2da85bd9c3f1555", "verdict": "not_shipped", "cid": null, "reason": "Widgets and settings changes; nothing about highlights or pipe links."}
+{"item_id": "5b2129e472d04fc5", "verdict": "not_shipped", "cid": null, "reason": "CLI and import features; nothing new for PDF export."}
+{"item_id": "9cb034f20e999988", "verdict": "not_shipped", "cid": null, "reason": "Font bundling and CSS variable changes only; no hotkey for changing font size."}
+{"item_id": "6009e6a73033a9ea", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds Vim key bindings in settings."}
+{"item_id": "bdc4ae1bc37b9dc4", "verdict": "partial", "cid": 1, "reason": "Ctrl-N/Ctrl-P suggestion navigation works on all platforms, but not rebindable hotkeys."}
+{"item_id": "93ad64dd01d0a1ad", "verdict": "not_shipped", "cid": null, "reason": "Canvas backlink detection only; no canvas grouping options."}
+{"item_id": "4c4a7fcc3b04c15d", "verdict": "not_shipped", "cid": null, "reason": "Property display tweaks; no Bases group headings in outline pane."}
+{"item_id": "19d5669c278f516c", "verdict": "not_shipped", "cid": null, "reason": "Location APIs for plugins; no note locating function in graph view."}
+{"item_id": "55744f2e3cd25b80", "verdict": "not_shipped", "cid": null, "reason": "No per-document readable line length toggle among candidates."}
+{"item_id": "0276b10fc0469aac", "verdict": "not_shipped", "cid": null, "reason": "No automatic following of system light/dark mode setting."}
+{"item_id": "9abe9db4a8d426ac", "verdict": "not_shipped", "cid": null, "reason": "CLI changes and warnings; no filename format setting for downloaded attachments."}
+{"item_id": "3bf0f3cd4f27a6d8", "verdict": "not_shipped", "cid": null, "reason": "Plugin list and settings changes; no Sketch core plugin."}
+{"item_id": "a945c7691ddefa33", "verdict": "not_shipped", "cid": null, "reason": "Full screen and other changes; readable line length not made adjustable."}
+{"item_id": "51f118c6f2b78ea5", "verdict": "not_shipped", "cid": null, "reason": "Bases UI features only; no ISO week functions."}
+{"item_id": "289c5e7c8723dd43", "verdict": "not_shipped", "cid": null, "reason": "Link pasting changes; no hotkey limiter for text inside link brackets."}
+{"item_id": "662e8e9de75d0d41", "verdict": "not_shipped", "cid": null, "reason": "Electron version bumps; not submitting Obsidian to Electron apps listing."}
+{"item_id": "bd9163170fdd9aad", "verdict": "not_shipped", "cid": null, "reason": "Mobile shortcuts and keyboard navigation; no hotkeys for starred notes."}
+{"item_id": "1ff8b2dd4933dc3b", "verdict": "not_shipped", "cid": null, "reason": "Vault manager changes only; no linking pages across vaults."}
+{"item_id": "a2e43f8541abb5ad", "verdict": "not_shipped", "cid": null, "reason": "Plugin list layout changes; plugin name consistency not enforced."}
+{"item_id": "5b5118c2d9602eae", "verdict": "not_shipped", "cid": null, "reason": "Link-related changes, but no named links or named anchors."}
+{"item_id": "07e5c6c8848713d9", "verdict": "not_shipped", "cid": null, "reason": "Backlinks canvas detection only; backlinks settings are not saved."}
+{"item_id": "688fe328105d94d4", "verdict": "not_shipped", "cid": null, "reason": "Vault opening and tab reorder changes; no Vivaldi-style tabs of ideas."}
+{"item_id": "dda165d6b6b19e64", "verdict": "not_shipped", "cid": null, "reason": "CLI help changes; no links to plugin and theme manuals."}

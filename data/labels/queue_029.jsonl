@@ -1,0 +1,60 @@
+{"item_id": "6efff5f278425f31", "verdict": "not_shipped", "cid": null, "reason": "Generic mobile catch-up notes do not let Publish present daily notes as a blog."}
+{"item_id": "6da5bf1c8e8368b6", "verdict": "not_shipped", "cid": null, "reason": "Font weight and crash fixes do not add a font size hotkey."}
+{"item_id": "b612b83e6b148bda", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds vim key-binding configuration in Settings."}
+{"item_id": "52a214bdbc6ffe37", "verdict": "not_shipped", "cid": null, "reason": "Bases table tweaks do not deliver new markdown table features like pagination or filtering."}
+{"item_id": "3aa55acaa1dc8c33", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds the ability to rename vaults."}
+{"item_id": "459b9886e3767006", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds notification support for the web clipper."}
+{"item_id": "f2faede6c4ebe96b", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds undo for saving a workspace layout."}
+{"item_id": "a7d82361890e0f82", "verdict": "not_shipped", "cid": null, "reason": "Attachment download now covers properties, but not a whole folder or folder export."}
+{"item_id": "47c9ef7a9ea115c9", "verdict": "not_shipped", "cid": null, "reason": "No candidate fixes mermaid links containing non-English characters."}
+{"item_id": "98f54ea771d2da3f", "verdict": "not_shipped", "cid": null, "reason": "Edge-to-edge change does not make iOS status bar tap scroll the sidebar."}
+{"item_id": "0c702edde0b82a34", "verdict": "not_shipped", "cid": null, "reason": "No candidate here adds automatic reveal of the active file in navigation."}
+{"item_id": "812e581650b12352", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds URI support for block references with caret anchors."}
+{"item_id": "03176e90fca1af47", "verdict": "not_shipped", "cid": null, "reason": "Plugin deprecation notes do not separate Mermaid updates from Obsidian releases."}
+{"item_id": "b0cb7e3952d31d25", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds reminders for expired commercial licenses."}
+{"item_id": "2d5cde7e89f067d6", "verdict": "not_shipped", "cid": null, "reason": "Vague atomic additions ask; no candidate delivers anything matching it."}
+{"item_id": "784678fc177751a2", "verdict": "not_shipped", "cid": null, "reason": "New context menu entries do not add submenu items within the editor menu."}
+{"item_id": "3291859277d602e8", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds the ability to create sub pages."}
+{"item_id": "606df72c639f0800", "verdict": "not_shipped", "cid": null, "reason": "No candidate filters private notes from quick switcher or property suggestions by workspace."}
+{"item_id": "4c0ae7afc790cc55", "verdict": "not_shipped", "cid": null, "reason": "Bases date functions do not let Insert Date fill a date property."}
+{"item_id": "2de76359cc0ff36d", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds a multiple page view for notes."}
+{"item_id": "10e89cde93d9ab7a", "verdict": "not_shipped", "cid": null, "reason": "Hiding tag filters in Bases does not hide chosen tags in Tags pane."}
+{"item_id": "920d189ff18cebcf", "verdict": "not_shipped", "cid": null, "reason": "No candidate blocks autoplay for websites embedded in Canvas."}
+{"item_id": "b59d42db989128cb", "verdict": "not_shipped", "cid": null, "reason": "No candidates listed; nothing delivers an Obsidian for School service."}
+{"item_id": "a2ed8d08b5066453", "verdict": "not_shipped", "cid": null, "reason": "No candidate lets iOS users save via Apple Files for privacy."}
+{"item_id": "dc1e7336de433f8e", "verdict": "not_shipped", "cid": null, "reason": "Search view performance gains do not add search within the settings dialog."}
+{"item_id": "958256bb58ccce35", "verdict": "not_shipped", "cid": null, "reason": "Bases date functions do not append date time when ticking a checkbox."}
+{"item_id": "4b27ae42e0a2a56a", "verdict": "not_shipped", "cid": null, "reason": "No candidate gives pasted images unique names related to the note."}
+{"item_id": "a855b73f72966db5", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds StackExchange-style reference link formatting in notes."}
+{"item_id": "8537fb3fe071d0f5", "verdict": "not_shipped", "cid": null, "reason": "No candidate shows the note count in delete folder confirmation dialog."}
+{"item_id": "92eda19a31bf147e", "verdict": "not_shipped", "cid": null, "reason": "Bases function changes do not fix Templater user functions on mobile."}
+{"item_id": "c392ec63c4e13e32", "verdict": "not_shipped", "cid": null, "reason": "Ribbon gains a New base option, not a New note icon."}
+{"item_id": "70694c4b0f89813f", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds searching for a specific node in graph view."}
+{"item_id": "bdcf71b2dc3e6f25", "verdict": "not_shipped", "cid": null, "reason": "Search view performance gains do not add search inside graph view."}
+{"item_id": "2bc350da32d9727b", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds support for larger resolutions in the canvas editor."}
+{"item_id": "11951c7eaa252a81", "verdict": "not_shipped", "cid": null, "reason": "No candidate shows parent header breadcrumbs for each backlink."}
+{"item_id": "44e298df5f89cf28", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds a way to verify installation files."}
+{"item_id": "1972fcd4139232ed", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds a user-created site blocklist to Web Viewer."}
+{"item_id": "105ad81117d60d3f", "verdict": "partial", "cid": 5, "reason": "Copy path submenu added to file context menu, close to but not a copy-link command."}
+{"item_id": "417c9aa9f588ac6c", "verdict": "not_shipped", "cid": null, "reason": "File Explorer sort and navigation changes do not add a toggle for it."}
+{"item_id": "6d5ef02c3633b02f", "verdict": "partial", "cid": 2, "reason": "Bases Add item command covers creating rows, but making links in Bases not delivered."}
+{"item_id": "9dc85323be565930", "verdict": "not_shipped", "cid": null, "reason": "Saving layout after sort does not add per-folder sort settings."}
+{"item_id": "83ce9c95e8d62b62", "verdict": "not_shipped", "cid": null, "reason": "Date comparison and locale display do not let Insert Date fill date properties."}
+{"item_id": "193015f155c22eb3", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds MediaWiki-style transclusion templates or nested templates."}
+{"item_id": "450e8fcadc9ab796", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds preconfigured scenes or layouts for the workspace."}
+{"item_id": "52ca1ef20fca58f2", "verdict": "partial", "cid": 1, "reason": "List properties now allow duplicate values, but no centralised settings for frequently used values."}
+{"item_id": "c02fcaccb5682af0", "verdict": "not_shipped", "cid": null, "reason": "Bases list functions do not add a notepad function."}
+{"item_id": "a60cf94dd358a1ca", "verdict": "not_shipped", "cid": null, "reason": "Filename sanitizing on import does not add a toggle to disable mobile drag and drop."}
+{"item_id": "673bb6fede963936", "verdict": "not_shipped", "cid": null, "reason": "No candidate changes unlinked mentions behavior, grouping or clickability."}
+{"item_id": "02324fc00db1f6eb", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds alias support to the quick switcher."}
+{"item_id": "18b08bd4555c78c1", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds highlight pipelink or other highlight features."}
+{"item_id": "7e3e8b4d40431221", "verdict": "not_shipped", "cid": null, "reason": "No candidate renders mermaid diagrams within the outline pane."}
+{"item_id": "6205d04947134067", "verdict": "not_shipped", "cid": null, "reason": "Keyboard focus on export button does not add new PDF export capability."}
+{"item_id": "a2f4880dc70507ef", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds SEP-style visualization to the local graph."}
+{"item_id": "6ed950d1fee03226", "verdict": "not_shipped", "cid": null, "reason": "Font bundling and Android font changes do not add a font size hotkey."}
+{"item_id": "c776d303e987262b", "verdict": "not_shipped", "cid": null, "reason": "Daily note widgets and formats do not let Publish present daily notes as a blog."}
+{"item_id": "fd249f15194dcee9", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds a data-content attribute to multi-select pills."}
+{"item_id": "f565c6493aadb206", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds a mind-map feature with collapsing branches."}
+{"item_id": "b736ed7ff3e2a34f", "verdict": "not_shipped", "cid": null, "reason": "Accessing properties via file reference does not expose note content in Bases."}
+{"item_id": "b9dd84b70c2da97c", "verdict": "shipped", "cid": 2, "reason": "Bases gets a new formula editor with syntax highlighting, autocomplete and documentation."}
+{"item_id": "904d589f21a9b51f", "verdict": "not_shipped", "cid": null, "reason": "No candidates listed; nothing adds white-label branding for Obsidian Publish."}

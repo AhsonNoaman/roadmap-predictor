@@ -1,0 +1,60 @@
+{"item_id": "f072429ec82271cf", "verdict": "not_shipped", "cid": null, "reason": "Dashboard features listed, but no drag and drop on dashboards among candidates"}
+{"item_id": "23864eb382e4dcc2", "verdict": "not_shipped", "cid": null, "reason": "No Velux KLF200 integration or improvement among the candidates"}
+{"item_id": "d214342e35b7ec51", "verdict": "not_shipped", "cid": null, "reason": "No CalDAV improvements or editing among candidates; only other calendar sources"}
+{"item_id": "0804acca568c211b", "verdict": "not_shipped", "cid": null, "reason": "New Bluetooth device integrations do not upgrade the Bluetooth tracker APIs"}
+{"item_id": "c7a4d00c14f22d83", "verdict": "not_shipped", "cid": null, "reason": "No discovery change to ignore already configured devices among candidates"}
+{"item_id": "554430b478143c4d", "verdict": "not_shipped", "cid": null, "reason": "No email or Apprise attachment support among the notification-related candidates"}
+{"item_id": "0f878acbf6a2af01", "verdict": "not_shipped", "cid": null, "reason": "ESPHome gains new entity types, but no hide or unhide devices option"}
+{"item_id": "77638d77e9d1d755", "verdict": "not_shipped", "cid": null, "reason": "No way to read MQTT topics directly from automations or scripts"}
+{"item_id": "e4ca8a09bcfa677e", "verdict": "not_shipped", "cid": null, "reason": "Username change is unrelated to Spotify or event context features requested"}
+{"item_id": "1a7a61954536a5bc", "verdict": "not_shipped", "cid": null, "reason": "No scene delete or remove action among candidates"}
+{"item_id": "d6616e524cb91e55", "verdict": "not_shipped", "cid": null, "reason": "Helper linking changes do not make get_usercode more useful"}
+{"item_id": "ec06518ac1bb5342", "verdict": "not_shipped", "cid": null, "reason": "Assist timers on mobile is not a general mobile user experience improvement"}
+{"item_id": "f952e5b917fecfca", "verdict": "not_shipped", "cid": null, "reason": "No Piper TTS sentence pause option among candidates"}
+{"item_id": "e23298c74496a696", "verdict": "not_shipped", "cid": null, "reason": "No release-note candidates were listed for downgrading individual add-ons"}
+{"item_id": "3a2457c711e331c3", "verdict": "not_shipped", "cid": null, "reason": "No Duux device integration appears among the listed candidates"}
+{"item_id": "00e5fb3c088950dd", "verdict": "not_shipped", "cid": null, "reason": "ElevenLabs and voice updates do not add a default TTS voice setting"}
+{"item_id": "e54184a587333b75", "verdict": "not_shipped", "cid": null, "reason": "No numeric fan speed or Fjaraskupan fan automation among candidates"}
+{"item_id": "61a215529ab76f4b", "verdict": "not_shipped", "cid": null, "reason": "Solar monitors listed, but no Intelligent Immersion diverter integration"}
+{"item_id": "0fa9a1a499817c9a", "verdict": "not_shipped", "cid": null, "reason": "Script repair issues do not change the number of stored script traces"}
+{"item_id": "7fb056807a493cb4", "verdict": "not_shipped", "cid": null, "reason": "Alarm default code setting is not a Protegus or Trikdis integration"}
+{"item_id": "0414699e6f7590ab", "verdict": "not_shipped", "cid": null, "reason": "No sync between local calendar and Google or Exchange among candidates"}
+{"item_id": "1f592b07c1225635", "verdict": "not_shipped", "cid": null, "reason": "No YAML string concatenation tag; labels and tags are different features"}
+{"item_id": "b2bd7508d0db9ae7", "verdict": "not_shipped", "cid": null, "reason": "No candidates listed for multiple Modbus connections with sensor listing"}
+{"item_id": "18b337d60c30e5e3", "verdict": "not_shipped", "cid": null, "reason": "Opower adds Mercury NZ and APS, not National Grid US"}
+{"item_id": "73fb32dd689ed1d1", "verdict": "partial", "cid": 1, "reason": "Wider sections delivers section width ask, not a New section in components"}
+{"item_id": "297cccc89a2e5f8d", "verdict": "not_shipped", "cid": null, "reason": "Weheat and LG ThinQ added, but no Aquanta water heater controller integration"}
+{"item_id": "c1dd5761d0e4c045", "verdict": "partial", "cid": 3, "reason": "Template entity blueprints deliver sensor blueprints ask, not a blueprint filter"}
+{"item_id": "1c95d98a3dbe3e96", "verdict": "not_shipped", "cid": null, "reason": "No earthquake monitor integration among the new monitoring integrations"}
+{"item_id": "d86c14630b30c2ac", "verdict": "not_shipped", "cid": null, "reason": "No Open-Meteo air quality data support appears among the candidates"}
+{"item_id": "334eb318bf2a318b", "verdict": "partial", "cid": 2, "reason": "Untracked energy tracking is one specific improvement of a vague energy dashboard ask"}
+{"item_id": "de6a6d6de1b8b28f", "verdict": "not_shipped", "cid": null, "reason": "TP-Link light effects are not tile card features; no brightness as state"}
+{"item_id": "0b2c7d10d927bd61", "verdict": "partial", "cid": 5, "reason": "LLM fallback makes Assist more capable, partly covering vague more useful ask"}
+{"item_id": "185aa845e2c28353", "verdict": "not_shipped", "cid": null, "reason": "No Judo water treatment integration appears among the listed candidates"}
+{"item_id": "de47f8acda478e66", "verdict": "not_shipped", "cid": null, "reason": "Conditions for trigger templates added, but no NOT condition in automations"}
+{"item_id": "32350f7b77cae812", "verdict": "not_shipped", "cid": null, "reason": "Mealie shopping list viewing does not enhance the built-in shopping list"}
+{"item_id": "4f33a45b1af71566", "verdict": "not_shipped", "cid": null, "reason": "Developer tools gets copy button and statistics tables, not integration into settings"}
+{"item_id": "0797fe0e959669a7", "verdict": "not_shipped", "cid": null, "reason": "Improved scene editor does not add Govee scene support"}
+{"item_id": "7ad01cde7f86416e", "verdict": "not_shipped", "cid": null, "reason": "No Nabu Casa configuration backup feature appears among the candidates"}
+{"item_id": "8c765275be6f391f", "verdict": "not_shipped", "cid": null, "reason": "No scan_interval option restored for speedtest integration in candidates"}
+{"item_id": "5b1837b8b7974d83", "verdict": "not_shipped", "cid": null, "reason": "No sub-areas or nested area hierarchy feature appears among the candidates"}
+{"item_id": "0b78bed124259465", "verdict": "not_shipped", "cid": null, "reason": "No support for Homematic IP HmIP-BSM device appears among the candidates"}
+{"item_id": "8f82e4559bc2c63c", "verdict": "partial", "cid": 1, "reason": "SwitchBot Cloud locks match another title; no CES Cemo lock support"}
+{"item_id": "f4494ac6285a2180", "verdict": "partial", "cid": 1, "reason": "Home zone radius change delivers one zone setting from a broader request"}
+{"item_id": "8c7b090a589ca23c", "verdict": "not_shipped", "cid": null, "reason": "No boolean AND NOT OR filtering for labels among candidates"}
+{"item_id": "a37c693d073b9fec", "verdict": "not_shipped", "cid": null, "reason": "Built-in entity categories on device page do not add user Lovelace categories"}
+{"item_id": "021c49679dd16776", "verdict": "not_shipped", "cid": null, "reason": "No support for multiple labels or areas in label_entities among candidates"}
+{"item_id": "bac4b832e00336a9", "verdict": "not_shipped", "cid": null, "reason": "HomeKit event entity support does not add labels in bridge configuration"}
+{"item_id": "324efc8cfb30bf1d", "verdict": "not_shipped", "cid": null, "reason": "Network settings UI improved, but no base URL option for Home Assistant"}
+{"item_id": "758b294719bb4fb1", "verdict": "not_shipped", "cid": null, "reason": "Tesla Fleet climate entities do not deliver an Airconwithme climate integration"}
+{"item_id": "7e3ded54c24ba0e7", "verdict": "partial", "cid": 1, "reason": "Timers were added, but a count-up timer is not clearly delivered"}
+{"item_id": "717c331855f72394", "verdict": "not_shipped", "cid": null, "reason": "Generic ZHA updates mentioned, but no map feature for ZHA network"}
+{"item_id": "39d38288f07b5d4b", "verdict": "not_shipped", "cid": null, "reason": "No HEIC image file support among the file-related candidates"}
+{"item_id": "4115c5dcec21a9ab", "verdict": "not_shipped", "cid": null, "reason": "Local file and snapshot action do not provide PFX file support"}
+{"item_id": "04a0e15694724449", "verdict": "not_shipped", "cid": null, "reason": "Card sizing and full span cards do not add an expander card"}
+{"item_id": "4050fa5b2333334f", "verdict": "not_shipped", "cid": null, "reason": "LG ThinQ integration added, but no LG Netcast extension"}
+{"item_id": "d0db1fbf93206f3c", "verdict": "not_shipped", "cid": null, "reason": "No Rosh Chodesh sensor or Jewish calendar changes among candidates"}
+{"item_id": "74b1dddea0a43af4", "verdict": "not_shipped", "cid": null, "reason": "No copy and paste feature for the automation editor among candidates"}
+{"item_id": "11f3663964daaaff", "verdict": "not_shipped", "cid": null, "reason": "Dashboard updates listed, but no drag and drop on dashboard explicitly"}
+{"item_id": "051e44a48b541b8b", "verdict": "not_shipped", "cid": null, "reason": "Reolink Hub controls do not add 17Track integration or package status"}
+{"item_id": "bdd5b44ef2870313", "verdict": "not_shipped", "cid": null, "reason": "No Tendomi device support among new integrations listed"}

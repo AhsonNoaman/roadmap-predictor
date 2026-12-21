@@ -1,0 +1,956 @@
+{
+ "generated_at": "2026-12-21T08:48:32+00:00",
+ "horizon_days": 180,
+ "top_k": 10,
+ "held_out_from": "2023-01-01",
+ "apps": {
+  "pooled": {
+   "name": "All three apps",
+   "cutoffs": 14,
+   "predictions": 380,
+   "word_match": {
+    "model_hit_rate": 0.547,
+    "model_hit_rate_ci95": [
+     0.492,
+     0.605
+    ],
+    "most_requested_hit_rate": 0.316,
+    "most_requested_90d_hit_rate": 0.347,
+    "team_recent_work_hit_rate": 0.403,
+    "random_hit_rate": 0.065,
+    "base_rate": 0.073,
+    "auc": 0.762,
+    "brier": 0.061,
+    "brier_constant": 0.068,
+    "model_hit_rate_90d": 0.403,
+    "base_rate_90d": 0.041
+   },
+   "verified": {
+    "model": {
+     "n": 380,
+     "shipped_rate": 0.02894736842105263,
+     "shipped_or_partial_rate": 0.22631578947368422
+    },
+    "most_requested_all_time": {
+     "n": 380,
+     "shipped_rate": 0.005263157894736842,
+     "shipped_or_partial_rate": 0.1
+    },
+    "most_requested_90d": {
+     "n": 380,
+     "shipped_rate": 0.018421052631578946,
+     "shipped_or_partial_rate": 0.16842105263157894
+    },
+    "team_recent_work": {
+     "n": 380,
+     "shipped_rate": 0.04736842105263158,
+     "shipped_or_partial_rate": 0.21578947368421053
+    },
+    "random_sample": {
+     "n": 760,
+     "shipped_rate": 0.015789473684210527,
+     "shipped_or_partial_rate": 0.075
+    },
+    "lift_model_vs_random_sample": 1.8333333333333333
+   }
+  },
+  "bitwarden": {
+   "name": "Bitwarden",
+   "cutoffs": 14,
+   "predictions": 140,
+   "word_match": {
+    "model_hit_rate": 0.421,
+    "model_hit_rate_ci95": [
+     0.336,
+     0.5
+    ],
+    "most_requested_hit_rate": 0.214,
+    "most_requested_90d_hit_rate": 0.221,
+    "team_recent_work_hit_rate": 0.407,
+    "random_hit_rate": 0.046,
+    "base_rate": 0.046,
+    "auc": 0.802,
+    "brier": 0.0392,
+    "brier_constant": 0.0442,
+    "model_hit_rate_90d": 0.279,
+    "base_rate_90d": 0.026
+   },
+   "verified": {
+    "model": {
+     "n": 140,
+     "shipped_rate": 0.03571428571428571,
+     "shipped_or_partial_rate": 0.2
+    },
+    "most_requested_all_time": {
+     "n": 140,
+     "shipped_rate": 0.014285714285714285,
+     "shipped_or_partial_rate": 0.10714285714285714
+    },
+    "most_requested_90d": {
+     "n": 140,
+     "shipped_rate": 0.02857142857142857,
+     "shipped_or_partial_rate": 0.16428571428571428
+    },
+    "team_recent_work": {
+     "n": 140,
+     "shipped_rate": 0.05714285714285714,
+     "shipped_or_partial_rate": 0.2714285714285714
+    },
+    "random_sample": {
+     "n": 280,
+     "shipped_rate": 0.014285714285714285,
+     "shipped_or_partial_rate": 0.06428571428571428
+    },
+    "lift_model_vs_random_sample": 2.5
+   }
+  },
+  "homeassistant": {
+   "name": "Home Assistant",
+   "cutoffs": 10,
+   "predictions": 100,
+   "word_match": {
+    "model_hit_rate": 0.59,
+    "model_hit_rate_ci95": [
+     0.53,
+     0.65
+    ],
+    "most_requested_hit_rate": 0.49,
+    "most_requested_90d_hit_rate": 0.44,
+    "team_recent_work_hit_rate": 0.31,
+    "random_hit_rate": 0.079,
+    "base_rate": 0.082,
+    "auc": 0.712,
+    "brier": 0.0694,
+    "brier_constant": 0.0749,
+    "model_hit_rate_90d": 0.4,
+    "base_rate_90d": 0.044
+   },
+   "verified": {
+    "model": {
+     "n": 100,
+     "shipped_rate": 0.02,
+     "shipped_or_partial_rate": 0.26
+    },
+    "most_requested_all_time": {
+     "n": 100,
+     "shipped_rate": 0.0,
+     "shipped_or_partial_rate": 0.13
+    },
+    "most_requested_90d": {
+     "n": 100,
+     "shipped_rate": 0.01,
+     "shipped_or_partial_rate": 0.23
+    },
+    "team_recent_work": {
+     "n": 100,
+     "shipped_rate": 0.02,
+     "shipped_or_partial_rate": 0.15
+    },
+    "random_sample": {
+     "n": 200,
+     "shipped_rate": 0.02,
+     "shipped_or_partial_rate": 0.1
+    },
+    "lift_model_vs_random_sample": 1.0
+   }
+  },
+  "obsidian": {
+   "name": "Obsidian",
+   "cutoffs": 14,
+   "predictions": 140,
+   "word_match": {
+    "model_hit_rate": 0.643,
+    "model_hit_rate_ci95": [
+     0.564,
+     0.736
+    ],
+    "most_requested_hit_rate": 0.293,
+    "most_requested_90d_hit_rate": 0.407,
+    "team_recent_work_hit_rate": 0.464,
+    "random_hit_rate": 0.075,
+    "base_rate": 0.079,
+    "auc": 0.784,
+    "brier": 0.0632,
+    "brier_constant": 0.0728,
+    "model_hit_rate_90d": 0.529,
+    "base_rate_90d": 0.046
+   },
+   "verified": {
+    "model": {
+     "n": 140,
+     "shipped_rate": 0.02857142857142857,
+     "shipped_or_partial_rate": 0.22857142857142856
+    },
+    "most_requested_all_time": {
+     "n": 140,
+     "shipped_rate": 0.0,
+     "shipped_or_partial_rate": 0.07142857142857142
+    },
+    "most_requested_90d": {
+     "n": 140,
+     "shipped_rate": 0.014285714285714285,
+     "shipped_or_partial_rate": 0.12857142857142856
+    },
+    "team_recent_work": {
+     "n": 140,
+     "shipped_rate": 0.05714285714285714,
+     "shipped_or_partial_rate": 0.20714285714285716
+    },
+    "random_sample": {
+     "n": 280,
+     "shipped_rate": 0.014285714285714285,
+     "shipped_or_partial_rate": 0.06785714285714285
+    },
+    "lift_model_vs_random_sample": 2.0
+   }
+  }
+ },
+ "timeline": [
+  {
+   "app": "bitwarden",
+   "cutoff": "2023-01-01",
+   "hits": 3,
+   "of": 10,
+   "base_rate": 0.039
+  },
+  {
+   "app": "bitwarden",
+   "cutoff": "2023-04-01",
+   "hits": 5,
+   "of": 10,
+   "base_rate": 0.042
+  },
+  {
+   "app": "bitwarden",
+   "cutoff": "2023-07-01",
+   "hits": 2,
+   "of": 10,
+   "base_rate": 0.05
+  },
+  {
+   "app": "bitwarden",
+   "cutoff": "2023-10-01",
+   "hits": 1,
+   "of": 10,
+   "base_rate": 0.03
+  },
+  {
+   "app": "bitwarden",
+   "cutoff": "2024-01-01",
+   "hits": 3,
+   "of": 10,
+   "base_rate": 0.04
+  },
+  {
+   "app": "bitwarden",
+   "cutoff": "2024-04-01",
+   "hits": 4,
+   "of": 10,
+   "base_rate": 0.055
+  },
+  {
+   "app": "bitwarden",
+   "cutoff": "2024-07-01",
+   "hits": 4,
+   "of": 10,
+   "base_rate": 0.042
+  },
+  {
+   "app": "bitwarden",
+   "cutoff": "2024-10-01",
+   "hits": 4,
+   "of": 10,
+   "base_rate": 0.058
+  },
+  {
+   "app": "bitwarden",
+   "cutoff": "2025-01-01",
+   "hits": 6,
+   "of": 10,
+   "base_rate": 0.063
+  },
+  {
+   "app": "bitwarden",
+   "cutoff": "2025-04-01",
+   "hits": 7,
+   "of": 10,
+   "base_rate": 0.051
+  },
+  {
+   "app": "bitwarden",
+   "cutoff": "2025-07-01",
+   "hits": 6,
+   "of": 10,
+   "base_rate": 0.05
+  },
+  {
+   "app": "bitwarden",
+   "cutoff": "2025-10-01",
+   "hits": 5,
+   "of": 10,
+   "base_rate": 0.041
+  },
+  {
+   "app": "bitwarden",
+   "cutoff": "2026-01-01",
+   "hits": 4,
+   "of": 10,
+   "base_rate": 0.048
+  },
+  {
+   "app": "bitwarden",
+   "cutoff": "2026-04-01",
+   "hits": 5,
+   "of": 10,
+   "base_rate": 0.038
+  },
+  {
+   "app": "homeassistant",
+   "cutoff": "2023-01-01",
+   "hits": 6,
+   "of": 10,
+   "base_rate": 0.078
+  },
+  {
+   "app": "homeassistant",
+   "cutoff": "2023-04-01",
+   "hits": 6,
+   "of": 10,
+   "base_rate": 0.087
+  },
+  {
+   "app": "homeassistant",
+   "cutoff": "2023-07-01",
+   "hits": 6,
+   "of": 10,
+   "base_rate": 0.075
+  },
+  {
+   "app": "homeassistant",
+   "cutoff": "2023-10-01",
+   "hits": 4,
+   "of": 10,
+   "base_rate": 0.085
+  },
+  {
+   "app": "homeassistant",
+   "cutoff": "2024-01-01",
+   "hits": 6,
+   "of": 10,
+   "base_rate": 0.088
+  },
+  {
+   "app": "homeassistant",
+   "cutoff": "2024-04-01",
+   "hits": 6,
+   "of": 10,
+   "base_rate": 0.088
+  },
+  {
+   "app": "homeassistant",
+   "cutoff": "2024-07-01",
+   "hits": 5,
+   "of": 10,
+   "base_rate": 0.08
+  },
+  {
+   "app": "homeassistant",
+   "cutoff": "2024-10-01",
+   "hits": 6,
+   "of": 10,
+   "base_rate": 0.074
+  },
+  {
+   "app": "homeassistant",
+   "cutoff": "2025-01-01",
+   "hits": 8,
+   "of": 10,
+   "base_rate": 0.081
+  },
+  {
+   "app": "homeassistant",
+   "cutoff": "2025-04-01",
+   "hits": 6,
+   "of": 10,
+   "base_rate": 0.08
+  },
+  {
+   "app": "obsidian",
+   "cutoff": "2023-01-01",
+   "hits": 9,
+   "of": 10,
+   "base_rate": 0.091
+  },
+  {
+   "app": "obsidian",
+   "cutoff": "2023-04-01",
+   "hits": 7,
+   "of": 10,
+   "base_rate": 0.096
+  },
+  {
+   "app": "obsidian",
+   "cutoff": "2023-07-01",
+   "hits": 5,
+   "of": 10,
+   "base_rate": 0.093
+  },
+  {
+   "app": "obsidian",
+   "cutoff": "2023-10-01",
+   "hits": 5,
+   "of": 10,
+   "base_rate": 0.077
+  },
+  {
+   "app": "obsidian",
+   "cutoff": "2024-01-01",
+   "hits": 6,
+   "of": 10,
+   "base_rate": 0.099
+  },
+  {
+   "app": "obsidian",
+   "cutoff": "2024-04-01",
+   "hits": 5,
+   "of": 10,
+   "base_rate": 0.088
+  },
+  {
+   "app": "obsidian",
+   "cutoff": "2024-07-01",
+   "hits": 6,
+   "of": 10,
+   "base_rate": 0.055
+  },
+  {
+   "app": "obsidian",
+   "cutoff": "2024-10-01",
+   "hits": 8,
+   "of": 10,
+   "base_rate": 0.076
+  },
+  {
+   "app": "obsidian",
+   "cutoff": "2025-01-01",
+   "hits": 10,
+   "of": 10,
+   "base_rate": 0.085
+  },
+  {
+   "app": "obsidian",
+   "cutoff": "2025-04-01",
+   "hits": 6,
+   "of": 10,
+   "base_rate": 0.072
+  },
+  {
+   "app": "obsidian",
+   "cutoff": "2025-07-01",
+   "hits": 7,
+   "of": 10,
+   "base_rate": 0.085
+  },
+  {
+   "app": "obsidian",
+   "cutoff": "2025-10-01",
+   "hits": 6,
+   "of": 10,
+   "base_rate": 0.077
+  },
+  {
+   "app": "obsidian",
+   "cutoff": "2026-01-01",
+   "hits": 6,
+   "of": 10,
+   "base_rate": 0.064
+  },
+  {
+   "app": "obsidian",
+   "cutoff": "2026-04-01",
+   "hits": 4,
+   "of": 10,
+   "base_rate": 0.064
+  }
+ ],
+ "calibration": [
+  {
+   "bin": 1,
+   "n": 4289,
+   "mean_predicted": 0.023,
+   "observed_rate": 0.014
+  },
+  {
+   "bin": 2,
+   "n": 4289,
+   "mean_predicted": 0.032,
+   "observed_rate": 0.02
+  },
+  {
+   "bin": 3,
+   "n": 4289,
+   "mean_predicted": 0.038,
+   "observed_rate": 0.029
+  },
+  {
+   "bin": 4,
+   "n": 4289,
+   "mean_predicted": 0.043,
+   "observed_rate": 0.036
+  },
+  {
+   "bin": 5,
+   "n": 4288,
+   "mean_predicted": 0.049,
+   "observed_rate": 0.039
+  },
+  {
+   "bin": 6,
+   "n": 4289,
+   "mean_predicted": 0.057,
+   "observed_rate": 0.047
+  },
+  {
+   "bin": 7,
+   "n": 4289,
+   "mean_predicted": 0.067,
+   "observed_rate": 0.06
+  },
+  {
+   "bin": 8,
+   "n": 4289,
+   "mean_predicted": 0.083,
+   "observed_rate": 0.083
+  },
+  {
+   "bin": 9,
+   "n": 4289,
+   "mean_predicted": 0.12,
+   "observed_rate": 0.124
+  },
+  {
+   "bin": 10,
+   "n": 4289,
+   "mean_predicted": 0.29,
+   "observed_rate": 0.281
+  }
+ ],
+ "examples": [
+  {
+   "app": "bitwarden",
+   "cutoff": "2026-04-01",
+   "deadline": "2026-09-28",
+   "theme": "Import enpass5x needs tweaking and Enpass6 support",
+   "requests": 24,
+   "p": 0.37,
+   "outcome": "hit",
+   "shipped": "Import from Delinea: You can now import .csv and .xml files from Delinea to quickly transfer your data to Bitwarden.",
+   "shipped_on": "2026-08-01"
+  },
+  {
+   "app": "bitwarden",
+   "cutoff": "2026-04-01",
+   "deadline": "2026-09-28",
+   "theme": "Add support for Passkeys",
+   "requests": 15,
+   "p": 0.43,
+   "outcome": "miss",
+   "shipped": "",
+   "shipped_on": ""
+  },
+  {
+   "app": "bitwarden",
+   "cutoff": "2026-04-01",
+   "deadline": "2026-09-28",
+   "theme": "[Premium] Bitwarden Send and eFax",
+   "requests": 22,
+   "p": 0.44,
+   "outcome": "miss",
+   "shipped": "",
+   "shipped_on": ""
+  },
+  {
+   "app": "bitwarden",
+   "cutoff": "2026-01-01",
+   "deadline": "2026-06-30",
+   "theme": "Opt-out Web vault / No web vault",
+   "requests": 30,
+   "p": 0.39,
+   "outcome": "miss",
+   "shipped": "",
+   "shipped_on": ""
+  },
+  {
+   "app": "bitwarden",
+   "cutoff": "2026-01-01",
+   "deadline": "2026-06-30",
+   "theme": "Add support for Passkeys",
+   "requests": 17,
+   "p": 0.4,
+   "outcome": "miss",
+   "shipped": "",
+   "shipped_on": ""
+  },
+  {
+   "app": "bitwarden",
+   "cutoff": "2026-01-01",
+   "deadline": "2026-06-30",
+   "theme": "Import enpass5x needs tweaking and Enpass6 support",
+   "requests": 23,
+   "p": 0.46,
+   "outcome": "miss",
+   "shipped": "",
+   "shipped_on": ""
+  },
+  {
+   "app": "bitwarden",
+   "cutoff": "2025-10-01",
+   "deadline": "2026-03-30",
+   "theme": "Ability to add scanned credit card to Bitwarden",
+   "requests": 28,
+   "p": 0.35,
+   "outcome": "miss",
+   "shipped": "",
+   "shipped_on": ""
+  },
+  {
+   "app": "bitwarden",
+   "cutoff": "2025-10-01",
+   "deadline": "2026-03-30",
+   "theme": "\u2705 Enable Organization-Owned SSH Keys in SSH Agent",
+   "requests": 17,
+   "p": 0.41,
+   "outcome": "hit",
+   "shipped": "Import SSH keys from 1Password: SSH keys can now be imported directly to Bitwarden using the .1pux export format offered by 1Password.",
+   "shipped_on": "2026-02-01"
+  },
+  {
+   "app": "bitwarden",
+   "cutoff": "2025-10-01",
+   "deadline": "2026-03-30",
+   "theme": "Activate anti-keylogger for master-password prompt on Browser extension",
+   "requests": 11,
+   "p": 0.42,
+   "outcome": "hit",
+   "shipped": "Log in with passkey support on browser extensions: Users can now log in to browser extensions with a passkey. Currently, Chrome and Chromium-based browsers like Edge are supported.",
+   "shipped_on": "2025-11-15"
+  },
+  {
+   "app": "bitwarden",
+   "cutoff": "2025-07-01",
+   "deadline": "2025-12-28",
+   "theme": "\u2705 Enable Organization-Owned SSH Keys in SSH Agent",
+   "requests": 15,
+   "p": 0.47,
+   "outcome": "hit",
+   "shipped": "Organization SSH keys: SSH keys created with the Bitwarden SSH agent can now be stored and shared in organization collections. Learn more about the Bitwarden SSH agent here.",
+   "shipped_on": "2025-09-15"
+  },
+  {
+   "app": "bitwarden",
+   "cutoff": "2025-07-01",
+   "deadline": "2025-12-28",
+   "theme": "Activate anti-keylogger for master-password prompt on Browser extension",
+   "requests": 11,
+   "p": 0.5,
+   "outcome": "hit",
+   "shipped": "Onscreen tips for new users - Browser extension: To assist new users, onscreen tips have been added to the browser extension. These tips will help introduce new users to the features and components of the browser extension. Learn more here.",
+   "shipped_on": "2025-07-15"
+  },
+  {
+   "app": "bitwarden",
+   "cutoff": "2025-07-01",
+   "deadline": "2025-12-28",
+   "theme": "Bitwarden password manager practice",
+   "requests": 12,
+   "p": 0.41,
+   "outcome": "hit",
+   "shipped": "Password Depot 17 import: Password Depot 17 has been added to the list of formats available for direct import into Bitwarden Password Manager. Learn more here.",
+   "shipped_on": "2025-07-15"
+  },
+  {
+   "app": "homeassistant",
+   "cutoff": "2025-04-01",
+   "deadline": "2025-09-28",
+   "theme": "Tile Card: Hide features when off",
+   "requests": 24,
+   "p": 0.8,
+   "outcome": "hit",
+   "shipped": "New tile card features",
+   "shipped_on": "2025-09-03"
+  },
+  {
+   "app": "homeassistant",
+   "cutoff": "2025-04-01",
+   "deadline": "2025-09-28",
+   "theme": "Yandex Voice assistant",
+   "requests": 46,
+   "p": 0.82,
+   "outcome": "hit",
+   "shipped": "Voice",
+   "shipped_on": "2025-04-02"
+  },
+  {
+   "app": "homeassistant",
+   "cutoff": "2025-04-01",
+   "deadline": "2025-09-28",
+   "theme": "Auto-delete backups",
+   "requests": 57,
+   "p": 0.93,
+   "outcome": "hit",
+   "shipped": "More backup improvements! \ud83c\udf89 Home Assistant will now raise a repair issue if not all add-ons or folders were successfully backed up. Thanks, @emontnemery! @agners made it so that when an add-on is auto-updated, a backup is now correctly created as an \u201cadd-on\u201d-backup. Great! A new automatic backup...",
+   "shipped_on": "2025-06-11"
+  },
+  {
+   "app": "homeassistant",
+   "cutoff": "2025-01-01",
+   "deadline": "2025-06-30",
+   "theme": "Energy dashboard",
+   "requests": 154,
+   "p": 0.78,
+   "outcome": "hit",
+   "shipped": "Dashboards",
+   "shipped_on": "2025-04-02"
+  },
+  {
+   "app": "homeassistant",
+   "cutoff": "2025-01-01",
+   "deadline": "2025-06-30",
+   "theme": "Media Player layout...can we get something better?",
+   "requests": 118,
+   "p": 0.8,
+   "outcome": "hit",
+   "shipped": "Media players now have an action to search using the media_player.search_media action. Thanks, @zweckj!",
+   "shipped_on": "2025-05-07"
+  },
+  {
+   "app": "homeassistant",
+   "cutoff": "2025-01-01",
+   "deadline": "2025-06-30",
+   "theme": "Yandex Voice assistant",
+   "requests": 33,
+   "p": 0.82,
+   "outcome": "hit",
+   "shipped": "Voice",
+   "shipped_on": "2025-02-05"
+  },
+  {
+   "app": "homeassistant",
+   "cutoff": "2024-10-01",
+   "deadline": "2025-03-30",
+   "theme": "Generic Thermostat Improvements",
+   "requests": 38,
+   "p": 0.77,
+   "outcome": "hit",
+   "shipped": "Setting Temperature on Thermostat",
+   "shipped_on": "2025-02-05"
+  },
+  {
+   "app": "homeassistant",
+   "cutoff": "2024-10-01",
+   "deadline": "2025-03-30",
+   "theme": "Energy dashboard",
+   "requests": 145,
+   "p": 0.77,
+   "outcome": "hit",
+   "shipped": "Duke Energy: Import your energy usage data from Duke Energy into the Home Assistant energy dashboard.",
+   "shipped_on": "2024-10-02"
+  },
+  {
+   "app": "homeassistant",
+   "cutoff": "2024-10-01",
+   "deadline": "2025-03-30",
+   "theme": "Media Player layout...can we get something better?",
+   "requests": 115,
+   "p": 0.87,
+   "outcome": "hit",
+   "shipped": "Media player volume feature for Tile card",
+   "shipped_on": "2025-01-03"
+  },
+  {
+   "app": "homeassistant",
+   "cutoff": "2024-07-01",
+   "deadline": "2024-12-28",
+   "theme": "ESPHome suggestion",
+   "requests": 41,
+   "p": 0.71,
+   "outcome": "hit",
+   "shipped": "ESPHome update entities for ready-made projects",
+   "shipped_on": "2024-07-03"
+  },
+  {
+   "app": "homeassistant",
+   "cutoff": "2024-07-01",
+   "deadline": "2024-12-28",
+   "theme": "Media Player layout...can we get something better?",
+   "requests": 113,
+   "p": 0.81,
+   "outcome": "hit",
+   "shipped": "LinkPlay: Control various media players based on the LinkPlay protocol.",
+   "shipped_on": "2024-08-07"
+  },
+  {
+   "app": "homeassistant",
+   "cutoff": "2024-07-01",
+   "deadline": "2024-12-28",
+   "theme": "Energy dashboard",
+   "requests": 139,
+   "p": 0.84,
+   "outcome": "hit",
+   "shipped": "Duke Energy: Import your energy usage data from Duke Energy into the Home Assistant energy dashboard.",
+   "shipped_on": "2024-10-02"
+  },
+  {
+   "app": "obsidian",
+   "cutoff": "2026-04-01",
+   "deadline": "2026-09-28",
+   "theme": "Bases: file.backlinks and file.links improvements",
+   "requests": 75,
+   "p": 0.81,
+   "outcome": "miss",
+   "shipped": "",
+   "shipped_on": ""
+  },
+  {
+   "app": "obsidian",
+   "cutoff": "2026-04-01",
+   "deadline": "2026-09-28",
+   "theme": "Minimap for the Graph view",
+   "requests": 201,
+   "p": 0.82,
+   "outcome": "miss",
+   "shipped": "",
+   "shipped_on": ""
+  },
+  {
+   "app": "obsidian",
+   "cutoff": "2026-04-01",
+   "deadline": "2026-09-28",
+   "theme": "Having Future Daily Notes appended to a Daily Note",
+   "requests": 24,
+   "p": 0.85,
+   "outcome": "miss",
+   "shipped": "",
+   "shipped_on": ""
+  },
+  {
+   "app": "obsidian",
+   "cutoff": "2026-01-01",
+   "deadline": "2026-06-30",
+   "theme": "Better File Explorer",
+   "requests": 38,
+   "p": 0.8,
+   "outcome": "hit",
+   "shipped": "Alt-clicking a file in the file explorer now adds the previous active item to the selection.",
+   "shipped_on": "2026-02-10"
+  },
+  {
+   "app": "obsidian",
+   "cutoff": "2026-01-01",
+   "deadline": "2026-06-30",
+   "theme": "Properties Plugin Feature request",
+   "requests": 24,
+   "p": 0.84,
+   "outcome": "hit",
+   "shipped": "Property menu differentiates when a property has an automatic type assignment or not.",
+   "shipped_on": "2026-05-28"
+  },
+  {
+   "app": "obsidian",
+   "cutoff": "2026-01-01",
+   "deadline": "2026-06-30",
+   "theme": "Bases: file.backlinks and file.links improvements",
+   "requests": 67,
+   "p": 0.89,
+   "outcome": "miss",
+   "shipped": "",
+   "shipped_on": ""
+  },
+  {
+   "app": "obsidian",
+   "cutoff": "2025-10-01",
+   "deadline": "2026-03-30",
+   "theme": "Better File Explorer",
+   "requests": 38,
+   "p": 0.7,
+   "outcome": "hit",
+   "shipped": "Alt-clicking a file in the file explorer now adds the previous active item to the selection.",
+   "shipped_on": "2026-02-10"
+  },
+  {
+   "app": "obsidian",
+   "cutoff": "2025-10-01",
+   "deadline": "2026-03-30",
+   "theme": "Please add the \"Add image\" option to the context menu",
+   "requests": 27,
+   "p": 0.76,
+   "outcome": "hit",
+   "shipped": "Right-click on the cell selection to get a context menu for the files.",
+   "shipped_on": "2025-11-11"
+  },
+  {
+   "app": "obsidian",
+   "cutoff": "2025-10-01",
+   "deadline": "2026-03-30",
+   "theme": "Bases: file.backlinks and file.links improvements",
+   "requests": 65,
+   "p": 0.93,
+   "outcome": "hit",
+   "shipped": "New APIs for bases views.",
+   "shipped_on": "2025-10-29"
+  },
+  {
+   "app": "obsidian",
+   "cutoff": "2025-07-01",
+   "deadline": "2025-12-28",
+   "theme": "Better File Explorer",
+   "requests": 35,
+   "p": 0.79,
+   "outcome": "hit",
+   "shipped": "File Explorer: Right-clicking in the file explorer will now include options to create a new base or a new canvas.",
+   "shipped_on": "2025-08-14"
+  },
+  {
+   "app": "obsidian",
+   "cutoff": "2025-07-01",
+   "deadline": "2025-12-28",
+   "theme": "Be able to make links in Bases",
+   "requests": 30,
+   "p": 0.81,
+   "outcome": "hit",
+   "shipped": "Bases: Added \u201cNew base\u201d option to the ribbon.",
+   "shipped_on": "2025-08-14"
+  },
+  {
+   "app": "obsidian",
+   "cutoff": "2025-07-01",
+   "deadline": "2025-12-28",
+   "theme": "Copy-link command in context menu",
+   "requests": 24,
+   "p": 0.77,
+   "outcome": "hit",
+   "shipped": "Canvas: Added \u2018Duplicate\u2019 option to the node context menu.",
+   "shipped_on": "2025-08-14"
+  }
+ ],
+ "live": [],
+ "ledger_check": "ok",
+ "coefficients_last": [
+  "2026-04-01",
+  {
+   "intercept": -2.7045670527699213,
+   "log_n_total": 0.378698770404205,
+   "log_n_90d": -0.07915562742253626,
+   "log_n_180d": -0.21311431236544257,
+   "log_n_365d": 0.23479150508283034,
+   "log_momentum": 0.13216293859040526,
+   "log_age_days": -0.0640919371875878,
+   "log_days_since_last": -0.18676887637173667,
+   "team_adjacent": 0.19437631122400473,
+   "team_adjacent_count": 0.26890912891571683,
+   "team_matched_recent": 0.04841117780877554,
+   "app_homeassistant": 0.2658228258609359,
+   "app_obsidian": 0.17424365595737198
+  }
+ ]
+}

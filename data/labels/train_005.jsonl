@@ -1,0 +1,54 @@
+{"item_id": "370a28b79e319f0d", "verdict": "not_shipped", "cid": null, "reason": "No report auditing which items an organization member can access."}
+{"item_id": "803ae87ec20acaca", "verdict": "not_shipped", "cid": null, "reason": "No change making the extension reopen at the last search."}
+{"item_id": "635bd4be06f0cacb", "verdict": "not_shipped", "cid": null, "reason": "Vault timeout options do not configure a password reveal timeout."}
+{"item_id": "13dc9e817c432e8d", "verdict": "not_shipped", "cid": null, "reason": "No crowd-sourced Android website-app associations among candidates within this release window."}
+{"item_id": "4b48061d98e66a57", "verdict": "not_shipped", "cid": null, "reason": "Listed policies cover timeout and export, not enforcing two-step login."}
+{"item_id": "670d118e17d8619c", "verdict": "not_shipped", "cid": null, "reason": "No profile picture or Gravatar support among candidates."}
+{"item_id": "510e81c0b5459ac7", "verdict": "not_shipped", "cid": null, "reason": "No copy buttons for cardholder name or expiry date listed."}
+{"item_id": "c382d10b8af228fc", "verdict": "shipped", "cid": 1, "reason": "Accounts can now be deleted from the mobile app, a second deletion method."}
+{"item_id": "6d4d923b382ff8ae", "verdict": "not_shipped", "cid": null, "reason": "No master password requirement before copying passwords within this release window."}
+{"item_id": "f6060e859d77a577", "verdict": "partial", "cid": 3, "reason": "Shortcut on locked vault prompts unlock, matching secondary title; no Open Web Vault button."}
+{"item_id": "67afbb632de22414", "verdict": "not_shipped", "cid": null, "reason": "No system tray menu feature among candidates within this release window."}
+{"item_id": "f1564e0a0f98a992", "verdict": "not_shipped", "cid": null, "reason": "No candidates; scrolling behavior change not shown within this release window."}
+{"item_id": "4ee409e823429691", "verdict": "not_shipped", "cid": null, "reason": "No collapsible regions in the mobile app among candidates."}
+{"item_id": "15931f4eed529562", "verdict": "not_shipped", "cid": null, "reason": "Linked custom field type is not a software license item type."}
+{"item_id": "894130e0fcde499c", "verdict": "not_shipped", "cid": null, "reason": "No change showing the created item after adding it."}
+{"item_id": "de68e0d887be25a4", "verdict": "not_shipped", "cid": null, "reason": "No candidates; license expiration handling not addressed within this release window."}
+{"item_id": "0e0b92b713165eaf", "verdict": "not_shipped", "cid": null, "reason": "No change to Enter key saving and closing the edit panel."}
+{"item_id": "2a5579a5814e4a5f", "verdict": "not_shipped", "cid": null, "reason": "No configurable vault opening page or section among candidates."}
+{"item_id": "d81792124e235adb", "verdict": "not_shipped", "cid": null, "reason": "No change to two-factor recovery code security listed."}
+{"item_id": "6a21b19530e31026", "verdict": "not_shipped", "cid": null, "reason": "No candidates; inline login suggestions while typing not shown."}
+{"item_id": "dfeebbc065139476", "verdict": "not_shipped", "cid": null, "reason": "No Internet Explorer browser support among candidates within this release window."}
+{"item_id": "6b53b5509482733e", "verdict": "not_shipped", "cid": null, "reason": "No candidates; configurable popup width not shown within this release window."}
+{"item_id": "e21e3feac5889960", "verdict": "not_shipped", "cid": null, "reason": "No new custom field options; importers and username generator are unrelated."}
+{"item_id": "dc56217705bf9885", "verdict": "not_shipped", "cid": null, "reason": "No new vault timeout options in this candidate set."}
+{"item_id": "c4145285def86479", "verdict": "not_shipped", "cid": null, "reason": "No context menu changes among candidates within this release window."}
+{"item_id": "7211ae21fc0523c6", "verdict": "not_shipped", "cid": null, "reason": "Vault Management API and serve options do not add CLI user creation."}
+{"item_id": "39b3580a986cf8b0", "verdict": "not_shipped", "cid": null, "reason": "No XPath support for custom fields among candidates."}
+{"item_id": "2753bd58c87f799c", "verdict": "not_shipped", "cid": null, "reason": "No non-autofilling custom field option among candidates within this release window."}
+{"item_id": "ea2935264fe2f672", "verdict": "not_shipped", "cid": null, "reason": "No DOM selector support for custom fields among candidates."}
+{"item_id": "f76b73530d8dfb9d", "verdict": "not_shipped", "cid": null, "reason": "No candidates; WebAuthn support not shown in window."}
+{"item_id": "40f08783b327361f", "verdict": "not_shipped", "cid": null, "reason": "Username generator unrelated to prompting login from the browser extension."}
+{"item_id": "c4da02ea6bdd1a29", "verdict": "not_shipped", "cid": null, "reason": "No new permission model or collection permission changes listed."}
+{"item_id": "5a78f7e1d5be4ae5", "verdict": "not_shipped", "cid": null, "reason": "Web vault UI updates do not mention internationalization or translations."}
+{"item_id": "10b624aa8fddb876", "verdict": "not_shipped", "cid": null, "reason": "No add-to-vault action from the browser extension among candidates."}
+{"item_id": "cedefdbd0cad15c4", "verdict": "not_shipped", "cid": null, "reason": "No custom field autofill by HTML id attribute listed."}
+{"item_id": "234e4c2e8bb5e9ad", "verdict": "not_shipped", "cid": null, "reason": "No vault timeout delay on browser restart among candidates."}
+{"item_id": "d6219e46306528f9", "verdict": "not_shipped", "cid": null, "reason": "No option to opt out of or disable the web vault."}
+{"item_id": "67e8b585e4ca686f", "verdict": "not_shipped", "cid": null, "reason": "No CLI password history access among candidates within this release window."}
+{"item_id": "64855e78e1233821", "verdict": "not_shipped", "cid": null, "reason": "New icons and accessibility changes are not theme support."}
+{"item_id": "e2620d73bb6b8cb1", "verdict": "not_shipped", "cid": null, "reason": "No Bitwarden client for streaming devices among candidates."}
+{"item_id": "b1ca2e606ec440be", "verdict": "not_shipped", "cid": null, "reason": "No identity association with top-level domains among candidates."}
+{"item_id": "4676c45fda009090", "verdict": "not_shipped", "cid": null, "reason": "No browser extension changes matching the request or its related titles."}
+{"item_id": "82f03893ae0db71e", "verdict": "not_shipped", "cid": null, "reason": "No list of unused accounts among candidates within this release window."}
+{"item_id": "bb5220bd3d0614bb", "verdict": "not_shipped", "cid": null, "reason": "No option to disable Toggle Visibility among candidates."}
+{"item_id": "40dcee5bec231de0", "verdict": "not_shipped", "cid": null, "reason": "No 360 fingerprint reader support among candidates within this release window."}
+{"item_id": "3ce11ec07cc1ff91", "verdict": "not_shipped", "cid": null, "reason": "No personalized or localized form filling among candidates."}
+{"item_id": "de9f67131a3f3043", "verdict": "partial", "cid": 1, "reason": "Send sharing from iOS share menu covers mobile sharing, not arbitrary sharing."}
+{"item_id": "c32c6ee33e026550", "verdict": "not_shipped", "cid": null, "reason": "Account switching does not provide single login across clients."}
+{"item_id": "25dca57a5bb68b1e", "verdict": "shipped", "cid": 1, "reason": "Bitwarden Send can now be shared from the iOS share menu."}
+{"item_id": "33db70da76dc7311", "verdict": "not_shipped", "cid": null, "reason": "No phone number field or support among candidates."}
+{"item_id": "5e33211ac4abac9b", "verdict": "not_shipped", "cid": null, "reason": "No passwork.me importer; only macOS and Safari importer fixes listed."}
+{"item_id": "b96237b660184a59", "verdict": "not_shipped", "cid": null, "reason": "CLI serve options do not remove API key requirement with 2FA."}
+{"item_id": "d3cd0b5bfc3ae7a8", "verdict": "partial", "cid": 2, "reason": "Username generator integrates SimpleLogin, matching a secondary title, not OnlyKey."}
+{"item_id": "579e0175c4756096", "verdict": "not_shipped", "cid": null, "reason": "No login notification feature among candidates within this release window."}

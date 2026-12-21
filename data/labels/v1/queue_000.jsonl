@@ -1,0 +1,60 @@
+{"item_id": "29671d28142f4cef", "verdict": "not_shipped", "cid": null, "reason": "No candidate localizes, retires, or makes the web vault responsive on mobile."}
+{"item_id": "06378b865627be6f", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds anti-keylogger, fonts, proxy, or logged-in account display to extension."}
+{"item_id": "14afa229f3752b8d", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds item linking, merging, templates, or new vault item kinds."}
+{"item_id": "4092b00b80b30b86", "verdict": "not_shipped", "cid": null, "reason": "Candidates add importers, not encrypted, delayed, fingerprinted, or attachment-including exports."}
+{"item_id": "6a9f7f01a366098a", "verdict": "not_shipped", "cid": null, "reason": "Splunk SIEM integration does not add event log filters or new logged events."}
+{"item_id": "5e3e9dd351ec5ae2", "verdict": "partial", "cid": 1, "reason": "Log in with device approval from mobile apps relates to authorized-device second factor ask."}
+{"item_id": "1be7045363405c94", "verdict": "partial", "cid": 1, "reason": "Log in with device on more clients offers an easier login path, not the other asks."}
+{"item_id": "278e67e52c2ef380", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds sign-in notification emails or encrypted email support."}
+{"item_id": "b6dc24325631b048", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds username copying, combined generator, or username history."}
+{"item_id": "114b69f05e3a2e9e", "verdict": "not_shipped", "cid": null, "reason": "Master password rules and checks added, but no duress, multiple, or in-app change."}
+{"item_id": "1c8e33ef43b0f753", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds or changes custom field options."}
+{"item_id": "fc5e4fdcd0c5d5aa", "verdict": "not_shipped", "cid": null, "reason": "No candidate changes the password generator or adds presets."}
+{"item_id": "6ffb237d422e8c14", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds new or global keyboard shortcuts."}
+{"item_id": "91af711100ecec89", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds new item types or collapsible types."}
+{"item_id": "158f888ddb3b8ae4", "verdict": "not_shipped", "cid": null, "reason": "No candidate improves credit card items, scanning, or card autofill."}
+{"item_id": "e14efa534525e540", "verdict": "not_shipped", "cid": null, "reason": "No candidate changes Bitwarden Send behavior, sharing, or access logs."}
+{"item_id": "800fd73020ef87fc", "verdict": "not_shipped", "cid": null, "reason": "Avatar colors are not website icons or custom app icons."}
+{"item_id": "6ec885bcb10e2cb0", "verdict": "not_shipped", "cid": null, "reason": "No candidate changes URI recognition, ordering, or auto-adding."}
+{"item_id": "a970d8c43f5e31bb", "verdict": "not_shipped", "cid": null, "reason": "No candidate reduces app size or adds font or window size options."}
+{"item_id": "2cd41b7ad3f6a97f", "verdict": "not_shipped", "cid": null, "reason": "No candidate in this window changes emergency access grants, timing, or revocation."}
+{"item_id": "b050b92a21121a2f", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds new sharing modes or mobile sharing."}
+{"item_id": "85d03c9caa41d7d6", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds passkey storage or FIDO2 changes."}
+{"item_id": "f12b50d6e4c6ca25", "verdict": "not_shipped", "cid": null, "reason": "No candidate converts http to https or adds find and replace."}
+{"item_id": "8b29f827f6dbb2ee", "verdict": "not_shipped", "cid": null, "reason": "Argon2 KDF option is unrelated to SSH key support."}
+{"item_id": "9392e8406d5262d4", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds username generator or passphrase word lists."}
+{"item_id": "db0aa7980fb7da64", "verdict": "shipped", "cid": 1, "reason": "Bitwarden on Apple Watch provides TOTP codes, delivering the Apple Watch app ask."}
+{"item_id": "8c2a39474a586b6d", "verdict": "not_shipped", "cid": null, "reason": "Avatar colors are not app themes; no theme candidate shown."}
+{"item_id": "db7b3ff2ad991841", "verdict": "partial", "cid": 4, "reason": "Vault timeout policy gains timeout actions, a smaller extension of enterprise policies."}
+{"item_id": "402fcab936edb3fa", "verdict": "partial", "cid": 1, "reason": "iOS verification code provider delivered; other provider asks in the theme unaddressed."}
+{"item_id": "faab0333ff4f9b69", "verdict": "partial", "cid": 1, "reason": "Organization admin areas of web vault redesigned, a partial UI update."}
+{"item_id": "ddce1ebb43c5c00c", "verdict": "not_shipped", "cid": null, "reason": "New Passky and Psono importers, not the requested Enpass, Password Hub, or 1pux."}
+{"item_id": "704960176c15c8b9", "verdict": "not_shipped", "cid": null, "reason": "Form detection bug fixes do not address double folder or double bottom."}
+{"item_id": "88175bf5b0fe0a16", "verdict": "not_shipped", "cid": null, "reason": "Installer URL change is unrelated to item URL ordering or default credentials."}
+{"item_id": "d16adddfe9900e05", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds URL filters for the add-site notification."}
+{"item_id": "171dff8814174b1c", "verdict": "partial", "cid": 3, "reason": "Environment selector improves connecting to self-hosted servers, related to predefined hosting URL."}
+{"item_id": "fef8b250808c53f3", "verdict": "not_shipped", "cid": null, "reason": "No candidate improves extension unlock dialog or opens it at browser start."}
+{"item_id": "5d4404c2a05a59ec", "verdict": "shipped", "cid": 1, "reason": "Domain verification lets SSO users skip the organization identifier step."}
+{"item_id": "22d899c001a5fda2", "verdict": "not_shipped", "cid": null, "reason": "Importers and password rules do not add ssh-agent protocol support."}
+{"item_id": "85f26c4bc076622e", "verdict": "not_shipped", "cid": null, "reason": "No release-note candidates were provided for these documentation requests."}
+{"item_id": "8ba4cd8913f2eb14", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds nested folders or easier subfolder creation."}
+{"item_id": "ea3dc54ee2521d62", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds security key passwordless login, NFC, or PIN requirement."}
+{"item_id": "8ac713063849d3d8", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds copying of arbitrary field values from item details."}
+{"item_id": "0adc762895d2b320", "verdict": "not_shipped", "cid": null, "reason": "No candidate changes 2FA recovery codes or recovery notifications."}
+{"item_id": "d70d79a5b68d4de6", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds card PIN fields, new item types, or card scanning."}
+{"item_id": "d30a2d30df0543cb", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds custom URL labels or full path view."}
+{"item_id": "20952a28c7378a34", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds in-field icon, character counts, or clearing input."}
+{"item_id": "4d7240d801f9aec3", "verdict": "not_shipped", "cid": null, "reason": "No candidate changes how generated passwords are filled, saved, or edited."}
+{"item_id": "6784ab16277a03b7", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds Android autofill blocking or persistent notification."}
+{"item_id": "6cdea5bf14cef585", "verdict": "not_shipped", "cid": null, "reason": "No candidate changes folder display, collapsing, or folder filtering."}
+{"item_id": "3473ba6a4181f9a1", "verdict": "not_shipped", "cid": null, "reason": "No candidate localizes, retires, or makes the web vault responsive."}
+{"item_id": "d6b79469e0ad4b3e", "verdict": "not_shipped", "cid": null, "reason": "No duress, multiple master passwords, key file, or in-app master password change."}
+{"item_id": "d1b908851f693214", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds extension anti-keylogger, fonts, proxy, or alphabetical cycling."}
+{"item_id": "736831ab57677799", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds item linking, merging, templates, or new vault item kinds."}
+{"item_id": "71518b24c759344b", "verdict": "not_shipped", "cid": null, "reason": "No candidate in this window mentions Apple Watch support."}
+{"item_id": "180e52045106ed0e", "verdict": "partial", "cid": 1, "reason": "Login with device for self-hosted offers easier login, other asks unaddressed."}
+{"item_id": "1ddc14c68315ed08", "verdict": "not_shipped", "cid": null, "reason": "ProtonPass importer and folder import, not the requested Enpass, Password Hub, or mobile import."}
+{"item_id": "b5f54ca74b95aae5", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds global or desktop keyboard shortcuts."}
+{"item_id": "f9a083cd1cfa15b3", "verdict": "partial", "cid": 1, "reason": "TOTP auto-fill is a smaller autofill improvement; cards and identities autofill not delivered."}
+{"item_id": "69b4ec1955bb9cf2", "verdict": "partial", "cid": 1, "reason": "Exports now include password history, related but not attachments or encrypted exports."}
+{"item_id": "b1509373f941a3e9", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds or changes custom field options."}

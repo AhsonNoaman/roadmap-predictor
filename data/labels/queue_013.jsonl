@@ -1,0 +1,60 @@
+{"item_id": "b8a6c355cad8be49", "verdict": "not_shipped", "cid": null, "reason": "Other Bluetooth integrations shipped, but nothing for Bluetooth chandeliers or listed devices."}
+{"item_id": "65364b8502324739", "verdict": "not_shipped", "cid": null, "reason": "No CardDAV calendar support or Google Calendar changes among the candidates."}
+{"item_id": "7a1618676dbd7f88", "verdict": "not_shipped", "cid": null, "reason": "Faster backups and unrelated integration updates; no cloud backup feature delivered."}
+{"item_id": "a335bd47ec58779f", "verdict": "partial", "cid": 1, "reason": "Vague Shelly request; candidate adds Shelly Gas Valve addon, not the listed specifics."}
+{"item_id": "f64a240c66503046", "verdict": "not_shipped", "cid": null, "reason": "A condition selector is not a NOT condition; no negation condition shipped."}
+{"item_id": "045910c7152cd3be", "verdict": "not_shipped", "cid": null, "reason": "Request is a support question about ISY errors; no candidate addresses ISY."}
+{"item_id": "01cf1711026d90bf", "verdict": "not_shipped", "cid": null, "reason": "No local calendar changes among candidates; only date entities and triggers."}
+{"item_id": "5bfc3433120d84d8", "verdict": "not_shipped", "cid": null, "reason": "BLE additions are Xiaomi MiScale and Sensirion, not Grundfos or requested lamps."}
+{"item_id": "0b481752a76d1c5d", "verdict": "not_shipped", "cid": null, "reason": "No candidate changes the min/max helper or adds entities to it."}
+{"item_id": "18cdee49c1025d9d", "verdict": "not_shipped", "cid": null, "reason": "No new binary sensor or device class delivered; template sensors are not stated binary."}
+{"item_id": "0b5598ed4330dbe6", "verdict": "not_shipped", "cid": null, "reason": "No Homematic IP device support appears among the candidates."}
+{"item_id": "9ea78eb92e0325cb", "verdict": "not_shipped", "cid": null, "reason": "No candidate restores scan_interval for the speedtestdotnet integration."}
+{"item_id": "6bf7846514cae07f", "verdict": "not_shipped", "cid": null, "reason": "No Nabu Casa configuration backup feature among the candidates."}
+{"item_id": "0ac67c8ab03ce8c0", "verdict": "shipped", "cid": 2, "reason": "LOQED Touch Smart Lock integration directly delivers support for the Loqed lock."}
+{"item_id": "e6f0b18ecacd0059", "verdict": "not_shipped", "cid": null, "reason": "No Airmega or other air purifier integration among the candidates."}
+{"item_id": "2294cf533f6e3e29", "verdict": "not_shipped", "cid": null, "reason": "Utility meter now attaches to source device; no change to meter cycles."}
+{"item_id": "990220d958a803b8", "verdict": "partial", "cid": 2, "reason": "Shopping list gained sorting and Assist adding; narrow parts of a vague enhancement ask."}
+{"item_id": "a8745d3f67898f1b", "verdict": "not_shipped", "cid": null, "reason": "No dweet.io export component or data export feature among the candidates."}
+{"item_id": "ca67508f3187338c", "verdict": "not_shipped", "cid": null, "reason": "No include/exclude action filter; wildcard support is only for sentence triggers."}
+{"item_id": "6c5cbd1438f32344", "verdict": "not_shipped", "cid": null, "reason": "New date entities do not add a user date format setting."}
+{"item_id": "9a3c721523ae2dda", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds aliases for all entities or global aliases."}
+{"item_id": "131a46e1c82f7c16", "verdict": "shipped", "cid": 1, "reason": "New Assist pipeline and language selectors let users choose the Assist language."}
+{"item_id": "6a961acc230f522e", "verdict": "not_shipped", "cid": null, "reason": "No Google Sheets integration; only other Google services appear."}
+{"item_id": "979e5a0857cd3feb", "verdict": "not_shipped", "cid": null, "reason": "No statistics card for increasing sensors among the candidates."}
+{"item_id": "08b084b2781566cc", "verdict": "not_shipped", "cid": null, "reason": "No Bosch Compress heat pump integration among the candidates."}
+{"item_id": "b291f5e16f4cc166", "verdict": "not_shipped", "cid": null, "reason": "No Innogy smarthome integration appears among the candidate lines."}
+{"item_id": "7f071649301f127c", "verdict": "not_shipped", "cid": null, "reason": "No overall air-quality state added to the Airthings BLE integration."}
+{"item_id": "ca07ae3272cc22bd", "verdict": "not_shipped", "cid": null, "reason": "Generic new tile features stated; no light brightness as tile card state."}
+{"item_id": "d51a46a988866f77", "verdict": "not_shipped", "cid": null, "reason": "No IMAP authentication changes; candidates cover network storage and UniFi."}
+{"item_id": "9b426918e28518d8", "verdict": "not_shipped", "cid": null, "reason": "No first-day-of-week setting; only a timezone selection option."}
+{"item_id": "cea2dc1874f10014", "verdict": "not_shipped", "cid": null, "reason": "No Certificate Expiry change for self-signed certificates among the candidates."}
+{"item_id": "d466d256832b70d7", "verdict": "not_shipped", "cid": null, "reason": "MQTT fans and water heaters changed; no target temperature step for MQTT climate."}
+{"item_id": "cececdd9609396cf", "verdict": "not_shipped", "cid": null, "reason": "Alarm panel support added for ESPHome and EZVIZ, not Myfox."}
+{"item_id": "0e454f81d90cf1e0", "verdict": "not_shipped", "cid": null, "reason": "No Modbus RTU over UDP/IP support among the candidates."}
+{"item_id": "45b4b7ac705f204f", "verdict": "not_shipped", "cid": null, "reason": "Faster backups, but no option to skip add-on images and back up configs."}
+{"item_id": "d856b1eed1732fb7", "verdict": "not_shipped", "cid": null, "reason": "No candidates provided; Ecovacs or Deebot support not delivered."}
+{"item_id": "a0a4f6d15b86461c", "verdict": "not_shipped", "cid": null, "reason": "No rpi_gpio cover invert_logic option among the candidates."}
+{"item_id": "289d7cb7fd20de6f", "verdict": "not_shipped", "cid": null, "reason": "No GitHub changelog link added to the updater among the candidates."}
+{"item_id": "e38ce0c39fe6da3a", "verdict": "not_shipped", "cid": null, "reason": "No TCP command or payload sending feature among the candidates."}
+{"item_id": "89900037ff27db6e", "verdict": "partial", "cid": 3, "reason": "Energy dashboard self-sufficiency relates to the solar savings title, not Immersion diverter."}
+{"item_id": "b141d102f68ec86e", "verdict": "not_shipped", "cid": null, "reason": "No IP address attribute added to the ASUSWRT integration."}
+{"item_id": "c8dc3c08c692ddc2", "verdict": "not_shipped", "cid": null, "reason": "No Anglian Water usage integration; water-related candidates are other features."}
+{"item_id": "16b54dda58407fb7", "verdict": "not_shipped", "cid": null, "reason": "Generic event entity added; nothing addresses the AD110 doorbell push event."}
+{"item_id": "69f7eb6de6ef8990", "verdict": "not_shipped", "cid": null, "reason": "New triggers for sentences and notifications, not for frontend started."}
+{"item_id": "32ae8f91705e1ee5", "verdict": "not_shipped", "cid": null, "reason": "No opening device class added for normal sensors."}
+{"item_id": "648f5488cb9d09b6", "verdict": "not_shipped", "cid": null, "reason": "Network storage support is not Mega.NZ cloud storage."}
+{"item_id": "f3d14ae4ee99d776", "verdict": "not_shipped", "cid": null, "reason": "No history setting to clear values based on elapsed time."}
+{"item_id": "3ba3c400a72b1cca", "verdict": "not_shipped", "cid": null, "reason": "No Nuki activity log sensor among the candidates."}
+{"item_id": "54b344f45ecb48a1", "verdict": "not_shipped", "cid": null, "reason": "Fan changes add direction support, not named speed lists."}
+{"item_id": "f94a6979f9974e92", "verdict": "not_shipped", "cid": null, "reason": "Faster Bluetooth proxies, but no ESP8266 Bluetooth proxy support."}
+{"item_id": "0acb9be45a601181", "verdict": "not_shipped", "cid": null, "reason": "New Bluetooth integrations are Medcom and Gardena, not chandeliers or listed devices."}
+{"item_id": "590873dae420745d", "verdict": "not_shipped", "cid": null, "reason": "No Yandex voice assistant integration among the candidates."}
+{"item_id": "9ba06d0236de7953", "verdict": "not_shipped", "cid": null, "reason": "Request is a general discussion, not a specific deliverable feature."}
+{"item_id": "be91a98f3f97d646", "verdict": "partial", "cid": 2, "reason": "Matter updates shipped generally, but nothing shows device serial numbers in the UI."}
+{"item_id": "4dda96892ac242d8", "verdict": "not_shipped", "cid": null, "reason": "No virtual devices feature for adding virtual switches or sensors."}
+{"item_id": "676eef7f4c75941a", "verdict": "not_shipped", "cid": null, "reason": "No CardDAV calendar support; only calendar dashboard and Rain Bird calendar."}
+{"item_id": "56d4ae0b8efff2c2", "verdict": "not_shipped", "cid": null, "reason": "No tvheadend or other requested Connect integration among the candidates."}
+{"item_id": "ee9c7f3a8a7610ac", "verdict": "shipped", "cid": 1, "reason": "LOQED Touch Smart Lock integration directly delivers support for the Loqed lock."}
+{"item_id": "a1bb0da6472ec76e", "verdict": "not_shipped", "cid": null, "reason": "No copy-paste in the automation editor among these candidates."}
+{"item_id": "e78b056be4bdd2fa", "verdict": "not_shipped", "cid": null, "reason": "No cloud backup feature among candidates; only unrelated integration updates."}

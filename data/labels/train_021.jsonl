@@ -1,0 +1,60 @@
+{"item_id": "abad443b378edc97", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds a shortcut to move selected lines up or down."}
+{"item_id": "2245344899e51457", "verdict": "not_shipped", "cid": null, "reason": "No candidate offers a way to find or delete unused media files."}
+{"item_id": "2706da6caa33d105", "verdict": "not_shipped", "cid": null, "reason": "No candidate prevents saving blank untitled files; lines cover config and publish behavior."}
+{"item_id": "59faa62d2339b2f8", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds fold or unfold level hotkeys; only gutter alignment and renames."}
+{"item_id": "969ce7aae1ad1291", "verdict": "not_shipped", "cid": null, "reason": "No candidates shown for citation or bibliography support."}
+{"item_id": "20abca03133480b3", "verdict": "not_shipped", "cid": null, "reason": "No candidate unfolds headings or lists to reveal search results."}
+{"item_id": "c408d05e44c9addd", "verdict": "not_shipped", "cid": null, "reason": "Theme store upgrade and css classes do not provide a theme settings system or API."}
+{"item_id": "023e89804538bcaa", "verdict": "not_shipped", "cid": null, "reason": "Graph node dragging and animations do not let users resize individual nodes."}
+{"item_id": "b3385f5851d6b170", "verdict": "not_shipped", "cid": null, "reason": "List visual tweaks and editor events do not deliver smarter list manipulation behavior."}
+{"item_id": "0fdb70e658aa13b1", "verdict": "not_shipped", "cid": null, "reason": "No candidate makes links use relative file paths."}
+{"item_id": "ce31ca75426dfb73", "verdict": "not_shipped", "cid": null, "reason": "No candidate converts pasted rich text into Markdown."}
+{"item_id": "7fbbf8bbbf489329", "verdict": "partial", "cid": 1, "reason": "New copy, paste and context-menu commands assignable to toolbar add some toolbar options."}
+{"item_id": "ee4fcc1fc40b608b", "verdict": "not_shipped", "cid": null, "reason": "No candidate offers a translucency level setting; only css classes for styling."}
+{"item_id": "417503913787dd81", "verdict": "not_shipped", "cid": null, "reason": "No candidate enables internal links to HTML or other file formats."}
+{"item_id": "0fa6e977407f8b4d", "verdict": "partial", "cid": 1, "reason": "Drag-and-drop rearranging of heading sections from Outline, not arbitrary bullets or paragraphs."}
+{"item_id": "3566301bf3c738d9", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds a hotkey to jump from note body to the title."}
+{"item_id": "b227257cb458f5da", "verdict": "shipped", "cid": 7, "reason": "Embedded images now show a preview in the editor instead of link text."}
+{"item_id": "553431dc96ce4d6e", "verdict": "not_shipped", "cid": null, "reason": "No candidates were shown for auto-expanding the unlinked mentions pane."}
+{"item_id": "e196cc390ff72027", "verdict": "not_shipped", "cid": null, "reason": "No candidate opens a note at a specific position."}
+{"item_id": "0b0fbba1fc1f2619", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds Command F, copy up/down, or open folder commands."}
+{"item_id": "c88515291aa214dc", "verdict": "not_shipped", "cid": null, "reason": "Only Obsidian Sync fixes; no WebDAV sync support."}
+{"item_id": "f296fdd63cef64ea", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds virtual desktops or same-window vault switching; generic includes lines ignored."}
+{"item_id": "7a51609fa55042de", "verdict": "partial", "cid": 1, "reason": "Generic Publish request; only one small Publish option to hide page title headings."}
+{"item_id": "e85af6278044c13c", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds Opus audio file support; lines cover file handling only."}
+{"item_id": "53c87a5de1a81706", "verdict": "not_shipped", "cid": null, "reason": "Generic plugin API lines do not deliver a calendar plugin."}
+{"item_id": "0d914905be1c7a21", "verdict": "not_shipped", "cid": null, "reason": "Sync fixes do not add a sync-only-on-wifi option."}
+{"item_id": "00dd81793f35e4a2", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds new attachment folder options or per-note attachment folders."}
+{"item_id": "fd622c32286ac6d9", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds support for paid plugins in the community store."}
+{"item_id": "eaa87bfaff168bbf", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds iOS Shortcuts support or opening existing vaults on iOS."}
+{"item_id": "73706415ed0363c4", "verdict": "not_shipped", "cid": null, "reason": "Only improved graph animations; no concrete graph view ideas like search or note creation."}
+{"item_id": "d2d181b2bbcc44c2", "verdict": "not_shipped", "cid": null, "reason": "Sync robustness fixes do not add syncing of Excalidraw files."}
+{"item_id": "f4f4575e604c6130", "verdict": "not_shipped", "cid": null, "reason": "Generic plugin API changes do not deliver an Anki plugin."}
+{"item_id": "14e7656c63fe918a", "verdict": "not_shipped", "cid": null, "reason": "Hiding page title headings is not added hackability or customization of Publish."}
+{"item_id": "09d95171dd1b3d5b", "verdict": "not_shipped", "cid": null, "reason": "No candidate offers Publish hosting on an intranet."}
+{"item_id": "d6a35099d874f16c", "verdict": "partial", "cid": 7, "reason": "Dropping an outline item into editor creates a heading link, not dragging notes to link."}
+{"item_id": "6ff7bb06cb6ebe17", "verdict": "partial", "cid": 4, "reason": "Rearranging headings from Outline pane delivers another title, not mermaid diagrams in outlines."}
+{"item_id": "255c4ba5f3d7d3b2", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds highlight pipelinks or highlight features."}
+{"item_id": "de78e154bc3087f9", "verdict": "not_shipped", "cid": null, "reason": "Vim multiple cursors and editing mode defaults do not enable multi-note editing."}
+{"item_id": "4ababb5efd128d3f", "verdict": "not_shipped", "cid": null, "reason": "Spell checker language setting does not move spellcheck into the native right-click menu."}
+{"item_id": "e74e83b421be92c0", "verdict": "shipped", "cid": 1, "reason": "Ctrl/Cmd+Shift+Enter in quick switcher now creates a new note."}
+{"item_id": "15667eafea19e0be", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds or improves PDF export; generic includes lines ignored."}
+{"item_id": "aea46ba6cb71cf46", "verdict": "partial", "cid": 8, "reason": "Adds a show-plugin URI action, a small addition to URL scheme actions."}
+{"item_id": "a9b0f965e2481820", "verdict": "not_shipped", "cid": null, "reason": "Hover preview for starred files only; no editing in hover preview or backlinks hover."}
+{"item_id": "655d87211890f98b", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds per-folder sort settings or other sorting options."}
+{"item_id": "a0b6652d330e0c81", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds slash autocomplete or other autocompletion."}
+{"item_id": "5e24e53bc89595b0", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds Markdown syntax for phonetic characters or ruby text."}
+{"item_id": "6dfe36078b31ecc1", "verdict": "not_shipped", "cid": null, "reason": "Editor status bar item shows mode, not link URL on hover."}
+{"item_id": "7ee7444805e3c706", "verdict": "not_shipped", "cid": null, "reason": "Font face settings and heading variables do not allow font size above 30 pixels."}
+{"item_id": "58fad8645186d3bb", "verdict": "not_shipped", "cid": null, "reason": "List rendering tweaks do not add Dynalist-style keyboard list navigation."}
+{"item_id": "887dea45e296a109", "verdict": "partial", "cid": 3, "reason": "Rename heading command delivers rename-heading shortcut, not renaming files with F2."}
+{"item_id": "9cecddb55a659eab", "verdict": "not_shipped", "cid": null, "reason": "No candidate shows more context in search results or backlinks."}
+{"item_id": "8285b39e2e4dbec7", "verdict": "not_shipped", "cid": null, "reason": "No candidate makes the next/previous suggestion hotkeys rebindable by users."}
+{"item_id": "fd8b32f71f83527b", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds native EPUB support or the other native features."}
+{"item_id": "ee3a5fee9dbe3c34", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds title formatting, column formatting, or AVIF support."}
+{"item_id": "5cda38e4a8b650f3", "verdict": "not_shipped", "cid": null, "reason": "No candidate makes backlinks pane results collapsible by page."}
+{"item_id": "397804266ec76e18", "verdict": "partial", "cid": 1, "reason": "Code block copy button delivers another title, not outgoing link options for code blocks."}
+{"item_id": "3def269e354c5e8f", "verdict": "not_shipped", "cid": null, "reason": "No candidate lets dragging a link open it in a positioned new pane."}
+{"item_id": "fdc0a4a9feec206c", "verdict": "not_shipped", "cid": null, "reason": "No candidate upgrades MathJax or exposes its configuration."}
+{"item_id": "f14d5d7ff6922464", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds numeric keypad plus and minus zoom shortcuts."}
+{"item_id": "13384ff033de7295", "verdict": "not_shipped", "cid": null, "reason": "No candidate makes readable line length adjustable or toggleable."}

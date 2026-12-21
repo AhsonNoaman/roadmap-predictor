@@ -1,0 +1,60 @@
+{"item_id": "24dad6593bf708d5", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds CardDAV calendar support or Google Calendar changes"}
+{"item_id": "eba30080d24ebbfe", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds sync support or other emulated Hue enhancements"}
+{"item_id": "81b18cf2b66620fe", "verdict": "partial", "cid": 2, "reason": "Shopping list card gains drag-and-drop ordering, one smaller shopping list enhancement"}
+{"item_id": "570d594f066eb94d", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds additional Tuya components or device types"}
+{"item_id": "6bf77c8c192451e8", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds an oven entity type or other new device types"}
+{"item_id": "62014e68942ce58d", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds Airconwithme climate support or climate groups"}
+{"item_id": "272efd5b21eeddf4", "verdict": "not_shipped", "cid": null, "reason": "None of the listed candidates changes generic thermostat on/off behaviour"}
+{"item_id": "17300f6a0cccaab0", "verdict": "partial", "cid": 1, "reason": "Xiaomi vacuum mop status delivers another title, but no vacuum map added"}
+{"item_id": "669742011ee19365", "verdict": "not_shipped", "cid": null, "reason": "Log regex filtering is unrelated; no filter added to the history page"}
+{"item_id": "70e876e62986df28", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds an MQTT water heater platform"}
+{"item_id": "a353b60c3081d821", "verdict": "not_shipped", "cid": null, "reason": "AdGuard multiple instances is not running or linking multiple Home Assistant instances"}
+{"item_id": "8050215fe6adc16f", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds last-triggered secondary_info to the entities card"}
+{"item_id": "ec658c09e1c116be", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds an Xbox One or Smartglass integration"}
+{"item_id": "6f3f5795a8ed61d5", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds an option to rescan for media players"}
+{"item_id": "2a2164c47d58aa34", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds a Bbox media player integration"}
+{"item_id": "0ff31cf61793116d", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds an Ericsson Mediaroom media player"}
+{"item_id": "32f5b5f92ae52fd2", "verdict": "not_shipped", "cid": null, "reason": "No candidate release notes available for Odyssey X86 support"}
+{"item_id": "53d5cae736c8c3d2", "verdict": "not_shipped", "cid": null, "reason": "Media card theme support is not a redesigned media player layout"}
+{"item_id": "929f41ee88f80b81", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds a Subsonic media player integration"}
+{"item_id": "dd5a244e19b1ee4c", "verdict": "not_shipped", "cid": null, "reason": "Integration-specific media player additions do not clearly deliver the requested new service"}
+{"item_id": "98f5228b18c97215", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds SMETS2 or UK smart meter support"}
+{"item_id": "28e1a1eba06309b4", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds an update interval option to EDL21"}
+{"item_id": "83595c255604ff31", "verdict": "not_shipped", "cid": null, "reason": "None of the listed candidates adds a Sonarr sensor"}
+{"item_id": "9deb8a3e2a4829f8", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds a datetime option to the Uptime integration"}
+{"item_id": "6b90a8cad8abbe45", "verdict": "not_shipped", "cid": null, "reason": "None of the listed candidates adds more WorldTides sensors"}
+{"item_id": "cc532bd14ade488b", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds a Beyonwiz PVR media component"}
+{"item_id": "53730fa6abac20dd", "verdict": "not_shipped", "cid": null, "reason": "None of the listed candidates adds home/away-only location display"}
+{"item_id": "4ab55e74dcb79a54", "verdict": "not_shipped", "cid": null, "reason": "None of the listed candidates adds integrated standard timers"}
+{"item_id": "4421ff503438c8b4", "verdict": "not_shipped", "cid": null, "reason": "None of the listed candidates adds CalDAV subscription calendar support"}
+{"item_id": "84cf9029748ca74d", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds state_filter options to the picture entity card"}
+{"item_id": "7fc3d3e42a680ad7", "verdict": "not_shipped", "cid": null, "reason": "Xiaomi Miio changes do not add native LYWSD02 BLE sensor support"}
+{"item_id": "3d9f1a4bce506690", "verdict": "not_shipped", "cid": null, "reason": "Hue push updates and other switches do not add Hue tap or dimmer switches"}
+{"item_id": "e8d94b5749d251fd", "verdict": "not_shipped", "cid": null, "reason": "None of the listed candidates adds a month-based time condition"}
+{"item_id": "884d2bbda3469d28", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds separate cool and heat setpoints to MQTT HVAC"}
+{"item_id": "9026663592c18206", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds Mosh to the SSH add-on"}
+{"item_id": "06f6dd4c3adc7d70", "verdict": "not_shipped", "cid": null, "reason": "Template additions do not allow dynamic group names via templates"}
+{"item_id": "70c4c228816098f0", "verdict": "not_shipped", "cid": null, "reason": "Dashboard tweaks do not add an easy visual dashboard builder"}
+{"item_id": "b27de95a5e190412", "verdict": "not_shipped", "cid": null, "reason": "None of the listed candidates adds dismissing HTML5 push notifications"}
+{"item_id": "dfca7cd489995c20", "verdict": "not_shipped", "cid": null, "reason": "None of the listed candidates adds Google Coral image processing"}
+{"item_id": "173995f4479d7f46", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds Ecobee hold type or hold hours support"}
+{"item_id": "82220ca4dbb7f703", "verdict": "partial", "cid": 1, "reason": "WeMo outdoor plug support adds one smart plug, unclear if it is the requested one"}
+{"item_id": "47a54327958bd2d0", "verdict": "not_shipped", "cid": null, "reason": "None of the listed candidates adds Nextcloud CalDAV calendar compatibility"}
+{"item_id": "95e45692d23611c0", "verdict": "not_shipped", "cid": null, "reason": "No candidate release notes available for failed login lockout"}
+{"item_id": "faa00c74f4a5da93", "verdict": "not_shipped", "cid": null, "reason": "No candidate release notes available for local machine audio playback"}
+{"item_id": "5b001358c2043032", "verdict": "not_shipped", "cid": null, "reason": "DHCP discovery finds devices, not Home Assistant instances on the local network"}
+{"item_id": "9289944a8f376a9d", "verdict": "not_shipped", "cid": null, "reason": "None of the listed candidates adds TP-Link KP200 outlet support"}
+{"item_id": "cc0f068767927a6f", "verdict": "not_shipped", "cid": null, "reason": "Database upgrades are not an SQLite integrity checker"}
+{"item_id": "f4baf15146391850", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds Zoneminder switch or streaming features"}
+{"item_id": "412d985ca6db36a1", "verdict": "not_shipped", "cid": null, "reason": "No candidate lets an Amazon Echo Dot act as a speaker"}
+{"item_id": "bb089cf1d3f2a2db", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds MQTT sensor update or automation rate limiting"}
+{"item_id": "e0453e39953378d9", "verdict": "not_shipped", "cid": null, "reason": "None of the listed candidates adds a Pratgladd integration"}
+{"item_id": "f4fdea6a0c8da2d4", "verdict": "not_shipped", "cid": null, "reason": "No candidate shows the triggering automation or domain in the logbook"}
+{"item_id": "0e4e4c3ba11d8425", "verdict": "not_shipped", "cid": null, "reason": "None of the listed candidates adds ESPHome-style light partitions"}
+{"item_id": "807465044f5d40ec", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds Rfxtrx RFY wind and sun detector toggling"}
+{"item_id": "de09d2cf330511fe", "verdict": "not_shipped", "cid": null, "reason": "Core fan speed change is not a HomeKit rotation speed mapping"}
+{"item_id": "a7d31909422abdf6", "verdict": "not_shipped", "cid": null, "reason": "No candidate allows friendly_name in sensor or switch definitions"}
+{"item_id": "c67f828ff89ec871", "verdict": "partial", "cid": 1, "reason": "Shelly integration gains battery device support; extends Shelly rather than newly adopting it"}
+{"item_id": "856af78804f053fc", "verdict": "not_shipped", "cid": null, "reason": "No candidate release notes available for a Wowhome component"}
+{"item_id": "8230d741824f5965", "verdict": "partial", "cid": 5, "reason": "KNX gained new color mode support, related to but not explicitly RGBW controllers"}
+{"item_id": "e82fed4cfc445d12", "verdict": "not_shipped", "cid": null, "reason": "No candidate allows several automations in one blueprint"}

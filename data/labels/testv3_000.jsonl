@@ -1,0 +1,43 @@
+{"item_id": "ed176c434877b82a", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds user management to the CLI; listed items are admin and SIEM features."}
+{"item_id": "2842933560b9ce60", "verdict": "not_shipped", "cid": null, "reason": "Secrets Manager items do not provide a user secret key or dual-control secrets."}
+{"item_id": "6c6da8d8f1beaf47", "verdict": "not_shipped", "cid": null, "reason": "No drag and drop added; folder creation and import changes are unrelated to dragging."}
+{"item_id": "e2446b4283887eaf", "verdict": "not_shipped", "cid": null, "reason": "No candidate changes how URIs are recognized; items cover autofill, policies and aliases."}
+{"item_id": "e8780c71a71a8350", "verdict": "not_shipped", "cid": null, "reason": "No search change across folders; candidates concern autofill, forms and folder creation."}
+{"item_id": "c82b178877f89148", "verdict": "not_shipped", "cid": null, "reason": "Manager collection visibility tweak is not a new permission model or custom permissions."}
+{"item_id": "d0899e77591837dc", "verdict": "not_shipped", "cid": null, "reason": "CLI generator flags do not add new-password suggestions during signup or editing."}
+{"item_id": "42b5cef685b5ce90", "verdict": "partial", "cid": 5, "reason": "Creating folders from the Vaults page is a small folder management improvement only."}
+{"item_id": "3f97c895b754bedf", "verdict": "not_shipped", "cid": null, "reason": "No automatic URI adding based on use appears in passkey or WebAuthn candidates."}
+{"item_id": "bc96cf9cb430e797", "verdict": "not_shipped", "cid": null, "reason": "No URI match detection changes; candidates cover importers, passkeys and context autofill."}
+{"item_id": "274119416b690f7a", "verdict": "not_shipped", "cid": null, "reason": "No option to skip organization identifier; SSO trusted devices addresses master password instead."}
+{"item_id": "dc7173c052fde1d6", "verdict": "not_shipped", "cid": null, "reason": "Hardware acceleration and import options do not deliver the requested desktop Bitwarden capability."}
+{"item_id": "ad05fdf94a787828", "verdict": "not_shipped", "cid": null, "reason": "No URI auto-adding based on use; candidates cover billing, Duo, collections and passkeys."}
+{"item_id": "e95d4388d08a47f5", "verdict": "not_shipped", "cid": null, "reason": "No card expiry shown in list view; only context menu autofill for cards."}
+{"item_id": "d3308156c78c9bbc", "verdict": "not_shipped", "cid": null, "reason": "No equivalent domain additions for Epic Games or Unreal Engine among candidates."}
+{"item_id": "3b11804f6e2e7a71", "verdict": "not_shipped", "cid": null, "reason": "Secrets Manager integrations and key migration do not provide the requested secret key feature."}
+{"item_id": "026fb4a353a37006", "verdict": "not_shipped", "cid": null, "reason": "No autofill on page load while locked; Firefox private window fix is unrelated."}
+{"item_id": "33da99ea7d0c0d2a", "verdict": "not_shipped", "cid": null, "reason": "No configurable double-click action; candidates cover passkeys, cloning and collections."}
+{"item_id": "13eb94e95cb80f81", "verdict": "not_shipped", "cid": null, "reason": "No support for Via browser; extension changes concern Manifest V3 and settings."}
+{"item_id": "1ec83e625718d478", "verdict": "not_shipped", "cid": null, "reason": "Getting started module and mobile passkeys do not deliver the vague practice request."}
+{"item_id": "e2a18f675e3706d0", "verdict": "not_shipped", "cid": null, "reason": "No passphrase capitalization or symbol options; export password generator is different."}
+{"item_id": "4313a7df22c49999", "verdict": "not_shipped", "cid": null, "reason": "Small collection permission tweaks do not create a new permission concept."}
+{"item_id": "35aa3fdbad6d8528", "verdict": "not_shipped", "cid": null, "reason": "No setting for default URI match detection; candidates cover UI, biometrics and autofill."}
+{"item_id": "b8d96cf0236cf592", "verdict": "not_shipped", "cid": null, "reason": "Card and identity autofill methods do not deliver 1Password or Apple style autofill."}
+{"item_id": "e3a71e626d213dcc", "verdict": "not_shipped", "cid": null, "reason": "No favorites button or folder display; candidates cover invoicing, invites and collections."}
+{"item_id": "fb2bf9f8f11bb84d", "verdict": "not_shipped", "cid": null, "reason": "Card and identity autofill changes do not add more identity name prefixes."}
+{"item_id": "d29a7b3320e09ce1", "verdict": "not_shipped", "cid": null, "reason": "No Via browser support; extension changes cover loading, filters and autofill options."}
+{"item_id": "1d67e19e9ddd3ee2", "verdict": "partial", "cid": 3, "reason": "No streaming device app; new device login protection matches the 2FA-lite for new devices title."}
+{"item_id": "064b6899d2d53e86", "verdict": "partial", "cid": 2, "reason": "No per-option biometric toggles; Linux extension biometric unlock matches the extension biometric title."}
+{"item_id": "0ad651662f4fccf1", "verdict": "not_shipped", "cid": null, "reason": "No global in-app search; candidates cover desktop biometrics, generator and FIDO2 login."}
+{"item_id": "160627640ecc2ed6", "verdict": "not_shipped", "cid": null, "reason": "No default match detection setting; URI reordering is a different change."}
+{"item_id": "5f6b0a76c0458a07", "verdict": "not_shipped", "cid": null, "reason": "Desktop generator UI refresh and exports do not deliver the vague desktop request."}
+{"item_id": "680187a253e44020", "verdict": "not_shipped", "cid": null, "reason": "No invoice bundling; candidates cover device approvals, recovery codes and sponsorships."}
+{"item_id": "831c15e3a6ae04ba", "verdict": "partial", "cid": 3, "reason": "No streaming device app; new device login protection matches the 2FA-lite for new devices title."}
+{"item_id": "893cba2de9370777", "verdict": "not_shipped", "cid": null, "reason": "Nested collections in search and filter persistence do not change search result placement across apps."}
+{"item_id": "4481f7ac3bd47564", "verdict": "not_shipped", "cid": null, "reason": "No basic auth improvements; domain autofill blocking and notifications are unrelated."}
+{"item_id": "9dde8a00896eded0", "verdict": "not_shipped", "cid": null, "reason": "No Via browser support; Android Chrome and Brave autofill integrations are different."}
+{"item_id": "11ef3f873735872d", "verdict": "not_shipped", "cid": null, "reason": "Desktop exports, biometrics and SSH settings do not deliver the vague desktop request."}
+{"item_id": "fc910be5cc9a0ff7", "verdict": "not_shipped", "cid": null, "reason": "No Firefox sidebar opening from extension button; candidates cover permissions, tips and billing."}
+{"item_id": "850576affa72fb8c", "verdict": "not_shipped", "cid": null, "reason": "No option to disable visibility toggle; candidates cover tips, notifications and PIN rules."}
+{"item_id": "ced47cda53c761dd", "verdict": "not_shipped", "cid": null, "reason": "No domain field added to items; candidates are domain policies and passkey login."}
+{"item_id": "12a30614fdbddd96", "verdict": "not_shipped", "cid": null, "reason": "Organization SSH keys and Windows Hello update do not deliver the Windows agent ask."}
+{"item_id": "f535a839d5335c25", "verdict": "not_shipped", "cid": null, "reason": "No bidirectional linked items; item view and My items changes are unrelated."}

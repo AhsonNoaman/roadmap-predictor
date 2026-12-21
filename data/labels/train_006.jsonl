@@ -1,0 +1,49 @@
+{"item_id": "1f478d17bdd9716c", "verdict": "partial", "cid": 7, "reason": "Web Vault UI update improves filtering of organization items, a related part of collection view improvement"}
+{"item_id": "b78e4344c484f393", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds autofill support for additional or custom fields"}
+{"item_id": "5e749cb7385816df", "verdict": "not_shipped", "cid": null, "reason": "No admin password reset for Families organizations; only sponsorship and premium changes"}
+{"item_id": "f3130682d1b000ef", "verdict": "not_shipped", "cid": null, "reason": "Export command change is unrelated to resetting a forgotten master password"}
+{"item_id": "f3299334742aafcc", "verdict": "not_shipped", "cid": null, "reason": "Username generator is unrelated to auto-typing username and password"}
+{"item_id": "01fff13dcc0a8459", "verdict": "not_shipped", "cid": null, "reason": "No iOS change lets custom fields autofill without username or password"}
+{"item_id": "e23cb7647a9d9788", "verdict": "not_shipped", "cid": null, "reason": "Vault filter and item linking do not add archiving excluded from search"}
+{"item_id": "883f67dac3d92929", "verdict": "not_shipped", "cid": null, "reason": "No candidate release lines were provided for this request"}
+{"item_id": "72edc9adf66b98ed", "verdict": "not_shipped", "cid": null, "reason": "Email alias generator does not capture new registrations or restrict domains"}
+{"item_id": "bd2fa91a45eeecec", "verdict": "not_shipped", "cid": null, "reason": "No overlay UI for unlocking the vault is mentioned"}
+{"item_id": "a28b69d685bef568", "verdict": "not_shipped", "cid": null, "reason": "No crypto wallet item type or multisig support in candidates"}
+{"item_id": "d5f302891f12cb0b", "verdict": "not_shipped", "cid": null, "reason": "Dashlane and 1Password importers do not provide master password rollback"}
+{"item_id": "161d2bd0de8a803c", "verdict": "not_shipped", "cid": null, "reason": "Premium status for invitees does not fix 2FA checks without TOTP"}
+{"item_id": "aba5d9bb368a9e14", "verdict": "not_shipped", "cid": null, "reason": "No candidate release lines were provided for folder chevron fix"}
+{"item_id": "59630806f3068cb7", "verdict": "not_shipped", "cid": null, "reason": "No candidate release lines were provided for autofill after login"}
+{"item_id": "c96378510a65b8bb", "verdict": "not_shipped", "cid": null, "reason": "Vault filter and UI updates do not detect changed passwords while locked"}
+{"item_id": "dc42bfddceedb589", "verdict": "not_shipped", "cid": null, "reason": "Username generator does not allow multiple usernames or passwords per item"}
+{"item_id": "ddf17aa107834dec", "verdict": "not_shipped", "cid": null, "reason": "Importers and billing changes do not allow viewing attachments without downloading"}
+{"item_id": "f9e4f590cb00c49a", "verdict": "not_shipped", "cid": null, "reason": "Importer fixes and export change do not add one-time clipboard paste"}
+{"item_id": "603a7b2931d2b3aa", "verdict": "not_shipped", "cid": null, "reason": "No Digital Asset Links credential sharing across affiliated sites"}
+{"item_id": "18811288b9a92f76", "verdict": "not_shipped", "cid": null, "reason": "Account switching is not emergency handover of an account after death"}
+{"item_id": "c5aec07f1ea392bd", "verdict": "not_shipped", "cid": null, "reason": "No online list of known sites' password complexity rules appears"}
+{"item_id": "e7117bf3399766d3", "verdict": "not_shipped", "cid": null, "reason": "No candidate release lines were provided for signing repository commits"}
+{"item_id": "82d1a42ef20fc8bc", "verdict": "not_shipped", "cid": null, "reason": "Candidates are scattered enterprise tweaks, none delivering requested enterprise security changes"}
+{"item_id": "4642ec99dde6bc02", "verdict": "not_shipped", "cid": null, "reason": "CLI serve and export changes do not add multi-term boolean search"}
+{"item_id": "d95ed9e60b34ee0b", "verdict": "not_shipped", "cid": null, "reason": "Accessibility improvements do not add an option to change fonts"}
+{"item_id": "c6b04034f5f433b9", "verdict": "not_shipped", "cid": null, "reason": "No candidate release lines were provided for optional native messaging permission"}
+{"item_id": "2f2aee783f7ce523", "verdict": "not_shipped", "cid": null, "reason": "No candidate release lines were provided for saving passwords during registration"}
+{"item_id": "eb050441a36445ca", "verdict": "not_shipped", "cid": null, "reason": "Username generator does not provide field references across items"}
+{"item_id": "a1c92dc67177a0b9", "verdict": "not_shipped", "cid": null, "reason": "No candidate release lines were provided for locally hosted fonts"}
+{"item_id": "f227a6b1a60a921d", "verdict": "not_shipped", "cid": null, "reason": "Username generator for browsers says nothing about Kiwi Browser support"}
+{"item_id": "0979f9bb04e2bbdd", "verdict": "not_shipped", "cid": null, "reason": "No candidate release lines were provided for failed login notifications"}
+{"item_id": "e4b8d4e52f32aa6d", "verdict": "not_shipped", "cid": null, "reason": "Account switch during iOS autofill does not change search and add button spacing"}
+{"item_id": "f1d9b9fdd8f267ef", "verdict": "not_shipped", "cid": null, "reason": "No candidate release lines were provided for removing trackers"}
+{"item_id": "c6568c9d97ef628d", "verdict": "not_shipped", "cid": null, "reason": "Azure AD sync performance does not limit Bitwarden to active devices"}
+{"item_id": "c2e300869eb18859", "verdict": "not_shipped", "cid": null, "reason": "Username generator and export change do not add a quick search feature"}
+{"item_id": "660004348c7b3277", "verdict": "not_shipped", "cid": null, "reason": "No change makes autofill search consider the entry's name"}
+{"item_id": "8834e2566a819d1e", "verdict": "not_shipped", "cid": null, "reason": "Export command change does not rotate between autofill password options"}
+{"item_id": "66ccf371b9d12dd3", "verdict": "not_shipped", "cid": null, "reason": "No centralized auto-lock value across apps appears among candidates"}
+{"item_id": "8bf91611c5128309", "verdict": "not_shipped", "cid": null, "reason": "Export change does not hide Bitwarden from recent apps after filling"}
+{"item_id": "dc364db614f7eb97", "verdict": "not_shipped", "cid": null, "reason": "No candidate enables card autofill from My Vault"}
+{"item_id": "7d2346e4fe435d08", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds more vault timeout options; only unrelated UI changes"}
+{"item_id": "f396485b21b8956f", "verdict": "not_shipped", "cid": null, "reason": "SCIM provisioning and serve options do not add users through the CLI"}
+{"item_id": "eca05babf705f6d7", "verdict": "not_shipped", "cid": null, "reason": "Account switching during autofill does not add OAuth account support"}
+{"item_id": "2dd397d65868d3c2", "verdict": "not_shipped", "cid": null, "reason": "No new custom field options or types appear in candidates"}
+{"item_id": "8770a4c26e785fa3", "verdict": "not_shipped", "cid": null, "reason": "No candidate reduces repeated logins or keeps users signed in once"}
+{"item_id": "c9e1df39aa3999f2", "verdict": "not_shipped", "cid": null, "reason": "Username generator for desktop does not deliver the requested desktop app or autofill"}
+{"item_id": "8772bbd68a48d5cf", "verdict": "not_shipped", "cid": null, "reason": "macOS importer fixes do not deliver macOS Catalina support"}
+{"item_id": "43d8fb399e75d484", "verdict": "not_shipped", "cid": null, "reason": "No candidate release lines were provided for multi-select of vault items"}

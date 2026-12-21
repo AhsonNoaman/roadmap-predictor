@@ -1,0 +1,47 @@
+{"item_id": "81789476d2c96965", "verdict": "not_shipped", "cid": null, "reason": "Nothing makes logging out harder; login-with-device changes are unrelated to logout friction."}
+{"item_id": "ede6caba84afc096", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds GPG encryption for vault exports; only new importers listed."}
+{"item_id": "c334664b7ca63684", "verdict": "not_shipped", "cid": null, "reason": "No Bitwarden app or support for streaming devices appears among candidates."}
+{"item_id": "7a2187f7bea18763", "verdict": "not_shipped", "cid": null, "reason": "Nothing about preserving lock options after app updates; policy updates are unrelated."}
+{"item_id": "dd955a44f1a2a461", "verdict": "partial", "cid": 3, "reason": "Notification bar for adding items to vault improved, but only for policy-restricted users."}
+{"item_id": "1c9d29a83615a760", "verdict": "not_shipped", "cid": null, "reason": "No OnlyKey integration; only Splunk SIEM integration is announced."}
+{"item_id": "9e4f9b34679da503", "verdict": "not_shipped", "cid": null, "reason": "No mobile panic receiver feature appears in any candidate."}
+{"item_id": "80099bae42d93f7a", "verdict": "not_shipped", "cid": null, "reason": "Only mobile app language change shipped; web vault internationalization not mentioned."}
+{"item_id": "f021657549cf2346", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds password history to the Bitwarden CLI."}
+{"item_id": "39519eedd2de279a", "verdict": "not_shipped", "cid": null, "reason": "No BiometricPrompt API adoption; desktop biometrics options are a different capability."}
+{"item_id": "81b73b0973dfd447", "verdict": "not_shipped", "cid": null, "reason": "No option to sort or list items by newest appears."}
+{"item_id": "9235afd539ae6d96", "verdict": "not_shipped", "cid": null, "reason": "No arbitrary sharing capability; Secrets Manager beta and domain verification are unrelated."}
+{"item_id": "0ee6da8fc415f5ad", "verdict": "not_shipped", "cid": null, "reason": "Only custom avatar colors shipped; no new themes added."}
+{"item_id": "0c7597efceadb742", "verdict": "partial", "cid": 1, "reason": "Vault timeout policy gains timeout action options, not additional timeout durations for users."}
+{"item_id": "e5894a1650f2b370", "verdict": "not_shipped", "cid": null, "reason": "No candidate reduces the app or extension download size."}
+{"item_id": "69490e77695748e8", "verdict": "not_shipped", "cid": null, "reason": "No change to URI recognition or handling among candidates."}
+{"item_id": "7ba70d86c35f9417", "verdict": "not_shipped", "cid": null, "reason": "No passkey support announced; only KDF, biometrics and master password changes."}
+{"item_id": "a265a8f0a0d3405a", "verdict": "not_shipped", "cid": null, "reason": "Nothing lets admins create initial items in users' personal vaults."}
+{"item_id": "e2eec50e129afdcf", "verdict": "partial", "cid": 1, "reason": "Web vault organization admin UI redesigned, a narrow part of broader UI simplification ask."}
+{"item_id": "49651c8e285d7f58", "verdict": "not_shipped", "cid": null, "reason": "Notification bar improvements do not add per-site exceptions to suppress it."}
+{"item_id": "70c6d7f2f56e8754", "verdict": "not_shipped", "cid": null, "reason": "Nothing changes how the logged-in email address is displayed."}
+{"item_id": "d47d3563f21d0c4c", "verdict": "not_shipped", "cid": null, "reason": "No candidates listed; no support for hidden-username logins shown."}
+{"item_id": "1193e9643e4b536b", "verdict": "not_shipped", "cid": null, "reason": "No search extension to folder, collection or vault names among candidates."}
+{"item_id": "40c13168165f88da", "verdict": "not_shipped", "cid": null, "reason": "Only a Windows Hello fix; no change to delete indicator when editing."}
+{"item_id": "27f22282ad1071fa", "verdict": "not_shipped", "cid": null, "reason": "No in-menu password change option; only master password rules and checks."}
+{"item_id": "74bac706a2c12975", "verdict": "not_shipped", "cid": null, "reason": "Nothing about opening URLs in a specific browser tab environment."}
+{"item_id": "d6e8c2ac3f546ee7", "verdict": "not_shipped", "cid": null, "reason": "No candidates listed; no standalone Bitwarden 2FA app shown."}
+{"item_id": "b68e5b674decdf16", "verdict": "not_shipped", "cid": null, "reason": "Only iframe auto-fill security change; no PIN dialog on shortcut."}
+{"item_id": "7d5ce4da11b9d9d8", "verdict": "not_shipped", "cid": null, "reason": "No change to always display account email on all pages."}
+{"item_id": "7463b1e06b333e01", "verdict": "not_shipped", "cid": null, "reason": "No candidates listed; no free student offering shown."}
+{"item_id": "1488afbad0f63067", "verdict": "not_shipped", "cid": null, "reason": "Password generator length limit unchanged; only master password minimum length announced."}
+{"item_id": "7ac4fb7921776c5f", "verdict": "shipped", "cid": 1, "reason": "Vault timeout policy gained a new option to designate timeout actions."}
+{"item_id": "3cefc7ad8a278dcd", "verdict": "not_shipped", "cid": null, "reason": "No SOCKS5 proxy support; candidates only cover browser extension auto-fill and notifications."}
+{"item_id": "f50f84861c19801d", "verdict": "not_shipped", "cid": null, "reason": "Nothing restricts popups to sites not already stored in the vault."}
+{"item_id": "a9d27a1f6c80f74e", "verdict": "not_shipped", "cid": null, "reason": "No candidates listed, so no per-session deauthorization feature is shown."}
+{"item_id": "df709a2bdb88ee06", "verdict": "not_shipped", "cid": null, "reason": "No configurable double-click action; candidates cover self-hosting and timeout policy."}
+{"item_id": "18860b04824ae277", "verdict": "not_shipped", "cid": null, "reason": "No duplicate collection name prevention or duplicate removal among candidates."}
+{"item_id": "02046380885e222c", "verdict": "not_shipped", "cid": null, "reason": "No visual indication of expired credit cards; only domain verification listed."}
+{"item_id": "b8f902c423d81f92", "verdict": "not_shipped", "cid": null, "reason": "No macOS Catalina support mentioned; desktop biometrics option is unrelated."}
+{"item_id": "ac396f6341c42b3c", "verdict": "not_shipped", "cid": null, "reason": "Nothing makes logging out harder; login-with-device and 2FA changes are unrelated."}
+{"item_id": "fc8df524605c9640", "verdict": "not_shipped", "cid": null, "reason": "No support for streaming devices; trusted-device SSO and device login are different."}
+{"item_id": "24f605434c980fed", "verdict": "not_shipped", "cid": null, "reason": "No automatic autofill when only one login matches; candidates cover generators and imports."}
+{"item_id": "533340f63222c1e8", "verdict": "not_shipped", "cid": null, "reason": "No change to adding items to vault from the browser extension."}
+{"item_id": "3a9b00a3ddda0a7d", "verdict": "not_shipped", "cid": null, "reason": "No OnlyKey integration; only Splunk and Forward Email integrations listed."}
+{"item_id": "11b78cc7c2c3ed96", "verdict": "not_shipped", "cid": null, "reason": "No option to opt out of or disable the web vault."}
+{"item_id": "a6fd282995aa92d7", "verdict": "not_shipped", "cid": null, "reason": "No web vault internationalization; candidates cover policies, alerts, exports and EU Cloud."}
+{"item_id": "52d23fc8efe5360b", "verdict": "not_shipped", "cid": null, "reason": "No event log filtering; Splunk SIEM integration is a different capability."}

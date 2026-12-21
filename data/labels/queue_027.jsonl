@@ -1,0 +1,59 @@
+{"item_id": "3ff4a945ec61365b", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds a graph view wrapper or graph API for plugins."}
+{"item_id": "efe3729a0f558cbf", "verdict": "partial", "cid": 2, "reason": "Insert footnote command delivers a footnote shortcut title, but not footnotes in tables in Live Preview."}
+{"item_id": "1f64d4b6708add42", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds Arabic language support; only frontmatter and spellcheck tweaks listed."}
+{"item_id": "6f2c6ae05a8d0531", "verdict": "not_shipped", "cid": null, "reason": "Vague interface improvement ask; minor sidebar animation tweaks do not deliver it."}
+{"item_id": "de76fa28e65aae27", "verdict": "not_shipped", "cid": null, "reason": "Generic bug haul; no candidate fixes Sync deleting desktop-only plugins."}
+{"item_id": "0fbd92f272169840", "verdict": "not_shipped", "cid": null, "reason": "Generic mobile catch-up notes do not deliver specific desktop features on mobile."}
+{"item_id": "ae732e4e919bd326", "verdict": "not_shipped", "cid": null, "reason": "No candidate makes quick switcher lookup accent-insensitive or adds aliases."}
+{"item_id": "99a932a8473ac91a", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds right-to-left text support on any platform."}
+{"item_id": "87807020fb883752", "verdict": "not_shipped", "cid": null, "reason": "Recently used commands ordering does not let users type arguments to commands."}
+{"item_id": "dcadfa6cf334b1d2", "verdict": "not_shipped", "cid": null, "reason": "No candidate mentions Apple Intelligence writing tools support on desktop."}
+{"item_id": "329cc0fb1a7aa216", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds new table features like filtering, pagination or checkboxes."}
+{"item_id": "6e09e4748ab01c45", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds a toggle to disable drag and drop on mobile."}
+{"item_id": "25903db7c6c02567", "verdict": "not_shipped", "cid": null, "reason": "No candidate changes unlinked mentions behavior or grouping."}
+{"item_id": "a1a8a7901f7dcafa", "verdict": "not_shipped", "cid": null, "reason": "Template sorting by path does not add MediaWiki-style transclusion templates."}
+{"item_id": "09a173a26fcc265c", "verdict": "not_shipped", "cid": null, "reason": "Outline auto-scroll option does not render mermaid diagrams in the outline."}
+{"item_id": "4cd4dfc8496bde36", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds highlight pipelink or highlight-related features."}
+{"item_id": "291c763cc37c1fad", "verdict": "not_shipped", "cid": null, "reason": "New context menu entries do not add pane integration options to right-click menus."}
+{"item_id": "4609f2411dc523b5", "verdict": "not_shipped", "cid": null, "reason": "Daily note URI action does not publish daily notes as a blog."}
+{"item_id": "4985b273c05da85c", "verdict": "not_shipped", "cid": null, "reason": "No candidate changes or adds PDF export functionality."}
+{"item_id": "051a3a5e988aed4b", "verdict": "not_shipped", "cid": null, "reason": "Vague attachment option ask; attachment download commands do not clearly deliver it."}
+{"item_id": "0d7733e8850ad690", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds transcription of audio recordings or audio recording features."}
+{"item_id": "e08a375dc99c97ce", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds a Windows taskbar recent vaults list or jumplist."}
+{"item_id": "63ab5dc3a4946890", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds a view displaying all links in the vault."}
+{"item_id": "026c3d0bb883348f", "verdict": "partial", "cid": 4, "reason": "Daily note URI opens or creates a note, but block-reference URI support not delivered."}
+{"item_id": "19a5b13a69e4ccdd", "verdict": "shipped", "cid": 1, "reason": "Close all other tabs command no longer closes pinned tabs, exactly the ask."}
+{"item_id": "584a65e0b7661684", "verdict": "not_shipped", "cid": null, "reason": "Vague atomic additions ask; no candidate delivers anything matching it."}
+{"item_id": "9e8426fbeb384321", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds locale support for moment.js date formatting."}
+{"item_id": "dcb35347e8683f68", "verdict": "shipped", "cid": 6, "reason": "Users can now click inside page preview to edit without opening the note."}
+{"item_id": "fcfb7eb721ada0b7", "verdict": "partial", "cid": 1, "reason": "Status bar matching app background relates to Android status bar transparency, not spellcheck in status bar."}
+{"item_id": "01f3bf0a6a5c473a", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds mixed RTL and LTR text support."}
+{"item_id": "5e642c541020bae1", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds an iOS share sheet extension."}
+{"item_id": "4f6035b765a10a19", "verdict": "not_shipped", "cid": null, "reason": "No candidate auto-capitalizes the first letter of sentences."}
+{"item_id": "59e020f095d0e779", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds a roll back to earlier time feature."}
+{"item_id": "925e0403c5e48bf2", "verdict": "partial", "cid": 10, "reason": "New folder with selected items helps move multiple notes, but not linked notes specifically."}
+{"item_id": "fcf530566b7d3d62", "verdict": "not_shipped", "cid": null, "reason": "Page preview changes do not add a slide preview for Slides."}
+{"item_id": "dba170572ad0ba19", "verdict": "not_shipped", "cid": null, "reason": "List renumbering fixes do not remove extra markers when pasting lists."}
+{"item_id": "fc513f9cb7f5cf21", "verdict": "not_shipped", "cid": null, "reason": "Canvas candidates concern mounting and labels, not easier link creation."}
+{"item_id": "2bcfcadd035ee7df", "verdict": "not_shipped", "cid": null, "reason": "Generic iOS fixes and media rendering do not bring Live Preview to iPhone and iPad."}
+{"item_id": "1b065067842f5f20", "verdict": "not_shipped", "cid": null, "reason": "No candidate lets users change the folder of the open file."}
+{"item_id": "fb57379f760baa0d", "verdict": "not_shipped", "cid": null, "reason": "No candidate lets Sync include hidden dot files and folders."}
+{"item_id": "e352d7c28f41cd5a", "verdict": "not_shipped", "cid": null, "reason": "Auto-expand on drag does not block expansion of overpopulated folders."}
+{"item_id": "7b9fb7700e08f5dc", "verdict": "not_shipped", "cid": null, "reason": "Showing total result count does not show all matches by default with toggle."}
+{"item_id": "b8bee156af38740b", "verdict": "not_shipped", "cid": null, "reason": "Relative links for source tags do not add relative link option to Canvas."}
+{"item_id": "69a4e0f8092a1788", "verdict": "not_shipped", "cid": null, "reason": "Canvas candidates do not make embedded canvases show their text content."}
+{"item_id": "55ad70a952645a68", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds a spaced repetition feature for reviewing notes."}
+{"item_id": "edbc500f67a96ffb", "verdict": "not_shipped", "cid": null, "reason": "iCloud config syncing change does not provide an Obsidian command line interface."}
+{"item_id": "7dd7cb2d14abed26", "verdict": "not_shipped", "cid": null, "reason": "List numbering fixes do not add custom hotkeys for indenting bullet lists."}
+{"item_id": "d52900e12119dbed", "verdict": "not_shipped", "cid": null, "reason": "Template sorting and folder display do not raise the five-slot limit of template popover."}
+{"item_id": "96c3485ff95012ba", "verdict": "not_shipped", "cid": null, "reason": "Properties sort options do not add grouping options to Canvas."}
+{"item_id": "0e7ccb6c493e6641", "verdict": "not_shipped", "cid": null, "reason": "No candidate unfolds one heading while keeping other headings collapsed."}
+{"item_id": "9243821eeb67d329", "verdict": "not_shipped", "cid": null, "reason": "No candidate allows adding multiple photos or videos at once on mobile."}
+{"item_id": "2023776860ec2375", "verdict": "not_shipped", "cid": null, "reason": "Generic mobile catch-up and card layout notes do not deliver specific desktop features."}
+{"item_id": "f05f0a50b6abf728", "verdict": "not_shipped", "cid": null, "reason": "Fuzzy search in settings does not make quick switcher accent-insensitive."}
+{"item_id": "ad1fe0fca8446323", "verdict": "not_shipped", "cid": null, "reason": "Context menu additions do not include a copy-link command."}
+{"item_id": "bfeedf987234dc5a", "verdict": "not_shipped", "cid": null, "reason": "Vague page preview plugin request; preview button additions do not clearly deliver it."}
+{"item_id": "c7c4f0e2931b3966", "verdict": "not_shipped", "cid": null, "reason": "Generic bug fixes; no candidate fixes Sync deleting desktop-only plugins."}
+{"item_id": "39a028fd1b6dadb6", "verdict": "partial", "cid": 2, "reason": "Edge-to-edge status bar relates to Android status bar transparency, not spellcheck in status bar."}
+{"item_id": "b5a2c1b6a655e086", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds URI support for block references."}
+{"item_id": "ea4ed3620ed214e2", "verdict": "not_shipped", "cid": null, "reason": "No candidate lets users type arguments to commands in command palette."}

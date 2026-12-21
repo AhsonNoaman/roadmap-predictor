@@ -1,0 +1,46 @@
+{"item_id": "3a368c19cdb24849", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds pronounceable password generation; only inline generator save behavior changed."}
+{"item_id": "47a9318a63661004", "verdict": "not_shipped", "cid": null, "reason": "No candidate offers mnemonic password generation; generator changes only concern saving items."}
+{"item_id": "2206d20051911fe8", "verdict": "not_shipped", "cid": null, "reason": "No candidate offers purchasable extra seats on the Families plan."}
+{"item_id": "38bec5830fd6348a", "verdict": "not_shipped", "cid": null, "reason": "No candidate lets users test or verify their two-step login recovery code."}
+{"item_id": "0d33eb0db5dc9a34", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds on-demand autofill on iOS; autofill changes are Android and browser."}
+{"item_id": "1b4616445e677d7f", "verdict": "partial", "cid": 1, "reason": "Vault health alerts bring password health warnings into apps, but not full reports everywhere."}
+{"item_id": "e88ae19ffe3cc2cf", "verdict": "not_shipped", "cid": null, "reason": "No candidate addresses UTF-8 encoding for CSV exports; only page renames and importers."}
+{"item_id": "30047780ebdf0920", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds a configurable grace period for master password re-prompt."}
+{"item_id": "d90aaa0faca7715c", "verdict": "not_shipped", "cid": null, "reason": "No candidate changes the color scheme or restores the old theme."}
+{"item_id": "d89e2fc5a8e720b2", "verdict": "not_shipped", "cid": null, "reason": "No candidate references fixing security audit finding BWN-01-010 or similar."}
+{"item_id": "f74f28eef39bfe63", "verdict": "not_shipped", "cid": null, "reason": "No candidate restricts which TouchID fingerprints can unlock Bitwarden on iOS."}
+{"item_id": "d801eb1beaa45382", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds iOS password autofill or a keyboard; autofill updates are Android."}
+{"item_id": "78ab49d39b4c6329", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds Monero or any cryptocurrency payment for Premium."}
+{"item_id": "22b8de443364bc55", "verdict": "not_shipped", "cid": null, "reason": "No candidate allows multiple personal vaults with custom names per user."}
+{"item_id": "1c8f9668cee7de04", "verdict": "not_shipped", "cid": null, "reason": "No candidate publishes an FAQ about how data is stored."}
+{"item_id": "c19b14c5b7d78ce5", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds a share-Bitwarden option on the settings page."}
+{"item_id": "fbd55dde8f0d6c6e", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds a sync action from the autofill search screen."}
+{"item_id": "f9370bbb897600c7", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds searching inside notes fields across vault items."}
+{"item_id": "5c776980afdb4f98", "verdict": "not_shipped", "cid": null, "reason": "No candidate changes where file attachments are stored or attached."}
+{"item_id": "7c881d5a10ac3590", "verdict": "not_shipped", "cid": null, "reason": "No candidate lets managers create nested collections via custom permissions."}
+{"item_id": "8b2dabe30f00096b", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds copying an entire identity item's contents."}
+{"item_id": "c403ff0c94e72c37", "verdict": "not_shipped", "cid": null, "reason": "No candidate preserves Android security settings across logout."}
+{"item_id": "742c5f28eb460de6", "verdict": "not_shipped", "cid": null, "reason": "No candidate changes Nginx cipher suites or adds ECC certificates."}
+{"item_id": "b31884afbbd6bb7d", "verdict": "not_shipped", "cid": null, "reason": "No candidate opens a login prompt via shortcut key when logged out."}
+{"item_id": "596ed04f4877da77", "verdict": "not_shipped", "cid": null, "reason": "No candidate makes SSN or passport identity fields hidden."}
+{"item_id": "4a75f39be28fde54", "verdict": "not_shipped", "cid": null, "reason": "No candidate lets members set a default organization across multiple organizations."}
+{"item_id": "53d03236cbbf5790", "verdict": "partial", "cid": 3, "reason": "SIEM integrations deliver event log forwarding (another title), but no event log filters."}
+{"item_id": "e020af4285f78367", "verdict": "not_shipped", "cid": null, "reason": "No candidate introduces a new permission model or per-collection permissions."}
+{"item_id": "e2ce9a2d0a71de83", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds an OnlyKey integration; integrations listed are SIEM and Jenkins."}
+{"item_id": "6a4d11cce0e5cee5", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds support for the Via browser."}
+{"item_id": "25dab6b884048cbf", "verdict": "not_shipped", "cid": null, "reason": "No candidate changes how the extension saves passwords; only URI saving on autofill."}
+{"item_id": "117cb65536ec9c9a", "verdict": "not_shipped", "cid": null, "reason": "No candidate records which user changed a password in password history."}
+{"item_id": "66e2a3ed7b652685", "verdict": "not_shipped", "cid": null, "reason": "No candidate makes logging out harder or adds logout confirmation."}
+{"item_id": "8f4a7baf7604173b", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds a Dracula or any new theme."}
+{"item_id": "86c2ad7a28502b96", "verdict": "not_shipped", "cid": null, "reason": "No candidate adopts the Android BiometricPrompt API for unlock."}
+{"item_id": "4c34c7139462a04e", "verdict": "not_shipped", "cid": null, "reason": "Vague extension ask; candidates only note Chrome version requirement, not new extension capability."}
+{"item_id": "55ff7bdb969e7677", "verdict": "partial", "cid": 1, "reason": "Right-click menu added in web app vault view, but not the broader context menu asks."}
+{"item_id": "03dd759fcfca8403", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds an option to disable the toggle visibility control."}
+{"item_id": "168723f0d68f84a8", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds an anti-phishing identifier to Bitwarden emails."}
+{"item_id": "538720df776761cf", "verdict": "not_shipped", "cid": null, "reason": "No candidate switches the iOS app to system fonts."}
+{"item_id": "7a83e1f34c55a977", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds or changes secure notes in any client."}
+{"item_id": "d7ddf46c65dfed71", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds UnifiedPush as a push notification transport."}
+{"item_id": "d4714d2a7a32862b", "verdict": "not_shipped", "cid": null, "reason": "No candidate lets users exclude specific special characters in the generator."}
+{"item_id": "c43adf629b870001", "verdict": "not_shipped", "cid": null, "reason": "No candidate offers purchasable extra seats on the Families plan."}
+{"item_id": "b2b48bf9fcff6f7b", "verdict": "partial", "cid": 2, "reason": "Members CSV export matches the compliance export title, not UTF-8 vault CSV export."}
+{"item_id": "7624a2de71136f27", "verdict": "not_shipped", "cid": null, "reason": "No candidate improves collection management; only SIEM and member API changes."}

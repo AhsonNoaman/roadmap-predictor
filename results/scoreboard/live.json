@@ -1,0 +1,236 @@
+{
+ "rows": [
+  {
+   "app": "Obsidian",
+   "ask": "New Features for Tables",
+   "made_on": "2026-12-21",
+   "deadline": "2027-06-19",
+   "probability_pct": 28,
+   "exact_pct": 6,
+   "requests": 15,
+   "status": "open",
+   "hash": "326456f7185c"
+  },
+  {
+   "app": "Obsidian",
+   "ask": "Improve the live preview",
+   "made_on": "2026-12-21",
+   "deadline": "2027-06-19",
+   "probability_pct": 28,
+   "exact_pct": 6,
+   "requests": 8,
+   "status": "open",
+   "hash": "9119b44fd1bd"
+  },
+  {
+   "app": "Obsidian",
+   "ask": "Obsidian CLI",
+   "made_on": "2026-12-21",
+   "deadline": "2027-06-19",
+   "probability_pct": 27,
+   "exact_pct": 6,
+   "requests": 12,
+   "status": "open",
+   "hash": "d5eb10a33f56"
+  },
+  {
+   "app": "Obsidian",
+   "ask": "Improve on Mobile Image Capture",
+   "made_on": "2026-12-21",
+   "deadline": "2027-06-19",
+   "probability_pct": 27,
+   "exact_pct": 6,
+   "requests": 4,
+   "status": "open",
+   "hash": "7434c38526d1"
+  },
+  {
+   "app": "Obsidian",
+   "ask": "Aliases support in Quick switcher",
+   "made_on": "2026-12-21",
+   "deadline": "2027-06-19",
+   "probability_pct": 26,
+   "exact_pct": 5,
+   "requests": 23,
+   "status": "open",
+   "hash": "7620e9b1f80c"
+  },
+  {
+   "app": "Obsidian",
+   "ask": "Support community plugins in Publish plugin",
+   "made_on": "2026-12-21",
+   "deadline": "2027-06-19",
+   "probability_pct": 26,
+   "exact_pct": 5,
+   "requests": 5,
+   "status": "open",
+   "hash": "dce2d5bbdcb5"
+  },
+  {
+   "app": "Obsidian",
+   "ask": "MWTemplates / MediaWiki-based {{Templates}}",
+   "made_on": "2026-12-21",
+   "deadline": "2027-06-19",
+   "probability_pct": 26,
+   "exact_pct": 5,
+   "requests": 31,
+   "status": "open",
+   "hash": "da6ba61b1193"
+  },
+  {
+   "app": "Obsidian",
+   "ask": "More options in toolbar context-menu",
+   "made_on": "2026-12-21",
+   "deadline": "2027-06-19",
+   "probability_pct": 25,
+   "exact_pct": 5,
+   "requests": 7,
+   "status": "open",
+   "hash": "39e2e5391fe9"
+  },
+  {
+   "app": "Obsidian",
+   "ask": "Suggestions about tag",
+   "made_on": "2026-12-21",
+   "deadline": "2027-06-19",
+   "probability_pct": 25,
+   "exact_pct": 5,
+   "requests": 6,
+   "status": "open",
+   "hash": "0e23dd543fda"
+  },
+  {
+   "app": "Obsidian",
+   "ask": "Highlight and Pipelink",
+   "made_on": "2026-12-21",
+   "deadline": "2027-06-19",
+   "probability_pct": 25,
+   "exact_pct": 5,
+   "requests": 21,
+   "status": "open",
+   "hash": "f2f889675156"
+  },
+  {
+   "app": "Bitwarden",
+   "ask": "SSH Agent: add key to Bitwarden using `ssh-add`",
+   "made_on": "2026-12-21",
+   "deadline": "2027-06-19",
+   "probability_pct": 19,
+   "exact_pct": 3,
+   "requests": 14,
+   "status": "open",
+   "hash": "1536508c13a9"
+  },
+  {
+   "app": "Bitwarden",
+   "ask": "Add more Vault Items",
+   "made_on": "2026-12-21",
+   "deadline": "2027-06-19",
+   "probability_pct": 14,
+   "exact_pct": 2,
+   "requests": 1,
+   "status": "open",
+   "hash": "07bb675ccf25"
+  },
+  {
+   "app": "Bitwarden",
+   "ask": "Log in only once",
+   "made_on": "2026-12-21",
+   "deadline": "2027-06-19",
+   "probability_pct": 14,
+   "exact_pct": 2,
+   "requests": 15,
+   "status": "open",
+   "hash": "67caa33fb200"
+  },
+  {
+   "app": "Bitwarden",
+   "ask": "List by new",
+   "made_on": "2026-12-21",
+   "deadline": "2027-06-19",
+   "probability_pct": 14,
+   "exact_pct": 2,
+   "requests": 10,
+   "status": "open",
+   "hash": "697869190c49"
+  },
+  {
+   "app": "Bitwarden",
+   "ask": "Bitwarden password manager practice",
+   "made_on": "2026-12-21",
+   "deadline": "2027-06-19",
+   "probability_pct": 13,
+   "exact_pct": 2,
+   "requests": 8,
+   "status": "open",
+   "hash": "f6ac4b324fe8"
+  },
+  {
+   "app": "Bitwarden",
+   "ask": "Integration with OnlyKey",
+   "made_on": "2026-12-21",
+   "deadline": "2027-06-19",
+   "probability_pct": 12,
+   "exact_pct": 2,
+   "requests": 13,
+   "status": "open",
+   "hash": "ad776f1f5e3c"
+  },
+  {
+   "app": "Bitwarden",
+   "ask": "SaaS / Hosted Directory Connector + WebGUI",
+   "made_on": "2026-12-21",
+   "deadline": "2027-06-19",
+   "probability_pct": 12,
+   "exact_pct": 2,
+   "requests": 7,
+   "status": "open",
+   "hash": "6cf192fc4ef0"
+  },
+  {
+   "app": "Bitwarden",
+   "ask": "Self-Hosted Bitwarden Server IPv6 support",
+   "made_on": "2026-12-21",
+   "deadline": "2027-06-19",
+   "probability_pct": 12,
+   "exact_pct": 2,
+   "requests": 5,
+   "status": "open",
+   "hash": "eaa3befd755c"
+  },
+  {
+   "app": "Bitwarden",
+   "ask": "Add support for Passkeys",
+   "made_on": "2026-12-21",
+   "deadline": "2027-06-19",
+   "probability_pct": 12,
+   "exact_pct": 2,
+   "requests": 2,
+   "status": "open",
+   "hash": "1ab408a7c4a2"
+  },
+  {
+   "app": "Bitwarden",
+   "ask": "In-memory encryption",
+   "made_on": "2026-12-21",
+   "deadline": "2027-06-19",
+   "probability_pct": 12,
+   "exact_pct": 2,
+   "requests": 8,
+   "status": "open",
+   "hash": "06cb87333a87"
+  }
+ ],
+ "meta": [
+  {
+   "label": "export_scoreboard.py",
+   "value": "\"\"\"Write the three small files the scoreboard page reads (results/scoreboard/*.json).\n\nEach file is {\"rows\": [...], \"meta\": [...]}; meta carries this script's own\ntext so a reader of the page can see exactly how the rows were made.\n\"\"\"\nfrom __future__ import annotations\n\nimport json\nimport os\n\nfrom .config import APP_NAMES, RESULTS\nfrom .ledger import RESOLUTIONS, read\n\nOUT = RESULTS / \"scoreboard\"\nMETHODS = [(\"model\", \"This model\"), (\"most_requested_90d\", \"Most requested, last 90 days\"),\n           (\"team_recent_work\", \"Closest to the team's recent work\"),\n           (\"most_requested_all_time\", \"Most requested, all time\"), (\"random_sample\", \"A random request\")]\n\n\ndef _meta(inputs: str) -> list:\n    with open(__file__) as fh:\n        code = fh.read()\n    return [{\"label\": \"export_scoreboard.py\", \"value\": code, \"type\": \"code\", \"lang\": \"python\"},\n            {\"label\": \"Input\", \"value\": inputs}]\n\n\ndef run() -> dict:\n    os.makedirs(OUT, exist_ok=True)\n    with open(RESULTS / \"scoreboard.json\") as fh:\n        board = json.load(fh)\n    rows = []\n    for app, r in board[\"apps\"].items():\n        v = r.get(\"verified\") or {}\n        for key, label in METHODS:\n            x = v.get(key)\n            if not x:\n                continue\n            rows.append({\"app\": APP_NAMES.get(app, \"All three apps\"), \"method\": label,\n                         \"picks\": x[\"n\"],\n                         \"progress_pct\": round(100 * x[\"shipped_or_partial_rate\"], 1),\n                         \"ci_low_pct\": round(100 * x[\"shipped_or_partial_ci95\"][0], 1),\n                         \"ci_high_pct\": round(100 * x[\"shipped_or_partial_ci95\"][1], 1),\n                         \"exact_pct\": round(100 * x[\"shipped_rate\"], 1)})\n    _write(\"verified\", rows, \"results/scoreboard.json (blind-judged held-out outcomes)\")\n\n    picks = []\n    for i, e in enumerate(board[\"examples\"]):\n        picks.append({\"pick_id\": f\"p{i + 1:03d}\", \"app\": APP_NAMES[e[\"app\"]], \"predicted_on\": e[\"cutoff\"], \"deadline\": e[\"deadline\"],\n                      \"ask\": e[\"ask\"], \"similar_requests\": e[\"similar_requests\"],\n                      \"verdict\": {\"shipped\": \"Shipped\", \"partial\": \"In part\", \"not_shipped\": \"Not shipped\"}[e[\"verdict\"]],\n                      \"what_shipped\": e[\"shipped\"] or \"\", \"shipped_on\": e[\"shipped_on\"] or \"\",\n                      \"judge_reason\": e[\"reason\"] or \"\"})\n    _write(\"picks\", picks, \"results/judged_items.jsonl (model's top 10 per app per quarter, 2023-26)\")\n\n    res = {r[\"prediction_id\"]: r for r in read(RESOLUTIONS)}\n    live = []\n    for r in read():\n        live.append({\"app\": APP_NAMES[r[\"app\"]], \"ask\": r[\"theme_name\"], \"made_on\": r[\"as_of\"],\n                     \"deadline\": r[\"deadline\"], \"probability_pct\": round(100 * r[\"probability\"]),\n                     \"exact_pct\": round(100 * r[\"probability_exact_ask\"]),\n                     \"requests\": r[\"requests_total\"],\n                     \"status\": res.get(r[\"id\"], {}).get(\"outcome\", \"open\"), \"hash\": r[\"sha256\"][:12]})\n    _write(\"live\", live, \"predictions/ledger.jsonl (hash-chained)\")\n    return {\"verified\": len(rows), \"picks\": len(picks), \"live\": len(live)}\n\n\ndef _write(name: str, rows: list, inputs: str) -> None:\n    with open(OUT / f\"{name}.json\", \"w\") as fh:\n        json.dump({\"rows\": rows, \"meta\": _meta(inputs)}, fh, ensure_ascii=False, indent=1)\n\n\nif __name__ == \"__main__\":\n    print(run())\n",
+   "type": "code",
+   "lang": "python"
+  },
+  {
+   "label": "Input",
+   "value": "predictions/ledger.jsonl (hash-chained)"
+  }
+ ]
+}

@@ -1,0 +1,60 @@
+{"item_id": "042125eda9881104", "verdict": "not_shipped", "cid": null, "reason": "Other sensor additions only; no noise level sensor for Netatmo Healthy Home Coach."}
+{"item_id": "d3379f778b59f771", "verdict": "partial", "cid": 1, "reason": "Showing the source of a repair is related but not explicitly a link to the fix."}
+{"item_id": "afdde6097fc40025", "verdict": "not_shipped", "cid": null, "reason": "Generic scene editor improvement; no scene entity ID validation or better description."}
+{"item_id": "5af043c3d5954620", "verdict": "not_shipped", "cid": null, "reason": "Other API integrations listed; no Etsy integration for sale automations."}
+{"item_id": "99fad13403ce9954", "verdict": "partial", "cid": 5, "reason": "Statistics developer tools gained bulk select, matching bulk edit statistics, not bulk entity edit."}
+{"item_id": "432a6cdd3ae7f3df", "verdict": "partial", "cid": 7, "reason": "Download snapshot button saves camera images manually, not automatically on motion detection."}
+{"item_id": "e805d95d01dfb212", "verdict": "not_shipped", "cid": null, "reason": "Template helpers and number entities; no syncing input helpers to another entity state."}
+{"item_id": "e06c7c54c843bb33", "verdict": "not_shipped", "cid": null, "reason": "Only new sensors in integrations; no reload of YAML sensors without restart."}
+{"item_id": "8e6f4352a2f651b8", "verdict": "not_shipped", "cid": null, "reason": "Automation YAML syntax and blueprint changes; no try/catch error handling in automations."}
+{"item_id": "81aaba899ae1b931", "verdict": "not_shipped", "cid": null, "reason": "August lines cover Yale split and events; no guest access generation."}
+{"item_id": "11c42e5924a456dd", "verdict": "not_shipped", "cid": null, "reason": "Other calendars added; nothing about Jewish calendar secular off-school day sensor."}
+{"item_id": "7d4025af5d71ef16", "verdict": "not_shipped", "cid": null, "reason": "Other media player integrations; no Jellyfin media player integration."}
+{"item_id": "e42eb65697dda567", "verdict": "not_shipped", "cid": null, "reason": "Card resizing and badges; no option to change icon based on entity state."}
+{"item_id": "99688e027d1b06a9", "verdict": "not_shipped", "cid": null, "reason": "Scene editor and template entities; no input select dropdown in automation editor."}
+{"item_id": "9716232a92d9a0f1", "verdict": "not_shipped", "cid": null, "reason": "Unrelated integration changes listed; no Sonos loudness toggle was added."}
+{"item_id": "3d787293b566038e", "verdict": "not_shipped", "cid": null, "reason": "WebRTC cameras and Reolink; no iframe camera/microphone permission option."}
+{"item_id": "aa7f5dd5091fc25a", "verdict": "not_shipped", "cid": null, "reason": "Energy integrations and dashboards; no remark or extra title on energy dashboard."}
+{"item_id": "a80c097f7ec74926", "verdict": "not_shipped", "cid": null, "reason": "Automation categories and labels differ; no Lovelace or other requested categories."}
+{"item_id": "5d90fad0385efa5e", "verdict": "not_shipped", "cid": null, "reason": "Thermostat presets and time trigger templates; no global variables usable in settings."}
+{"item_id": "d8225f463faf7efa", "verdict": "not_shipped", "cid": null, "reason": "YAML error display and categories; no selective debug trace writing."}
+{"item_id": "a4d5a9ae8b845721", "verdict": "not_shipped", "cid": null, "reason": "Tile card features and MCP; no reusable card model shared across dashboards."}
+{"item_id": "444be58a94d46d63", "verdict": "not_shipped", "cid": null, "reason": "Question about cheap AVR hardware; no candidate addresses network AVR support."}
+{"item_id": "4ffad75b86f651d8", "verdict": "not_shipped", "cid": null, "reason": "TP-Link H200 hub and Tapo sensors; nothing about Kasa lightstrips or lights."}
+{"item_id": "65f5d447890c8bbe", "verdict": "not_shipped", "cid": null, "reason": "Section view margins and backgrounds; no sharing cards or sections between dashboards."}
+{"item_id": "79fde9a2bb92a444", "verdict": "not_shipped", "cid": null, "reason": "Unrelated card and Bluetooth lines; no ASHA hearing aid mode."}
+{"item_id": "c71755f9e4188bfa", "verdict": "not_shipped", "cid": null, "reason": "Camera snapshot and other cameras; no Axis image resolution setting."}
+{"item_id": "4e77cd0ad59e0e4f", "verdict": "not_shipped", "cid": null, "reason": "Backup and other services; nothing about Waze travel time service."}
+{"item_id": "d6819b6602686012", "verdict": "partial", "cid": 1, "reason": "Bare Filter line may enable filtering logs, a second title, not log segmentation."}
+{"item_id": "2c0a08b76d16a3a2", "verdict": "not_shipped", "cid": null, "reason": "Image entity and photo lines; no aarch64 virtual machine HAOS image."}
+{"item_id": "baf7f845f7422105", "verdict": "not_shipped", "cid": null, "reason": "Duration format and other lines; no groups for active or inactive automations."}
+{"item_id": "95fb18bd4d7003c7", "verdict": "not_shipped", "cid": null, "reason": "Cookidoo shopping lists and YAML; no alphabetical ordering of shopping list items."}
+{"item_id": "f95d720c4d99f024", "verdict": "not_shipped", "cid": null, "reason": "Media browsing and volume features; no TMDB metadata for media players."}
+{"item_id": "0c8d777b06e1a100", "verdict": "not_shipped", "cid": null, "reason": "Actions with responses and others; no GitHub Actions status sensor."}
+{"item_id": "ee8b77200f49c3cd", "verdict": "not_shipped", "cid": null, "reason": "Template alarm panel from UI; no bypass or vacation modes for alarm panels."}
+{"item_id": "1f3ccbcef7471201", "verdict": "shipped", "cid": 1, "reason": "Support for the SwitchBot Remote added to the SwitchBot integration."}
+{"item_id": "56283054d5114069", "verdict": "not_shipped", "cid": null, "reason": "Media player features; no option to choose Raspberry Pi jack output player."}
+{"item_id": "8bf44d81eff0772b", "verdict": "not_shipped", "cid": null, "reason": "Live logs and other lines; nothing for NGINX SSL proxy add-on test config."}
+{"item_id": "438610329a93ffe2", "verdict": "not_shipped", "cid": null, "reason": "Generic thermostat preset and templates; ask too vague and no advanced thermostat features."}
+{"item_id": "43b2f06e1be24cc8", "verdict": "not_shipped", "cid": null, "reason": "Section top margin and dashboards; no new section in components or section width."}
+{"item_id": "94e59e29bea6b3da", "verdict": "not_shipped", "cid": null, "reason": "Automation categories and labels differ; requested Lovelace/video categories not delivered."}
+{"item_id": "ddbde1bb2ce30c89", "verdict": "not_shipped", "cid": null, "reason": "Other cloud integrations; no HMIP-SLO cloud support or Google Cloud SSML."}
+{"item_id": "6f769869f46a82f9", "verdict": "not_shipped", "cid": null, "reason": "Unrelated integration updates listed; no Everhome Cloudbox integration was added."}
+{"item_id": "695d64f8caa9ea70", "verdict": "not_shipped", "cid": null, "reason": "Template and variable changes; no Fritz!Box IPv6 prefix sensor."}
+{"item_id": "ff0f787681bfe618", "verdict": "not_shipped", "cid": null, "reason": "No candidates; nothing adds support for secondary controllers."}
+{"item_id": "73e72d3b9c99210a", "verdict": "not_shipped", "cid": null, "reason": "Schedule helper action and time offsets; vague helper states ask not delivered."}
+{"item_id": "1e0c6e44ce89af59", "verdict": "not_shipped", "cid": null, "reason": "Firmware updates and logs; no easy alert when Zigbee devices stop working."}
+{"item_id": "b294eddd38b91b20", "verdict": "not_shipped", "cid": null, "reason": "Entity picking and filter lines; no suggestion to disable unused entities."}
+{"item_id": "ba2187d90fdd2999", "verdict": "not_shipped", "cid": null, "reason": "HomeKit TVs and air purifiers; no tilt_position for covers in HomeKit Controller."}
+{"item_id": "f1b27ebf4e717eb9", "verdict": "not_shipped", "cid": null, "reason": "Shelly BLU TRV and Flood Gen4; no Gen3 virtual components support."}
+{"item_id": "711ea174d37d9df9", "verdict": "not_shipped", "cid": null, "reason": "ESPHome integration logs and deep sleep updates; no add-on option to skip auto-update."}
+{"item_id": "c2f968164d2d442f", "verdict": "not_shipped", "cid": null, "reason": "Z-Wave Long Range support; no multiple Z-Wave dongles."}
+{"item_id": "bfed38d52772c239", "verdict": "not_shipped", "cid": null, "reason": "Media player join groups and iOS fix; no opening members of domain groups."}
+{"item_id": "0b0fc9e983654d98", "verdict": "not_shipped", "cid": null, "reason": "Comelit presets and other climate; no KNX climate simplified mode."}
+{"item_id": "a3cd38fa5f270c43", "verdict": "not_shipped", "cid": null, "reason": "Template functions and entity picking; no AppDaemon lookup of entity_id by friendly name."}
+{"item_id": "7d8fa9ca65a1e84c", "verdict": "not_shipped", "cid": null, "reason": "Other Home Connect brands added; no Bosch Cookit or Wash and Dry support."}
+{"item_id": "4b62731afe73bf9c", "verdict": "not_shipped", "cid": null, "reason": "Button entities in integrations; no long description for buttons."}
+{"item_id": "67723d571611a15c", "verdict": "not_shipped", "cid": null, "reason": "New card and tile features; no numeric greater/less conditions for conditional card."}
+{"item_id": "d8039f8c62bfee1f", "verdict": "not_shipped", "cid": null, "reason": "History stats preview and sensors; no machine learning component."}
+{"item_id": "d6976aa38a5bdc34", "verdict": "not_shipped", "cid": null, "reason": "Other camera integrations improved; no Lupus camera or Lupusec sensor support."}
+{"item_id": "0f1a6385f2f512c1", "verdict": "not_shipped", "cid": null, "reason": "KNX group monitor filtering only; no new KNX sensor datatypes."}

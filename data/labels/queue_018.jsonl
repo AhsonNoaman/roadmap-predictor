@@ -1,0 +1,60 @@
+{"item_id": "d9c46933cd982031", "verdict": "not_shipped", "cid": null, "reason": "No Goal Zero Yeti integration or energy source option appears among candidates."}
+{"item_id": "a155143f3793bcbc", "verdict": "not_shipped", "cid": null, "reason": "No candidate aligns history dashboard bar and chart starting positions."}
+{"item_id": "1e91dd2dda218e11", "verdict": "not_shipped", "cid": null, "reason": "No autocomplete dropdown for the to-do list card in candidates."}
+{"item_id": "678c125b5f959075", "verdict": "not_shipped", "cid": null, "reason": "No playSMS gateway notification integration appears in any candidate."}
+{"item_id": "c60d2d1d0bedb9f6", "verdict": "not_shipped", "cid": null, "reason": "No Supervised-lite install method; time trigger templating is unrelated."}
+{"item_id": "6ee8c11280cdeb09", "verdict": "not_shipped", "cid": null, "reason": "Ring got volume and motion switch, not live stream support."}
+{"item_id": "bfaa078510d852f6", "verdict": "not_shipped", "cid": null, "reason": "Nothing about a latest Docker tag for Raspberry Pi 3 images."}
+{"item_id": "2bd55b6eb2f49a57", "verdict": "not_shipped", "cid": null, "reason": "No default sanity checking of sensor values in candidates."}
+{"item_id": "6b1be751f71695f2", "verdict": "not_shipped", "cid": null, "reason": "No renaming or cloning of the shopping list; device rename is different."}
+{"item_id": "58664d2fc6694109", "verdict": "not_shipped", "cid": null, "reason": "No proximity tracking for AirTag, Chipolo or Find My trackers."}
+{"item_id": "ec0562bd397e4675", "verdict": "not_shipped", "cid": null, "reason": "No Huawei LTE reboot option or related Huawei entities shipped."}
+{"item_id": "a487665ceba64527", "verdict": "not_shipped", "cid": null, "reason": "No gas to kWh conversion or summing with electricity in energy dashboard."}
+{"item_id": "6d3ce100e4cc380e", "verdict": "not_shipped", "cid": null, "reason": "No Kronoterm integration nor heat pump support in energy dashboard."}
+{"item_id": "22af8b7e3d45714a", "verdict": "not_shipped", "cid": null, "reason": "Nothing separates frontend from core; candidates are dashboard features."}
+{"item_id": "7e1441753841e91d", "verdict": "not_shipped", "cid": null, "reason": "No continue_on_error option added to script or automation UI."}
+{"item_id": "6900e27d17f307aa", "verdict": "not_shipped", "cid": null, "reason": "No per-user themes or theme editor among candidates."}
+{"item_id": "afd2fda19612025a", "verdict": "not_shipped", "cid": null, "reason": "No Tuya smart water timer support; timers are Assist timers."}
+{"item_id": "820fac6f51536e34", "verdict": "not_shipped", "cid": null, "reason": "No way to delete selected days from energy statistics."}
+{"item_id": "8765137f108058c0", "verdict": "not_shipped", "cid": null, "reason": "Nothing about displaying internal storage after moving data disk."}
+{"item_id": "1b76a4878c69296e", "verdict": "not_shipped", "cid": null, "reason": "No new section in components or narrower section widths shipped."}
+{"item_id": "b5c5fbdf99f2991c", "verdict": "partial", "cid": 2, "reason": "Expanded Matter device support is general improvement, not the specific asks."}
+{"item_id": "a89f01a6eea65248", "verdict": "partial", "cid": 1, "reason": "Generic thermostat preset auto-select is an improvement, not on/off control."}
+{"item_id": "2cb19af37fdb4397", "verdict": "partial", "cid": 1, "reason": "Data tables got a focused search tweak, one small improvement only."}
+{"item_id": "8d6c11fc2e34b01d", "verdict": "not_shipped", "cid": null, "reason": "UniFi Protect got AI Port and NFC, not crossing line detection."}
+{"item_id": "f96ea199a8e90b8f", "verdict": "not_shipped", "cid": null, "reason": "No generic hygrostat changes; candidates are unrelated climate devices."}
+{"item_id": "b8f18279ac46d6d4", "verdict": "partial", "cid": 4, "reason": "Template entity blueprints cover sensor blueprints, not a blueprint filter."}
+{"item_id": "19f52a5b491dd5e3", "verdict": "not_shipped", "cid": null, "reason": "No count-up timer; only duration display format changed."}
+{"item_id": "c33d63488d6ef8ef", "verdict": "partial", "cid": 1, "reason": "Tile card got media player volume feature, not hiding features when off."}
+{"item_id": "82eeadb808841cbf", "verdict": "partial", "cid": 2, "reason": "New browse media action for media players, unclear if requested service."}
+{"item_id": "5afd98017c52d170", "verdict": "not_shipped", "cid": null, "reason": "No NOT condition added; template conditions are a different feature."}
+{"item_id": "5202ac0dfed026de", "verdict": "not_shipped", "cid": null, "reason": "No shopping list enhancements; Cookidoo integration is separate."}
+{"item_id": "bee57495fc9cd9be", "verdict": "not_shipped", "cid": null, "reason": "Developer tools not moved into settings; only statistics tables updated."}
+{"item_id": "0c8c0954c2581e29", "verdict": "not_shipped", "cid": null, "reason": "No Govee scenes; scene editor improvements do not add scenes."}
+{"item_id": "3f1ed891c439a951", "verdict": "not_shipped", "cid": null, "reason": "No Homematic IP HmIP-BSM device support among candidates."}
+{"item_id": "e008ede32f2cf31b", "verdict": "partial", "cid": 5, "reason": "Home Assistant Link backups may cover cloud config backup; Nabu Casa not named."}
+{"item_id": "651d36352cf8a4a7", "verdict": "not_shipped", "cid": null, "reason": "No sub-areas within areas; the area dialog was only compacted."}
+{"item_id": "6e287e541f67e056", "verdict": "not_shipped", "cid": null, "reason": "No Ces cemo lock support; other lock additions are different brands."}
+{"item_id": "9fb001e295317414", "verdict": "not_shipped", "cid": null, "reason": "No additional zone settings or zone services in candidates."}
+{"item_id": "7459b7f9a6d7cbcc", "verdict": "not_shipped", "cid": null, "reason": "No configurable scan_interval option restored for the speedtestdotnet integration."}
+{"item_id": "8e966ad82aab19a8", "verdict": "not_shipped", "cid": null, "reason": "No AND/NOT/OR label logic; labels only set when creating automations."}
+{"item_id": "d352122116b16396", "verdict": "shipped", "cid": 1, "reason": "Tesla Fleet now supports button, climate, lock and other control entities."}
+{"item_id": "0bc7acf56c461c15", "verdict": "not_shipped", "cid": null, "reason": "No Lovelace category; automation categories are a different feature."}
+{"item_id": "8d0c37fa64a27b36", "verdict": "not_shipped", "cid": null, "reason": "No additional Tuya components or device support listed."}
+{"item_id": "9ba989d23a592570", "verdict": "not_shipped", "cid": null, "reason": "No atomberg fan integration or support appears among the candidates."}
+{"item_id": "e0b641db9409f55b", "verdict": "not_shipped", "cid": null, "reason": "No user variables in settings or global template variables."}
+{"item_id": "5368a767f5fa293c", "verdict": "not_shipped", "cid": null, "reason": "No HEIC image file format support is mentioned in any candidate."}
+{"item_id": "8fe66cdeeed97088", "verdict": "not_shipped", "cid": null, "reason": "Nothing about pfx certificate file support appears in any candidate."}
+{"item_id": "af007733e13971ec", "verdict": "not_shipped", "cid": null, "reason": "No LG Netcast extension; LG ThinQ is a different integration."}
+{"item_id": "d7ec1455f9e2e593", "verdict": "not_shipped", "cid": null, "reason": "No Wake on LAN button reclassification; candidates are about backups."}
+{"item_id": "1a2377951f6beb0d", "verdict": "not_shipped", "cid": null, "reason": "Item has no candidate release lines, so nothing delivers Intergas support."}
+{"item_id": "fe74ac410126fcc3", "verdict": "not_shipped", "cid": null, "reason": "No Rosh Chodesh sensor or Jewish calendar changes in candidates."}
+{"item_id": "f21cd4b418fe6a22", "verdict": "partial", "cid": 7, "reason": "LLM fallback improves voice assist usefulness, but ask is vague."}
+{"item_id": "0b4fa8fc523e7bd0", "verdict": "not_shipped", "cid": null, "reason": "No Xiaomi BLE naming convention change among candidates."}
+{"item_id": "a18e7e9ba95794a9", "verdict": "not_shipped", "cid": null, "reason": "No Tabby terminal add-on appears in any of the candidate lines."}
+{"item_id": "f5836c64dc3a03c3", "verdict": "not_shipped", "cid": null, "reason": "Item has no candidate lines; no pip-and-exit flag shipped."}
+{"item_id": "7c958297904ea561", "verdict": "not_shipped", "cid": null, "reason": "Item has no candidate lines; no Time2 WiFi bulb support."}
+{"item_id": "41502a1fd40a6b4f", "verdict": "not_shipped", "cid": null, "reason": "No UPnP external IP change trigger among candidates."}
+{"item_id": "5674e6d0ac103434", "verdict": "not_shipped", "cid": null, "reason": "No YoLink integration feature appears in any of the candidate lines."}
+{"item_id": "0c1ccc2e6b8e5bdb", "verdict": "not_shipped", "cid": null, "reason": "Helpers still lack standard services; schedule config action is different."}
+{"item_id": "eb02ef89e16f75d4", "verdict": "not_shipped", "cid": null, "reason": "Home Connect improved generally, nothing about accept-language header."}

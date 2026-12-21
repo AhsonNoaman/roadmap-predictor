@@ -1,0 +1,45 @@
+{"item_id": "44e8a4c6347c194a", "verdict": "partial", "cid": 1, "reason": "JSON exports now include password history, but no CLI access to history."}
+{"item_id": "695961ede13729d5", "verdict": "not_shipped", "cid": null, "reason": "No option to list or sort items by newest among candidates."}
+{"item_id": "b3c310fd3e2d66d2", "verdict": "not_shipped", "cid": null, "reason": "No Android BiometricPrompt API adoption; candidates cover auto-fill, imports and exports."}
+{"item_id": "4b69f86248a2979d", "verdict": "partial", "cid": 1, "reason": "Desktop dark theme was updated, but no new themes were added."}
+{"item_id": "fc8687129a01a71c", "verdict": "partial", "cid": 1, "reason": "Vault timeout policy gains timeout action options, not additional timeout durations for users."}
+{"item_id": "ab11b04440a6783a", "verdict": "not_shipped", "cid": null, "reason": "No CLI command to add users; CLI changes cover password generation and Secrets Manager."}
+{"item_id": "6dfbcefe1b749c1d", "verdict": "not_shipped", "cid": null, "reason": "No attachment improvements; candidates cover policies, Secrets Manager and importers."}
+{"item_id": "609242de3dbd264a", "verdict": "not_shipped", "cid": null, "reason": "No context menu changes; candidates cover themes, TOTP auto-fill and exports."}
+{"item_id": "14130e986bc1ffa1", "verdict": "not_shipped", "cid": null, "reason": "No changes to Remember Me behavior among candidates."}
+{"item_id": "bf73c0d6ccdde0c6", "verdict": "not_shipped", "cid": null, "reason": "No new options when saving items; candidates cover exports, policies and folder creation."}
+{"item_id": "bf8e5152767ec0a4", "verdict": "not_shipped", "cid": null, "reason": "FIDO2 for two-step login is authentication, not hardware-key vault encryption."}
+{"item_id": "3e4bf96e079dd274", "verdict": "not_shipped", "cid": null, "reason": "Only CLI generator flags; no character count shown next to passphrases."}
+{"item_id": "1c4abb145acd2803", "verdict": "not_shipped", "cid": null, "reason": "No event log labeling change for SCIM; only Splunk integration listed."}
+{"item_id": "2a83b4b2bc80e2d6", "verdict": "not_shipped", "cid": null, "reason": "No in-app master password change; only policy prompts and biometrics options."}
+{"item_id": "747b07f2653b3789", "verdict": "not_shipped", "cid": null, "reason": "No duress master password feature; candidates cover policies, biometrics and imports."}
+{"item_id": "f6d8a0fed9e69c00", "verdict": "not_shipped", "cid": null, "reason": "No fake or decoy master password feature among candidates."}
+{"item_id": "fe5835f6c32b7dcc", "verdict": "not_shipped", "cid": null, "reason": "No candidates listed; no custom database location for Dropbox shown."}
+{"item_id": "518255d958eca50f", "verdict": "not_shipped", "cid": null, "reason": "Nothing persists unsaved field data after navigating away."}
+{"item_id": "64493e3968a69f79", "verdict": "not_shipped", "cid": null, "reason": "No Digital Asset Links support; textarea auto-fill is unrelated."}
+{"item_id": "b55087e71ed509c4", "verdict": "not_shipped", "cid": null, "reason": "No candidates listed; no in-field Bitwarden controls shown."}
+{"item_id": "62d2cf3ea318fb30", "verdict": "not_shipped", "cid": null, "reason": "Question about Windows and Android data transfer; Windows Hello fix does not address it."}
+{"item_id": "8fe9e54a55043604", "verdict": "not_shipped", "cid": null, "reason": "No ability to save one credential in multiple folders."}
+{"item_id": "7c8bf777a4cdc8c2", "verdict": "not_shipped", "cid": null, "reason": "No local-network sync without cloud; EU Cloud is still cloud hosting."}
+{"item_id": "85145b59efa60406", "verdict": "partial", "cid": 2, "reason": "Username generator gains Forward Email alias option, not a random username generator itself."}
+{"item_id": "c201356dc46c8e87", "verdict": "not_shipped", "cid": null, "reason": "No candidates listed; no default FQDN saving shown."}
+{"item_id": "27ddebacf1697b31", "verdict": "not_shipped", "cid": null, "reason": "No floating or draw-over-apps autofill on Android among candidates."}
+{"item_id": "c03fafe559d93c0c", "verdict": "not_shipped", "cid": null, "reason": "No change to open edits from the extension in a new browser tab."}
+{"item_id": "45f067bda10907e9", "verdict": "not_shipped", "cid": null, "reason": "No ACL rules for password history or hidden fields as secrets."}
+{"item_id": "282f03d532df02e0", "verdict": "not_shipped", "cid": null, "reason": "No candidates listed; no punycode search support shown."}
+{"item_id": "d2f62d5b3e2641e7", "verdict": "not_shipped", "cid": null, "reason": "No Via browser support; only TOTP auto-fill and form detection improvements listed."}
+{"item_id": "4fac0830b9d67fe7", "verdict": "not_shipped", "cid": null, "reason": "No candidates listed; Arch Linux install failure not addressed."}
+{"item_id": "a16a7e28ffce7737", "verdict": "not_shipped", "cid": null, "reason": "Nothing hides the logged-in email on the locked browser extension."}
+{"item_id": "0a9fc5dfd807b383", "verdict": "not_shipped", "cid": null, "reason": "No automatic autofill when a single login matches among candidates."}
+{"item_id": "5361e97c366675f5", "verdict": "not_shipped", "cid": null, "reason": "No duress master password feature; candidates cover device login, SSO and imports."}
+{"item_id": "01d226ad4537d4bf", "verdict": "not_shipped", "cid": null, "reason": "No master password re-prompt for all logins among candidates."}
+{"item_id": "a7007366a452547c", "verdict": "not_shipped", "cid": null, "reason": "No IPv6 support for self-hosted server among candidates."}
+{"item_id": "52268bd48f29f175", "verdict": "not_shipped", "cid": null, "reason": "Vague practice question; manager collection access change does not address it."}
+{"item_id": "7fc9357aadaefda4", "verdict": "not_shipped", "cid": null, "reason": "No per-site auto-fill on page load setting; inline auto-fill menu is different."}
+{"item_id": "7c74ed320579a696", "verdict": "not_shipped", "cid": null, "reason": "No new vault timeout options; candidates cover passkeys, imports and context menu auto-fill."}
+{"item_id": "eff9e64a361d7ce1", "verdict": "partial", "cid": 1, "reason": "JSON exports now include password history, but no CLI access to history."}
+{"item_id": "9ce22677fb7dee30", "verdict": "not_shipped", "cid": null, "reason": "No Android BiometricPrompt API adoption; candidates cover auto-fill menus and imports."}
+{"item_id": "085fac565c336ec4", "verdict": "not_shipped", "cid": null, "reason": "No option to list or sort items by newest among candidates."}
+{"item_id": "f6ff714b2b028631", "verdict": "not_shipped", "cid": null, "reason": "Nothing makes logging out harder; event log and passkey changes are unrelated."}
+{"item_id": "8dc9157fecada94b", "verdict": "not_shipped", "cid": null, "reason": "No support for streaming devices; candidates cover mobile settings, SSO and policies."}
+{"item_id": "fb6bea414d654c4f", "verdict": "partial", "cid": 1, "reason": "Desktop dark theme was updated, but no new themes were added."}

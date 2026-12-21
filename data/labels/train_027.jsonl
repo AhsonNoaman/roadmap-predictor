@@ -1,0 +1,19 @@
+{"item_id": "226fade51d85aeba", "verdict": "not_shipped", "cid": null, "reason": "No candidates were listed, so accessibility and voice control support is not delivered."}
+{"item_id": "1737e09764ea0ce2", "verdict": "not_shipped", "cid": null, "reason": "Context menu tweaks in canvas and links do not make note menus consistent everywhere."}
+{"item_id": "22e0518c94af8c48", "verdict": "not_shipped", "cid": null, "reason": "Collapsing publish dialog sections by default does not make managing published pages easier."}
+{"item_id": "eb60151a4f5decb2", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds a refresh button to reload markdown files from disk."}
+{"item_id": "0e680eea335a1295", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds a sidebar pane listing shared links based on keywords."}
+{"item_id": "18170c3f772057d4", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds a global vault note that includes all other notes."}
+{"item_id": "a6fc72d8965e5c88", "verdict": "not_shipped", "cid": null, "reason": "Canvas and ribbon drag changes do not allow dragging files to the vault root."}
+{"item_id": "e0dca6f5da399be1", "verdict": "not_shipped", "cid": null, "reason": "Collapse-all button for tag view does not fix underscore handling in tags."}
+{"item_id": "e8b78c3ee91e81ef", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds an option to hide the backlinks count in the status bar."}
+{"item_id": "82576c0129cbc6b7", "verdict": "not_shipped", "cid": null, "reason": "No candidate sorts notes automatically into folders based on their tags."}
+{"item_id": "122c15d6cbc0b6d3", "verdict": "not_shipped", "cid": null, "reason": "Inline title shows the note name, not the H1 or YAML title property."}
+{"item_id": "4c54adbe0d96e200", "verdict": "not_shipped", "cid": null, "reason": "Canvas alignment options do not let users size or align mermaid diagrams."}
+{"item_id": "299aad5617db7e91", "verdict": "not_shipped", "cid": null, "reason": "Tabs were added, but no exclude-directory function in a tab panel."}
+{"item_id": "e4c8b2b0a94519ef", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds an Add Properties button that inserts a YAML header in Live Preview."}
+{"item_id": "47cbb64ecbfd968a", "verdict": "not_shipped", "cid": null, "reason": "Sync changes concern conflicts and history, not prioritizing open or recent notes."}
+{"item_id": "9585dd287281a2f1", "verdict": "not_shipped", "cid": null, "reason": "No candidate shows the active note's position within the global graph."}
+{"item_id": "5eb7354d56eeb85a", "verdict": "not_shipped", "cid": null, "reason": "Heading link punctuation changes do not make links work for filenames with special characters."}
+{"item_id": "2c5cb57369413a27", "verdict": "not_shipped", "cid": null, "reason": "A close window command is added, but nothing for minimizing in preview mode."}
+{"item_id": "8bd65d903310f9ec", "verdict": "not_shipped", "cid": null, "reason": "Search hotkeys only; no button or command to clear search results."}

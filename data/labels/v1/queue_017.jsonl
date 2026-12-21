@@ -1,0 +1,60 @@
+{"item_id": "c51b70f649bb77f9", "verdict": "not_shipped", "cid": null, "reason": "Area dialog redesign is not bulk add-to-area or showing areas in history."}
+{"item_id": "be4f3cad7c07a004", "verdict": "not_shipped", "cid": null, "reason": "No P1mon, Octopus Texas, or per-entity energy cost over time among candidates."}
+{"item_id": "a210f145ec7e5efc", "verdict": "not_shipped", "cid": null, "reason": "No per-user themes, link colors, PWA background or GUI theme editor among candidates."}
+{"item_id": "148ac280f5fbdb24", "verdict": "not_shipped", "cid": null, "reason": "No HTTP integration changes for SSL paths, UI configuration or IP ban whitelist."}
+{"item_id": "458a33f63d736ed6", "verdict": "not_shipped", "cid": null, "reason": "No long text field or spell-check toggle for text fields among candidates."}
+{"item_id": "07f8d4762db113da", "verdict": "not_shipped", "cid": null, "reason": "Automation labels and YAML syntax changes do not add an always-on automation option."}
+{"item_id": "0809b0f051a5c7bf", "verdict": "not_shipped", "cid": null, "reason": "Thermostat UI and generic presets do not add Heatit thermostat support."}
+{"item_id": "3af9741125a5614e", "verdict": "not_shipped", "cid": null, "reason": "No requested add-ons or non-admin add-on access among candidates."}
+{"item_id": "5c3767286e6b5103", "verdict": "not_shipped", "cid": null, "reason": "Govee effects and thermostat UI do not add color temperature in light automations."}
+{"item_id": "a52a57326f51a7ce", "verdict": "not_shipped", "cid": null, "reason": "No automation health alerts or discovery explanations among candidates."}
+{"item_id": "731d5633d5531ca2", "verdict": "not_shipped", "cid": null, "reason": "No group min/max sensors or device_class for min/max integration."}
+{"item_id": "5287829faba85ff9", "verdict": "not_shipped", "cid": null, "reason": "No RFLink ping, SET_LEVEL command or gateway support among candidates."}
+{"item_id": "5f30f31da3d548d7", "verdict": "not_shipped", "cid": null, "reason": "No candidate lines were provided for Klik aan klik uit support."}
+{"item_id": "11740b064dd3e995", "verdict": "not_shipped", "cid": null, "reason": "Bluetooth config panel and MCP are not WiFi signal strength or indoor positioning."}
+{"item_id": "1e14ac39fe27e8d0", "verdict": "not_shipped", "cid": null, "reason": "No active device, current user sensor or network scan discovery among candidates."}
+{"item_id": "a79a527d5255972a", "verdict": "not_shipped", "cid": null, "reason": "No add-on downgrade or Tabby terminal add-on among candidates."}
+{"item_id": "111156d334d00e56", "verdict": "partial", "cid": 2, "reason": "TP-Link integration adds Tapo hub and sensors; specific camera, plug and KS220M support unclear."}
+{"item_id": "bc8084547f573d07", "verdict": "not_shipped", "cid": null, "reason": "LG ThinQ washing machines are not Roborock or machine learning components."}
+{"item_id": "e1931e71e020cc25", "verdict": "not_shipped", "cid": null, "reason": "Response merging and editor menus do not add parallel blocks or continue-on-error."}
+{"item_id": "8c18184362b9d1e1", "verdict": "not_shipped", "cid": null, "reason": "Voice wizard and streaming, but no multiple wake words, biometrics, Yandex or location awareness."}
+{"item_id": "5bcb7d18fb81326d", "verdict": "partial", "cid": 1, "reason": "Media player tile volume feature improves controls; rescan and requested player integrations missing."}
+{"item_id": "e1a30000b8e59481", "verdict": "not_shipped", "cid": null, "reason": "General and area dashboards, but no energy dashboard reconfiguration or off-grid features."}
+{"item_id": "7f7f3aeece6be2a6", "verdict": "partial", "cid": 5, "reason": "SmartThings integration heavily updated; update-all, skip and non-applicable update asks not delivered."}
+{"item_id": "0f01aa04bc228da1", "verdict": "partial", "cid": 1, "reason": "Broader Matter device support added; device type switching, occupancy attributes and serial display missing."}
+{"item_id": "19b1c103dd0361d0", "verdict": "not_shipped", "cid": null, "reason": "Top margin option is not adjustable section width or centered fixed-width cards."}
+{"item_id": "6390fa8892acb70b", "verdict": "not_shipped", "cid": null, "reason": "New units added, but no mole, UI unit setting, climate unit change or gauge placement."}
+{"item_id": "37a4726373ed6ddc", "verdict": "not_shipped", "cid": null, "reason": "No automation.delete, call feedback, group targets, DirecTV calls or interlocks."}
+{"item_id": "48209056e9ec61b0", "verdict": "not_shipped", "cid": null, "reason": "Integration-specific sensors only; no SNMP, EnOcean, Amcrest or new binary sensor type."}
+{"item_id": "bbc112a9836e3a53", "verdict": "not_shipped", "cid": null, "reason": "Graph legend and sidebar tweaks do not deliver RBAC, dashboard visibility, SABnzbd or Arcam control."}
+{"item_id": "09e56749fc4c7cca", "verdict": "not_shipped", "cid": null, "reason": "None of Vu+, FarmBot, PlantLink, Myalarm or HeaterMeter integrations appear."}
+{"item_id": "4363cfc9b40834bc", "verdict": "not_shipped", "cid": null, "reason": "No requested device trackers, ping tracker, or device tracker fixes among candidates."}
+{"item_id": "e1052be55fc90863", "verdict": "not_shipped", "cid": null, "reason": "Generic Templates headline; no multi-value, persistent, radiobutton, mapattr or scene templates shown."}
+{"item_id": "ff9d6f845ea9b7e6", "verdict": "not_shipped", "cid": null, "reason": "Wind direction and energy classes added, not UV, formaldehyde or level device classes."}
+{"item_id": "f92e6ab7ffb1d463", "verdict": "not_shipped", "cid": null, "reason": "LLM to-do tool and Cookidoo do not enhance the native shopping list."}
+{"item_id": "d2b65c1ebd5e3d59", "verdict": "not_shipped", "cid": null, "reason": "Remote calendar URLs are not MQTT calendars; no other MQTT asks delivered."}
+{"item_id": "e1f54aeea1de256b", "verdict": "not_shipped", "cid": null, "reason": "ntfy notifications added, not WhatsApp, Viber, per-sensor or Webmin notifications."}
+{"item_id": "a1c0645f5ac4ad3d", "verdict": "not_shipped", "cid": null, "reason": "Deep-sleep ESPHome updates and logs do not deliver update all, blueprints or new UI."}
+{"item_id": "6ff9ad06fca25afd", "verdict": "not_shipped", "cid": null, "reason": "Statistics query action is not a stopwatch, statistics, calculation or light helper."}
+{"item_id": "a8c4d7a407b828dc", "verdict": "not_shipped", "cid": null, "reason": "No Tuya sensors, IR remote, kWh meter or Asuswrt-Merlin sensors among candidates."}
+{"item_id": "3de4fbb5c3b882f1", "verdict": "partial", "cid": 2, "reason": "Graph legend iteration adds some graph control; auto-refresh and compare options not shown."}
+{"item_id": "ac617eb583d45e8a", "verdict": "not_shipped", "cid": null, "reason": "No FRITZ!Box Tools version sensor, WPS, WiFi channels or call deflection changes."}
+{"item_id": "d5a37d2b21b4884f", "verdict": "not_shipped", "cid": null, "reason": "No new UI languages, pico2wave or Slovenian TTS, or Assist language choice."}
+{"item_id": "3ba479bfe49ba6e1", "verdict": "not_shipped", "cid": null, "reason": "No history_stats template, manual reset or merge with statistics among candidates."}
+{"item_id": "dcd3df3bd2f1a6da", "verdict": "not_shipped", "cid": null, "reason": "SwitchBot Remote and cameras, but no CANopen, Mixtile, Hubitat or SwitchBot hub IR."}
+{"item_id": "ddbde1bb2ce30c89", "verdict": "not_shipped", "cid": null, "reason": "No HomematicIP cloud devices or Google Cloud SSML support among candidates."}
+{"item_id": "8825b3f08a1b06cc", "verdict": "not_shipped", "cid": null, "reason": "No Snipe-IT asset management or Syncthing file sync integration appears among candidates."}
+{"item_id": "94da4f81ccbbde2a", "verdict": "not_shipped", "cid": null, "reason": "ntfy is not Windows WNS push or dismissing HTML5 notifications."}
+{"item_id": "c645b409527b243a", "verdict": "not_shipped", "cid": null, "reason": "Only backup locations; no Wake on LAN config flow, button or interface option."}
+{"item_id": "458a3480fdd5517b", "verdict": "not_shipped", "cid": null, "reason": "No Gosund lights or plugs support among candidates."}
+{"item_id": "0a22aacf087902fb", "verdict": "not_shipped", "cid": null, "reason": "No BloomSky sensors or Sinope line voltage thermostat support among candidates."}
+{"item_id": "7f52141f55336844", "verdict": "not_shipped", "cid": null, "reason": "No RFLink ping, SET_LEVEL command or gateway support among candidates."}
+{"item_id": "12e3558728f35925", "verdict": "not_shipped", "cid": null, "reason": "No DarkSky forecast language or rain accumulation among candidates."}
+{"item_id": "08b6320d9ffc12c1", "verdict": "not_shipped", "cid": null, "reason": "Vague Filter headline; no per-user entity filters or logbook include/exclude UI shown."}
+{"item_id": "0e43c8a95b84cbb2", "verdict": "not_shipped", "cid": null, "reason": "No Android widget improvements or widgets showing sensor or toggle state."}
+{"item_id": "c13d1b0e47443eac", "verdict": "partial", "cid": 1, "reason": "Variables now accessible throughout an automation; global or shared cross-automation variables not delivered."}
+{"item_id": "a7e66daf7c4283d5", "verdict": "not_shipped", "cid": null, "reason": "No input_select friendly names, payloads or re-select behavior among candidates."}
+{"item_id": "c526a755d7599896", "verdict": "not_shipped", "cid": null, "reason": "Editor menus and YAML paste do not clearly add simple enable/disable or renaming features."}
+{"item_id": "9fe74ea960e7af61", "verdict": "not_shipped", "cid": null, "reason": "No Nest Hello doorbell support added to the Nest integration among candidates."}
+{"item_id": "46de3499443b0bb0", "verdict": "not_shipped", "cid": null, "reason": "Whois status sensor is not a ping sensor or IP attribute."}
+{"item_id": "34fbb7250e12d3bd", "verdict": "not_shipped", "cid": null, "reason": "Logbook card targeting is not easier event capture or seconds-level event timestamps."}

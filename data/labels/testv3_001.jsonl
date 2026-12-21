@@ -1,0 +1,58 @@
+{"item_id": "c117225d2035785b", "verdict": "not_shipped", "cid": null, "reason": "Premium upgrade flow and archiving do not make user onboarding easier as asked."}
+{"item_id": "378d0272413115eb", "verdict": "not_shipped", "cid": null, "reason": "No passphrase generator improvements; only generator access for password-protected Sends."}
+{"item_id": "30a9dba9e2788f17", "verdict": "not_shipped", "cid": null, "reason": "No HTTP to HTTPS conversion or related HTTPS improvements among candidates."}
+{"item_id": "ab48bafe51f7f2c3", "verdict": "not_shipped", "cid": null, "reason": "No Via browser support; candidates are extension autofill and clipboard changes."}
+{"item_id": "7baf8cd244b98ead", "verdict": "not_shipped", "cid": null, "reason": "No onboarding improvements; candidates cover archiving, Access Intelligence and autofill."}
+{"item_id": "ba0b8dde79e8a06b", "verdict": "not_shipped", "cid": null, "reason": "No change to fetch icons directly from websites; candidates cover biometrics and devices."}
+{"item_id": "85c79ba5eecdbb83", "verdict": "not_shipped", "cid": null, "reason": "No HTTP to HTTPS conversion; candidates cover SIEM, quick actions and Send policy."}
+{"item_id": "caf31dd066ff0b63", "verdict": "not_shipped", "cid": null, "reason": "No iOS autofill page optimization; only devices list and policy enforcement on iOS."}
+{"item_id": "d67c8c682c07534c", "verdict": "not_shipped", "cid": null, "reason": "No pod annotations for self-hosted Helm; candidates are client-side features."}
+{"item_id": "d29ffaeeb40a9d86", "verdict": "not_shipped", "cid": null, "reason": "No option to skip organization identifier during SSO; invite links and biometrics differ."}
+{"item_id": "0464e1ecf4e9c0d1", "verdict": "not_shipped", "cid": null, "reason": "No rolling utility meter cycles; candidates cover energy prices and unit changes."}
+{"item_id": "4f89b74e6b7517bf", "verdict": "not_shipped", "cid": null, "reason": "Developer tools not moved into settings; only entity picker tweak in States."}
+{"item_id": "aec07ab78b1f8b92", "verdict": "partial", "cid": 6, "reason": "Faster statistics on the energy dashboard is one small enhancement of the broad ask."}
+{"item_id": "a57a661a8229f978", "verdict": "partial", "cid": 1, "reason": "Matter 1.1, lock and cover support extend Matter but do not clearly introduce the integration."}
+{"item_id": "2666f27ea17e851f", "verdict": "not_shipped", "cid": null, "reason": "New script dialog is a UI change, not creating scripts dynamically on the fly."}
+{"item_id": "6a932304518606fc", "verdict": "not_shipped", "cid": null, "reason": "No schedule-based automation improvements; new triggers are sentence, webhook and notification."}
+{"item_id": "5c7e109d5fa6d17e", "verdict": "not_shipped", "cid": null, "reason": "Shelly gas valve addon does not deliver the listed Shelly IP, decimals or power factor asks."}
+{"item_id": "01ac3169e71d76cc", "verdict": "not_shipped", "cid": null, "reason": "Local to-do list is not a local calendar enhancement; no calendar changes listed."}
+{"item_id": "16f1fa6b02012f5b", "verdict": "partial", "cid": 5, "reason": "Selecting any date range and self-sufficiency add pieces to the broad energy dashboard ask."}
+{"item_id": "34786d510e25e4c4", "verdict": "not_shipped", "cid": null, "reason": "No UniFi Protect line crossing support; candidates are UniFi Network controls."}
+{"item_id": "b7bb4cbc6b99fa3b", "verdict": "not_shipped", "cid": null, "reason": "No service for Home Assistant down events; climate toggle and responses are unrelated."}
+{"item_id": "5ad752830c3bf7a0", "verdict": "partial", "cid": 6, "reason": "Two new template functions partially address the broad request to add functions."}
+{"item_id": "efc0a3f26516a224", "verdict": "not_shipped", "cid": null, "reason": "Generic integration request names nothing specific; candidates extend unrelated existing integrations."}
+{"item_id": "d6607640ff5299e3", "verdict": "not_shipped", "cid": null, "reason": "No FRITZ!Box WPS trigger; candidates are new unrelated integrations."}
+{"item_id": "72db0d9c870ddf54", "verdict": "not_shipped", "cid": null, "reason": "No last_refreshed attribute added; candidates are logos, conditions and card features."}
+{"item_id": "e094ad9f67f0d21b", "verdict": "partial", "cid": 4, "reason": "Customizing Tile card information is related but does not explicitly show brightness as state."}
+{"item_id": "91ef5eec5afa13e6", "verdict": "not_shipped", "cid": null, "reason": "No copy-paste in the automation editor; only generic improvements and drag and drop."}
+{"item_id": "eec012334ddfd29e", "verdict": "not_shipped", "cid": null, "reason": "No Bluetooth chandelier support; new Bluetooth integrations cover thermostats and blinds."}
+{"item_id": "c7b7e938b04fcc60", "verdict": "not_shipped", "cid": null, "reason": "No service for Home Assistant being down; new services are integration specific."}
+{"item_id": "1db54706242a4590", "verdict": "partial", "cid": 3, "reason": "Description and due date for to-do items matches the to-do attributes title, not the list itself."}
+{"item_id": "b3cc78d12718ec02", "verdict": "not_shipped", "cid": null, "reason": "No voice biometrics or speaker recognition; Assist changes cover sentences, audio and errors."}
+{"item_id": "52afe2469e836ae2", "verdict": "not_shipped", "cid": null, "reason": "No Radio Browser changes; media extractor and DuneHD browsing are different."}
+{"item_id": "8c44ef3e8e9c9248", "verdict": "not_shipped", "cid": null, "reason": "No Airconwithme climate integration; climate toggle service and tile features are unrelated."}
+{"item_id": "12aec3ca6935b0c6", "verdict": "not_shipped", "cid": null, "reason": "No SABnzbd control added; candidates are other device integrations."}
+{"item_id": "f8174e9f358f3c40", "verdict": "not_shipped", "cid": null, "reason": "No earthquake monitor integration; new monitoring integrations cover solar, water and plants."}
+{"item_id": "3b4ed297f458981d", "verdict": "not_shipped", "cid": null, "reason": "Habitica to-do support and Mealie shopping lists do not deliver the requested to-do integration."}
+{"item_id": "33792124cce2d439", "verdict": "not_shipped", "cid": null, "reason": "No Airconwithme climate support; tile card and timer changes are unrelated."}
+{"item_id": "4b0c26eb8244a244", "verdict": "partial", "cid": 3, "reason": "New visual editor for picture elements card is related but does not mention drag positioning."}
+{"item_id": "007e05082d63975e", "verdict": "not_shipped", "cid": null, "reason": "No Paradox alarm integration; new integrations cover inverters, water and HVAC."}
+{"item_id": "5ae2e9490b193b3b", "verdict": "not_shipped", "cid": null, "reason": "No Helsinki HSL transit support; only Israel Rail added among transport."}
+{"item_id": "56a2a835ad228449", "verdict": "not_shipped", "cid": null, "reason": "Open-Meteo air quality not added; Arve and Airgradient are different device integrations."}
+{"item_id": "3663a8718e6acec3", "verdict": "partial", "cid": 3, "reason": "Matter light configuration entities are one improvement within the broad Matter improvements ask."}
+{"item_id": "ef128e7f089734b1", "verdict": "not_shipped", "cid": null, "reason": "No SABnzbd control added; candidates are other media and HVAC integrations."}
+{"item_id": "fd59b03ff4c414d5", "verdict": "not_shipped", "cid": null, "reason": "Unspecified dashboard request; no dashboard templates delivered despite many dashboard changes."}
+{"item_id": "c25a348c7c9c664c", "verdict": "partial", "cid": 1, "reason": "No crossing line support; animal detection sensors match the other UniFi Protect title."}
+{"item_id": "28347fa7bc1b029a", "verdict": "not_shipped", "cid": null, "reason": "Unspecified dashboard request; no dashboard templates among background, headers and sections changes."}
+{"item_id": "78f701a7046e7a42", "verdict": "not_shipped", "cid": null, "reason": "New Shelly device support does not deliver IP listing, decimals or power factor asks."}
+{"item_id": "3e739d6947e47415", "verdict": "not_shipped", "cid": null, "reason": "ESPHome shadowlog option does not deliver selective update-all controls requested."}
+{"item_id": "89dbb86bf852d082", "verdict": "partial", "cid": 1, "reason": "SwitchBot Remote support matches another title; Cloud integration only extended, not introduced."}
+{"item_id": "be5b641699cf7792", "verdict": "not_shipped", "cid": null, "reason": "No update-all action; backup toggle on update is a different change."}
+{"item_id": "c3495494cef66a6b", "verdict": "not_shipped", "cid": null, "reason": "No labels in HomeKit Bridge configuration; label changes apply to automations only."}
+{"item_id": "ce5f0133060536b1", "verdict": "not_shipped", "cid": null, "reason": "Shelly sub-devices and new models do not deliver IP listing, decimals or power factor."}
+{"item_id": "bb4a396b8ba02190", "verdict": "not_shipped", "cid": null, "reason": "Unspecified mobile request; ntfy notifications and dashboards do not deliver mobile app asks."}
+{"item_id": "9d66a0470faa2fef", "verdict": "not_shipped", "cid": null, "reason": "No AND/NOT/OR label logic; only labels at automation creation and logbook targets."}
+{"item_id": "f1ddc633fc79d1f4", "verdict": "shipped", "cid": 4, "reason": "AWS S3 backup location lets backups go to cloud storage, delivering cloud backup."}
+{"item_id": "b3517b9a881ff622", "verdict": "partial", "cid": 1, "reason": "SwitchBot humidifier support matches another title; Cloud integration only gets fan support."}
+{"item_id": "efe6551bd52c1e13", "verdict": "not_shipped", "cid": null, "reason": "No paid plugin support; candidates cover Bookmarks plugin and plugin API changes."}
+{"item_id": "f5447b9f0af1f59f", "verdict": "not_shipped", "cid": null, "reason": "No calendar plugin delivered; only Bookmarks core plugin and plugin API notes."}

@@ -1,0 +1,52 @@
+{"item_id": "0d7e4b4af3677584", "verdict": "not_shipped", "cid": null, "reason": "No candidate release lines were provided for XPath in custom fields"}
+{"item_id": "c5d548c20f88a2ff", "verdict": "not_shipped", "cid": null, "reason": "No candidate release lines were provided for non-autofilling custom fields"}
+{"item_id": "1e56077230f267cc", "verdict": "not_shipped", "cid": null, "reason": "No candidate release lines were provided for a new permission concept"}
+{"item_id": "9f94a16743ea0ba1", "verdict": "not_shipped", "cid": null, "reason": "Pre-configured URLs and hCaptcha do not add a login prompt on the extension"}
+{"item_id": "2d4cbfa29c5a5ba9", "verdict": "not_shipped", "cid": null, "reason": "No candidate release lines were provided for KeePassXC-style icons"}
+{"item_id": "84eb90e29bf1a2bf", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds password history to the Bitwarden CLI"}
+{"item_id": "60835cae3a534416", "verdict": "not_shipped", "cid": null, "reason": "CLI serve hostname option is unrelated to libsecret D-Bus API support"}
+{"item_id": "1b3c7ecb725955cb", "verdict": "not_shipped", "cid": null, "reason": "No candidate brings Bitwarden apps to streaming devices or TVs"}
+{"item_id": "4a8d663999ef6ab2", "verdict": "not_shipped", "cid": null, "reason": "Accessibility and generator changes add no new themes"}
+{"item_id": "270e40099f99bf5d", "verdict": "not_shipped", "cid": null, "reason": "Extension environment URLs and generator do not deliver the Android Chrome extension ask"}
+{"item_id": "800dc7cff97e219b", "verdict": "not_shipped", "cid": null, "reason": "macOS and Safari importer fixes do not add Enpass 6 import support"}
+{"item_id": "92ac7bdb0e5d4499", "verdict": "not_shipped", "cid": null, "reason": "No candidate provides a list of unused accounts"}
+{"item_id": "2251ceb342dca037", "verdict": "not_shipped", "cid": null, "reason": "No option to disable the toggle visibility control appears"}
+{"item_id": "a87763220b4a5e80", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds scanning credit cards into Bitwarden"}
+{"item_id": "6e85961f4daff2d2", "verdict": "not_shipped", "cid": null, "reason": "Improved TOTP adding does not let linked custom fields autofill TOTP"}
+{"item_id": "816ce030df76767b", "verdict": "not_shipped", "cid": null, "reason": "No change adds WordPress-related domains to global equivalent domains"}
+{"item_id": "79a0b18dbcc2eb9a", "verdict": "not_shipped", "cid": null, "reason": "Settings renames and premium status do not add a true select all"}
+{"item_id": "8d4be247ea9fb883", "verdict": "not_shipped", "cid": null, "reason": "CLI serve hostname option is unrelated to base domain sort order"}
+{"item_id": "f2e2704af9507a6e", "verdict": "not_shipped", "cid": null, "reason": "Item linking does not add folders for Send messages"}
+{"item_id": "da1c1981ed1478bc", "verdict": "not_shipped", "cid": null, "reason": "UI and naming updates do not add Docker swarm or compose support"}
+{"item_id": "0a2c2cec68a86805", "verdict": "not_shipped", "cid": null, "reason": "Sponsorships and export logging do not add master password reset"}
+{"item_id": "40bc9aa4536fe7d2", "verdict": "not_shipped", "cid": null, "reason": "Policy renames do not add new vault timeout policy options"}
+{"item_id": "4b607037cbbc39db", "verdict": "partial", "cid": 1, "reason": "SCIM directory provisioning is related user sync, but not SSO-based sync asked for"}
+{"item_id": "a017df2a59d287c6", "verdict": "not_shipped", "cid": null, "reason": "No candidate release lines were provided for icons from page head"}
+{"item_id": "c1cb06dd07ab592e", "verdict": "not_shipped", "cid": null, "reason": "Web Vault design updates do not internationalize the web vault"}
+{"item_id": "d2001fc119abc21a", "verdict": "not_shipped", "cid": null, "reason": "No candidate lets users opt out of or disable the web vault"}
+{"item_id": "6cdeb5e6403df6a4", "verdict": "not_shipped", "cid": null, "reason": "Item linking copies item URLs; does not show full URIs in details"}
+{"item_id": "0af6b13ca48ae7b8", "verdict": "not_shipped", "cid": null, "reason": "No policy enforcing 2FA on organization members appears among candidates"}
+{"item_id": "992c47732472046f", "verdict": "not_shipped", "cid": null, "reason": "Account switching does not add pattern or PIN fallback to biometric prompt"}
+{"item_id": "5963cab7e3afda88", "verdict": "not_shipped", "cid": null, "reason": "Billing and accessibility changes do not show changes after sync"}
+{"item_id": "8396df069071fc78", "verdict": "not_shipped", "cid": null, "reason": "Export event logging adds no time delay or confirmation for exports"}
+{"item_id": "0fe02e0948ae21c0", "verdict": "not_shipped", "cid": null, "reason": "Accessibility improvements do not make password changes more user friendly"}
+{"item_id": "e770e405fa8f782f", "verdict": "not_shipped", "cid": null, "reason": "No candidate release lines were provided for Edge display fix"}
+{"item_id": "f2b5afd0c0997b99", "verdict": "not_shipped", "cid": null, "reason": "No candidate release lines were provided for disabling master password hints"}
+{"item_id": "782855ee7a00597f", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds tags for vault items or accounts"}
+{"item_id": "49a4864f5e7351f0", "verdict": "not_shipped", "cid": null, "reason": "Username generator does not add separate username and email fields"}
+{"item_id": "ab592ca76ce9df45", "verdict": "not_shipped", "cid": null, "reason": "No candidate release lines were provided for PIN dialog on shortcut"}
+{"item_id": "23a61469b8492287", "verdict": "not_shipped", "cid": null, "reason": "hCaptcha change does not allow uploading multiple attachments at once"}
+{"item_id": "9235cd8d1527c89c", "verdict": "not_shipped", "cid": null, "reason": "Generator changes do not add typed numeric password length input"}
+{"item_id": "1d670a671a75e397", "verdict": "not_shipped", "cid": null, "reason": "No candidate release lines were provided for this autofill bug"}
+{"item_id": "9241f80d8247f090", "verdict": "not_shipped", "cid": null, "reason": "hCaptcha after failed logins is not email link confirmation for every login"}
+{"item_id": "76511b40423d2690", "verdict": "not_shipped", "cid": null, "reason": "Verification codes screen does not visually flag expired credit cards"}
+{"item_id": "641b695f3274e4d3", "verdict": "not_shipped", "cid": null, "reason": "Organization and provider changes do not improve folder management"}
+{"item_id": "0e224fe111e8f7b7", "verdict": "not_shipped", "cid": null, "reason": "Org member premium status is unrelated to a forum premium badge"}
+{"item_id": "d6f67282fd29d343", "verdict": "not_shipped", "cid": null, "reason": "No automatic HaveIBeenPwned compromised password checking appears in any candidate"}
+{"item_id": "3e9f66dff517e7da", "verdict": "not_shipped", "cid": null, "reason": "No report auditing which items an organization member can access"}
+{"item_id": "6aa4ffd9d7d30428", "verdict": "not_shipped", "cid": null, "reason": "No change stops the locked Windows app from flashing credentials"}
+{"item_id": "f30cc1b753bc380f", "verdict": "not_shipped", "cid": null, "reason": "No candidate release lines were provided for customizable autofill rules"}
+{"item_id": "68635a32dcce139b", "verdict": "not_shipped", "cid": null, "reason": "No system-wide Bitwarden access mode appears among candidates"}
+{"item_id": "7de0c5077b6a58c9", "verdict": "not_shipped", "cid": null, "reason": "User revocation does not make MFA fully configurable"}
+{"item_id": "1273981d578eb563", "verdict": "not_shipped", "cid": null, "reason": "No candidate lets users change keyboard shortcuts in Firefox"}
+{"item_id": "60c05d88408dc40b", "verdict": "not_shipped", "cid": null, "reason": "No candidate focuses the password field when the desktop app opens"}

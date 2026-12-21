@@ -1,0 +1,60 @@
+{"item_id": "46e2b33557d00547", "verdict": "not_shipped", "cid": null, "reason": "Only Obsidian Sync conflict and history changes; no WebDAV sync support is added."}
+{"item_id": "5f938f3229089f02", "verdict": "not_shipped", "cid": null, "reason": "Tabs were added for notes in the workspace, not tabs for separate vaults."}
+{"item_id": "213454c64d8894f0", "verdict": "not_shipped", "cid": null, "reason": "Only generic includes-all-fixes lines; no specific requested feature or iframe height fix."}
+{"item_id": "2097b9be6e6d1ef8", "verdict": "not_shipped", "cid": null, "reason": "No candidate moves the more-options menu into the right-click context menu."}
+{"item_id": "c44d36d9af1c5503", "verdict": "not_shipped", "cid": null, "reason": "No candidate raises the number of vaults allowed by Obsidian Sync."}
+{"item_id": "1e7b560023684b37", "verdict": "not_shipped", "cid": null, "reason": "Sync changes concern conflicts and history, not a polling fallback for WebSocket."}
+{"item_id": "bf59304b1d833c33", "verdict": "not_shipped", "cid": null, "reason": "Ribbon items can be dragged, but notes cannot be dragged in to create links."}
+{"item_id": "dbc068efe6205f0e", "verdict": "not_shipped", "cid": null, "reason": "Outline pane responds to canvas selection, but mermaid diagrams in outlines are not added."}
+{"item_id": "73d6842868cbfffa", "verdict": "not_shipped", "cid": null, "reason": "No candidate provides sample vaults or vault templates for new users."}
+{"item_id": "ed49f0fec32808cc", "verdict": "not_shipped", "cid": null, "reason": "Tabs and pop-out windows added, but no simultaneous multi-note editing is delivered."}
+{"item_id": "efab2ab5b25611da", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds highlight features such as pipelinks or highlight lists."}
+{"item_id": "e04454fc8ca8613a", "verdict": "not_shipped", "cid": null, "reason": "Export to PDF gains a note-name option, but nothing makes the export theme-aware."}
+{"item_id": "6ab8d2db0ee6099a", "verdict": "not_shipped", "cid": null, "reason": "File explorer keyboard navigation fix only; no keyboard navigation added in settings."}
+{"item_id": "ca212d8a0c4f0559", "verdict": "not_shipped", "cid": null, "reason": "Quick switcher no longer reuses tabs, but alias support is not added."}
+{"item_id": "6a0dcd33fe10dc21", "verdict": "not_shipped", "cid": null, "reason": "No candidate allows editing note content directly within hover preview popups."}
+{"item_id": "c98927a1e5275440", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds or extends the Obsidian URL scheme as requested."}
+{"item_id": "f67123d08b34222f", "verdict": "not_shipped", "cid": null, "reason": "No candidate changes how internal links depend on note names."}
+{"item_id": "02e30dbb0c7deec4", "verdict": "not_shipped", "cid": null, "reason": "Only generic includes-all lines; no spellcheck feature or language support is described."}
+{"item_id": "8a8b3ee83859a3d5", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds new attachment folder options or per-note attachment folders."}
+{"item_id": "23252fe0a7683fc3", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds graph view improvements such as creating notes or searching."}
+{"item_id": "6d838b7dee710671", "verdict": "not_shipped", "cid": null, "reason": "No candidate lets iOS users open a subdirectory as a vault."}
+{"item_id": "7f1f0d01d7d7909e", "verdict": "not_shipped", "cid": null, "reason": "No candidate shows excluded files in search results or adds excluded-folder search."}
+{"item_id": "39ea04ce1faaeb58", "verdict": "not_shipped", "cid": null, "reason": "Only a generic mention of new fold commands; no unfold-all-callouts command described."}
+{"item_id": "5ad93af5f71c7b34", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds an option to disable hardware acceleration."}
+{"item_id": "30d2f69756dd6da5", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds spell checking in additional languages."}
+{"item_id": "fe1c3cdfd491e2a4", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds a shortcut or hotkey for inserting footnotes."}
+{"item_id": "6525e6029173ec9d", "verdict": "not_shipped", "cid": null, "reason": "Accent color and color picker added, but no colors or icons for folders."}
+{"item_id": "db16848f72e8bf60", "verdict": "not_shipped", "cid": null, "reason": "No candidate changes the default file name for pasted images."}
+{"item_id": "4a1269e03139803d", "verdict": "not_shipped", "cid": null, "reason": "Accent color picker is unrelated to easily copying grave-accent quoted text."}
+{"item_id": "e2aa22fc6abf1170", "verdict": "not_shipped", "cid": null, "reason": "Plugin list changes only; nothing upgrades MathJax to version 3.2."}
+{"item_id": "93ec38082f818a23", "verdict": "partial", "cid": 5, "reason": "Frameless mode hides the window title, matching auto-hiding title bars, not vault-name titles."}
+{"item_id": "8ff15e4d7693f191", "verdict": "partial", "cid": 1, "reason": "Word count now works for all text files, extending word count rather than delivering the request."}
+{"item_id": "6f3c6bd63f84ab68", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds an option to sync only over Wi-Fi."}
+{"item_id": "0d6f0a3a09f2c0de", "verdict": "not_shipped", "cid": null, "reason": "Only a global UI zoom slider and canvas zoom; no per-pane zoom level."}
+{"item_id": "00a137cbf2132d9c", "verdict": "not_shipped", "cid": null, "reason": "Help window can be closed with a hotkey, but no light-mode help vault."}
+{"item_id": "2cbca1a5dd433229", "verdict": "not_shipped", "cid": null, "reason": "No candidate automatically adds links between all currently open notes."}
+{"item_id": "b1f43812f0e130f1", "verdict": "not_shipped", "cid": null, "reason": "No candidate hides the backslash escape character in Live Preview here."}
+{"item_id": "bc7e9fc540457aca", "verdict": "not_shipped", "cid": null, "reason": "Tabs and workspace file changes do not deliver opening files from within workspaces."}
+{"item_id": "4c5aab9cc5e86068", "verdict": "not_shipped", "cid": null, "reason": "No candidates were listed, so submitting to Electron Apps is not delivered."}
+{"item_id": "858191a955a443dd", "verdict": "not_shipped", "cid": null, "reason": "A generic UI overhaul does not deliver smarter mouse text selection."}
+{"item_id": "48fa420d26c65e55", "verdict": "not_shipped", "cid": null, "reason": "Canvas and search tweaks only; no online editor for Obsidian notes."}
+{"item_id": "bbc59b25667aee77", "verdict": "not_shipped", "cid": null, "reason": "Find dialog tweaks only; no search and find option inside preview mode."}
+{"item_id": "e0440d37c684eb71", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds external search integration or links to files outside the vault."}
+{"item_id": "1b81aa56c9ed7711", "verdict": "not_shipped", "cid": null, "reason": "An API change to getActiveFile does not return focus to the current note."}
+{"item_id": "6f4c3c44730403a4", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds hotkeys to convert the current line into a heading."}
+{"item_id": "533551344e0b42f9", "verdict": "not_shipped", "cid": null, "reason": "No candidate shows mobile sync status on the settings gear icon."}
+{"item_id": "73123a677d3e7d69", "verdict": "not_shipped", "cid": null, "reason": "Plugin gallery changes only; Obsidian Publish gains no plugin support."}
+{"item_id": "cb99b1568060b0ae", "verdict": "not_shipped", "cid": null, "reason": "Canvas groups and alignment do not deliver containers in graph view."}
+{"item_id": "950b51223ab3cfcc", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds block-level filtering of results in the backlinks pane."}
+{"item_id": "5fc803117db0c7c5", "verdict": "not_shipped", "cid": null, "reason": "Canvas convert-to-file changes do not add converting text into a folder."}
+{"item_id": "4ff56736bb8f2271", "verdict": "not_shipped", "cid": null, "reason": "No candidate lets the Starred plugin star tags."}
+{"item_id": "80b6086d360b741d", "verdict": "not_shipped", "cid": null, "reason": "Title display changes concern notes and canvas, not tooltip placement near the pointer."}
+{"item_id": "15a85d90d2c5e1ab", "verdict": "not_shipped", "cid": null, "reason": "No candidate shows graph node names near the cursor in graph view."}
+{"item_id": "70d5a6bbb31dba70", "verdict": "not_shipped", "cid": null, "reason": "Plugin infrastructure updates do not add a shared templating engine pipeline."}
+{"item_id": "5cd58fe39979a8ef", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds a go-to-heading quick menu with hotkey support."}
+{"item_id": "6cbc56b8ee336c56", "verdict": "not_shipped", "cid": null, "reason": "No candidate inserts symbols or special characters automatically while the user is typing."}
+{"item_id": "0129677948963640", "verdict": "not_shipped", "cid": null, "reason": "Collapse-all button for tag view does not stop hexadecimal numbers becoming tags."}
+{"item_id": "c226f2c405753bad", "verdict": "not_shipped", "cid": null, "reason": "Sync history and conflict changes do not make the mobile Sync icon always visible."}
+{"item_id": "86132f6828c30269", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds a watch folder note that embeds all files in a folder."}
+{"item_id": "a76a7cc362cdc89b", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds arrow thickness or fading settings for the graph view."}

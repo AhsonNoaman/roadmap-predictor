@@ -1,0 +1,51 @@
+{"item_id": "2ed2f800d11ec1ab", "verdict": "not_shipped", "cid": null, "reason": "Per-item re-prompt is not a periodic master password reminder for biometric users"}
+{"item_id": "20a3c39aea70269a", "verdict": "partial", "cid": 2, "reason": "Share renamed Move to Organization covers moving records in, not moving them out"}
+{"item_id": "d8814075020cdcf7", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds session timeout on system idle for locking or logout"}
+{"item_id": "13fc6b048792e907", "verdict": "not_shipped", "cid": null, "reason": "File size increase does not allow attaching files during item creation"}
+{"item_id": "fc121304fb44e159", "verdict": "not_shipped", "cid": null, "reason": "First title is a moderator deletion note; no candidate delivers any request"}
+{"item_id": "6720aecbd6bee3aa", "verdict": "not_shipped", "cid": null, "reason": "No candidate enforces minimum master password strength for user accounts"}
+{"item_id": "9bbc9ed2c40e7c34", "verdict": "not_shipped", "cid": null, "reason": "No candidate shows which collections an item belongs to in All Items"}
+{"item_id": "2a0fe07362102ffe", "verdict": "not_shipped", "cid": null, "reason": "No candidate relates to password manager practice materials or testing"}
+{"item_id": "28d2a2a9e2327ca4", "verdict": "not_shipped", "cid": null, "reason": "Folder selection in save bar is not collapsing folders in the vault"}
+{"item_id": "cdf59e5dc6da402b", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds a Qupzilla or Falkon browser plugin"}
+{"item_id": "61a848304b280d0d", "verdict": "not_shipped", "cid": null, "reason": "Admin password reset covers master passwords, not disabling or resetting user 2FA"}
+{"item_id": "ff65abea25c6f47a", "verdict": "not_shipped", "cid": null, "reason": "No candidates listed for blocking connections from TOR, VPN or countries"}
+{"item_id": "71fed6649e2dcec7", "verdict": "not_shipped", "cid": null, "reason": "Mobile WebAuthn login is unrelated to swipe gestures for copying passwords on iOS"}
+{"item_id": "4cdc34e99f4790ee", "verdict": "not_shipped", "cid": null, "reason": "No candidate makes Safari extension update changed passwords automatically"}
+{"item_id": "645886de85810818", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds default values for all fields when creating items"}
+{"item_id": "960c686131dcd64b", "verdict": "not_shipped", "cid": null, "reason": "No candidate changes how folders are shown under All Items"}
+{"item_id": "139b785d5f6192e9", "verdict": "not_shipped", "cid": null, "reason": "Per-file size increase is not removing storage limits for self-hosted instances"}
+{"item_id": "bf3c3bf087e3de1b", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds a never-for-this-app option for saving or autofill"}
+{"item_id": "8fe7a329841dbdc7", "verdict": "not_shipped", "cid": null, "reason": "No candidate disables the save password popup for specific apps"}
+{"item_id": "882a38f0fdd0df06", "verdict": "not_shipped", "cid": null, "reason": "No candidates listed for importing passwords from Microsoft Edge"}
+{"item_id": "79d66f6cf24b9fc4", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds a list of unused accounts"}
+{"item_id": "279ac3ab1b890975", "verdict": "not_shipped", "cid": null, "reason": "No candidates listed for a second method of deleting an account"}
+{"item_id": "09fbdcf30608fdf9", "verdict": "not_shipped", "cid": null, "reason": "Longer custom field values do not launch external programs with parameters"}
+{"item_id": "f958814adb42424c", "verdict": "not_shipped", "cid": null, "reason": "No candidate shows matching login options while typing on a site"}
+{"item_id": "1c50f2efdf3b5836", "verdict": "not_shipped", "cid": null, "reason": "No candidate auto-unlocks the vault when the correct PIN is typed"}
+{"item_id": "24d09fe53a965d6c", "verdict": "not_shipped", "cid": null, "reason": "No candidate forces master password after failed Android biometric attempts"}
+{"item_id": "238d1aa1b2d62ab4", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds random word separators for passphrases"}
+{"item_id": "e2ced5de776bbed4", "verdict": "not_shipped", "cid": null, "reason": "No candidates listed for more options for paid members"}
+{"item_id": "b303e0dc568bfbf9", "verdict": "not_shipped", "cid": null, "reason": "Folder selection in save bar is not a tag-like folder assignment element"}
+{"item_id": "0dc6e2bfe9640aa9", "verdict": "not_shipped", "cid": null, "reason": "No candidate lets mobile apps show the entire long password"}
+{"item_id": "45cfa47f5a92acba", "verdict": "not_shipped", "cid": null, "reason": "Extension autofill changes do not deliver the vague desktop Bitwarden request"}
+{"item_id": "02e1f21b53134bdb", "verdict": "not_shipped", "cid": null, "reason": "No candidate lets users log in only once across clients"}
+{"item_id": "0fc3a320c50595ae", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds a lock button to browser extensions"}
+{"item_id": "d3dc371064e800ba", "verdict": "not_shipped", "cid": null, "reason": "Vault timeout and export policies do not add a maximum Send lifetime policy"}
+{"item_id": "9ac6862bf75a82a1", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds support for the Via browser"}
+{"item_id": "8633b854567c5d4b", "verdict": "not_shipped", "cid": null, "reason": "Safari importer and locked autofill unlock do not add Touch ID in Safari"}
+{"item_id": "feed85346e78d8e2", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds support for the Kiwi browser"}
+{"item_id": "1c3f64343f46034e", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds a fake or decoy master password"}
+{"item_id": "5265f05f6d83d028", "verdict": "not_shipped", "cid": null, "reason": "CAPTCHA validation does not let non-users send files to Bitwarden users"}
+{"item_id": "866b3904f502902c", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds a duress master password that triggers protective behaviour"}
+{"item_id": "0aede5dcd9118829", "verdict": "not_shipped", "cid": null, "reason": "No candidates listed for a unified desktop experience"}
+{"item_id": "bfe0fc9b9e06527e", "verdict": "partial", "cid": 1, "reason": "New linked custom field type is a smaller improvement toward custom field options"}
+{"item_id": "fd3241aae16e7e68", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds password history to the Bitwarden CLI"}
+{"item_id": "c1961686138d82c6", "verdict": "not_shipped", "cid": null, "reason": "No candidate associates identities with top level domains"}
+{"item_id": "482f05c290ee93da", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds Bitwarden apps for streaming devices"}
+{"item_id": "7d85259a3ee1c32d", "verdict": "partial", "cid": 1, "reason": "Web vault dark mode is one theme on one client, smaller than general themes"}
+{"item_id": "88432eaabba6b144", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds mnemonic password generation to the generator"}
+{"item_id": "707f7ec808bf215d", "verdict": "not_shipped", "cid": null, "reason": "No candidate improves the collection view in the vault"}
+{"item_id": "1e3a424bfdab3e5a", "verdict": "partial", "cid": 2, "reason": "Custom vault timeout delivers the multiple timeout options title, not the vague first ask"}
+{"item_id": "f0caef1c9e1b7a95", "verdict": "not_shipped", "cid": null, "reason": "Linked custom fields help extension autofill, not auto-type of username and password"}
+{"item_id": "650a814d7b4a4d7a", "verdict": "not_shipped", "cid": null, "reason": "Share wording change does not add arbitrary sharing of items"}

@@ -1,0 +1,196 @@
+{
+ "rows": [
+  {
+   "app": "All three apps",
+   "method": "This model",
+   "picks": 380,
+   "progress_pct": 20.5,
+   "ci_low_pct": 16.6,
+   "ci_high_pct": 24.7,
+   "exact_pct": 2.6
+  },
+  {
+   "app": "All three apps",
+   "method": "Most requested, last 90 days",
+   "picks": 380,
+   "progress_pct": 16.1,
+   "ci_low_pct": 12.6,
+   "ci_high_pct": 20.0,
+   "exact_pct": 3.4
+  },
+  {
+   "app": "All three apps",
+   "method": "Closest to the team's recent work",
+   "picks": 380,
+   "progress_pct": 16.1,
+   "ci_low_pct": 12.4,
+   "ci_high_pct": 19.7,
+   "exact_pct": 2.9
+  },
+  {
+   "app": "All three apps",
+   "method": "Most requested, all time",
+   "picks": 380,
+   "progress_pct": 10.0,
+   "ci_low_pct": 7.1,
+   "ci_high_pct": 13.2,
+   "exact_pct": 0.5
+  },
+  {
+   "app": "All three apps",
+   "method": "A random request",
+   "picks": 760,
+   "progress_pct": 5.3,
+   "ci_low_pct": 3.8,
+   "ci_high_pct": 7.0,
+   "exact_pct": 0.5
+  },
+  {
+   "app": "Bitwarden",
+   "method": "This model",
+   "picks": 140,
+   "progress_pct": 18.6,
+   "ci_low_pct": 12.1,
+   "ci_high_pct": 25.0,
+   "exact_pct": 3.6
+  },
+  {
+   "app": "Bitwarden",
+   "method": "Most requested, last 90 days",
+   "picks": 140,
+   "progress_pct": 19.3,
+   "ci_low_pct": 12.9,
+   "ci_high_pct": 25.7,
+   "exact_pct": 2.9
+  },
+  {
+   "app": "Bitwarden",
+   "method": "Closest to the team's recent work",
+   "picks": 140,
+   "progress_pct": 18.6,
+   "ci_low_pct": 12.9,
+   "ci_high_pct": 25.0,
+   "exact_pct": 1.4
+  },
+  {
+   "app": "Bitwarden",
+   "method": "Most requested, all time",
+   "picks": 140,
+   "progress_pct": 10.7,
+   "ci_low_pct": 5.7,
+   "ci_high_pct": 16.4,
+   "exact_pct": 0.0
+  },
+  {
+   "app": "Bitwarden",
+   "method": "A random request",
+   "picks": 280,
+   "progress_pct": 6.4,
+   "ci_low_pct": 3.9,
+   "ci_high_pct": 9.3,
+   "exact_pct": 0.4
+  },
+  {
+   "app": "Home Assistant",
+   "method": "This model",
+   "picks": 100,
+   "progress_pct": 27.0,
+   "ci_low_pct": 19.0,
+   "ci_high_pct": 35.0,
+   "exact_pct": 2.0
+  },
+  {
+   "app": "Home Assistant",
+   "method": "Most requested, last 90 days",
+   "picks": 100,
+   "progress_pct": 19.0,
+   "ci_low_pct": 12.0,
+   "ci_high_pct": 26.0,
+   "exact_pct": 4.0
+  },
+  {
+   "app": "Home Assistant",
+   "method": "Closest to the team's recent work",
+   "picks": 100,
+   "progress_pct": 12.0,
+   "ci_low_pct": 6.0,
+   "ci_high_pct": 19.0,
+   "exact_pct": 2.0
+  },
+  {
+   "app": "Home Assistant",
+   "method": "Most requested, all time",
+   "picks": 100,
+   "progress_pct": 17.0,
+   "ci_low_pct": 10.0,
+   "ci_high_pct": 24.0,
+   "exact_pct": 2.0
+  },
+  {
+   "app": "Home Assistant",
+   "method": "A random request",
+   "picks": 200,
+   "progress_pct": 7.5,
+   "ci_low_pct": 4.0,
+   "ci_high_pct": 11.5,
+   "exact_pct": 1.0
+  },
+  {
+   "app": "Obsidian",
+   "method": "This model",
+   "picks": 140,
+   "progress_pct": 17.9,
+   "ci_low_pct": 11.4,
+   "ci_high_pct": 24.3,
+   "exact_pct": 2.1
+  },
+  {
+   "app": "Obsidian",
+   "method": "Most requested, last 90 days",
+   "picks": 140,
+   "progress_pct": 10.7,
+   "ci_low_pct": 5.7,
+   "ci_high_pct": 16.4,
+   "exact_pct": 3.6
+  },
+  {
+   "app": "Obsidian",
+   "method": "Closest to the team's recent work",
+   "picks": 140,
+   "progress_pct": 16.4,
+   "ci_low_pct": 10.7,
+   "ci_high_pct": 22.1,
+   "exact_pct": 5.0
+  },
+  {
+   "app": "Obsidian",
+   "method": "Most requested, all time",
+   "picks": 140,
+   "progress_pct": 4.3,
+   "ci_low_pct": 1.4,
+   "ci_high_pct": 7.9,
+   "exact_pct": 0.0
+  },
+  {
+   "app": "Obsidian",
+   "method": "A random request",
+   "picks": 280,
+   "progress_pct": 2.5,
+   "ci_low_pct": 0.7,
+   "ci_high_pct": 4.3,
+   "exact_pct": 0.4
+  }
+ ],
+ "meta": [
+  {
+   "label": "export_scoreboard.py",
+   "value": "\"\"\"Write the three small files the scoreboard page reads (results/scoreboard/*.json).\n\nEach file is {\"rows\": [...], \"meta\": [...]}; meta carries this script's own\ntext so a reader of the page can see exactly how the rows were made.\n\"\"\"\nfrom __future__ import annotations\n\nimport json\nimport os\n\nfrom .config import APP_NAMES, RESULTS\nfrom .ledger import RESOLUTIONS, read\n\nOUT = RESULTS / \"scoreboard\"\nMETHODS = [(\"model\", \"This model\"), (\"most_requested_90d\", \"Most requested, last 90 days\"),\n           (\"team_recent_work\", \"Closest to the team's recent work\"),\n           (\"most_requested_all_time\", \"Most requested, all time\"), (\"random_sample\", \"A random request\")]\n\n\ndef _meta(inputs: str) -> list:\n    with open(__file__) as fh:\n        code = fh.read()\n    return [{\"label\": \"export_scoreboard.py\", \"value\": code, \"type\": \"code\", \"lang\": \"python\"},\n            {\"label\": \"Input\", \"value\": inputs}]\n\n\ndef run() -> dict:\n    os.makedirs(OUT, exist_ok=True)\n    with open(RESULTS / \"scoreboard.json\") as fh:\n        board = json.load(fh)\n    rows = []\n    for app, r in board[\"apps\"].items():\n        v = r.get(\"verified\") or {}\n        for key, label in METHODS:\n            x = v.get(key)\n            if not x:\n                continue\n            rows.append({\"app\": APP_NAMES.get(app, \"All three apps\"), \"method\": label,\n                         \"picks\": x[\"n\"],\n                         \"progress_pct\": round(100 * x[\"shipped_or_partial_rate\"], 1),\n                         \"ci_low_pct\": round(100 * x[\"shipped_or_partial_ci95\"][0], 1),\n                         \"ci_high_pct\": round(100 * x[\"shipped_or_partial_ci95\"][1], 1),\n                         \"exact_pct\": round(100 * x[\"shipped_rate\"], 1)})\n    _write(\"verified\", rows, \"results/scoreboard.json (blind-judged held-out outcomes)\")\n\n    picks = []\n    for i, e in enumerate(board[\"examples\"]):\n        picks.append({\"pick_id\": f\"p{i + 1:03d}\", \"app\": APP_NAMES[e[\"app\"]], \"predicted_on\": e[\"cutoff\"], \"deadline\": e[\"deadline\"],\n                      \"ask\": e[\"ask\"], \"similar_requests\": e[\"similar_requests\"],\n                      \"verdict\": {\"shipped\": \"Shipped\", \"partial\": \"In part\", \"not_shipped\": \"Not shipped\"}[e[\"verdict\"]],\n                      \"what_shipped\": e[\"shipped\"] or \"\", \"shipped_on\": e[\"shipped_on\"] or \"\",\n                      \"judge_reason\": e[\"reason\"] or \"\"})\n    _write(\"picks\", picks, \"results/judged_items.jsonl (model's top 10 per app per quarter, 2023-26)\")\n\n    res = {r[\"prediction_id\"]: r for r in read(RESOLUTIONS)}\n    live = []\n    for r in read():\n        live.append({\"app\": APP_NAMES[r[\"app\"]], \"ask\": r[\"theme_name\"], \"made_on\": r[\"as_of\"],\n                     \"deadline\": r[\"deadline\"], \"probability_pct\": round(100 * r[\"probability\"]),\n                     \"exact_pct\": round(100 * r[\"probability_exact_ask\"]),\n                     \"requests\": r[\"requests_total\"],\n                     \"status\": res.get(r[\"id\"], {}).get(\"outcome\", \"open\"), \"hash\": r[\"sha256\"][:12]})\n    _write(\"live\", live, \"predictions/ledger.jsonl (hash-chained)\")\n    return {\"verified\": len(rows), \"picks\": len(picks), \"live\": len(live)}\n\n\ndef _write(name: str, rows: list, inputs: str) -> None:\n    with open(OUT / f\"{name}.json\", \"w\") as fh:\n        json.dump({\"rows\": rows, \"meta\": _meta(inputs)}, fh, ensure_ascii=False, indent=1)\n\n\nif __name__ == \"__main__\":\n    print(run())\n",
+   "type": "code",
+   "lang": "python"
+  },
+  {
+   "label": "Input",
+   "value": "results/scoreboard.json (blind-judged held-out outcomes)"
+  }
+ ]
+}

@@ -1,0 +1,60 @@
+{"item_id": "4cc00522d8dcbf8f", "verdict": "not_shipped", "cid": null, "reason": "No Mitsubishi air conditioner or Kumo Cloud integration among candidates."}
+{"item_id": "007b0c96e6c974b6", "verdict": "not_shipped", "cid": null, "reason": "Generic new tile card features listed, nothing about hiding features when off."}
+{"item_id": "230517b3e5b3dd1f", "verdict": "shipped", "cid": 9, "reason": "Backup retention policy settings automatically delete old backups per location."}
+{"item_id": "eb547c12e43dfb95", "verdict": "partial", "cid": 5, "reason": "Backup system iterated, but no clearly new backup app is described."}
+{"item_id": "0f69502d7a5e0ad0", "verdict": "not_shipped", "cid": null, "reason": "No UniFi Protect crossing line detection among the candidate lines."}
+{"item_id": "7fc2f059be0c97ac", "verdict": "not_shipped", "cid": null, "reason": "No mole unit added; only absolute humidity and flow rate units."}
+{"item_id": "4e4cae6dcca88776", "verdict": "not_shipped", "cid": null, "reason": "No location setting or location entity changes among candidates."}
+{"item_id": "48549804010061d0", "verdict": "not_shipped", "cid": null, "reason": "No voice biometrics; voice items are wizard, TTS variants and fuzzy matching."}
+{"item_id": "a0fd12ab93425285", "verdict": "not_shipped", "cid": null, "reason": "No new components section or narrower section widths shipped."}
+{"item_id": "8c6061ebdcec6e74", "verdict": "not_shipped", "cid": null, "reason": "No voice acknowledgement sound after wake word among candidates."}
+{"item_id": "92e6bdfe51fe4726", "verdict": "not_shipped", "cid": null, "reason": "No WeatherProHD or RainToday MeteoGroup integration among candidates."}
+{"item_id": "05f2c1d73191b60c", "verdict": "not_shipped", "cid": null, "reason": "No NOT condition added among editor or template changes."}
+{"item_id": "6c0d844cd69a51d1", "verdict": "partial", "cid": 1, "reason": "Shopping list gained a complete-item voice intent, one small enhancement."}
+{"item_id": "b2b75c9f2c81fbd8", "verdict": "not_shipped", "cid": null, "reason": "No sub-areas; only area dashboard and area card changes."}
+{"item_id": "8692af53dcaf933e", "verdict": "not_shipped", "cid": null, "reason": "No developer tools filter; statistics action is a different feature."}
+{"item_id": "880d913629764cf3", "verdict": "partial", "cid": 5, "reason": "Onboarding from Home Assistant Link backup relates to cloud config backup."}
+{"item_id": "9c58623c6ef44dd0", "verdict": "not_shipped", "cid": null, "reason": "No AND/NOT/OR label logic among the candidate lines."}
+{"item_id": "fb6e17f7c919d43e", "verdict": "not_shipped", "cid": null, "reason": "No Homematic IP HmIP-BSM device support among candidates."}
+{"item_id": "bef23de0e6d89921", "verdict": "not_shipped", "cid": null, "reason": "No utility meter cycle changes among the candidate lines."}
+{"item_id": "8e4011e6c8b49bec", "verdict": "not_shipped", "cid": null, "reason": "No schedule helper or schedule-based automation improvements among candidates."}
+{"item_id": "34dacd06d0e63756", "verdict": "partial", "cid": 1, "reason": "HomeKit Bridge air purifier support covers Xiaomi HomeKit title, not Airmega."}
+{"item_id": "d2075dd93b775b67", "verdict": "not_shipped", "cid": null, "reason": "No count-up timer among candidates; template entity types are unrelated."}
+{"item_id": "736e55926ba2672e", "verdict": "partial", "cid": 2, "reason": "New device_name template function added, a single function not broad ask."}
+{"item_id": "e3b2adf532312ef6", "verdict": "partial", "cid": 9, "reason": "Default backup preference for upgrades covers backup-before-update, not automatic backups."}
+{"item_id": "ef729f88560dafde", "verdict": "not_shipped", "cid": null, "reason": "No timers or alarms for Voice PE; continued LLM conversation is different."}
+{"item_id": "8ca2175f7d92056e", "verdict": "shipped", "cid": 4, "reason": "New backup sensors report status such as when last backup ran."}
+{"item_id": "1cd4a3f62b63114c", "verdict": "partial", "cid": 2, "reason": "Default backup preference for upgrades addresses backup-before-update complaint only."}
+{"item_id": "358d4d68e4ec949b", "verdict": "not_shipped", "cid": null, "reason": "No new UI languages; Gemini TTS languages do not localize Home Assistant."}
+{"item_id": "ededac004e84b489", "verdict": "not_shipped", "cid": null, "reason": "No Niko Home Control 2 integration among the candidate lines."}
+{"item_id": "e101b97ff2c2282d", "verdict": "partial", "cid": 7, "reason": "AWS S3 adds off-device backup location; automation not explicitly mentioned."}
+{"item_id": "125c6920bbae82f9", "verdict": "not_shipped", "cid": null, "reason": "No Switcher Mini support among the candidate lines."}
+{"item_id": "776e1deff352b2b0", "verdict": "not_shipped", "cid": null, "reason": "No HomeKit media player volume via light control among candidates."}
+{"item_id": "1486ad5c477c2607", "verdict": "not_shipped", "cid": null, "reason": "No Python templates; template integration upgrades still use Jinja features."}
+{"item_id": "ae5dc650d9072fad", "verdict": "not_shipped", "cid": null, "reason": "No embedded local app web interface among candidates."}
+{"item_id": "c5b64ce342857d26", "verdict": "not_shipped", "cid": null, "reason": "No UI to prune unavailable or missing entities among candidates."}
+{"item_id": "641a8dd566324703", "verdict": "not_shipped", "cid": null, "reason": "No adaptive AI digital butler for automations among candidates."}
+{"item_id": "7628e72517aad164", "verdict": "not_shipped", "cid": null, "reason": "No custom badge icons; badges only wrap or scroll now."}
+{"item_id": "f4f0b0f7df53599c", "verdict": "not_shipped", "cid": null, "reason": "No radon unit conversion among the candidate lines."}
+{"item_id": "444dbcadeac9b29e", "verdict": "not_shipped", "cid": null, "reason": "No nautical miles unit for distance device class among candidates."}
+{"item_id": "8af8683e29249e0f", "verdict": "not_shipped", "cid": null, "reason": "No Insteon KeypadLinc LED backlight brightness control among candidates."}
+{"item_id": "d5631db1060c8884", "verdict": "not_shipped", "cid": null, "reason": "No Escape key to exit dashboard editing mode among candidates."}
+{"item_id": "0f3dfa502ee53ab9", "verdict": "not_shipped", "cid": null, "reason": "No service to recalculate energy costs among the candidate lines."}
+{"item_id": "7d97c791bea2ef91", "verdict": "not_shipped", "cid": null, "reason": "No frontend theme exposed to templates among candidates."}
+{"item_id": "97bdf4c5dabca61a", "verdict": "not_shipped", "cid": null, "reason": "No relative date option for history integration among candidates."}
+{"item_id": "51d50b0b7b7209fe", "verdict": "not_shipped", "cid": null, "reason": "No Total time period in energy date picker among candidates."}
+{"item_id": "4818a1e0bd17821f", "verdict": "not_shipped", "cid": null, "reason": "Valve controls added generally, but nothing for the KNX platform."}
+{"item_id": "734c2b36f6d4a332", "verdict": "not_shipped", "cid": null, "reason": "No browser running on Home Assistant OS among candidates."}
+{"item_id": "fae154f9d845f085", "verdict": "not_shipped", "cid": null, "reason": "Item has no candidate lines; no Insteon 2744SA load controller support."}
+{"item_id": "af361ddb167b1aff", "verdict": "not_shipped", "cid": null, "reason": "Ask is vague ease-of-use thoughts; no candidate clearly delivers it."}
+{"item_id": "6aad62d16be13bda", "verdict": "not_shipped", "cid": null, "reason": "No alert integration actions beyond notifications among candidates."}
+{"item_id": "3d01ae347847e925", "verdict": "not_shipped", "cid": null, "reason": "Item has no candidate lines; no documentation improvements shown."}
+{"item_id": "909b51042393f1ea", "verdict": "partial", "cid": 1, "reason": "Probe Plus meat thermometers added, not Typhur Sync thermometers."}
+{"item_id": "8a58e19cb7e398b7", "verdict": "not_shipped", "cid": null, "reason": "Item has no candidate lines; no official LoRaWAN support shown."}
+{"item_id": "563688827f94a627", "verdict": "shipped", "cid": 2, "reason": "Canvas was introduced as an infinite spatial canvas for notes."}
+{"item_id": "a669bb0351f2afc5", "verdict": "not_shipped", "cid": null, "reason": "No copy-link command in context menu; menu changes are bookmarks and lookup."}
+{"item_id": "366989d776c3cadb", "verdict": "partial", "cid": 10, "reason": "Zoom threshold shows only card titles, not hotkey to connect cards."}
+{"item_id": "706bcc736d8e3a51", "verdict": "not_shipped", "cid": null, "reason": "No mobile PDF export; only export bugfixes and PDF viewer changes."}
+{"item_id": "8d15a85bc268d6a6", "verdict": "not_shipped", "cid": null, "reason": "Adapt to theme applies to PDF viewer, not exporting in another theme."}
+{"item_id": "044441472aa42830", "verdict": "partial", "cid": 3, "reason": "Heading display in Live Preview now matches Reading mode more closely."}
+{"item_id": "52a6d9b4c2569dda", "verdict": "not_shipped", "cid": null, "reason": "No version testing or rollback; vault picker and plugin notes unrelated."}

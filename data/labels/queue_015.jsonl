@@ -1,0 +1,60 @@
+{"item_id": "e89d525fb90cea83", "verdict": "not_shipped", "cid": null, "reason": "Candidates only add utility meter availability option; nothing about custom meter cycles"}
+{"item_id": "be4e972bf20b84c4", "verdict": "not_shipped", "cid": null, "reason": "No candidate changes the local calendar; holiday calendar and to-do lists are different features"}
+{"item_id": "b84e57891e631183", "verdict": "not_shipped", "cid": null, "reason": "No candidate about REST sensors or swagger codegen; only unrelated integrations listed"}
+{"item_id": "d1e618c98aaf8051", "verdict": "not_shipped", "cid": null, "reason": "Only UniFi Protect sound event sensors added; no crossing line detection support"}
+{"item_id": "2669d6452a85b09f", "verdict": "not_shipped", "cid": null, "reason": "No candidate improves the documentation itself; notes concern app features only"}
+{"item_id": "b9208161369185a0", "verdict": "not_shipped", "cid": null, "reason": "No notes feature or Obsidian integration among dashboard and history candidates"}
+{"item_id": "13f4cdcb69674f9f", "verdict": "not_shipped", "cid": null, "reason": "No Android Auto support; candidates are web dashboard changes only"}
+{"item_id": "3bd98274b0afd4f6", "verdict": "not_shipped", "cid": null, "reason": "No release-note candidates were listed for a Philips WelcomeEye integration"}
+{"item_id": "0a57c6b703268c11", "verdict": "not_shipped", "cid": null, "reason": "No light group entity type; Valve entity and other entity changes are unrelated"}
+{"item_id": "27f4caf83beba3b9", "verdict": "not_shipped", "cid": null, "reason": "No off-grid energy dashboard support; date range and CSV export are different"}
+{"item_id": "063fd4cdf9d5e8a4", "verdict": "not_shipped", "cid": null, "reason": "Date range and CSV export do not let users reconfigure the energy dashboard"}
+{"item_id": "57f9a005f1ea76aa", "verdict": "not_shipped", "cid": null, "reason": "No ability to hibernate entities among the entity-related candidates"}
+{"item_id": "d08c37a818c810ab", "verdict": "not_shipped", "cid": null, "reason": "No day name labeling in energy dashboard; only date range selection added"}
+{"item_id": "95fe8e249a36e535", "verdict": "not_shipped", "cid": null, "reason": "New weather integrations listed but none provide weather warnings"}
+{"item_id": "b1bcc249a2cb047c", "verdict": "not_shipped", "cid": null, "reason": "No mAh unit support in energy dashboard among candidates"}
+{"item_id": "483df68e6ea79834", "verdict": "not_shipped", "cid": null, "reason": "No Nextcloud integration; Webmin and Traccar server integrations are unrelated"}
+{"item_id": "662a829eeba42f3c", "verdict": "not_shipped", "cid": null, "reason": "No Culligan water softener integration; other water device integrations only"}
+{"item_id": "8fed227b4b730f32", "verdict": "not_shipped", "cid": null, "reason": "Template engine additions do not add a template lock entity"}
+{"item_id": "30be9ca718c6de06", "verdict": "not_shipped", "cid": null, "reason": "No password protection for dashboards; only login page redesign and password manager note"}
+{"item_id": "81fe712900a5aaa9", "verdict": "not_shipped", "cid": null, "reason": "No candidates listed for JavaScript processing in picture-elements card"}
+{"item_id": "071bd45e2700c1e1", "verdict": "not_shipped", "cid": null, "reason": "No Restreamer integration among the listed integration changes"}
+{"item_id": "3f7318606ac24843", "verdict": "not_shipped", "cid": null, "reason": "No Nest camera access via camera config or Bluetooth presence detection"}
+{"item_id": "ecdfac0089e21db7", "verdict": "not_shipped", "cid": null, "reason": "No energy forecast or cloud cover forecast among energy dashboard candidates"}
+{"item_id": "d357501b1fbddff1", "verdict": "not_shipped", "cid": null, "reason": "No vacation mode for alarm control panel or Ecobee among candidates"}
+{"item_id": "819831d060cef0ab", "verdict": "not_shipped", "cid": null, "reason": "Utility meter availability option does not add a reset function without tariffs"}
+{"item_id": "a17681bc4aa4bfa9", "verdict": "not_shipped", "cid": null, "reason": "No Oral-B toothbrush model 3764 support appears among the candidates"}
+{"item_id": "8098700e02745437", "verdict": "not_shipped", "cid": null, "reason": "Z-Wave debug logging and smaller backups do not add log rotation"}
+{"item_id": "50440df0c43c57df", "verdict": "not_shipped", "cid": null, "reason": "No UI option to set Home zone radius among candidates"}
+{"item_id": "cd5dc5aaaeb8ce5a", "verdict": "not_shipped", "cid": null, "reason": "Rain Bird calendar support is not an Orbit B-Hyve integration"}
+{"item_id": "04adb5a82dd50b93", "verdict": "not_shipped", "cid": null, "reason": "No humidify HVAC mode or climate chart colors among climate candidates"}
+{"item_id": "4c30e01599f9497b", "verdict": "not_shipped", "cid": null, "reason": "No candidates listed for editing themes without activating them"}
+{"item_id": "f4fc7cae668d0981", "verdict": "not_shipped", "cid": null, "reason": "New energy monitor integrations do not deliver generic smart meter data reading"}
+{"item_id": "4541854fe5e3f4aa", "verdict": "not_shipped", "cid": null, "reason": "No boat-specific integrations among the listed integration updates"}
+{"item_id": "ad192fe5d92b72c8", "verdict": "not_shipped", "cid": null, "reason": "Tuya app setup and Zigbee updates do not add Nedis device support"}
+{"item_id": "249ac3b51158ae2c", "verdict": "not_shipped", "cid": null, "reason": "No Volkswagen ID integration; only IKEA desk and Bring candidates"}
+{"item_id": "31f497fa7f3cbffd", "verdict": "not_shipped", "cid": null, "reason": "No template sensor naming convention or Google alias change among candidates"}
+{"item_id": "091f5f38856a6743", "verdict": "not_shipped", "cid": null, "reason": "Automation editor improvements listed, but no NOT condition explicitly added"}
+{"item_id": "82db8c02390571a5", "verdict": "not_shipped", "cid": null, "reason": "Opower adds several utilities, but not National Grid US or PSE&G"}
+{"item_id": "6a62a052dc1a4537", "verdict": "not_shipped", "cid": null, "reason": "No WeatherProHD or RainToday integration; other weather service added instead"}
+{"item_id": "6ecbf37b35055400", "verdict": "not_shipped", "cid": null, "reason": "Bring integration and to-do details do not clearly enhance the built-in shopping list"}
+{"item_id": "dccc39fec0fc4993", "verdict": "partial", "cid": 1, "reason": "Due date support for to-do items delivers datetime ask, not the to-do list itself"}
+{"item_id": "a2dfea741bc5a91b", "verdict": "not_shipped", "cid": null, "reason": "No temperature selector or trigger among candidates; collapsible blueprint sections differ"}
+{"item_id": "9501e21dbefed356", "verdict": "not_shipped", "cid": null, "reason": "Tile card got lock features and reordering, not light brightness as state"}
+{"item_id": "0312643d79152a5a", "verdict": "partial", "cid": 3, "reason": "Adjusting device names on energy dashboard is one specific improvement of a vague ask"}
+{"item_id": "a21243a837c3de3f", "verdict": "not_shipped", "cid": null, "reason": "No cloud backup feature among candidates; only thanks notes for integrations"}
+{"item_id": "706c323951920cc3", "verdict": "not_shipped", "cid": null, "reason": "No Niu electric scooter integration appears among the listed candidates"}
+{"item_id": "7ab33fe2b6cddc6f", "verdict": "not_shipped", "cid": null, "reason": "No support for Homematic IP HmIP-BSM among candidates"}
+{"item_id": "e010c04393bcdcf7", "verdict": "not_shipped", "cid": null, "reason": "No sub-areas or area hierarchy; tags and filter panel are different features"}
+{"item_id": "9342b5d5bbb55125", "verdict": "not_shipped", "cid": null, "reason": "Only remote UI activation toggle; no Nabu Casa configuration backup"}
+{"item_id": "4ae6fd0ac5011777", "verdict": "not_shipped", "cid": null, "reason": "No configurable scan_interval restored for the speedtest integration in candidates"}
+{"item_id": "b03978920e0e9a29", "verdict": "not_shipped", "cid": null, "reason": "No Govee scene support; card visibility and dashboards are unrelated"}
+{"item_id": "02b81875e8ee2bf6", "verdict": "not_shipped", "cid": null, "reason": "No enhancement to developer tools statistics page appears among candidates"}
+{"item_id": "cf22efe6a0d657c6", "verdict": "not_shipped", "cid": null, "reason": "Tuya app-based setup adds no new Tuya component types"}
+{"item_id": "ae72aec59bd8b140", "verdict": "not_shipped", "cid": null, "reason": "Utility meter availability option does not add custom meter cycles"}
+{"item_id": "6c434371c742101e", "verdict": "partial", "cid": 5, "reason": "Description and due dates for to-do items is a smaller improvement to todo lists"}
+{"item_id": "7f63339ed39659c0", "verdict": "partial", "cid": 1, "reason": "SwitchBot Cloud adds Meter support; specific W3400010 model not clearly named"}
+{"item_id": "5339c3b59874d1ca", "verdict": "not_shipped", "cid": null, "reason": "No WebSSH2 add-on among dashboard and automation candidates"}
+{"item_id": "5f85008a02c95fc6", "verdict": "not_shipped", "cid": null, "reason": "No numeric fan speed or Fjaraskupan fan automation among candidates"}
+{"item_id": "cd37ffc6cefb5287", "verdict": "shipped", "cid": 1, "reason": "New filter panel delivers filtering of pages and entities as requested"}
+{"item_id": "ad37d84f289d0ba9", "verdict": "not_shipped", "cid": null, "reason": "Reolink PTZ patrol added, but no UniFi Protect G4 PTZ auto-tracking"}

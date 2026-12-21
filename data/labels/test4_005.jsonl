@@ -1,0 +1,60 @@
+{"item_id": "502ef33a95277b9b", "verdict": "not_shipped", "cid": null, "reason": "Send, SIEM and policy notes do not change KDF iteration settings."}
+{"item_id": "7814a35531d5926c", "verdict": "not_shipped", "cid": null, "reason": "SSH agent docs and autofill updates do not add new vault item types."}
+{"item_id": "48cbc2abad956c85", "verdict": "not_shipped", "cid": null, "reason": "Tray behavior and settings UI updates do not support desktop application autofill."}
+{"item_id": "9a2d326af1abf8b0", "verdict": "not_shipped", "cid": null, "reason": "Redesign beta and quick actions do not add a dark mode for the web vault."}
+{"item_id": "4ee06ebb7d2a492f", "verdict": "not_shipped", "cid": null, "reason": "Action bars and devices lists do not add an alphabetical jump list."}
+{"item_id": "04026374585d5dfd", "verdict": "not_shipped", "cid": null, "reason": "No candidates offered; nothing removes the numbers or branding mentioned."}
+{"item_id": "1e7134fc16b76e2c", "verdict": "not_shipped", "cid": null, "reason": "Fill assist and biometrics do not track most used logins for keyboard autofill."}
+{"item_id": "1035ea37613524b1", "verdict": "not_shipped", "cid": null, "reason": "Delinea import and Send changes do not allow importing into a chosen folder."}
+{"item_id": "a5f544da67672833", "verdict": "not_shipped", "cid": null, "reason": "Quick copy and Send UI changes do not hide the window on Windows startup."}
+{"item_id": "0e97833c2adc8d95", "verdict": "not_shipped", "cid": null, "reason": "Action bar and quick copy notes do not add pre-defined custom fields."}
+{"item_id": "55ef919cd7a1688d", "verdict": "not_shipped", "cid": null, "reason": "Helm and member email notes do not add phone number fields to items."}
+{"item_id": "dfd0860a60dbfe77", "verdict": "not_shipped", "cid": null, "reason": "Helm chart ingress change does not provide a smaller core for Raspberry Pi."}
+{"item_id": "fdb26a5e234ef6cc", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds a filter showing only personal, non-organization items."}
+{"item_id": "2e307f505bb37d16", "verdict": "not_shipped", "cid": null, "reason": "Delinea import does not add a small icon to quickly choose a login."}
+{"item_id": "98b640c103b64848", "verdict": "not_shipped", "cid": null, "reason": "Read Your Meter Pro integration does not support the Tuya SMT006 breaker."}
+{"item_id": "7033d8aa9f7f6964", "verdict": "not_shipped", "cid": null, "reason": "No candidates offered; nothing adds support for the Orvibo B25."}
+{"item_id": "5a9023f2f73559cb", "verdict": "not_shipped", "cid": null, "reason": "Streaming history and areas notes do not add a Prometheus history back-end."}
+{"item_id": "2425fab31b32a164", "verdict": "not_shipped", "cid": null, "reason": "Person device tracker attribute does not add a consider_away option."}
+{"item_id": "03306447e5163fe8", "verdict": "not_shipped", "cid": null, "reason": "Google integrations listed do not add a property name for Google Home."}
+{"item_id": "4ec27e9cb3ff53f8", "verdict": "not_shipped", "cid": null, "reason": "Energy unit and storage classes do not add fixed monthly charges to energy dashboard."}
+{"item_id": "0e9cd4a630086e7c", "verdict": "not_shipped", "cid": null, "reason": "BMW Connected Drive update has nothing to do with installing HAOS from USB."}
+{"item_id": "dbb30bdca828394d", "verdict": "not_shipped", "cid": null, "reason": "ONVIF switch entities do not add a PUT method to RESTful components."}
+{"item_id": "855db2ddf2cd4532", "verdict": "not_shipped", "cid": null, "reason": "Listed new integrations and virtual integrations do not include a diyHue integration."}
+{"item_id": "b60e792b83468981", "verdict": "not_shipped", "cid": null, "reason": "ESPHome Bluetooth pairing does not make native API timeout or keepalive configurable."}
+{"item_id": "543e029ffda9da3d", "verdict": "not_shipped", "cid": null, "reason": "Media browser additions do not let Home Assistant listen on multiple addresses."}
+{"item_id": "2beee799fc906610", "verdict": "partial", "cid": 1, "reason": "UniFi gains PoE power sensors for monitoring, but not PoE switching control of devices."}
+{"item_id": "26edc84a107469ff", "verdict": "not_shipped", "cid": null, "reason": "Light dialog improvements do not set power-on defaults for Osram Lightify bulbs."}
+{"item_id": "7bdd1212808d25b6", "verdict": "not_shipped", "cid": null, "reason": "Media browser additions do not allow wildcards in allowlist_external_urls."}
+{"item_id": "d9561fdfbf0490ec", "verdict": "not_shipped", "cid": null, "reason": "UniFi Protect text entity is not a general long string text field."}
+{"item_id": "25d0dd4f153c9db2", "verdict": "not_shipped", "cid": null, "reason": "Analytics and Matter SDK bumps do not update the Mosquitto add-on to 2.0."}
+{"item_id": "71f5442d3e9912b1", "verdict": "not_shipped", "cid": null, "reason": "Other thermostat and smart home integrations do not add Toon support."}
+{"item_id": "136dcf9cd65685a5", "verdict": "not_shipped", "cid": null, "reason": "Light dialogs and Hue scenes do not add support for the Yongnuo YN360."}
+{"item_id": "cbcfbb34e072d291", "verdict": "not_shipped", "cid": null, "reason": "Faster backups do not add log rotation or log backup."}
+{"item_id": "644e9f26eb83e418", "verdict": "not_shipped", "cid": null, "reason": "New date and time entities do not add scheduling or seasons to generic thermostat."}
+{"item_id": "55c6c2e100c25478", "verdict": "not_shipped", "cid": null, "reason": "New entity types like image and lawn mower are not a not_state state type."}
+{"item_id": "2a302cbce05212ad", "verdict": "partial", "cid": 1, "reason": "Samsung TV remote entity sends key presses, related to but not explicit HDMI source selection."}
+{"item_id": "2f45fee4415f3835", "verdict": "not_shipped", "cid": null, "reason": "Media browsing and Samsung remote do not send general RS232 commands to media players."}
+{"item_id": "b6918f68e9f36b07", "verdict": "not_shipped", "cid": null, "reason": "Integrations dashboard and update notes do not add searching by pages and rooms."}
+{"item_id": "0a162faccf7503ca", "verdict": "not_shipped", "cid": null, "reason": "Power utility integrations do not add the Digital Loggers Web Power Switch."}
+{"item_id": "93010c60a37385f6", "verdict": "not_shipped", "cid": null, "reason": "Shelly gas valve support does not add a Jitsi Meet hosting add-on."}
+{"item_id": "4f28613cf22065b9", "verdict": "not_shipped", "cid": null, "reason": "Faster backups and database scalability do not exclude the database from backups."}
+{"item_id": "2f3c8014144872a3", "verdict": "not_shipped", "cid": null, "reason": "Listed new sensors do not include a Nuki Opener ring sensor."}
+{"item_id": "256987dfe2da74fa", "verdict": "not_shipped", "cid": null, "reason": "New date and time entities do not add a time-based filter for sensors."}
+{"item_id": "3405f39e7c28cf0a", "verdict": "not_shipped", "cid": null, "reason": "Forum suggestions are not addressed by any product release note."}
+{"item_id": "50a96ee315440b6c", "verdict": "not_shipped", "cid": null, "reason": "Integrations dashboard and update notes do not add Microsoft Teams status."}
+{"item_id": "9bf989ff42156242", "verdict": "not_shipped", "cid": null, "reason": "No candidates offered; nothing hides empty Coinbase wallets."}
+{"item_id": "9fe2f878ab648c50", "verdict": "not_shipped", "cid": null, "reason": "Automation editor features do not add geoblocking for the Home Assistant instance."}
+{"item_id": "a33f1403228b2703", "verdict": "not_shipped", "cid": null, "reason": "Shopping list sorting and tile features do not add attributes and sorting to entities card."}
+{"item_id": "5b7e4fdcc7eb6997", "verdict": "not_shipped", "cid": null, "reason": "No candidates offered; nothing describes a smarter recorder."}
+{"item_id": "3cb29aa298749941", "verdict": "not_shipped", "cid": null, "reason": "New buttons in other integrations do not add an AdGuard DNS rewrite pause button."}
+{"item_id": "27c20a52c6651319", "verdict": "not_shipped", "cid": null, "reason": "Card and script UI updates do not list installed custom cards in the UI."}
+{"item_id": "e3a47f33e0dc840e", "verdict": "not_shipped", "cid": null, "reason": "Calendar and dashboard updates do not allow viewing logs across month boundaries."}
+{"item_id": "a719f855f540508d", "verdict": "not_shipped", "cid": null, "reason": "Event, image and lock entity notes do not expose entity_category in state objects."}
+{"item_id": "df17096c3cbe7868", "verdict": "not_shipped", "cid": null, "reason": "Listed integration updates do not include a Lyft integration."}
+{"item_id": "8e211608ea7b5b1d", "verdict": "not_shipped", "cid": null, "reason": "UniFi WLAN controls do not add clap detection to turn on lights."}
+{"item_id": "8f63f4fb3d0445d5", "verdict": "not_shipped", "cid": null, "reason": "Template type checks and dashboard changes do not add scrollbars to the template editor."}
+{"item_id": "01965c15b4dc0c10", "verdict": "not_shipped", "cid": null, "reason": "Listed device and integration updates do not improve the shutter device class."}
+{"item_id": "67cb9a337da96a4c", "verdict": "not_shipped", "cid": null, "reason": "UI setup changes for integrations do not keep options documented on the website."}
+{"item_id": "9701ad81b23d61a3", "verdict": "not_shipped", "cid": null, "reason": "Sorting input select options does not let users filter and sort entity IDs."}
+{"item_id": "dd1f91c3da6cb736", "verdict": "not_shipped", "cid": null, "reason": "System Bridge and HomeKit Bridge updates do not support IP infrared bridges."}

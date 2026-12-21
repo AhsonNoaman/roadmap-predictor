@@ -1,0 +1,58 @@
+{"item_id": "6b461965970d3100", "verdict": "not_shipped", "cid": null, "reason": "Only new calendar integrations; no sub-tasks for to-do lists among candidates"}
+{"item_id": "e1735c86f4755ba7", "verdict": "not_shipped", "cid": null, "reason": "No off-grid energy dashboard mode; device names and CSV export are different"}
+{"item_id": "073853de01bd3784", "verdict": "not_shipped", "cid": null, "reason": "Renaming devices and CSV export do not allow reconfiguring the energy dashboard"}
+{"item_id": "11324fd9cb955c9e", "verdict": "not_shipped", "cid": null, "reason": "No day name display on energy dashboard among the candidates"}
+{"item_id": "d8d06e8f002a7ba8", "verdict": "not_shipped", "cid": null, "reason": "No mAh unit support on energy dashboard among the candidates"}
+{"item_id": "107b6c27b17fc03b", "verdict": "not_shipped", "cid": null, "reason": "Card visibility control shown, but no OR and AND conditions for conditional card"}
+{"item_id": "3deb41f2b0d824bb", "verdict": "not_shipped", "cid": null, "reason": "Collapsible blueprint sections and generic filter panel do not add a blueprint filter"}
+{"item_id": "262da0970e472abf", "verdict": "not_shipped", "cid": null, "reason": "Login token expiration and profile page changes do not add password manager support"}
+{"item_id": "74d3a6f6916119e5", "verdict": "not_shipped", "cid": null, "reason": "No way to dismiss persistent notifications via automation among candidates"}
+{"item_id": "da7ad0a2f576f44d", "verdict": "not_shipped", "cid": null, "reason": "No search field for companion app favorites among dashboard candidates"}
+{"item_id": "c672ca14aa4963c4", "verdict": "not_shipped", "cid": null, "reason": "Ollama and Voice & Assist lines do not add an animated idle screen for ESP32-S3-BOX"}
+{"item_id": "4b20009cb74c8c0e", "verdict": "not_shipped", "cid": null, "reason": "New weather integrations do not provide weather based on device location"}
+{"item_id": "3ed73b097cbe4db6", "verdict": "not_shipped", "cid": null, "reason": "Beaufort wind unit option does not add general unit prefix handling"}
+{"item_id": "2634d7025bc0bbc0", "verdict": "not_shipped", "cid": null, "reason": "Glances disk I/O sensors do not reduce disk writes by HAOS"}
+{"item_id": "0ddb95af02bdaf04", "verdict": "not_shipped", "cid": null, "reason": "Battery sensors added to integrations, but no battery type device property"}
+{"item_id": "df52872132307b57", "verdict": "not_shipped", "cid": null, "reason": "No WLED integration change to behave like LedFx among candidates"}
+{"item_id": "a9c438e4aa567f9d", "verdict": "not_shipped", "cid": null, "reason": "ZHA firmware updates and graph improvements do not add coordinator network discovery"}
+{"item_id": "f51150fa64876e31", "verdict": "not_shipped", "cid": null, "reason": "Assist improvements listed, but no trigger or state when Assist starts listening"}
+{"item_id": "4dedd85682361d20", "verdict": "not_shipped", "cid": null, "reason": "No Tibber sensor for time until price level change appears among candidates"}
+{"item_id": "b3bea487492418e5", "verdict": "not_shipped", "cid": null, "reason": "Climate toggle service added; target temperature action still not accepting helpers"}
+{"item_id": "030bfc5730991cc1", "verdict": "not_shipped", "cid": null, "reason": "Generic automation editor improvements; no explicit delete automation in editor"}
+{"item_id": "045b8e0b74fff30b", "verdict": "not_shipped", "cid": null, "reason": "No option to show 24-hour time format appears among the candidates"}
+{"item_id": "bc45d79fce5fe35b", "verdict": "not_shipped", "cid": null, "reason": "LLM support added but no multiselect feature for quicker editing"}
+{"item_id": "f28ef683a12d2d12", "verdict": "not_shipped", "cid": null, "reason": "No time format option in automations among candidates"}
+{"item_id": "cda143d494523f69", "verdict": "not_shipped", "cid": null, "reason": "Sections view features added, but no New section in components list"}
+{"item_id": "30a88ef7d0555cef", "verdict": "partial", "cid": 1, "reason": "Dashboard background setting delivers GUI background image, not per-sensor background"}
+{"item_id": "4ae245db56832494", "verdict": "not_shipped", "cid": null, "reason": "ZHA improvements do not make new bulbs blink on successful pairing"}
+{"item_id": "0a1c46958f1d4451", "verdict": "not_shipped", "cid": null, "reason": "No DHCP-based alert for new devices on the LAN among candidates"}
+{"item_id": "9ce176b02f75f398", "verdict": "not_shipped", "cid": null, "reason": "Mealie shopping list viewing does not enhance the built-in shopping list"}
+{"item_id": "3e2e09f81bbd294a", "verdict": "not_shipped", "cid": null, "reason": "No NOT condition added; candidates only touch templates and helpers"}
+{"item_id": "03c25a5a3012fa88", "verdict": "not_shipped", "cid": null, "reason": "Opower adds SMUD and Mercury NZ, not National Grid US"}
+{"item_id": "63fd8c731a6244d2", "verdict": "not_shipped", "cid": null, "reason": "Habitica to-do migration does not deliver a to-do list feature itself"}
+{"item_id": "7e2069974b9a2203", "verdict": "not_shipped", "cid": null, "reason": "Airzone water heater support is not an Aquanta water heater controller integration"}
+{"item_id": "78d8818e493a475f", "verdict": "not_shipped", "cid": null, "reason": "Tile card got lock features and reordering, not light brightness as state"}
+{"item_id": "443f4050e47abe45", "verdict": "not_shipped", "cid": null, "reason": "Opower adds SMUD and Mercury NZ, not PSE&G support"}
+{"item_id": "83b8264fb14706f9", "verdict": "not_shipped", "cid": null, "reason": "No WeatherProHD or RainToday integration among new integrations listed"}
+{"item_id": "b482c25c46720f7c", "verdict": "not_shipped", "cid": null, "reason": "Untracked energy tracking added, but no solar self-sufficiency gauge"}
+{"item_id": "3cbadd3cf19bf99a", "verdict": "not_shipped", "cid": null, "reason": "Generic filter panel and collapsible sections do not add a blueprint filter"}
+{"item_id": "c8c09c0f039f237d", "verdict": "not_shipped", "cid": null, "reason": "No support for Homematic IP HmIP-BSM device appears among the candidates"}
+{"item_id": "f0ab55cd3c0a9253", "verdict": "not_shipped", "cid": null, "reason": "No sub-areas or nested area hierarchy feature appears among the candidates"}
+{"item_id": "df1d240ad1bd602d", "verdict": "not_shipped", "cid": null, "reason": "No Govee scene support or scene feature appears among the candidates"}
+{"item_id": "f545fc0959a51b03", "verdict": "not_shipped", "cid": null, "reason": "No Nabu Casa configuration backup feature appears among the candidates"}
+{"item_id": "e318733aca552e9f", "verdict": "not_shipped", "cid": null, "reason": "No scan_interval option restored for speedtest integration in candidates"}
+{"item_id": "0fce1fcd09a31887", "verdict": "not_shipped", "cid": null, "reason": "Developer tools gets copy-as-JSON button, not a statistics tool enhancement"}
+{"item_id": "7424ee9436498b87", "verdict": "not_shipped", "cid": null, "reason": "Xiaomi air purifier support added, but no Airmega air purifier integration"}
+{"item_id": "9ec6623563b59b95", "verdict": "partial", "cid": 1, "reason": "Home zone radius change delivers one zone setting from a broader request"}
+{"item_id": "e2b87861cfae84b0", "verdict": "not_shipped", "cid": null, "reason": "No UV index or other new sensor device class among candidates"}
+{"item_id": "5f735d793da9c562", "verdict": "not_shipped", "cid": null, "reason": "No schedule helper or schedule automation improvements among candidates"}
+{"item_id": "e8caab097631527a", "verdict": "not_shipped", "cid": null, "reason": "Template entities from UI do not add command line template support"}
+{"item_id": "bea6a59bb1472677", "verdict": "partial", "cid": 1, "reason": "UniFi Protect animal detection added, but no crossing line detection support"}
+{"item_id": "bc60cbc27e1ce8ee", "verdict": "not_shipped", "cid": null, "reason": "Picture elements visual editor does not make script.turn_on usable in visual editor"}
+{"item_id": "a389c5cf4d8239cb", "verdict": "partial", "cid": 1, "reason": "Generic Matter updates and Matter 1.3 support partly cover vague Matter improvements ask"}
+{"item_id": "434adfd7d3a6d3d6", "verdict": "not_shipped", "cid": null, "reason": "No support for Atomberg fans appears among the listed candidates"}
+{"item_id": "733b832417fe298c", "verdict": "not_shipped", "cid": null, "reason": "Card visibility and resizing do not add an expander card"}
+{"item_id": "776957b7201d3ac0", "verdict": "not_shipped", "cid": null, "reason": "Card visibility control shown, but no OR and AND conditions for conditional card"}
+{"item_id": "84450f8c513b5062", "verdict": "not_shipped", "cid": null, "reason": "No copy and paste feature for the automation editor among candidates"}
+{"item_id": "3e78b6501fb359ae", "verdict": "not_shipped", "cid": null, "reason": "No Judo water treatment integration appears among the listed candidates"}
+{"item_id": "8963fae5d2180fc3", "verdict": "not_shipped", "cid": null, "reason": "OTP and login token changes do not add password manager support at sign-in"}

@@ -1,0 +1,60 @@
+{"item_id": "96e2815c75f1cb74", "verdict": "not_shipped", "cid": null, "reason": "No candidate enables access to hidden dotfiles or dot-folders in the vault."}
+{"item_id": "b312daabb6512f78", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds an Open Folder command or open-folder-as-vault option."}
+{"item_id": "f336105542659538", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds a hotkey or command for pinning notes or panes."}
+{"item_id": "7aebd0cd06c5c67e", "verdict": "not_shipped", "cid": null, "reason": "Keyboard navigation and context-menu delete exist, but no keyboard shortcut for deleting files."}
+{"item_id": "c9e94b923ae172a9", "verdict": "not_shipped", "cid": null, "reason": "Publish updates cover collaborators and themes; nothing adds paywalled content."}
+{"item_id": "c188664e06c4a278", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds flattening preview into edit mode as a snapshot."}
+{"item_id": "0ceba5c1ca5cea9c", "verdict": "not_shipped", "cid": null, "reason": "No candidate shows image previews instead of link text while editing."}
+{"item_id": "ffaa06fdce0ba417", "verdict": "not_shipped", "cid": null, "reason": "Daily note sync handling improved, but no permanent place for daily notes."}
+{"item_id": "444bba93daa3a916", "verdict": "not_shipped", "cid": null, "reason": "Plugin search matches authors, but no sorting or filtering of installed plugins."}
+{"item_id": "a2e2ff4717cb2693", "verdict": "partial", "cid": 6, "reason": "Sharing Sync vaults with others is a step toward teams, not live collaborative editing."}
+{"item_id": "16be6f5f18174b8a", "verdict": "shipped", "cid": 4, "reason": "Right-clicking links now offers an option to open the link, matching the context command."}
+{"item_id": "1365a122c685acbc", "verdict": "not_shipped", "cid": null, "reason": "No candidate handles or strips forbidden characters in note names."}
+{"item_id": "3648f2bdbb5bf36b", "verdict": "shipped", "cid": 3, "reason": "Sharing text, links and attachments directly to Obsidian delivers the iOS share sheet extension."}
+{"item_id": "fdda385f2412f0ae", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds a new local graph view option like TheBrain plex."}
+{"item_id": "414fe115e106cf64", "verdict": "not_shipped", "cid": null, "reason": "No candidate makes the file explorer remember its expanded or collapsed state."}
+{"item_id": "aaa7dc38417483c9", "verdict": "not_shipped", "cid": null, "reason": "No candidate lets clicking a tag filter query results in preview mode."}
+{"item_id": "86c95874c05cb0f7", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds a favorites list for themes, commands or searches."}
+{"item_id": "a115801522499cb2", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds selecting just a sentence or paragraph."}
+{"item_id": "ae8171feefa12d67", "verdict": "not_shipped", "cid": null, "reason": "Live Preview becomes default, but no toggles for partial Live Preview."}
+{"item_id": "dbb250d4bcd6f0fd", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds table rendering or editing in Live Preview."}
+{"item_id": "3ae8b52f53353882", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds Dataview support in Live Preview."}
+{"item_id": "54b7d0a4710555d8", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds link hover tooltips in Live Preview."}
+{"item_id": "c824d13e9ae22f4b", "verdict": "not_shipped", "cid": null, "reason": "No candidate supports math or code blocks inside quotes in Live Preview."}
+{"item_id": "72c30fcf4b624b1d", "verdict": "not_shipped", "cid": null, "reason": "Editor engine updates mentioned, but nothing adopts the Monaco editor."}
+{"item_id": "527c5cd7103cacd9", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds an option to hide frontmatter in Live Preview."}
+{"item_id": "40057b7b9faaa27e", "verdict": "not_shipped", "cid": null, "reason": "No candidate renders HTML underline tags in Live Preview."}
+{"item_id": "92235cbda38ac53d", "verdict": "not_shipped", "cid": null, "reason": "Plugin infrastructure changes only; no built-in calendar plugin delivered."}
+{"item_id": "06e463093af9ffbd", "verdict": "not_shipped", "cid": null, "reason": "Plugin updates are performance and API changes; no paid plugin support."}
+{"item_id": "1e4d25714b82a23d", "verdict": "not_shipped", "cid": null, "reason": "Renaming block IDs is unrelated to attributes on fenced code blocks."}
+{"item_id": "d16805c685a5e56c", "verdict": "shipped", "cid": 8, "reason": "Release notes now automatically show after updates, improving update information."}
+{"item_id": "7500eee9c5887253", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds external search or linking to files outside the vault."}
+{"item_id": "0f0f33182e018150", "verdict": "not_shipped", "cid": null, "reason": "Tabs and windows added, but nothing delivers simultaneous multi-note editing."}
+{"item_id": "6de10843060417d2", "verdict": "not_shipped", "cid": null, "reason": "No candidate delivers an Anki plugin or integration."}
+{"item_id": "1f094c269cf032d2", "verdict": "not_shipped", "cid": null, "reason": "Panes can be dragged across windows, but not notes dragged in to create links."}
+{"item_id": "0a7c744860e9dc4b", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds mermaid diagrams or other content to the outline pane."}
+{"item_id": "6303779cab0f06d9", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds highlight-related features like pipelinks or highlight lists."}
+{"item_id": "6e04d3c7ab8de383", "verdict": "not_shipped", "cid": null, "reason": "No candidate allows editing note content directly within hover preview popups."}
+{"item_id": "4ae7a689665849ff", "verdict": "partial", "cid": 1, "reason": "Adds an option to existing Export to PDF; an enhancement, not new export capability."}
+{"item_id": "321731074dc9f47b", "verdict": "partial", "cid": 4, "reason": "Keyboard navigation added to file explorer and search, not settings as first asked."}
+{"item_id": "7b6f691032808906", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds vim key-binding configuration in settings."}
+{"item_id": "53ae86ef81879973", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds or extends the URL scheme."}
+{"item_id": "2feaaff6f790203d", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds vault templates or other template features."}
+{"item_id": "a46b3e6ee0132d25", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds new attachment folder options or per-note attachment folders."}
+{"item_id": "8ebe594d0ca5f51b", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds Dutch interface language support or other language additions."}
+{"item_id": "d3978d6c0db4f4b4", "verdict": "not_shipped", "cid": null, "reason": "Quick switcher tweaks only; no alias support added."}
+{"item_id": "e67203e03a125aa0", "verdict": "not_shipped", "cid": null, "reason": "No candidate changes how internal links depend on note names."}
+{"item_id": "ef472f7faec17bf8", "verdict": "not_shipped", "cid": null, "reason": "No candidate shows spellcheck status in the status bar."}
+{"item_id": "ddec4daba692c1f1", "verdict": "partial", "cid": 1, "reason": "Unlinked mentions skip ignored files, a small improvement rather than broadly better mentions."}
+{"item_id": "c4ad16fe0ac6209f", "verdict": "partial", "cid": 1, "reason": "Fold more and fold less commands relate to folding but not folding a selection."}
+{"item_id": "f6ed0e513f0d5b4a", "verdict": "partial", "cid": 8, "reason": "Right-click on links opens in new window, matching link context menu, not Open in Obsidian."}
+{"item_id": "67ce6dbc51af40d0", "verdict": "partial", "cid": 1, "reason": "Right-click files or links to open in new window, partially covering pane-related right-click options."}
+{"item_id": "e626392293780c23", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds CSS snippets to Obsidian Publish."}
+{"item_id": "cc7f8e6effa4913f", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds importing folders or modules into a vault."}
+{"item_id": "11ceb8eadec91c9d", "verdict": "not_shipped", "cid": null, "reason": "No candidate publishes the Android app as FOSS."}
+{"item_id": "b2247cd763ac7719", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds a loading indicator for slow connections."}
+{"item_id": "27e9d229ec4b2ad2", "verdict": "partial", "cid": 2, "reason": "PDF export can now include the note name, matching another title, not embedded PDFs."}
+{"item_id": "48e83fd502489c38", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds a hotkey for inline code or code blocks."}
+{"item_id": "e793ec9f549a61dc", "verdict": "not_shipped", "cid": null, "reason": "No candidate renames or changes the swap line hotkeys."}
+{"item_id": "27e1f00a53022510", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds mixed right-to-left and left-to-right text support."}
+{"item_id": "3ad5385f3c95d240", "verdict": "not_shipped", "cid": null, "reason": "Only generic includes-all-fixes lines; no specific requested feature or bug fix."}

@@ -1,0 +1,47 @@
+{"item_id": "b860e192478cc202", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds an option to show the item list without folders."}
+{"item_id": "f5c89df239db1621", "verdict": "not_shipped", "cid": null, "reason": "No candidate lets users disable the Toggle Visibility control."}
+{"item_id": "27e75953e3716fcc", "verdict": "shipped", "cid": 2, "reason": "Custom Vault Timeout lets users set hours and minutes, adding more timeout options."}
+{"item_id": "e581f5e86a522052", "verdict": "not_shipped", "cid": null, "reason": "Only FIDO2 WebAuthn on mobile listed; nothing about search functionality."}
+{"item_id": "43aa1420624cfb89", "verdict": "shipped", "cid": 1, "reason": "Browser extension now automatically prompts for biometric unlock when opened."}
+{"item_id": "fd75d51110ac4c67", "verdict": "not_shipped", "cid": null, "reason": "No candidate offers an RSS feed for Bitwarden service status."}
+{"item_id": "b50c49a90a670fe7", "verdict": "not_shipped", "cid": null, "reason": "No candidates at all; nothing shows TOTP expiry countdown in overview."}
+{"item_id": "0030f6dce0924f5b", "verdict": "not_shipped", "cid": null, "reason": "No candidate brings the Weak Passwords Report to mobile or extension."}
+{"item_id": "92b5cd5a64218e94", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds remembering the master password in the browser extension."}
+{"item_id": "d7edde71374b91b8", "verdict": "not_shipped", "cid": null, "reason": "No fix for empty personal export when all items shared to organization."}
+{"item_id": "7f1f4a842bdcec92", "verdict": "not_shipped", "cid": null, "reason": "No candidate exports or forwards organization event logs."}
+{"item_id": "fcac9143b69af269", "verdict": "not_shipped", "cid": null, "reason": "Linked custom fields map elements but do not add XPath selectors."}
+{"item_id": "9fa36eb1d92cb25a", "verdict": "not_shipped", "cid": null, "reason": "No custom field type that is excluded from autofill appears."}
+{"item_id": "4b4961ff0bc4e8c1", "verdict": "not_shipped", "cid": null, "reason": "Dark mode and policy relocation do not reduce web vault JS size."}
+{"item_id": "f786c30800eca1b2", "verdict": "not_shipped", "cid": null, "reason": "Seat auto-scaling unrelated to renaming the Social Security Number field."}
+{"item_id": "69663d01cb1c4a34", "verdict": "not_shipped", "cid": null, "reason": "No change to update-password prompt handling multiple logins for a site."}
+{"item_id": "1580a18190c8abd8", "verdict": "not_shipped", "cid": null, "reason": "No option to disable master password hints on self-hosted servers."}
+{"item_id": "f7cac9e7ef5253c3", "verdict": "not_shipped", "cid": null, "reason": "No candidate repositions the unlock button for larger screens."}
+{"item_id": "bfa4bc994ab19090", "verdict": "not_shipped", "cid": null, "reason": "No candidates; Firefox addon site info display issue not addressed."}
+{"item_id": "9b8aedbeafa5d4fa", "verdict": "not_shipped", "cid": null, "reason": "No candidates; nothing about hosting JavaScript on the correct domain."}
+{"item_id": "67a1c09fd671a327", "verdict": "not_shipped", "cid": null, "reason": "No universal login password or NemID support among candidates."}
+{"item_id": "081633e5945709f4", "verdict": "not_shipped", "cid": null, "reason": "No way to see user counts on self-hosted installations is listed."}
+{"item_id": "e354e608c1c7b75f", "verdict": "not_shipped", "cid": null, "reason": "No candidates; nothing about reducing memory usage within this release window."}
+{"item_id": "0d33031e3e705a87", "verdict": "partial", "cid": 1, "reason": "FIDO2 WebAuthn two-step login on iOS is related but YubiKey 5Ci not named."}
+{"item_id": "7948e55318f5a768", "verdict": "not_shipped", "cid": null, "reason": "Linked custom fields are a workaround, not a fix for hidden field filling."}
+{"item_id": "3cc05fbf9aa695d9", "verdict": "not_shipped", "cid": null, "reason": "Passphrase options add capitalize and numbers, not random word separators."}
+{"item_id": "5a48596595ed7ab3", "verdict": "not_shipped", "cid": null, "reason": "No candidates; nothing rearranges icons in the search panel."}
+{"item_id": "0dda7d222f56e9c9", "verdict": "not_shipped", "cid": null, "reason": "No candidate prevents save race conditions or data loss."}
+{"item_id": "cb9f89ee4f9c1e48", "verdict": "not_shipped", "cid": null, "reason": "hCaptcha validation does not protect groups or items with a second password."}
+{"item_id": "217922dbebe9085d", "verdict": "not_shipped", "cid": null, "reason": "No candidate shows Bitwarden Send access details within this release window."}
+{"item_id": "d9402eb754925df0", "verdict": "not_shipped", "cid": null, "reason": "No candidate shows folder path in search result items."}
+{"item_id": "74d05eec82ab3919", "verdict": "not_shipped", "cid": null, "reason": "FIDO2 on mobile unrelated to Vivaldi Android URL detection issue."}
+{"item_id": "28affe42cd3ab57e", "verdict": "not_shipped", "cid": null, "reason": "No candidates; invitation email expiry wording not addressed."}
+{"item_id": "e41ccbb8883c9837", "verdict": "not_shipped", "cid": null, "reason": "No collapsible Types and Folders sections among candidates."}
+{"item_id": "c191ad434baaf66b", "verdict": "not_shipped", "cid": null, "reason": "No push approval for new browser or terminal logins appears."}
+{"item_id": "c19dc61a189b31c8", "verdict": "not_shipped", "cid": null, "reason": "No HaveIBeenPwned checking extended to clients among candidates."}
+{"item_id": "4cb2854b38229a7e", "verdict": "not_shipped", "cid": null, "reason": "Unlock-on-autofill does not set a maximum period between password unlocks."}
+{"item_id": "518f773ae4e42325", "verdict": "not_shipped", "cid": null, "reason": "Collection permissions do not sync collections between Bitwarden servers."}
+{"item_id": "481871641a57e346", "verdict": "not_shipped", "cid": null, "reason": "No candidates; subdomain-specific login filtering not addressed within this release window."}
+{"item_id": "aa354a011abc6e28", "verdict": "not_shipped", "cid": null, "reason": "No configurable email From name for on-premise installs listed."}
+{"item_id": "c741cd07058770e8", "verdict": "not_shipped", "cid": null, "reason": "No fix for extension search autocomplete blocking results view."}
+{"item_id": "894d99591a7111ee", "verdict": "not_shipped", "cid": null, "reason": "Passphrase capitalize and number options are not prefix or suffix support."}
+{"item_id": "294f6905d8c5fd4b", "verdict": "partial", "cid": 4, "reason": "Shortcut on locked vault prompts unlock, matching a secondary title, not opening web vault."}
+{"item_id": "7d17a70598fae30c", "verdict": "not_shipped", "cid": null, "reason": "No HTTPS redirect or conversion improvements among candidates."}
+{"item_id": "3f29b0bafe3834be", "verdict": "not_shipped", "cid": null, "reason": "No generator option forbidding repeated characters appears within this release window."}
+{"item_id": "06c6c1686a178b00", "verdict": "not_shipped", "cid": null, "reason": "No change honoring or ignoring autocomplete attributes is listed."}
+{"item_id": "008f77f0440f9418", "verdict": "partial", "cid": 3, "reason": "Custom vault timeout relates to delay-before-locking title; no location-based locking."}

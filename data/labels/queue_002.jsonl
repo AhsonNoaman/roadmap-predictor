@@ -1,0 +1,45 @@
+{"item_id": "594fefc1ec62e229", "verdict": "not_shipped", "cid": null, "reason": "No free self-hosted organization offering; only Secrets Manager self-hosting for Enterprise."}
+{"item_id": "fd1641572dfd94af", "verdict": "not_shipped", "cid": null, "reason": "No recently used logins view or sorting among candidates."}
+{"item_id": "5bfa1bc72ebf857f", "verdict": "not_shipped", "cid": null, "reason": "No password editing from the Chrome extension tab among candidates."}
+{"item_id": "1abeebf1b381c23a", "verdict": "not_shipped", "cid": null, "reason": "No arbitrary sharing capability; candidates cover imports, auto-fill and organization features."}
+{"item_id": "021ff9062739beaf", "verdict": "partial", "cid": 6, "reason": "No OnlyKey integration, but SimpleLogin integration from another title shipped for self-hosted."}
+{"item_id": "19d9de4558676276", "verdict": "not_shipped", "cid": null, "reason": "No secure note improvements; candidates cover EU Cloud, CLI, imports and passkeys."}
+{"item_id": "51338b4a23d7fe75", "verdict": "partial", "cid": 1, "reason": "Context menu auto-fill for cards and identities shipped, but no Safari right-click menu."}
+{"item_id": "d3eb243d24cc45f3", "verdict": "not_shipped", "cid": null, "reason": "No in-app master password change; only device login, SSO and CLI generator listed."}
+{"item_id": "2435e9038f499a51", "verdict": "not_shipped", "cid": null, "reason": "Policy rename only; reset password generator compliance with requirements not mentioned."}
+{"item_id": "9e7ea5b036c8f227", "verdict": "not_shipped", "cid": null, "reason": "No candidates listed; no Oracle database backend support shown."}
+{"item_id": "903046cbdf34f968", "verdict": "not_shipped", "cid": null, "reason": "Only CLI generator flags; no Firefox sidebar PIN field focus."}
+{"item_id": "15562ee27ff2f358", "verdict": "not_shipped", "cid": null, "reason": "Event log changes do not retain info for users removed from organizations."}
+{"item_id": "ad088811382c9862", "verdict": "not_shipped", "cid": null, "reason": "No linked personal vaults for corporate users among candidates."}
+{"item_id": "c9494b01d4f98e91", "verdict": "not_shipped", "cid": null, "reason": "No candidates listed; no hidden SSN or passport identity fields shown."}
+{"item_id": "5a1368fd612979ab", "verdict": "not_shipped", "cid": null, "reason": "No candidates listed; no highlighting of fields to be filled shown."}
+{"item_id": "c321b15e82d1cd54", "verdict": "not_shipped", "cid": null, "reason": "No in-app notification for emergency access requests among candidates."}
+{"item_id": "10f9fc5b7b20efbb", "verdict": "not_shipped", "cid": null, "reason": "No local USB-stick Bitwarden with hardware 2FA; only new importers."}
+{"item_id": "9eb2a73833bc961d", "verdict": "not_shipped", "cid": null, "reason": "No candidates listed; no sync conflict detection shown."}
+{"item_id": "8ed167ec99d1f241", "verdict": "not_shipped", "cid": null, "reason": "Mobile settings reorganized, but no collapsible regions in the mobile vault."}
+{"item_id": "b9ef4044a5d74831", "verdict": "not_shipped", "cid": null, "reason": "No Google login autofill improvements; candidates cover Secrets Manager and alias providers."}
+{"item_id": "aab2e6f823d0b5df", "verdict": "not_shipped", "cid": null, "reason": "No candidates listed; no video selection for iOS Send shown."}
+{"item_id": "f156cd1d7eb7bff0", "verdict": "not_shipped", "cid": null, "reason": "Context menu auto-fill for cards is not a loyalty card item type."}
+{"item_id": "2a41f99d6bf60bdb", "verdict": "not_shipped", "cid": null, "reason": "CLI event logs change does not hide the logged-in-as banner."}
+{"item_id": "263bdb83098bedc1", "verdict": "not_shipped", "cid": null, "reason": "No candidates listed; no Safari icon redesign shown."}
+{"item_id": "06247707fd69b5db", "verdict": "not_shipped", "cid": null, "reason": "Folder creation and import changes do not show folder on item details."}
+{"item_id": "872e7e39b6fe9530", "verdict": "not_shipped", "cid": null, "reason": "No candidates listed; no extra color choices shown."}
+{"item_id": "cd54c6c10a0b376d", "verdict": "not_shipped", "cid": null, "reason": "No candidates listed; no download option for attachments shown."}
+{"item_id": "81d27e8b21e0794f", "verdict": "not_shipped", "cid": null, "reason": "No candidates listed; no cPanel or Softaculous installation shown."}
+{"item_id": "4e51ff266d027956", "verdict": "not_shipped", "cid": null, "reason": "Vague practice question; Manager role deprecation and collection changes do not address it."}
+{"item_id": "d9aa46fc6bf159d8", "verdict": "not_shipped", "cid": null, "reason": "Manager role deprecated; nothing lets managers view group members."}
+{"item_id": "2e50bff961edaf92", "verdict": "not_shipped", "cid": null, "reason": "No default organization setting for multi-organization members among candidates."}
+{"item_id": "af211427a4c5b976", "verdict": "not_shipped", "cid": null, "reason": "No user-provided secret key feature; TOTP capture and Secrets Manager items differ."}
+{"item_id": "ae30b3dae1846bcc", "verdict": "not_shipped", "cid": null, "reason": "No new themes; candidates cover account switching, hardware acceleration and collections."}
+{"item_id": "e67638a69b1970fd", "verdict": "not_shipped", "cid": null, "reason": "Self-hosted gets Helm chart and passkeys, but no IPv6 support."}
+{"item_id": "8efbbe3fab5ff7e8", "verdict": "not_shipped", "cid": null, "reason": "Password history does not gain the user responsible for changes."}
+{"item_id": "e6b484ec2346a82b", "verdict": "not_shipped", "cid": null, "reason": "No BiometricPrompt API adoption; Public API changes are unrelated."}
+{"item_id": "872f37009df2510a", "verdict": "partial", "cid": 1, "reason": "Identity auto-fill via context menu shipped (another title), not TLD association."}
+{"item_id": "fd6782a16a7c6491", "verdict": "not_shipped", "cid": null, "reason": "No option to list or sort items by newest among candidates."}
+{"item_id": "fb1fb4af6090a2fb", "verdict": "not_shipped", "cid": null, "reason": "Nothing makes logging out harder; passkey login and account switching are different."}
+{"item_id": "46b553cfb3fe800e", "verdict": "not_shipped", "cid": null, "reason": "No support for streaming devices; passkey login and account switching are different."}
+{"item_id": "01cfda4c58fecfea", "verdict": "not_shipped", "cid": null, "reason": "No character count improvements; candidates cover mobile settings, API and integrations."}
+{"item_id": "4c973c495ad1ea40", "verdict": "not_shipped", "cid": null, "reason": "No syncing while the desktop vault is locked among candidates."}
+{"item_id": "37ba6f5308c6f495", "verdict": "not_shipped", "cid": null, "reason": "No change to the save login notification bar's intrusiveness."}
+{"item_id": "a4585739d91ece81", "verdict": "partial", "cid": 1, "reason": "Context menu auto-fill for cards and identities shipped, but no Safari right-click menu."}
+{"item_id": "a4ab8a34bace8d51", "verdict": "not_shipped", "cid": null, "reason": "No new vault timeout options; candidates cover web app redesign and organization features."}

@@ -1,0 +1,71 @@
+{
+  "tune_end": "2023-01-01",
+  "match_sim": {
+    "auc_archived_vs_open": 0.5608270608270608,
+    "grid": [
+      {
+        "match_sim": 0.25,
+        "recall_archived": 0.8996458087367178,
+        "false_positive_open": 0.8762095428762096,
+        "youden_j": 0.023436265860508287
+      },
+      {
+        "match_sim": 0.3,
+        "recall_archived": 0.7910271546635183,
+        "false_positive_open": 0.7370704037370704,
+        "youden_j": 0.053956750926447805
+      },
+      {
+        "match_sim": 0.35,
+        "recall_archived": 0.6688311688311688,
+        "false_positive_open": 0.5852519185852519,
+        "youden_j": 0.08357925024591684
+      },
+      {
+        "match_sim": 0.4,
+        "recall_archived": 0.5283353010625738,
+        "false_positive_open": 0.44210877544210875,
+        "youden_j": 0.08622652562046501
+      },
+      {
+        "match_sim": 0.45,
+        "recall_archived": 0.39138134592680046,
+        "false_positive_open": 0.30563897230563897,
+        "youden_j": 0.0857423736211615
+      },
+      {
+        "match_sim": 0.5,
+        "recall_archived": 0.2886658795749705,
+        "false_positive_open": 0.2062062062062062,
+        "youden_j": 0.08245967336876428
+      }
+    ],
+    "chosen": 0.45,
+    "n_topics": 4691,
+    "n_archived": 1694
+  },
+  "cluster_sim": {
+    "grid": [
+      {
+        "cluster_sim": 0.35,
+        "mean_auc_tuning": 0.7399833701646746,
+        "mean_theme_size": 6.059143067084353,
+        "theme_rows": 13102
+      },
+      {
+        "cluster_sim": 0.45,
+        "mean_auc_tuning": 0.7400726768004475,
+        "mean_theme_size": 4.164457071104399,
+        "theme_rows": 16201
+      },
+      {
+        "cluster_sim": 0.55,
+        "mean_auc_tuning": 0.698099275033888,
+        "mean_theme_size": 3.279515101126973,
+        "theme_rows": 14926
+      }
+    ],
+    "chosen": 0.45,
+    "rule": "highest cluster_sim with tuning AUC within 0.01 of the best"
+  }
+}

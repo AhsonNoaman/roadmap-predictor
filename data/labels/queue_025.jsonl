@@ -1,0 +1,60 @@
+{"item_id": "138e0473d1562268", "verdict": "not_shipped", "cid": null, "reason": "No hotkey to jump to paragraph start or end; candidates are table and settings tweaks."}
+{"item_id": "9d8a6c37b3944e09", "verdict": "not_shipped", "cid": null, "reason": "Focus changes for tabs and search inputs, but no choosing focus by pane parts."}
+{"item_id": "42bfee9616e16fd0", "verdict": "not_shipped", "cid": null, "reason": "Only generic version roll-up notes; no virtual desktop feature within Obsidian."}
+{"item_id": "d249e59c1c354518", "verdict": "not_shipped", "cid": null, "reason": "No support for displaying arbitrary text or source files with link parsing."}
+{"item_id": "2a0c81092d0fc0a1", "verdict": "not_shipped", "cid": null, "reason": "No candidate release notes were provided for manual note snapshots."}
+{"item_id": "596db6436f36e04f", "verdict": "not_shipped", "cid": null, "reason": "No candidate release notes were provided for a multi-tabbed model."}
+{"item_id": "a7edfc0716f7f555", "verdict": "not_shipped", "cid": null, "reason": "Vague interface request; candidates are narrow RTL and Sync invite UI changes."}
+{"item_id": "6a9d26acbe8a2bf4", "verdict": "not_shipped", "cid": null, "reason": "No graph view distinction between direct links and backlinks."}
+{"item_id": "7eb072668af983fb", "verdict": "not_shipped", "cid": null, "reason": "Only a flicker fix for properties; no option to hide or remove YAML."}
+{"item_id": "4847aae3b18e016f", "verdict": "not_shipped", "cid": null, "reason": "No VSCode plugin support; only new commands like Add alias and Save layout."}
+{"item_id": "10f19f99de816b5c", "verdict": "not_shipped", "cid": null, "reason": "No paste-from-PDF improvement; only PDF export RTL rendering."}
+{"item_id": "c88b3a7d5bfd77f4", "verdict": "not_shipped", "cid": null, "reason": "Only generic version roll-up notes; no nested tag autocompletion mentioned."}
+{"item_id": "771c40497f54a385", "verdict": "not_shipped", "cid": null, "reason": "No jump-to-previous-caret hotkey; only caret color variable and cell selection."}
+{"item_id": "15c8c0209b9411e4", "verdict": "not_shipped", "cid": null, "reason": "No candidate release notes were provided for bulk rename with link updates."}
+{"item_id": "3aa5bccda166db17", "verdict": "not_shipped", "cid": null, "reason": "Navigating back does not restore cursor to last edit in any candidate."}
+{"item_id": "0eec790e6cb1c5e6", "verdict": "partial", "cid": 4, "reason": "Vague table ask; only small additions like selecting table cells by dragging."}
+{"item_id": "af1056f449593a0c", "verdict": "not_shipped", "cid": null, "reason": "No auto-padding of table cells for plain-text reading among these candidates."}
+{"item_id": "7fb444966e279f3e", "verdict": "not_shipped", "cid": null, "reason": "No preconfigured workspace layouts; only sidebar and settings layout tweaks."}
+{"item_id": "b1d16e0b938205b4", "verdict": "not_shipped", "cid": null, "reason": "No toggle to disable drag and drop on mobile; only command palette drag changes."}
+{"item_id": "d655d8295fcc422c", "verdict": "partial", "cid": 3, "reason": "Vague ask; Live Preview gained footnote hover previews, matching a secondary footnote request."}
+{"item_id": "098e9b6358f2f938", "verdict": "not_shipped", "cid": null, "reason": "No font size hotkey; only REM units syncing with base font size."}
+{"item_id": "d5965a6f0c86eeee", "verdict": "not_shipped", "cid": null, "reason": "No rendering of bullet or numbered lists inside table cells."}
+{"item_id": "930b9e563fd998fe", "verdict": "partial", "cid": 1, "reason": "Selecting table cells by dragging is cell-level editing, but not full cell-by-cell editing."}
+{"item_id": "d3be472369dc3f7d", "verdict": "not_shipped", "cid": null, "reason": "Footnote changes only; no quick formatting options for selected text."}
+{"item_id": "687bbcfd96c272dd", "verdict": "not_shipped", "cid": null, "reason": "Generic version roll-ups only; vague bug haul not clearly addressed."}
+{"item_id": "b672ec6ff0360057", "verdict": "not_shipped", "cid": null, "reason": "No improvements to unlinked mentions; candidates are properties and Sync items."}
+{"item_id": "211e2755717cf919", "verdict": "not_shipped", "cid": null, "reason": "Quick switcher spellcheck and Tab completion, but no accent-insensitive search."}
+{"item_id": "66f6b65a491c3d1d", "verdict": "not_shipped", "cid": null, "reason": "Page preview changes only; no mermaid diagrams in the outline."}
+{"item_id": "354b18bd63953879", "verdict": "not_shipped", "cid": null, "reason": "Footnote and Sync changes only; no highlight-plus-pipelink feature is delivered."}
+{"item_id": "18dd181a921c4eab", "verdict": "not_shipped", "cid": null, "reason": "Daily note URI action added, but no daily note copy capability."}
+{"item_id": "dd23f943fd270347", "verdict": "not_shipped", "cid": null, "reason": "Copy item for external links added; no custom shortcuts in context menu."}
+{"item_id": "0217e9bcad41c0fa", "verdict": "not_shipped", "cid": null, "reason": "No PDF export changes appear among these candidates; only property and sharing tweaks."}
+{"item_id": "2d3ceb5572960db9", "verdict": "not_shipped", "cid": null, "reason": "No local graph visualization improvements appear among candidates; only previews and completion."}
+{"item_id": "18ba56591c84a678", "verdict": "not_shipped", "cid": null, "reason": "Property types reload from disk; no new time property type added."}
+{"item_id": "a0e465f1b95ee626", "verdict": "not_shipped", "cid": null, "reason": "Ribbon can be hidden, but no titleBarStyle hidden/hiddenInset setting."}
+{"item_id": "8764a8002f4be659", "verdict": "partial", "cid": 6, "reason": "Selecting table cells by dragging is a small table editing gain, not full live preview tables."}
+{"item_id": "a92ff571b6be416d", "verdict": "not_shipped", "cid": null, "reason": "No per-platform hotkey sync separation; only button style tweaks."}
+{"item_id": "91ff7bb11efbbff8", "verdict": "not_shipped", "cid": null, "reason": "Sync and Publish feature tweaks; no cryptocurrency payment support."}
+{"item_id": "4901e9369e697dc7", "verdict": "not_shipped", "cid": null, "reason": "Nothing explains or removes path obfuscation; only path segment completion."}
+{"item_id": "c0bed964e2f0b328", "verdict": "partial", "cid": 4, "reason": "Table cell selection by dragging is a small part of a Typora-like table editor."}
+{"item_id": "8215fd6ef9f12dc3", "verdict": "not_shipped", "cid": null, "reason": "No callout type autocomplete; candidates are clipboard insert and settings reload."}
+{"item_id": "cdba5ddfaee29d41", "verdict": "not_shipped", "cid": null, "reason": "No option to use first line as filename."}
+{"item_id": "e052f8998fa2fbd1", "verdict": "not_shipped", "cid": null, "reason": "No bookmark title autofill from selected text among these candidates."}
+{"item_id": "4b8d423e58f967f9", "verdict": "not_shipped", "cid": null, "reason": "No maximum image size setting appears among candidates; only sharing and RTL items."}
+{"item_id": "7c0b1d3769e3ab5c", "verdict": "not_shipped", "cid": null, "reason": "No Publish viewer-side light/dark toggle appears among candidates; only command additions."}
+{"item_id": "ad86fadde107aae7", "verdict": "shipped", "cid": 1, "reason": "RTL UI and mixed-direction support added with mirrored interface for RTL languages."}
+{"item_id": "3a999599cafaf69d", "verdict": "not_shipped", "cid": null, "reason": "Sidebar animation made faster, but no option to disable animations on mobile."}
+{"item_id": "50e71f32749f1f5a", "verdict": "partial", "cid": 4, "reason": "Table cell selection by dragging is a small step toward a GUI table editor."}
+{"item_id": "9ef1fbb893ab9e14", "verdict": "not_shipped", "cid": null, "reason": "No preservation of typed casing in link autosuggestion."}
+{"item_id": "f388477506f879af", "verdict": "not_shipped", "cid": null, "reason": "Drag handle added to dismissable menus, not to canvas groups."}
+{"item_id": "f9b58acc1fdc4621", "verdict": "not_shipped", "cid": null, "reason": "No Hook app integration delivered; candidates are only Obsidian Sync feature changes."}
+{"item_id": "065e7169a534a49e", "verdict": "not_shipped", "cid": null, "reason": "No enlarged hashtag popup; only page preview sizing consistency."}
+{"item_id": "a99d7afaeadf640a", "verdict": "not_shipped", "cid": null, "reason": "Sync activity log filtering only; no hotkey shortcut filter option."}
+{"item_id": "89ae5ece43b3e40c", "verdict": "not_shipped", "cid": null, "reason": "No change to sorting numbers before letters; candidates are unrelated number tweaks."}
+{"item_id": "ecc7773449309265", "verdict": "not_shipped", "cid": null, "reason": "No Google Drive integration or Android storage access framework support."}
+{"item_id": "674a3fc65d0c321c", "verdict": "not_shipped", "cid": null, "reason": "No longer blockquote IDs; only suggestion and character count tweaks."}
+{"item_id": "6fd6130b62ea3661", "verdict": "not_shipped", "cid": null, "reason": "No canvas option to remove the card/note/media menu; only other menu tweaks."}
+{"item_id": "fd64d2550f3c6a5f", "verdict": "not_shipped", "cid": null, "reason": "No new vim key bindings like g0 and g$; only soft keyboard changes."}
+{"item_id": "91a14ff4c7ed3f7c", "verdict": "not_shipped", "cid": null, "reason": "No multi-note editing; only footnote and page preview tweaks."}
+{"item_id": "a76ee7d53ed8a92c", "verdict": "not_shipped", "cid": null, "reason": "No links that launch external programs; only link escaping fixes."}

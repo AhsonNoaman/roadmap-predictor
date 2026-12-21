@@ -1,0 +1,60 @@
+{"item_id": "9b96ef7ef8c933b2", "verdict": "not_shipped", "cid": null, "reason": "Property and template changes; nothing adds highlight with pipelink syntax."}
+{"item_id": "0a0fc1c4b250645b", "verdict": "not_shipped", "cid": null, "reason": "No candidate offers an option to disable hardware acceleration in this window."}
+{"item_id": "235a2406f4451488", "verdict": "partial", "cid": 2, "reason": "Keyboard navigation added to the outline view, but nothing for navigating settings."}
+{"item_id": "930c73b753831381", "verdict": "not_shipped", "cid": null, "reason": "Template property merging does not provide sample vaults or vault templates."}
+{"item_id": "98574c589a8082b0", "verdict": "not_shipped", "cid": null, "reason": "No candidate raises the font size limit above 30 pixels."}
+{"item_id": "9e5d7af19db8b6f9", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds canvas node resizing or faster resizing of nodes and groups."}
+{"item_id": "67247446fceb3134", "verdict": "shipped", "cid": 5, "reason": "New Appearance setting lets users apply a custom app icon, giving other app icon options."}
+{"item_id": "83fff7938dca233d", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds microphone audio recording or Audio Recorder changes."}
+{"item_id": "96c6690a110b2ff4", "verdict": "not_shipped", "cid": null, "reason": "Outline gets keyboard navigation, but no Collapse All button for outline pane."}
+{"item_id": "f72c973fe284efbd", "verdict": "not_shipped", "cid": null, "reason": "No candidate in this window adds a make-a-copy command to the palette."}
+{"item_id": "a2410aceb825aee1", "verdict": "not_shipped", "cid": null, "reason": "Properties visual editor is unrelated to a visual programming editor for plugins."}
+{"item_id": "048d55fe5100a7d5", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds exporting a canvas as an image file."}
+{"item_id": "053d69cb1f013407", "verdict": "not_shipped", "cid": null, "reason": "Tab group close and open-to-right revert; no split below or right commands."}
+{"item_id": "b6a6226f74b51c9b", "verdict": "not_shipped", "cid": null, "reason": "No narrow column mode is added; heading and table tweaks are unrelated."}
+{"item_id": "3cbe6cc162a7342d", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds a clock to the calendar plugin."}
+{"item_id": "067173f822201122", "verdict": "not_shipped", "cid": null, "reason": "Properties sidebar panes do not allow placing panes vertically."}
+{"item_id": "687d3382d558a100", "verdict": "not_shipped", "cid": null, "reason": "No color picker change or arrow-key number adjustment is mentioned."}
+{"item_id": "75d6725cb364f620", "verdict": "not_shipped", "cid": null, "reason": "No change to how transcluded link alias text renders as the title."}
+{"item_id": "62a67f95db68061d", "verdict": "not_shipped", "cid": null, "reason": "Template and note composer tweaks do not expand the template pop-over slots."}
+{"item_id": "15d6ff69e1157557", "verdict": "not_shipped", "cid": null, "reason": "No candidate release notes were provided for graph force slider."}
+{"item_id": "a9ac95c624cb592b", "verdict": "not_shipped", "cid": null, "reason": "Suggest modals support home/end keys, but no remapping to Ctrl-a and Ctrl-e."}
+{"item_id": "75c9cdbaa827ebb2", "verdict": "not_shipped", "cid": null, "reason": "No candidate allows updating an existing saved workspace layout."}
+{"item_id": "712429bf46732758", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds descriptive text written between canvas or graph nodes."}
+{"item_id": "7806f6d123e7b223", "verdict": "not_shipped", "cid": null, "reason": "Property link improvements only; no links across different vaults."}
+{"item_id": "abc2964fc3beda56", "verdict": "not_shipped", "cid": null, "reason": "Global search syntax and speed changes, but no canvas search and preview."}
+{"item_id": "0b77d6715b6d054b", "verdict": "not_shipped", "cid": null, "reason": "No breadcrumb or navigation path display is added."}
+{"item_id": "22e70c363ca8b97e", "verdict": "not_shipped", "cid": null, "reason": "No Ctrl-drag of a block to create a block embed or reference."}
+{"item_id": "6dc3c8cb103b1f83", "verdict": "not_shipped", "cid": null, "reason": "Frontmatter and YAML changes do not hide YAML in slides presentation view."}
+{"item_id": "2b411caef826e70b", "verdict": "not_shipped", "cid": null, "reason": "Outline changes do not restrict the outline to the active pane only."}
+{"item_id": "5b2c401c226eabba", "verdict": "not_shipped", "cid": null, "reason": "No candidate makes hotkey repeat optional instead of disabling it entirely."}
+{"item_id": "aa9e29d7c7d31f4a", "verdict": "not_shipped", "cid": null, "reason": "A properties count status bar item does not show directory expansion state."}
+{"item_id": "c4e172e6bd13fb35", "verdict": "not_shipped", "cid": null, "reason": "Tag autocomplete fuzzy search, but no file autocomplete in settings."}
+{"item_id": "75853751a3b6329f", "verdict": "not_shipped", "cid": null, "reason": "No candidate changes graph handling of intersecting unconnected nodes."}
+{"item_id": "819ddec43120e1d2", "verdict": "not_shipped", "cid": null, "reason": "Search syntax and speed changes; no ordering of results by note size."}
+{"item_id": "6f8bb2f886c1eceb", "verdict": "not_shipped", "cid": null, "reason": "No candidate expands file explorer or search results with headings."}
+{"item_id": "b781f5464fd5d8ab", "verdict": "not_shipped", "cid": null, "reason": "Live Preview changes do not add a setting for simple left-click link editing."}
+{"item_id": "4323c6a3e6533e72", "verdict": "not_shipped", "cid": null, "reason": "No candidate mentions an Anki plugin or Anki integration."}
+{"item_id": "baa682c9634fbcc5", "verdict": "not_shipped", "cid": null, "reason": "Only canvas touch focus fix; no new canvas capability or canvas on Publish."}
+{"item_id": "45567b34824a8312", "verdict": "not_shipped", "cid": null, "reason": "Bookmarks gain copy, cut and paste, but no sorting of bookmarks."}
+{"item_id": "23c034364dca89ce", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds canvas group snapping by header or collapsible groups."}
+{"item_id": "8f52956eaedb418f", "verdict": "not_shipped", "cid": null, "reason": "Tab close button tweaks only; no option to close the app to tray."}
+{"item_id": "f19d2f9476cd5fe4", "verdict": "partial", "cid": 4, "reason": "Headings in Live Preview now better match reading mode; generic Live Preview improvement."}
+{"item_id": "07c69f3b7045a4a6", "verdict": "partial", "cid": 1, "reason": "Link context menu now opens for links in properties, but no copy-link command noted."}
+{"item_id": "8fd85718ab821974", "verdict": "partial", "cid": 2, "reason": "Several table improvements like triple-click selection, but no broad new table feature set or checkboxes."}
+{"item_id": "d059c33ce179d651", "verdict": "not_shipped", "cid": null, "reason": "Bookmark drag tweaks only; no option to disable drag and drop on mobile."}
+{"item_id": "2958af1c31ac06a5", "verdict": "not_shipped", "cid": null, "reason": "PDF viewer deep links added, but exported PDFs still lack bookmarks or outline."}
+{"item_id": "a74225551d94ba53", "verdict": "not_shipped", "cid": null, "reason": "Tag autocomplete fuzzy search does not make quick switcher accent-insensitive."}
+{"item_id": "aff489eeb129d523", "verdict": "not_shipped", "cid": null, "reason": "No candidate improves unlinked mentions in the backlinks pane."}
+{"item_id": "721f0de30b24828d", "verdict": "partial", "cid": 8, "reason": "Outline gets collapse all and heading search, but no mermaid diagrams in outlines."}
+{"item_id": "96a8d06c910eb501", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds a hotkey for changing font size."}
+{"item_id": "0cf2ae4b83cb7d75", "verdict": "not_shipped", "cid": null, "reason": "Outline highlights active heading, but no highlight with pipelink syntax."}
+{"item_id": "cb3aa38a23bb60b8", "verdict": "not_shipped", "cid": null, "reason": "Formatting command and property changes; nothing for vim key-bindings in settings."}
+{"item_id": "1f007bb751462e67", "verdict": "not_shipped", "cid": null, "reason": "No candidate changes the local graph view or its saved settings."}
+{"item_id": "0b9afece766009c9", "verdict": "not_shipped", "cid": null, "reason": "No candidate in this window adds keyboard navigation in settings."}
+{"item_id": "06a63405530c9dde", "verdict": "not_shipped", "cid": null, "reason": "Template changes do not provide sample vaults or vault templates."}
+{"item_id": "c3c315b8c5bbe5c1", "verdict": "partial", "cid": 4, "reason": "PDF viewer gains adapt-to-theme and deep linking, but broader viewer improvements unclear."}
+{"item_id": "87839c0bf094efa3", "verdict": "not_shipped", "cid": null, "reason": "iOS hide keyboard button added, but no right sidebar button on phone."}
+{"item_id": "7ea29824a6c659a6", "verdict": "not_shipped", "cid": null, "reason": "No preconfigured scenes or saved workspace layouts are added."}
+{"item_id": "a974db6202538f1d", "verdict": "not_shipped", "cid": null, "reason": "Mobile toolbar gains a hide keyboard button, but no press-and-hold in toolbar."}
+{"item_id": "d4e53b4f07ee4667", "verdict": "not_shipped", "cid": null, "reason": "Formatting commands are context-aware, but no option to use underscores for bold or italic."}

@@ -1,0 +1,60 @@
+{"item_id": "6611223190a73832", "verdict": "not_shipped", "cid": null, "reason": "Template filters and functions added, but no persistent templates."}
+{"item_id": "7f414d0dfd7c86ce", "verdict": "not_shipped", "cid": null, "reason": "Integration binary sensors added, none for inverting or new binary sensor types requested."}
+{"item_id": "3d6c34f60a40fec0", "verdict": "partial", "cid": 2, "reason": "KNX gains partial UI setup, a related KNX improvement, not the listed features."}
+{"item_id": "bb326bdc0a3dd7df", "verdict": "not_shipped", "cid": null, "reason": "No testing sensor feature among template and sensor additions."}
+{"item_id": "e566800ce3754c4b", "verdict": "not_shipped", "cid": null, "reason": "No light group entity appears among the new entity and button additions."}
+{"item_id": "ecac084f5700844e", "verdict": "partial", "cid": 1, "reason": "Scenes now have a state delivers scene states title, not general scene suggestions."}
+{"item_id": "7dc54077f1bb808a", "verdict": "partial", "cid": 1, "reason": "Tuya update line is related, but does not clearly update the tuyaapi library."}
+{"item_id": "e261e6e4fed0525e", "verdict": "not_shipped", "cid": null, "reason": "No Pratgladd integration appears; candidates cover Tuya, SleepIQ, Fronius and others."}
+{"item_id": "43b52d5d6ed28521", "verdict": "not_shipped", "cid": null, "reason": "No Yongnuo YN360 light support appears; only MQTT, ZHA and Hue light changes."}
+{"item_id": "13f5217da702af8c", "verdict": "not_shipped", "cid": null, "reason": "No Lyft integration appears; candidates cover Tuya, SleepIQ, Fronius and others."}
+{"item_id": "c95b2c2f0b1e0a5f", "verdict": "not_shipped", "cid": null, "reason": "No Tracktry integration appears; candidates cover Tuya, SleepIQ, Fronius and others."}
+{"item_id": "4d322f06c50bf4df", "verdict": "not_shipped", "cid": null, "reason": "No Homematic IP HmIP-BROLL or other device support; only HomeMatic statistics."}
+{"item_id": "fa1b61aae51cb8f1", "verdict": "not_shipped", "cid": null, "reason": "No scan_interval changes for sensors or listed platforms."}
+{"item_id": "90dd51620f6cb118", "verdict": "not_shipped", "cid": null, "reason": "Redesigned area panel, but no area hierarchies or energy by area."}
+{"item_id": "bee81a2a4eb28f75", "verdict": "not_shipped", "cid": null, "reason": "No shopping list enhancement or service appears among the candidate lines."}
+{"item_id": "8c47445daca1d47a", "verdict": "partial", "cid": 1, "reason": "VeSync Levoit air purifier support delivers the VeSync purifier title, not Airmega."}
+{"item_id": "687b7ba312ca3a3a", "verdict": "not_shipped", "cid": null, "reason": "No Snap package or packages feature changes among candidates."}
+{"item_id": "ddac326679a2c55f", "verdict": "not_shipped", "cid": null, "reason": "No count-up timer or timer card among candidates."}
+{"item_id": "d5795fbd7c9e8e6d", "verdict": "not_shipped", "cid": null, "reason": "No Modbus friendly name or dynamic friendly name support."}
+{"item_id": "ef370ce1967f6419", "verdict": "not_shipped", "cid": null, "reason": "Backup size display only; no Nabu Casa configuration backup."}
+{"item_id": "1e221b92f9fc22a6", "verdict": "not_shipped", "cid": null, "reason": "No tvheadend connection; Home Connect appliance additions do not deliver it."}
+{"item_id": "788f1390204b58af", "verdict": "not_shipped", "cid": null, "reason": "No dark mode for maps or Google Maps card."}
+{"item_id": "6b5b78080918f264", "verdict": "not_shipped", "cid": null, "reason": "ESPHome locks added, but no Loqed lock or Google Assistant locks."}
+{"item_id": "962fe6fab286c78b", "verdict": "not_shipped", "cid": null, "reason": "No HighCharts or customizable history graphs; only statistics card period option."}
+{"item_id": "47af7edc887adb8f", "verdict": "partial", "cid": 2, "reason": "Generic thermostat presets is a related improvement, not an on/off control."}
+{"item_id": "37cb75f83f238fc8", "verdict": "not_shipped", "cid": null, "reason": "No instantaneous values in energy management among candidates."}
+{"item_id": "61819a4d470ee99d", "verdict": "not_shipped", "cid": null, "reason": "Solar inverter integrations added, but no alternative solar forecast providers."}
+{"item_id": "6b3a268ea4dc2d6d", "verdict": "not_shipped", "cid": null, "reason": "No battery charge state in the energy dashboard."}
+{"item_id": "eaa3f6fa1686a0dc", "verdict": "partial", "cid": 1, "reason": "Gas sensors in kWh broaden gas units, but ccf is not supported."}
+{"item_id": "f71d64f1e7986171", "verdict": "not_shipped", "cid": null, "reason": "No Clipsal C-Bus add-on or other requested add-ons appear among candidates."}
+{"item_id": "fe44d0d46277349e", "verdict": "not_shipped", "cid": null, "reason": "No SolarEdge StorEdge or API extension among candidates."}
+{"item_id": "bef24348ceddcca2", "verdict": "not_shipped", "cid": null, "reason": "No state_class support for Modbus or Volkszaehler sensors."}
+{"item_id": "327c8a4176d7ab49", "verdict": "not_shipped", "cid": null, "reason": "Statistics card period option, but no non-admin visibility for statistics graph."}
+{"item_id": "ce6141738dfda22d", "verdict": "not_shipped", "cid": null, "reason": "No Velbus integration support appears among the automation-related candidate lines."}
+{"item_id": "58fc4e7f011896ed", "verdict": "not_shipped", "cid": null, "reason": "No script on/off feature; only blueprint scripts and traces."}
+{"item_id": "60948fd869f4fff0", "verdict": "not_shipped", "cid": null, "reason": "No automation evaluation feature appears; only trigger ID editing and stored traces."}
+{"item_id": "b924b090a521c58e", "verdict": "not_shipped", "cid": null, "reason": "No self-destructing or run-once automations appear among the candidate lines."}
+{"item_id": "d0a89474ae187e19", "verdict": "not_shipped", "cid": null, "reason": "No when-and-then automation syntax appears; candidates are UI and trace changes."}
+{"item_id": "4184f9418ec83415", "verdict": "not_shipped", "cid": null, "reason": "VeSync adds an air purifier only; no Etekcity bulbs or scale."}
+{"item_id": "bf44820fbb3b3f3b", "verdict": "not_shipped", "cid": null, "reason": "No BMW Connected Drive integration or SOCMAX sensor."}
+{"item_id": "6c38af9d2940d4f8", "verdict": "not_shipped", "cid": null, "reason": "No Uptime Robot integration or refresh rate changes among candidates."}
+{"item_id": "b4fe7dfacaf227d2", "verdict": "not_shipped", "cid": null, "reason": "Nanoleaf push updates do not deliver Aurora support or separate lights."}
+{"item_id": "ccb8ae85f37a2bc1", "verdict": "not_shipped", "cid": null, "reason": "No Pentair ScreenLogic or Intelliconnect integration appears among the candidate lines."}
+{"item_id": "68c021ba6cf788d6", "verdict": "not_shipped", "cid": null, "reason": "No third-party motion detection or camera motion detection support."}
+{"item_id": "da05b5960469b552", "verdict": "not_shipped", "cid": null, "reason": "Template filters added, but nothing enhances trigger-based template sensors."}
+{"item_id": "3fe04340dacb2816", "verdict": "not_shipped", "cid": null, "reason": "Media improvements but no universal media player changes."}
+{"item_id": "e54fc12dddd28ad7", "verdict": "not_shipped", "cid": null, "reason": "No password manager support on the login page among candidates."}
+{"item_id": "0ad37c5356d9719c", "verdict": "not_shipped", "cid": null, "reason": "Fan groups added, but no web GUI for managing groups."}
+{"item_id": "d4d3dcca7117117e", "verdict": "not_shipped", "cid": null, "reason": "No HifiBerry OS media player integration among candidates."}
+{"item_id": "55345fd028a51e97", "verdict": "shipped", "cid": 1, "reason": "GoodWe integration line delivers the requested Goodwe solar component."}
+{"item_id": "eaaab10a232c24d5", "verdict": "not_shipped", "cid": null, "reason": "Only August long-term statistics; no door ajar sensor for August locks."}
+{"item_id": "1f3a45f8f9b85828", "verdict": "not_shipped", "cid": null, "reason": "Button entity added generally, but not via MQTT discovery."}
+{"item_id": "e49853a095aaa7b0", "verdict": "not_shipped", "cid": null, "reason": "No package tracking integration for any carrier appears among the candidates."}
+{"item_id": "1dabc992712cf35c", "verdict": "not_shipped", "cid": null, "reason": "No frontend display of background activities among candidates."}
+{"item_id": "01072bb8d36f7cd1", "verdict": "not_shipped", "cid": null, "reason": "No self-sufficiency metric or gauge appears for the energy dashboard."}
+{"item_id": "3cc8802e2446486d", "verdict": "not_shipped", "cid": null, "reason": "OctoPrint buttons added, but no current printing file sensor."}
+{"item_id": "c64815c78bdb320f", "verdict": "not_shipped", "cid": null, "reason": "No neutral state for template switches or input booleans."}
+{"item_id": "400bee12c87132ff", "verdict": "not_shipped", "cid": null, "reason": "No continue-on-error for failed actions in scripts or automations."}
+{"item_id": "a111132c991e371a", "verdict": "not_shipped", "cid": null, "reason": "No sleep functionality for python_script appears; only blueprint scripts and traces."}
+{"item_id": "6a91d3e578959584", "verdict": "not_shipped", "cid": null, "reason": "No Xiaomi Mi Air Purifier Pro support; only hardware version display."}

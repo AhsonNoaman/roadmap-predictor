@@ -1,0 +1,86 @@
+{
+  "trained_on": {
+    "cutoffs_up_to": "2022-07-01",
+    "rows": 1642,
+    "positives_shipped_or_partial": 167,
+    "positives_shipped": 33,
+    "random_rows": 760
+  },
+  "target": "judge verdict shipped or partial within 180 days",
+  "l2_cv": [
+    {
+      "l2": 0.3,
+      "cv_auc": 0.5885557698162996
+    },
+    {
+      "l2": 1.0,
+      "cv_auc": 0.5901999391048411
+    },
+    {
+      "l2": 3.0,
+      "cv_auc": 0.5936628438039175
+    },
+    {
+      "l2": 10.0,
+      "cv_auc": 0.599334212930072
+    },
+    {
+      "l2": 30.0,
+      "cv_auc": 0.6072384045468385
+    },
+    {
+      "l2": 100.0,
+      "cv_auc": 0.6126337156196082
+    }
+  ],
+  "l2": 100.0,
+  "coefficients_standardised": {
+    "intercept": -2.2528774203786375,
+    "log_n_total": 0.12831694440464259,
+    "log_n_90d": 0.038111911792164214,
+    "log_n_180d": 0.10138698310303099,
+    "log_n_365d": 0.13358309316932843,
+    "log_momentum": -0.025028377769762106,
+    "log_age_days": 0.07001397055443746,
+    "log_days_since_last": -0.06306226533914067,
+    "team_adjacent": 0.057746689015787965,
+    "team_adjacent_count": -0.003653758545552749,
+    "team_matched_recent": 0.06280289085872687,
+    "log_area_recent": -0.041829412890728584,
+    "log_title_terms": 0.006381648526442762,
+    "app_homeassistant": -0.07686938831357126,
+    "app_obsidian": 0.019837961453957245
+  },
+  "mu": {
+    "log_n_total": 1.352417007138072,
+    "log_n_90d": 0.2972118521883009,
+    "log_n_180d": 0.4646627441625692,
+    "log_n_365d": 0.7223089208863304,
+    "log_momentum": 0.09806255448344221,
+    "log_age_days": 6.453001464280688,
+    "log_days_since_last": 5.1709778430655895,
+    "team_adjacent": 0.34966555273616357,
+    "team_adjacent_count": 0.5753550561865854,
+    "team_matched_recent": 0.3818514007308161,
+    "log_area_recent": 1.3887121966709095,
+    "log_title_terms": 1.8933733606141425,
+    "app_homeassistant": 0.37758830694275275,
+    "app_obsidian": 0.27040194884287455
+  },
+  "sd": {
+    "log_n_total": 0.7268057599463854,
+    "log_n_90d": 0.4646033420752872,
+    "log_n_180d": 0.5588429488211123,
+    "log_n_365d": 0.6656335509649457,
+    "log_momentum": 0.6490520283595828,
+    "log_age_days": 0.9655460912865073,
+    "log_days_since_last": 1.5380956662979914,
+    "team_adjacent": 0.2784295600467062,
+    "team_adjacent_count": 0.7329589247210679,
+    "team_matched_recent": 0.48584041463296346,
+    "log_area_recent": 1.1255255161404285,
+    "log_title_terms": 0.49759226729210615,
+    "app_homeassistant": 0.4847838460621994,
+    "app_obsidian": 0.44416746268141927
+  }
+}

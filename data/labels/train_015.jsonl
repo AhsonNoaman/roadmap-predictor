@@ -1,0 +1,60 @@
+{"item_id": "8f06070fcb6a94b7", "verdict": "shipped", "cid": 1, "reason": "VLC Media Player Telnet integration adds VLC as a controllable media player in Home Assistant."}
+{"item_id": "ce0b729c8ab74e6f", "verdict": "not_shipped", "cid": null, "reason": "Launch Library is unrelated to Bluez, PulseAudio or bluealsa libraries in the HassIO container."}
+{"item_id": "124fd9d318aa1c61", "verdict": "not_shipped", "cid": null, "reason": "No candidate touches Twilio SMS or sending pictures through it."}
+{"item_id": "84f38b43a497ffac", "verdict": "not_shipped", "cid": null, "reason": "DNS IP integration resolves hostnames as sensors; it does not add hostname support to components."}
+{"item_id": "b96d5af9ac9b7290", "verdict": "not_shipped", "cid": null, "reason": "No candidate release notes exist for installing HAOS from a USB drive."}
+{"item_id": "9115c9b4c486a94e", "verdict": "not_shipped", "cid": null, "reason": "Nothing adds an event or info signal when camera recording finishes."}
+{"item_id": "f1d0ee26300852bf", "verdict": "not_shipped", "cid": null, "reason": "Template filters and helpers do not deliver an attributes_template option."}
+{"item_id": "3a9e1e4bebdf75d5", "verdict": "not_shipped", "cid": null, "reason": "Generic check-for-updates and Pi-hole update sensor do not provide update tracking for integrations."}
+{"item_id": "cff571d235a7eff3", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds a footer with persons to the map card or more card footers."}
+{"item_id": "eccf3d71e2ee816a", "verdict": "not_shipped", "cid": null, "reason": "No candidate notes mention haveibeenpwned or !secret support for its email."}
+{"item_id": "a3061ae495c253b5", "verdict": "not_shipped", "cid": null, "reason": "No candidate notes mention Wemo coffee maker or F7C059 support."}
+{"item_id": "3f8e96cb29cb47fc", "verdict": "not_shipped", "cid": null, "reason": "Vague device tracker handling improvement does not add forcing device tracker scans."}
+{"item_id": "def6bc7a71a41a8e", "verdict": "not_shipped", "cid": null, "reason": "Stored debug traces are unrelated to history graph X axis consistency."}
+{"item_id": "e062ae7401684c78", "verdict": "not_shipped", "cid": null, "reason": "TP-Link Kasa improvements do not make built-in intent replies configurable."}
+{"item_id": "b8e36e7b5d440f87", "verdict": "not_shipped", "cid": null, "reason": "IKEA update adds blind battery sensors only, not roller blind control or shortcut button."}
+{"item_id": "91deceec1dacd187", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds last-triggered or other secondary_info options to entities cards."}
+{"item_id": "d719858468ee4690", "verdict": "not_shipped", "cid": null, "reason": "Tibber gained consumption and cost sensors, not a binary sensor for when to charge."}
+{"item_id": "b38a1507a8103b7f", "verdict": "not_shipped", "cid": null, "reason": "Icon updates are unrelated to a per-room multi-instance architecture."}
+{"item_id": "cf92bf20d0ecb76e", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds support for CHUNGHOP WiFi IR remotes."}
+{"item_id": "48609d46f66d9b67", "verdict": "not_shipped", "cid": null, "reason": "HomeWizard Energy and gas units do not add an OVO Energy integration."}
+{"item_id": "296ad42fe10f771e", "verdict": "not_shipped", "cid": null, "reason": "New template filters like slugify do not add increasing or decreasing filters."}
+{"item_id": "60e85ef4bbf5c7d2", "verdict": "not_shipped", "cid": null, "reason": "MQTT improvements add command templates, not reading topics directly in automations."}
+{"item_id": "06cda474e1005f3b", "verdict": "not_shipped", "cid": null, "reason": "No candidate mentions Open Hardware Monitor value expiration or its sensors."}
+{"item_id": "dd4a60a04a2e9836", "verdict": "not_shipped", "cid": null, "reason": "Nothing makes Home Assistant stop when external services are unreachable."}
+{"item_id": "30f645ea25979c9d", "verdict": "not_shipped", "cid": null, "reason": "No candidate release notes exist for the OHM platform enhancement."}
+{"item_id": "b79ba0d9fd28955e", "verdict": "not_shipped", "cid": null, "reason": "No candidate release notes exist for other gaming platforms support."}
+{"item_id": "46d92f25ca15d3dd", "verdict": "not_shipped", "cid": null, "reason": "Entity features listed do not allow selecting multiple entities in the History panel."}
+{"item_id": "6b3e67da944693c5", "verdict": "not_shipped", "cid": null, "reason": "Local backup features and backup service do not provide cloud backup."}
+{"item_id": "107e4d59014796ed", "verdict": "not_shipped", "cid": null, "reason": "Logical condition shorthand and any-match states do not clearly add a NOT condition."}
+{"item_id": "afa4b37f452a1596", "verdict": "not_shipped", "cid": null, "reason": "Long-term statistics added for listed integrations, but tankerkoenig is not among them."}
+{"item_id": "ac441e23c4ea77fa", "verdict": "not_shipped", "cid": null, "reason": "Big Ass Fans and HomeKit fan control do not mention Midea fan support."}
+{"item_id": "261c10ee2c4bc298", "verdict": "not_shipped", "cid": null, "reason": "Generic update entity notes do not update the Tuya API library."}
+{"item_id": "b1636681886accf3", "verdict": "not_shipped", "cid": null, "reason": "No candidate mentions KNX support or any KNX feature."}
+{"item_id": "1da5a990371ffd18", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds hierarchical areas or area nesting."}
+{"item_id": "32ab8150078f0098", "verdict": "not_shipped", "cid": null, "reason": "No candidate addresses ISY errors or the ISY integration."}
+{"item_id": "682e1824dfc0920a", "verdict": "not_shipped", "cid": null, "reason": "Template additions like is_number and this variable do not add multi-value templates."}
+{"item_id": "b3fa8c23cad78eb0", "verdict": "not_shipped", "cid": null, "reason": "Template additions do not provide persistent templates that survive restarts."}
+{"item_id": "70c3569817e0148e", "verdict": "not_shipped", "cid": null, "reason": "Assorted device support lines do not answer a vague compatibility question."}
+{"item_id": "263eb153eac61a65", "verdict": "partial", "cid": 4, "reason": "UI device class editing changes binary sensor appearance, related to icon request, not new sensor."}
+{"item_id": "3d56be190d236978", "verdict": "not_shipped", "cid": null, "reason": "No candidate mentions Homematic IP or the HmIP-BROLL device."}
+{"item_id": "9b8b47b9a6d21470", "verdict": "not_shipped", "cid": null, "reason": "IKEA air purifier sensors do not add Airmega air purifier support."}
+{"item_id": "ad687068494a31a6", "verdict": "not_shipped", "cid": null, "reason": "No candidate allows configuring scan_interval above 60 seconds for sensors."}
+{"item_id": "d37b93ac013cb806", "verdict": "not_shipped", "cid": null, "reason": "No candidate enhances the shopping list integration or adds a shopping list service."}
+{"item_id": "dae7da1cbd6bd394", "verdict": "partial", "cid": 3, "reason": "Calendar triggers with offsets relate to Google Calendar offset title, not CardDav calendar support."}
+{"item_id": "deb673d0b30a0e0a", "verdict": "not_shipped", "cid": null, "reason": "ESPHome locks and Renault lock sensors do not add Loqed lock support."}
+{"item_id": "0b418b02ee46ccec", "verdict": "not_shipped", "cid": null, "reason": "Timer restore across restarts does not add a count-up timer."}
+{"item_id": "7744af9fc8582ed4", "verdict": "partial", "cid": 1, "reason": "Scenes now have a state delivers the scene states title, not scene suggestions."}
+{"item_id": "9d853d6a3aef9bc7", "verdict": "not_shipped", "cid": null, "reason": "Local backup features do not deliver Nabu Casa cloud configuration backup."}
+{"item_id": "cbff6a07d20243aa", "verdict": "not_shipped", "cid": null, "reason": "Bare Utility Meter heading does not show rolling utility meter support."}
+{"item_id": "91cb6c198ba8b6d1", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds HighCharts or better customizable graphs."}
+{"item_id": "5b566a7b1c2173f2", "verdict": "not_shipped", "cid": null, "reason": "Automation editor changes do not add copy-paste in the editor."}
+{"item_id": "ffd22637982c8673", "verdict": "partial", "cid": 1, "reason": "Min/Max heading indicates work on the min/max sensor but details are unclear."}
+{"item_id": "fe701fe64375f97b", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds swagger-codegen or REST sensor improvements."}
+{"item_id": "8084de8c0450acbc", "verdict": "not_shipped", "cid": null, "reason": "Database performance and statistics adjusting do not add TOON long-term statistics."}
+{"item_id": "47a7695f7cd7a927", "verdict": "not_shipped", "cid": null, "reason": "Moving YAML tab first does not add a filter to developer tools states."}
+{"item_id": "a25ce0dbdc58b871", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds a poll-rate option to FRITZ!Box Tools."}
+{"item_id": "c7da3ce03750bc4e", "verdict": "not_shipped", "cid": null, "reason": "No candidate mentions Zello, TTS notifications or multiple TTS targets."}
+{"item_id": "61f07777260404fc", "verdict": "not_shipped", "cid": null, "reason": "Forecast.Solar inverter cap does not add SolarmanPV panel support."}
+{"item_id": "26d21f8e37828c25", "verdict": "not_shipped", "cid": null, "reason": "Blueprint markdown descriptions do not allow several automations in one blueprint."}
+{"item_id": "381ed6dd14278c31", "verdict": "not_shipped", "cid": null, "reason": "Entity-related notes do not introduce a light group entity."}

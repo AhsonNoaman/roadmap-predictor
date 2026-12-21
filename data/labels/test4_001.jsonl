@@ -1,0 +1,60 @@
+{"item_id": "ffab82c92d173350", "verdict": "not_shipped", "cid": null, "reason": "No candidate lets any field be designated as password, username, URI, or TOTP."}
+{"item_id": "334c01cb1912fe6d", "verdict": "not_shipped", "cid": null, "reason": "No candidate persists state when opening a pop-out window; only service account logs."}
+{"item_id": "2fc42cb45e7217a0", "verdict": "not_shipped", "cid": null, "reason": "No candidate fixes Edge display issues or adds Edge password import."}
+{"item_id": "b216c9953e28f261", "verdict": "not_shipped", "cid": null, "reason": "No candidates; nothing about making native messaging an optional permission."}
+{"item_id": "960b2d56f7822f51", "verdict": "not_shipped", "cid": null, "reason": "No candidate widens desktop item fields; desktop dark theme update is unrelated."}
+{"item_id": "10c7f95e777d1d5e", "verdict": "not_shipped", "cid": null, "reason": "No candidate improves Firefox mobile extension speed with large vaults."}
+{"item_id": "790fbe7b5bca0d5d", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds Bitcoin payments; only member email verification shown."}
+{"item_id": "ad4dbe91acb52221", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds custom icons for items, folders, or collections."}
+{"item_id": "ed23fd1da6f21a14", "verdict": "not_shipped", "cid": null, "reason": "EU Cloud is not ARM docker images or a Raspberry Pi setup script."}
+{"item_id": "1f6d93b0165ca1ec", "verdict": "not_shipped", "cid": null, "reason": "Textarea autofill and health reports do not filter or display item notes directly."}
+{"item_id": "2232e8a0274b467b", "verdict": "not_shipped", "cid": null, "reason": "No candidates; nothing about better default name values for apps."}
+{"item_id": "bd464f78bc4a5b9b", "verdict": "not_shipped", "cid": null, "reason": "No candidates; nothing about preserving unsaved changes at vault timeout."}
+{"item_id": "a74570da5a678533", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds delayed autofill for specific pages."}
+{"item_id": "cfee015e60e5140c", "verdict": "not_shipped", "cid": null, "reason": "No candidates were offered; nothing addressing the reported PayPal error."}
+{"item_id": "d052e2135c463e11", "verdict": "not_shipped", "cid": null, "reason": "No candidate makes mobile vaults sync after every login."}
+{"item_id": "06b2a4490ebdb5cd", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds user creation via CLI; CLI event log labeling is different."}
+{"item_id": "67048402afa827f7", "verdict": "not_shipped", "cid": null, "reason": "No candidate raises KDF iterations or lets admins set them."}
+{"item_id": "258387fce1e0e35b", "verdict": "not_shipped", "cid": null, "reason": "Passkey login is not a master password re-prompt for all logins."}
+{"item_id": "3530b7375f7c5284", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds autofill into desktop applications or single-instance options."}
+{"item_id": "ac43d3593d809942", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds GPG-encrypted, delayed, or attachment-inclusive vault exports."}
+{"item_id": "fc318e99a8d33a84", "verdict": "not_shipped", "cid": null, "reason": "No candidate supports streaming devices or device-based 2FA; passkey login is different."}
+{"item_id": "94e7f32691c2e3cd", "verdict": "not_shipped", "cid": null, "reason": "Vault health report visibility change is not a new password hygiene report."}
+{"item_id": "dc0d555dc39b676b", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds new enterprise policies; candidates cover collections, SSO, SIEM, upgrades."}
+{"item_id": "6232b73f0f0c4dbf", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds a dark theme option; only mobile settings reorganization."}
+{"item_id": "cd4d87e49caf8e13", "verdict": "not_shipped", "cid": null, "reason": "No candidate in this window adds a policy forcing the vault timeout action."}
+{"item_id": "4e774e6892e8d9bc", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds Windows Hello unlock support; candidates cover passkeys and imports."}
+{"item_id": "93e93a16d0041376", "verdict": "partial", "cid": 1, "reason": "No limit increase for FIDO2 keys, but cid 1 delivers another title: storing passkeys."}
+{"item_id": "a4b2a50b98fbf0f1", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds JSON export or import; only larger imports and other importers."}
+{"item_id": "1b4433fd41559274", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds client-side pre-hashing of passwords; passkey login is different."}
+{"item_id": "c8495ec889deac78", "verdict": "not_shipped", "cid": null, "reason": "No candidate moves browser extension nav tabs to the top."}
+{"item_id": "3a3a42aeba93f958", "verdict": "not_shipped", "cid": null, "reason": "Account switching is not handing over an account after death or disability."}
+{"item_id": "6399c96cc2f2e90b", "verdict": "not_shipped", "cid": null, "reason": "No candidates; nothing about a Send download progress bar."}
+{"item_id": "d75d0c996e1b49b0", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds paper-based two-factor or emergency access paper keys."}
+{"item_id": "1af8b0f2781bb2d8", "verdict": "not_shipped", "cid": null, "reason": "Hiring post is not a feature; LastPass importer is unrelated."}
+{"item_id": "2f2073c6ac213748", "verdict": "not_shipped", "cid": null, "reason": "No candidates; nothing about a clickable icon to insert logins."}
+{"item_id": "09e6dffc2884d34d", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds sorting by created or modified date."}
+{"item_id": "092e7d2cb8886bb0", "verdict": "not_shipped", "cid": null, "reason": "No candidate marks items that have 2FA codes enabled."}
+{"item_id": "71f5b215fc7eade1", "verdict": "not_shipped", "cid": null, "reason": "TOTP QR capture does not autofill TOTP appended to the password."}
+{"item_id": "b2a668f930de8a08", "verdict": "not_shipped", "cid": null, "reason": "Duo Universal Prompt update does not let users remove trusted 2FA devices."}
+{"item_id": "694e6a01eb0bd3c6", "verdict": "not_shipped", "cid": null, "reason": "No candidates; nothing about Nginx cipher suites or ECC."}
+{"item_id": "0aa455703f1bbfef", "verdict": "not_shipped", "cid": null, "reason": "No candidate restricts access from Tor; vault health report change is unrelated."}
+{"item_id": "ae7821ad2e7ee2f4", "verdict": "not_shipped", "cid": null, "reason": "No candidates; nothing about personal cloud sync as a backup option."}
+{"item_id": "e3c505572224bf0f", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds creating users via CLI; bulk device approval and Docker image differ."}
+{"item_id": "663df7145b0679c4", "verdict": "shipped", "cid": 2, "reason": "Mobile apps can now create and sign in with passkeys; passkey support delivered."}
+{"item_id": "ca2163556858b34c", "verdict": "partial", "cid": 1, "reason": "No event log filters, but Splunk Cloud integration delivers sending event logs to remote servers."}
+{"item_id": "2da123071fa2f198", "verdict": "not_shipped", "cid": null, "reason": "No candidate changes the username generator or saves its email field."}
+{"item_id": "cc49fb8c04a9fefb", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds autofill into desktop applications or single-instance options."}
+{"item_id": "04dc4530319490aa", "verdict": "partial", "cid": 1, "reason": "Password-protected encrypted exports added; related to encrypted exports, but not GPG."}
+{"item_id": "3544a691072b0a83", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds a dark theme option for mobile or elsewhere."}
+{"item_id": "dc41abd504b26a66", "verdict": "partial", "cid": 3, "reason": "No more than five FIDO2 keys, but passkey storage and sign-in delivers another title."}
+{"item_id": "ebb2a023ef979562", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds JSON export or import; password-protected export does not specify JSON."}
+{"item_id": "51659f40d0259a21", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds autocomplete of usernames or custom fields in inputs."}
+{"item_id": "12e764d58a22f472", "verdict": "not_shipped", "cid": null, "reason": "No candidates; nothing about separating logins and secure notes."}
+{"item_id": "3d7415beb1628292", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds the Nord theme to non-desktop platforms."}
+{"item_id": "cebf9939c6ffb350", "verdict": "not_shipped", "cid": null, "reason": "No candidates; nothing about excluding subdomains in excluded domains."}
+{"item_id": "003945afef9d2179", "verdict": "not_shipped", "cid": null, "reason": "No candidate changes the password generator; candidates cover passkeys, settings, exports."}
+{"item_id": "50e7e7c69559e51b", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds an in-app PDF viewer for attachments."}
+{"item_id": "0ec72662dac6a5ad", "verdict": "not_shipped", "cid": null, "reason": "No candidates were offered; nothing about GPG keychain sync support."}
+{"item_id": "e52aec866bc3461c", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds client-side pre-hashing of passwords; passkey and export changes differ."}
+{"item_id": "31c127a45c2792ba", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds a bank login type or partial password substring autofill."}

@@ -1,0 +1,60 @@
+{"item_id": "329a9a263732e169", "verdict": "not_shipped", "cid": null, "reason": "No candidates offered; no release note mentions switching analytics to Matomo."}
+{"item_id": "8c1a8e94fb312fae", "verdict": "partial", "cid": 1, "reason": "Desktop manual sync while locked improves one sync case, not a simplified sync flow overall."}
+{"item_id": "a367c4bf79d7a2dd", "verdict": "not_shipped", "cid": null, "reason": "Web view panel opens items in view mode; nothing shows the item right after creating it."}
+{"item_id": "d7b1c823ad98139e", "verdict": "not_shipped", "cid": null, "reason": "Server error messaging and URI reordering do not add phishing website identification."}
+{"item_id": "06540e195dc0e284", "verdict": "not_shipped", "cid": null, "reason": "Send option changes on mobile have nothing to do with passwordless login."}
+{"item_id": "55fc7282d983684d", "verdict": "not_shipped", "cid": null, "reason": "No candidate exposes an email suppression list to organization owners."}
+{"item_id": "89223a35b24f7aff", "verdict": "partial", "cid": 1, "reason": "Inline autofill menu gains TOTP selection, an extension of inline autofill rather than the base ask."}
+{"item_id": "d8e7cfc2aa870fbc", "verdict": "not_shipped", "cid": null, "reason": "Provider portal and subscription notes do not deliver a Terraform provider."}
+{"item_id": "6dec2ffd2cf45ab0", "verdict": "partial", "cid": 1, "reason": "Duplicate passkey prevention on iOS refines passkey handling but is not general passkey support."}
+{"item_id": "1d18a39d4bc7406b", "verdict": "not_shipped", "cid": null, "reason": "Encryption key migration is not in-memory encryption of vault data."}
+{"item_id": "712653acef19b228", "verdict": "partial", "cid": 3, "reason": "New device login protection delivers the 2FA-for-new-devices title, not streaming device apps."}
+{"item_id": "b5bffe3b711611e8", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds autofill or support for desktop applications outside browsers."}
+{"item_id": "9e28ff778081e0c9", "verdict": "partial", "cid": 1, "reason": "Desktop reprompt now gates all fields, related to the history reprompt title, not PIN reprompt."}
+{"item_id": "036cd73c5bd55cd4", "verdict": "partial", "cid": 1, "reason": "Inline autofill menu can select TOTP codes in browsers, but not TOTP autofill in mobile apps."}
+{"item_id": "d288e4e5153ff899", "verdict": "not_shipped", "cid": null, "reason": "No candidate lets users log in with a user ID instead of email."}
+{"item_id": "f44e515006990f92", "verdict": "not_shipped", "cid": null, "reason": "Autofill customization notes do not let users dismiss the shield icon and fill prompt."}
+{"item_id": "eec6d6743f2ccfd2", "verdict": "not_shipped", "cid": null, "reason": "Generator UI refresh does not add ForwardEmail.net as a username alias service."}
+{"item_id": "7524656e23ff4618", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds RuPay or other new card brand options."}
+{"item_id": "c38122c38d0d97ba", "verdict": "partial", "cid": 2, "reason": "SSH key storage covers one kind of key, not a general cryptographic keys item type."}
+{"item_id": "bc959b9bc9fe0930", "verdict": "not_shipped", "cid": null, "reason": "Desktop generator refresh does not minimize the mobile window after copying credentials."}
+{"item_id": "5e5202ad1c53bb82", "verdict": "partial", "cid": 1, "reason": "Extension adds several quick copy actions, possibly covering codes, but no dedicated 2FA copy button."}
+{"item_id": "6ceaba98cb211bea", "verdict": "partial", "cid": 3, "reason": "Changing an item's owner from the Edit window relates to item ownership, not full collection ownership display."}
+{"item_id": "eec1e6db07d70566", "verdict": "not_shipped", "cid": null, "reason": "Mobile Send changes remove options; nothing adds video selection for iOS Send."}
+{"item_id": "7a4ae45bfbdfee71", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds a keyboard shortcut to copy the current site's TOTP."}
+{"item_id": "24588bb0446e9765", "verdict": "not_shipped", "cid": null, "reason": "External ID display change does not show the current folder path in vault header."}
+{"item_id": "cb9608e0ec9cf8d0", "verdict": "not_shipped", "cid": null, "reason": "SSO and login request notes do not add extra custom fields to login forms."}
+{"item_id": "2c6e572795033d16", "verdict": "not_shipped", "cid": null, "reason": "Collection permission changes add no warning for credentials duplicated across collections."}
+{"item_id": "6ee642a2ac13bd9b", "verdict": "not_shipped", "cid": null, "reason": "Device approval and logging notes do not deliver Bitwarden apps for streaming devices."}
+{"item_id": "862364053d50909c", "verdict": "shipped", "cid": 1, "reason": "Secrets Manager now offers a Terraform provider, directly delivering the request."}
+{"item_id": "cfb862951950c3ba", "verdict": "not_shipped", "cid": null, "reason": "No candidate concerns passkey support; notes cover autofill, PIN and biometrics."}
+{"item_id": "84cf7fd2fc5ecae1", "verdict": "partial", "cid": 1, "reason": "Existing inline autofill menu gets a display safety tweak, a small related improvement only."}
+{"item_id": "c4afd76457fd84f5", "verdict": "not_shipped", "cid": null, "reason": "Card type policy and SSH key sharing do not add new vault item types."}
+{"item_id": "c098f7ceb9e08334", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds support or autofill for desktop applications."}
+{"item_id": "ff3288f2c7592d8f", "verdict": "partial", "cid": 1, "reason": "Organization SSH keys deliver another title; SSH_ASKPASS support is not mentioned."}
+{"item_id": "8ad8dec1e84019e8", "verdict": "not_shipped", "cid": null, "reason": "Secrets Manager and policy notes do not concern emergency access."}
+{"item_id": "a0785f3404cc4d73", "verdict": "not_shipped", "cid": null, "reason": "No candidate brings click-to-autofill on vault view to the Safari extension."}
+{"item_id": "c396b4d370ca20f2", "verdict": "not_shipped", "cid": null, "reason": "Improved item view adds favicons, not wider fields in desktop item screens."}
+{"item_id": "2cb4a639db998e42", "verdict": "not_shipped", "cid": null, "reason": "No candidate lets designated people reject emergency access requests."}
+{"item_id": "6e4ee9de779c0e2d", "verdict": "not_shipped", "cid": null, "reason": "Collection permission settings do not enable managing collections from mobile apps."}
+{"item_id": "e9a892d3d27b5949", "verdict": "not_shipped", "cid": null, "reason": "No candidates offered; nothing about Linux package repositories."}
+{"item_id": "567c69c8dbc12253", "verdict": "not_shipped", "cid": null, "reason": "Import formats and search notes do not expose a suppression list to owners."}
+{"item_id": "346129ffd5a6cb6d", "verdict": "not_shipped", "cid": null, "reason": "Generator now offers saving, but generated passwords are not made editable."}
+{"item_id": "60f4d262e19d61cf", "verdict": "not_shipped", "cid": null, "reason": "No candidate aligns the sync menu location between iOS and browser extension."}
+{"item_id": "90a00b93e2d7c9bb", "verdict": "not_shipped", "cid": null, "reason": "SQL and HTTPS notes do not add Linux arm64 desktop builds."}
+{"item_id": "10a04b32d5934c56", "verdict": "not_shipped", "cid": null, "reason": "No candidates offered; nothing opens a new entry after creation."}
+{"item_id": "04050bd1488e090c", "verdict": "not_shipped", "cid": null, "reason": "Biometric unlock change on desktop does not skip Android biometric confirmation."}
+{"item_id": "6f25d097435ffe85", "verdict": "not_shipped", "cid": null, "reason": "Collection settings renaming has nothing to do with locking on screen off."}
+{"item_id": "8a9673b205f7d3d2", "verdict": "not_shipped", "cid": null, "reason": "Improved item view does not provide encrypted vault download with standalone decryptor."}
+{"item_id": "f8fd543f9f816174", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds a parameter to obfuscate plaintext credentials in output."}
+{"item_id": "ff7b8323d9f8d1d9", "verdict": "not_shipped", "cid": null, "reason": "Extension caching of edits does not stop item lists refreshing under the cursor."}
+{"item_id": "7bf2169f64cc6c59", "verdict": "not_shipped", "cid": null, "reason": "Collection deletion permissions do not make trash erase time adjustable."}
+{"item_id": "87b3c2a30a201343", "verdict": "not_shipped", "cid": null, "reason": "Attachment exports and reprompt changes do not add master password rollback."}
+{"item_id": "20b473bee50670f5", "verdict": "shipped", "cid": 1, "reason": "SSH keys from the SSH agent can now be stored in organization collections."}
+{"item_id": "a47ad2d1b56e5f65", "verdict": "partial", "cid": 1, "reason": "Log in to Bitwarden with passkeys is related passkey work, not storing passkeys generally."}
+{"item_id": "5b190b997a65a1a9", "verdict": "not_shipped", "cid": null, "reason": "Vague practice request; candidates are unrelated imports, alerts and secrets notes."}
+{"item_id": "b6b36a1a8be252ec", "verdict": "not_shipped", "cid": null, "reason": "Page renames and imports do not add GPG-encrypted vault exports."}
+{"item_id": "a5ca2667624e6197", "verdict": "not_shipped", "cid": null, "reason": "Policy renames and unlock changes do not support desktop applications."}
+{"item_id": "396bbc7e7a44ddef", "verdict": "partial", "cid": 1, "reason": "Existing inline autofill menu gets a display safety tweak, a small related improvement only."}
+{"item_id": "ec3fab5e75cd6baa", "verdict": "not_shipped", "cid": null, "reason": "Key Connector and import notes do not add in-memory encryption."}
+{"item_id": "5f171f53dcd4b55b", "verdict": "not_shipped", "cid": null, "reason": "SSO and policy notes do not provide a hosted Directory Connector with web GUI."}

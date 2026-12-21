@@ -1,0 +1,60 @@
+{"item_id": "844c46e0ba3de052", "verdict": "partial", "cid": 1, "reason": "Hunter Hydrawise heading suggests Hydrawise work, but flow sensor exposure is not stated."}
+{"item_id": "caaa30a0f5022805", "verdict": "not_shipped", "cid": null, "reason": "Faster Bluetooth proxies, but no proxy source or per-proxy iBeacon distance info."}
+{"item_id": "8bccedfca02aa396", "verdict": "not_shipped", "cid": null, "reason": "No entity collections or object_id collections for automations among the candidates."}
+{"item_id": "4926040505827314", "verdict": "not_shipped", "cid": null, "reason": "No template cover attributes or attributes_template support among the candidates."}
+{"item_id": "031e870936a49a6c", "verdict": "not_shipped", "cid": null, "reason": "Service responses for multiple entities is not bulk unhide, area, or device grouping."}
+{"item_id": "48ad6c6c7d5d7db9", "verdict": "not_shipped", "cid": null, "reason": "No templated or configurable presence delays appear among the candidates."}
+{"item_id": "e2aadc370ce60370", "verdict": "not_shipped", "cid": null, "reason": "No Google Assistant broadcast message feature appears among the candidates."}
+{"item_id": "65f86828bff10d81", "verdict": "not_shipped", "cid": null, "reason": "No current zone in person data or zone-from-location feature listed."}
+{"item_id": "e98bab8759685794", "verdict": "not_shipped", "cid": null, "reason": "No start/stop services for VMs, MQTT, debug logging, or webcam streams."}
+{"item_id": "ea7bd2624316ca8f", "verdict": "not_shipped", "cid": null, "reason": "No syslog receiver, Nebula add-on, or HACS listing changes appear."}
+{"item_id": "a2d51331b4ae532e", "verdict": "not_shipped", "cid": null, "reason": "No automation version restore or lowpass filter sample restore is listed."}
+{"item_id": "dc55f0348adcaebc", "verdict": "not_shipped", "cid": null, "reason": "Only IKEA desk support added; no blinds, Dirigera, or gateway reboot."}
+{"item_id": "e07d4471f5f7d82d", "verdict": "not_shipped", "cid": null, "reason": "No Elk M1 changes appear; alarm panels added only to ESPHome."}
+{"item_id": "bf399fa5b4849592", "verdict": "not_shipped", "cid": null, "reason": "General service changes, nothing about Squeezebox favorites or Sonos-like services."}
+{"item_id": "bea97d67a9861221", "verdict": "not_shipped", "cid": null, "reason": "Tuya humidifier attribute only; no Tuya IR blaster support listed."}
+{"item_id": "4aa47191ed67edac", "verdict": "not_shipped", "cid": null, "reason": "No Western Digital My Cloud integration is listed in the candidates."}
+{"item_id": "7986e6fe9ef519f3", "verdict": "not_shipped", "cid": null, "reason": "No searchable components page or sidebar links for custom components listed."}
+{"item_id": "25c28e72235abb48", "verdict": "not_shipped", "cid": null, "reason": "No Verisure door or lock sensor changes appear among the candidates."}
+{"item_id": "de7221440e921682", "verdict": "partial", "cid": 2, "reason": "New energy graph for individual devices is one feature for the energy dashboard."}
+{"item_id": "edbc7e89c80e8fcf", "verdict": "not_shipped", "cid": null, "reason": "None of Cortana, Vu+, FarmBot, PlantLink, or Myalarm integrations are listed."}
+{"item_id": "cd636e8a4e2e812d", "verdict": "not_shipped", "cid": null, "reason": "Player additions and tile features do not improve media player layout or rescan."}
+{"item_id": "5f80ed9434be9eac", "verdict": "not_shipped", "cid": null, "reason": "Traccar and Private BLE trackers differ from the requested ping or named trackers."}
+{"item_id": "5716076f99e11509", "verdict": "partial", "cid": 2, "reason": "Shopping lists becoming to-dos improves them, without users or template support."}
+{"item_id": "1e244417a52f3292", "verdict": "not_shipped", "cid": null, "reason": "ZHA update robustness is not update-all, skip, or incompatibility warnings."}
+{"item_id": "8504aa9cbaa2f4d4", "verdict": "not_shipped", "cid": null, "reason": "New template filters and translation, but not multi-value, persistent, or mapattr."}
+{"item_id": "7a8ec302301c216d", "verdict": "not_shipped", "cid": null, "reason": "Valve entity type is not a new sensor device class for water or level."}
+{"item_id": "8c75154ecc1038ba", "verdict": "not_shipped", "cid": null, "reason": "Climate toggle and service responses do not match requested services or integrations."}
+{"item_id": "26db41387e2216ca", "verdict": "not_shipped", "cid": null, "reason": "No user attributes, attribute translation, or attribute-as-entity features listed."}
+{"item_id": "624f9cffa16c750d", "verdict": "not_shipped", "cid": null, "reason": "Trend helper tweaks and icons, not new binary sensors or device classes."}
+{"item_id": "398a23c11d37fc58", "verdict": "not_shipped", "cid": null, "reason": "No MQTT lock open, Sparkplug B, irrigator, or last will changes listed."}
+{"item_id": "8bdd7c49d629b419", "verdict": "not_shipped", "cid": null, "reason": "No WhatsApp, Viber notifications or notification history among the candidates."}
+{"item_id": "ee0bf548a3eb81f1", "verdict": "not_shipped", "cid": null, "reason": "Blueprint re-import and selectors, but no sensor blueprints, store, or filter."}
+{"item_id": "d6a77e35173c7746", "verdict": "not_shipped", "cid": null, "reason": "Calendar additions elsewhere; no local calendar editing or custom calendar enhancements."}
+{"item_id": "8cf5042a20df9915", "verdict": "not_shipped", "cid": null, "reason": "ESPHome fan presets and performance, not Update All, new UI, or diagrams."}
+{"item_id": "366998bde87599e5", "verdict": "not_shipped", "cid": null, "reason": "None of the requested Xiaomi fan, heater, scale, or hob devices are listed."}
+{"item_id": "a1745f01d2c55f96", "verdict": "not_shipped", "cid": null, "reason": "Trend helper sample setting is not a stopwatch, statistics, or calculation helper."}
+{"item_id": "843c7be04bafdeef", "verdict": "partial", "cid": 2, "reason": "Tuya setup via Smart Life app is related to Tuya app support, not Treatlife."}
+{"item_id": "95fe8e249a36e535", "verdict": "not_shipped", "cid": null, "reason": "Weather integrations added, but no weather warning support among the candidates."}
+{"item_id": "f84531d8a29e54a7", "verdict": "not_shipped", "cid": null, "reason": "No database partitioning, size reduction, or JSON column changes are listed."}
+{"item_id": "dacc0236d6510324", "verdict": "not_shipped", "cid": null, "reason": "No alarm control panel changes for KNX, users, MQTT, or template codes."}
+{"item_id": "0a56df9791f69aa5", "verdict": "shipped", "cid": 1, "reason": "New tile card features for climate entities directly delivers one requested tile feature."}
+{"item_id": "938b25d5935df568", "verdict": "not_shipped", "cid": null, "reason": "ESPHome fan presets and Flexit setpoints, not the requested fans or numeric speeds."}
+{"item_id": "7dbf915df28c48e4", "verdict": "not_shipped", "cid": null, "reason": "No Nextcloud integration, Talk, or call support appears among the candidates."}
+{"item_id": "4097c308169c4432", "verdict": "not_shipped", "cid": null, "reason": "No Philips Ambilight sync or WelcomeEye support appears in candidates."}
+{"item_id": "4a19601effef3ff9", "verdict": "not_shipped", "cid": null, "reason": "New weather integrations, but no forecast humidity, cloud fraction, or today forecast."}
+{"item_id": "1a9a09fa1b4d916a", "verdict": "partial", "cid": 2, "reason": "Matter diagnostics and 1.2 support improve Matter, but no bridge mode listed."}
+{"item_id": "9c3d376fc702c5ba", "verdict": "partial", "cid": 3, "reason": "Vacuum map display added for Roborock, related but not Xiaomi or requested brands."}
+{"item_id": "531bb4e7685bb84e", "verdict": "not_shipped", "cid": null, "reason": "UniFi Protect sound sensors, not AP LED control or rogue AP detection."}
+{"item_id": "5caa64da34c8502a", "verdict": "not_shipped", "cid": null, "reason": "No custom colors or labels for the statistics graph card are listed."}
+{"item_id": "c64e808a788517bc", "verdict": "not_shipped", "cid": null, "reason": "Sections view and drag-drop, not collapsible group tiles or script sections."}
+{"item_id": "9be71d128cd278c8", "verdict": "not_shipped", "cid": null, "reason": "Error translation is unrelated to two-step verification for login or Verisure."}
+{"item_id": "d8e237912e675482", "verdict": "not_shipped", "cid": null, "reason": "New bitwise_xor filter, not templating in REST headers or attributes."}
+{"item_id": "8e3f2ffa632257d9", "verdict": "not_shipped", "cid": null, "reason": "No automation tabs or dashboard dropdown navigation changes are listed."}
+{"item_id": "19df821cabdd6a1c", "verdict": "not_shipped", "cid": null, "reason": "No NVR or security camera system integrations appear among the candidates."}
+{"item_id": "58129d368bca2ca8", "verdict": "partial", "cid": 1, "reason": "New valve entity type covers valves, differently from a cover valve device class."}
+{"item_id": "c1900dd926f61cb5", "verdict": "not_shipped", "cid": null, "reason": "Thermostat card redesign is not Nest sensor data or schedule control."}
+{"item_id": "523aa1a62bb12c73", "verdict": "not_shipped", "cid": null, "reason": "No driver support or Docker log driver configuration appears in candidates."}
+{"item_id": "e8159f865ce71bae", "verdict": "not_shipped", "cid": null, "reason": "Traccar support is not SweTrack or MyKI smartwatch integration."}
+{"item_id": "675978068c9129d6", "verdict": "not_shipped", "cid": null, "reason": "No logbook card state filter or state-setting service is listed."}
+{"item_id": "018eb9d5f03fc589", "verdict": "not_shipped", "cid": null, "reason": "Picture card fit mode is not overriding entity_picture or REST picture attribute."}

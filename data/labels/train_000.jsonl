@@ -1,0 +1,51 @@
+{"item_id": "69eddebd7e0ed13c", "verdict": "not_shipped", "cid": null, "reason": "Only Directory Connector sync and API key changes; nothing about skipping 2FA during SSO"}
+{"item_id": "7ef8837ce6c29b70", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds registration capture or restricts registration by email domain"}
+{"item_id": "f70fd2c24a31826e", "verdict": "not_shipped", "cid": null, "reason": "Autofill-on-page-load enhancements do not autofill automatically when only one login matches"}
+{"item_id": "13b8b6917427ce63", "verdict": "not_shipped", "cid": null, "reason": "No candidate syncs settings or options across all devices"}
+{"item_id": "e6a166e92a0b8572", "verdict": "not_shipped", "cid": null, "reason": "No candidate addresses MITM risk of using the web vault"}
+{"item_id": "1d21cd0aad734f6b", "verdict": "not_shipped", "cid": null, "reason": "No candidate adopts the Android BiometricPrompt API for unlocking"}
+{"item_id": "2ed409e61568f063", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds extra Escape key behaviour in any client"}
+{"item_id": "7f26806e3b641b1a", "verdict": "not_shipped", "cid": null, "reason": "No candidate brings web-vault-only functions into the desktop app"}
+{"item_id": "d691fb5a4eb54d9e", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds seed plus 2FA authentication to Bitwarden login"}
+{"item_id": "54a4d292f411add2", "verdict": "not_shipped", "cid": null, "reason": "No candidate merges opening a site and filling into one step"}
+{"item_id": "8c537fa2066b613e", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds a toggle to hide the SSO login button"}
+{"item_id": "c36e8917e91e9ba7", "verdict": "shipped", "cid": 1, "reason": "More CLI Options adds bw get notes for retrieving item notes from CLI"}
+{"item_id": "4b467a3db1d9cd65", "verdict": "not_shipped", "cid": null, "reason": "No candidate opens unlock prompt from context menu when vault is locked"}
+{"item_id": "712e7b9302ad83bd", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds SQRL identity support or any identity login protocol"}
+{"item_id": "87025529a41fc4bb", "verdict": "not_shipped", "cid": null, "reason": "Candidates touch browser extensions generally but not this vague Android/Chrome extension ask"}
+{"item_id": "3478d72719970d4c", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds a Dracula theme or any new themes"}
+{"item_id": "d2b13d9f4718a262", "verdict": "not_shipped", "cid": null, "reason": "No candidate uses domain name as default item description"}
+{"item_id": "82033a0374741a16", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds mnemonic or word-based password generation to generator"}
+{"item_id": "e38dce6054f7421d", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds personalized or localized form filling"}
+{"item_id": "55d1ee1930c0e849", "verdict": "not_shipped", "cid": null, "reason": "No candidate prevents save race conditions or data loss"}
+{"item_id": "c678b121bc18d6f0", "verdict": "not_shipped", "cid": null, "reason": "Extension counter toggle is unrelated; no option to disable auto-updates"}
+{"item_id": "607631a8f114f443", "verdict": "not_shipped", "cid": null, "reason": "Bulk user management is not folder management improvement"}
+{"item_id": "bbcc51ada45d318c", "verdict": "not_shipped", "cid": null, "reason": "No candidate offers data residency or region choices for stored vault data"}
+{"item_id": "bdf25b24724efafd", "verdict": "partial", "cid": 1, "reason": "Autofill on page load enhancements are a narrower improvement toward smarter autofill"}
+{"item_id": "e6d6af4b5eb0c085", "verdict": "not_shipped", "cid": null, "reason": "No candidates listed at all for Android intent listening support"}
+{"item_id": "5f8957a6d519a6ea", "verdict": "not_shipped", "cid": null, "reason": "Search internationalization is not translating the web vault interface"}
+{"item_id": "de32a0e6a5850cff", "verdict": "not_shipped", "cid": null, "reason": "No candidate lets users opt out of or disable the web vault"}
+{"item_id": "2f6c69f234fb2f1f", "verdict": "not_shipped", "cid": null, "reason": "Browser autofill enhancements do not autofill logins at the OS level"}
+{"item_id": "66ef1bbdcec05163", "verdict": "not_shipped", "cid": null, "reason": "No candidate renames the Remember Me option on login screens"}
+{"item_id": "5b79e864a3aae884", "verdict": "not_shipped", "cid": null, "reason": "Side-loaded macOS note does not keep Bitwarden running in background"}
+{"item_id": "15f19322db591e7f", "verdict": "not_shipped", "cid": null, "reason": "No candidate connects Bitwarden to Remote Desktop Manager software"}
+{"item_id": "aca2d46ca5ec5794", "verdict": "not_shipped", "cid": null, "reason": "Per-file size increase is not removing storage limits for self-hosted instances"}
+{"item_id": "9968b2d9dcdd214f", "verdict": "not_shipped", "cid": null, "reason": "No candidate remembers port numbers per website domain"}
+{"item_id": "2591b3d905f8250b", "verdict": "not_shipped", "cid": null, "reason": "No candidate keeps Bitwarden panels in place after browser state changes"}
+{"item_id": "c9aa0f98bb50ff35", "verdict": "shipped", "cid": 1, "reason": "Domain exclusion lets extensions not offer to remember passwords for specific domains"}
+{"item_id": "02cad39e7e36b4ec", "verdict": "not_shipped", "cid": null, "reason": "Re-prompt is per-item, not triggered by detecting changed biometrics"}
+{"item_id": "b0ae69df868c4103", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds numeric input for password generator length"}
+{"item_id": "c948174ea56d6cde", "verdict": "not_shipped", "cid": null, "reason": "No candidate improves notes field editing on the Android app"}
+{"item_id": "b55f0fe0de47d0f6", "verdict": "not_shipped", "cid": null, "reason": "No candidate allows changing an existing vault item type later"}
+{"item_id": "e285858e5ff500b8", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds a soft password or PIN code"}
+{"item_id": "618925ed7339ead7", "verdict": "not_shipped", "cid": null, "reason": "Re-prompt feature does not clarify the confusing Android verify screen"}
+{"item_id": "9f8c6093c3b892cc", "verdict": "not_shipped", "cid": null, "reason": "No candidate stops autofilling passwords into non-password fields"}
+{"item_id": "7f08743f83f8f364", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds KDE global menu integration to desktop app"}
+{"item_id": "379e410661237842", "verdict": "not_shipped", "cid": null, "reason": "No candidates listed for a hotkey to open Bitwarden"}
+{"item_id": "c379ffb27950c643", "verdict": "not_shipped", "cid": null, "reason": "FIDO account login upgrades are not per-item 2FA token fields"}
+{"item_id": "2472d31cddfab592", "verdict": "not_shipped", "cid": null, "reason": "No candidate clears the input field after wrong password"}
+{"item_id": "f007f87a1cfaa018", "verdict": "not_shipped", "cid": null, "reason": "No candidate lets invited people register when registration disabled"}
+{"item_id": "dd127a13810feea1", "verdict": "not_shipped", "cid": null, "reason": "Longer custom field values do not add additional autofill fields"}
+{"item_id": "24abc8e2bee521ef", "verdict": "not_shipped", "cid": null, "reason": "No candidate changes or configures the web vault auto-lock timeout"}
+{"item_id": "1cdb7b15a01c84ea", "verdict": "not_shipped", "cid": null, "reason": "No candidate syncs calendars via iCal; out of scope for releases shown"}
+{"item_id": "096a2ae5c2d3f193", "verdict": "not_shipped", "cid": null, "reason": "No candidate lets users change the order of 2FA methods"}

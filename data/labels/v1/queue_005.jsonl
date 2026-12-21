@@ -1,0 +1,60 @@
+{"item_id": "0f7fdb8b0491ce61", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds alias providers, alias history, or username alias options."}
+{"item_id": "ee36df72d54e11ba", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds new vault timeout options or a policy removing Never."}
+{"item_id": "02ecb448575bf36d", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds CLI user creation, completion, signing, ARM, or desktop auth reuse."}
+{"item_id": "32c1c487eea058bb", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds a CLI Docker image or exposes ports in the unified image."}
+{"item_id": "03785c0b63cdeea5", "verdict": "not_shipped", "cid": null, "reason": "No candidate improves account switching speed or adds switching during mobile autofill."}
+{"item_id": "36316b1d1ff5d69c", "verdict": "not_shipped", "cid": null, "reason": "No candidates were offered for this request theme."}
+{"item_id": "5ce62587d9ba0302", "verdict": "not_shipped", "cid": null, "reason": "No candidate lets trusted 2FA devices expire or be removed."}
+{"item_id": "7ed6e96e2428ecbd", "verdict": "partial", "cid": 2, "reason": "Microsoft Sentinel SIEM integration partially covers sending event logs to external systems."}
+{"item_id": "e2a72026c4feec34", "verdict": "not_shipped", "cid": null, "reason": "No candidates were offered for this request theme."}
+{"item_id": "64cd3a8bbbd71e58", "verdict": "not_shipped", "cid": null, "reason": "Linux extension biometrics is not auto-unlocking the extension with the desktop app."}
+{"item_id": "b4746dc093aa9e5f", "verdict": "not_shipped", "cid": null, "reason": "Provider billing and access changes do not add Terraform, desktop portal, or app client access."}
+{"item_id": "3ed8c2a2b4e78df3", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds issue or expiry dates to identities or logins."}
+{"item_id": "35cdec7a7cf637e3", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds card PIN fields, required fields, new item types, or card scanning."}
+{"item_id": "4274480e5e2a5f8c", "verdict": "not_shipped", "cid": null, "reason": "Generator for export passwords does not add stronger criteria or website generator."}
+{"item_id": "9e9404916d8037b7", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds SSH key support, commit signing, or SSH CLI authentication."}
+{"item_id": "2eee8cded1433e26", "verdict": "not_shipped", "cid": null, "reason": "Raising passphrase minimum words does not improve the username generator or word lists."}
+{"item_id": "9d5d28949f9b1588", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds a floating autofill button or overlay window on Android."}
+{"item_id": "bb3fce4b35c7eab7", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds a GNOME extension, Linux shortcut, or Debian repository."}
+{"item_id": "d16f1140c88f3a69", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds desktop auto-type or FIDO2 for macOS and Linux desktop."}
+{"item_id": "ae8e896c7516a8ae", "verdict": "shipped", "cid": 1, "reason": "Web app now opens items in a View panel before Edit, as requested."}
+{"item_id": "e290f93df8fb2333", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds a new Azure region or managed identity support."}
+{"item_id": "798e123f194bb3ba", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds web password unmasking or auto-save after generating passwords."}
+{"item_id": "aaeacacb12f68020", "verdict": "not_shipped", "cid": null, "reason": "Per-item encryption keys do not add stolen-phone or sensitive-item protections."}
+{"item_id": "ea95d76b0a00213e", "verdict": "shipped", "cid": 2, "reason": "Browser extension and web app UI were redesigned, delivering the requested UI redesign."}
+{"item_id": "274b48a4e0206d01", "verdict": "not_shipped", "cid": null, "reason": "No candidate changes default URI match detection or adds match indicators."}
+{"item_id": "e1b75b79c537cc43", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds LastPass-like quick search, authenticator, or Android popup."}
+{"item_id": "66b1243e26beca56", "verdict": "not_shipped", "cid": null, "reason": "No candidate changes the generator length slider or adds length text input."}
+{"item_id": "d514e6c190409268", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds scheduled, arbitrary, or mobile credential sharing."}
+{"item_id": "fc2cd86244a1d528", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds legacy iOS support, Universal Clipboard, or iOS-style passphrases."}
+{"item_id": "96f7b2a773a819fd", "verdict": "not_shipped", "cid": null, "reason": "Loading times and error messages do not deliver the listed browser extension requests."}
+{"item_id": "f93fbb0e9ead19bb", "verdict": "partial", "cid": 1, "reason": "Preventing duplicate iOS passkeys is a smaller improvement to the passkey system."}
+{"item_id": "63a2049fd649fb5f", "verdict": "not_shipped", "cid": null, "reason": "Changing item owner does not add item types, merging, templates, or counts."}
+{"item_id": "fb291f6b13170514", "verdict": "not_shipped", "cid": null, "reason": "Importers and SSH agent do not address onboarding, nested folders, or iOS widget."}
+{"item_id": "3024b141712ff3f4", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds duress, multiple, or key-file master passwords."}
+{"item_id": "76761a282e7b4715", "verdict": "not_shipped", "cid": null, "reason": "Desktop generator UI refresh does not add presets or more generator options."}
+{"item_id": "28d45034d04fc720", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds consolidated, GPG-encrypted, delayed, or attachment exports."}
+{"item_id": "81b9a1cc2f0792a5", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds desktop or global keyboard shortcuts."}
+{"item_id": "e3ffbe5525df0e8f", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds OAuth accounts, unused account lists, or multiple usernames."}
+{"item_id": "e85ec1f8abe8d5b3", "verdict": "not_shipped", "cid": null, "reason": "Inline menu card toggle does not add mobile card autofill, scanning, or postal code."}
+{"item_id": "8a6b94473d0478dd", "verdict": "not_shipped", "cid": null, "reason": "URI reordering does not add new custom field types or options."}
+{"item_id": "298d054c5b42de6e", "verdict": "not_shipped", "cid": null, "reason": "No candidate localizes, removes, or relocates the web vault as asked."}
+{"item_id": "a7d3c96594ec3b84", "verdict": "not_shipped", "cid": null, "reason": "Unassigned items listing is not similarity, sorting, export, or password age reports."}
+{"item_id": "b4cc346df811c260", "verdict": "not_shipped", "cid": null, "reason": "No candidate changes secure notes, note types, templates, or history."}
+{"item_id": "a5354ae75a3bf994", "verdict": "not_shipped", "cid": null, "reason": "New PasswordXP and Netwrix importers do not add the requested Enpass, Password Hub, passwork.me."}
+{"item_id": "9340880daa5f006b", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds support for the named Android browsers."}
+{"item_id": "785720f5146f509d", "verdict": "not_shipped", "cid": null, "reason": "No candidate changes Firefox sidebar opening, refreshing, or field focus."}
+{"item_id": "ec7b46a483b62f4f", "verdict": "partial", "cid": 1, "reason": "Vague iOS copy and paste updates may partly restore copying text in notes."}
+{"item_id": "72c715358b10760e", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds identities or credential autofill specific to the Chrome extension."}
+{"item_id": "d3a9f5c26f5fdb4b", "verdict": "not_shipped", "cid": null, "reason": "No candidate changes the browser context menu or adds an iOS context menu."}
+{"item_id": "8ad72e3d23b9dc84", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds punycode, collection, domain, all-field, or autocorrect search."}
+{"item_id": "25b1784c63667c7a", "verdict": "partial", "cid": 2, "reason": "Toggle for cards and identities in inline menu partly limits options; no filtering."}
+{"item_id": "38ce475d3e7c84f2", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds exporting cards and identities or attachment risk handling."}
+{"item_id": "c8bd68cacfe23f6c", "verdict": "not_shipped", "cid": null, "reason": "Move to GitHub Container Registry is not a CLI image or exposed ports."}
+{"item_id": "191684d8ce4bb993", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds default org, member access audits, or 2FA enforcement policies."}
+{"item_id": "2e9b711bd36eb24e", "verdict": "not_shipped", "cid": null, "reason": "No candidate concerns hidden services or a stateless service mode."}
+{"item_id": "ddc2dcadfb5ed779", "verdict": "not_shipped", "cid": null, "reason": "No candidate lets trusted 2FA devices expire or be removed."}
+{"item_id": "b4ee9cf7f9652e40", "verdict": "partial", "cid": 1, "reason": "Microsoft Sentinel SIEM integration partially covers sending event logs to external systems."}
+{"item_id": "70c85d3f9d413410", "verdict": "shipped", "cid": 1, "reason": "Browser extension and web app UI refresh delivers the requested user interface refresh."}
+{"item_id": "4af4ad4e9ac1a81d", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds cPanel, unattended installs, installer wording, or timezone selection."}
+{"item_id": "186a847ec6154eba", "verdict": "partial", "cid": 2, "reason": "SSO button on first login step streamlines SSO, but identifier step not skipped."}

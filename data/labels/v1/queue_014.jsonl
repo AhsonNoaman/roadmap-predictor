@@ -1,0 +1,60 @@
+{"item_id": "12d0ca598b90e36d", "verdict": "not_shipped", "cid": null, "reason": "Z-Wave debug logging is unrelated to mosh or SSH add-on log level."}
+{"item_id": "c0410008337a9886", "verdict": "not_shipped", "cid": null, "reason": "No Western Digital My Cloud integration is listed in the candidates."}
+{"item_id": "014ed567d25626a1", "verdict": "not_shipped", "cid": null, "reason": "No not_state condition or new Freebox connection sensors among the candidates."}
+{"item_id": "ae2682d9eab75d5a", "verdict": "not_shipped", "cid": null, "reason": "No option to resize line charts or make charts responsive is listed."}
+{"item_id": "6f59461b2e98b130", "verdict": "not_shipped", "cid": null, "reason": "Generic valve entity type added, but nothing about Rachio hose timer or sprinklers."}
+{"item_id": "25a27c9903da62c5", "verdict": "not_shipped", "cid": null, "reason": "No guest access or permissions system appears among the candidates."}
+{"item_id": "0f605c7c108892e4", "verdict": "partial", "cid": 3, "reason": "New energy graph for individual devices is one feature for the energy dashboard."}
+{"item_id": "de289e4655adff10", "verdict": "not_shipped", "cid": null, "reason": "None of Vu+, FarmBot, PlantLink, Myalarm, or HeaterMeter integrations are listed."}
+{"item_id": "52be2b8f2a5a2bc2", "verdict": "shipped", "cid": 1, "reason": "Lock features for the tile card directly delivers the requested tile card lock feature."}
+{"item_id": "8ed216a0cae5e0a7", "verdict": "not_shipped", "cid": null, "reason": "To-do item fields and Bring integration do not clearly enhance the shopping list."}
+{"item_id": "202502a3c4ea42aa", "verdict": "not_shipped", "cid": null, "reason": "Traccar and mower trackers do not deliver ping-based or named device trackers."}
+{"item_id": "4900d4b9a811c46a", "verdict": "not_shipped", "cid": null, "reason": "Improved media player commands is vague; no layout, rescan, or requested players."}
+{"item_id": "11e416a1bf277d80", "verdict": "not_shipped", "cid": null, "reason": "Sequence building block is not script labels, traces, foreach loops, or context."}
+{"item_id": "2b84204382b44a49", "verdict": "partial", "cid": 1, "reason": "Due date support for to-do items covers datetime ask, not sorting or URLs."}
+{"item_id": "2026dfbe1bfaf231", "verdict": "not_shipped", "cid": null, "reason": "Collapsible blueprint sections are not sensor blueprints, filters, or reimport triggers."}
+{"item_id": "bda195f4481d6306", "verdict": "not_shipped", "cid": null, "reason": "New add and bitwise_xor filters, not mapattr, multi-value, or persistent templates."}
+{"item_id": "11ce15a4abb0fb33", "verdict": "not_shipped", "cid": null, "reason": "Trend helper tweaks and icons, not new binary sensors or device classes."}
+{"item_id": "108a0be2c79d9b87", "verdict": "not_shipped", "cid": null, "reason": "No WhatsApp, Viber, per-sensor, or one-time notification features listed."}
+{"item_id": "296962982125dc71", "verdict": "not_shipped", "cid": null, "reason": "MQTT quality scale reached Platinum, but none of the requested MQTT features."}
+{"item_id": "11ebfc45e9dddb2f", "verdict": "not_shipped", "cid": null, "reason": "Assist improvements listed, but no multiple wake words, biometrics, or location awareness."}
+{"item_id": "70f9cd17ca20acd9", "verdict": "not_shipped", "cid": null, "reason": "Creating helpers from automation editor adds no stopwatch, statistics, or calculation helper."}
+{"item_id": "af080f9454793f47", "verdict": "partial", "cid": 5, "reason": "Due date support for to-do items touches reminders, not item checks or card option."}
+{"item_id": "a32aa2b512b06e45", "verdict": "partial", "cid": 3, "reason": "Swappable current/target makes thermostat card more configurable; no long-press or buttons."}
+{"item_id": "ae31686863e74eeb", "verdict": "not_shipped", "cid": null, "reason": "ESPHome entity support added, but no Update All, new UI, or diagrams."}
+{"item_id": "3d4ff975cab06263", "verdict": "not_shipped", "cid": null, "reason": "No CalDAV editing, event creation, caching, or travel time support listed."}
+{"item_id": "dd2ab70264ea8d42", "verdict": "not_shipped", "cid": null, "reason": "No for option added to the numeric_state condition among the candidates."}
+{"item_id": "9fe958930eb1a1ae", "verdict": "not_shipped", "cid": null, "reason": "No Todoist integration or sorting support appears among the candidates."}
+{"item_id": "45a627bf4aa5bd21", "verdict": "not_shipped", "cid": null, "reason": "New weather integrations, but no forecast humidity, cloud fraction, or today forecast."}
+{"item_id": "01f819de602fde57", "verdict": "partial", "cid": 3, "reason": "Matter diagnostics and 1.3 support improve Matter, but no bridge mode or serial display."}
+{"item_id": "e088d61603fca0a8", "verdict": "not_shipped", "cid": null, "reason": "Token expiry changes do not make login work with password managers."}
+{"item_id": "b4b2249db07889d6", "verdict": "not_shipped", "cid": null, "reason": "No Prusa, Astroprint, or network printer support appears among the candidates."}
+{"item_id": "9a3d955f5e792e7e", "verdict": "not_shipped", "cid": null, "reason": "No conditions for alerts or condition IDs appear among the candidates."}
+{"item_id": "8ab3ca42f6a206f1", "verdict": "not_shipped", "cid": null, "reason": "No configuration menu reorganization or search autofocus changes are listed."}
+{"item_id": "07665fcd41781bf2", "verdict": "shipped", "cid": 1, "reason": "Glances integration got GPU sensors, directly delivering the requested GPU support."}
+{"item_id": "a1c41ceabdfaf31f", "verdict": "not_shipped", "cid": null, "reason": "No TV channels, RGBWC light, camera audio channels, or dev channel option."}
+{"item_id": "08e941915bdbb2ee", "verdict": "not_shipped", "cid": null, "reason": "No Rinnai, Evohome mode switching, or Mitsubishi WF-RAC support listed."}
+{"item_id": "b6f61eaad1b406ca", "verdict": "partial", "cid": 4, "reason": "Tag entities relate to scanned tags, but NDEF fields and names not stated."}
+{"item_id": "059a6d4460a55ff6", "verdict": "not_shipped", "cid": null, "reason": "No Nest Protect smoke alarm support appears among the candidates."}
+{"item_id": "197f7e430a2875d1", "verdict": "not_shipped", "cid": null, "reason": "Beaufort wind unit added, not a g/m3 humidity unit."}
+{"item_id": "1723c2481d0d4b44", "verdict": "not_shipped", "cid": null, "reason": "No duration helper or duration expression parsing among the candidates."}
+{"item_id": "7ac38cfea49cfd65", "verdict": "not_shipped", "cid": null, "reason": "No unique IDs for Tellstick entities or light groups are listed."}
+{"item_id": "694245bd83410be1", "verdict": "not_shipped", "cid": null, "reason": "No traveled distance or daily distance sensor appears among the candidates."}
+{"item_id": "49ab2a567b839c10", "verdict": "not_shipped", "cid": null, "reason": "No configurable scan_interval for the requested integrations is listed."}
+{"item_id": "266a4bd8bab38bef", "verdict": "not_shipped", "cid": null, "reason": "No Elk M1 changes appear; alarm panel default code is unrelated."}
+{"item_id": "4ab64b1b3c2cdf31", "verdict": "partial", "cid": 1, "reason": "Sequence building block groups nested actions, but no NOT or script conditions stated."}
+{"item_id": "7ef7d6a4c5993d58", "verdict": "shipped", "cid": 2, "reason": "Categories added to settings pages lets automations be organized into categories."}
+{"item_id": "289eacfbcc6a50c2", "verdict": "not_shipped", "cid": null, "reason": "No Private BLE name mapping or closest proxy information is listed."}
+{"item_id": "a585b4e33c9649fc", "verdict": "not_shipped", "cid": null, "reason": "No default_config UI configuration or include/exclude options are listed."}
+{"item_id": "fd8df1c543ca1e6c", "verdict": "not_shipped", "cid": null, "reason": "No landing page obfuscation, eufyCam, security logs, or security defaults listed."}
+{"item_id": "d6a4f4b3079fcdab", "verdict": "not_shipped", "cid": null, "reason": "Dashboard additions, but no guest dashboards or limited guest access."}
+{"item_id": "f88dc61911b773c3", "verdict": "partial", "cid": 1, "reason": "Sentence triggers now include device_id; multiple agents selection is not delivered."}
+{"item_id": "9fea3e31ddaab980", "verdict": "partial", "cid": 1, "reason": "Wind speed unit can now change to Beaufort, related but not meters per second."}
+{"item_id": "9c9157c90b99635b", "verdict": "partial", "cid": 3, "reason": "Tracking untracked energy adds an energy dashboard feature; no offgrid or reconfiguration."}
+{"item_id": "c924b1f6ad0bbf2f", "verdict": "not_shipped", "cid": null, "reason": "Mealie shopping list viewing is not an enhancement of the shopping list itself."}
+{"item_id": "c91d48c4261ee58a", "verdict": "not_shipped", "cid": null, "reason": "Habitica to-dos and table sorting do not add to-do datetime or list sorting."}
+{"item_id": "a144cfe30aaebb74", "verdict": "not_shipped", "cid": null, "reason": "New media players added, but not layout, rescan, Mediaroom, Bbox, or Subsonic."}
+{"item_id": "2a35a0f18ab255a5", "verdict": "not_shipped", "cid": null, "reason": "None of the requested SABnzbd, Arcam, graph, Verisure, or Harmony controls listed."}
+{"item_id": "d76ecb0d71d83bfb", "verdict": "shipped", "cid": 1, "reason": "Lock features for the tile card directly delivers the requested tile card lock feature."}
+{"item_id": "9ffa217256e92342", "verdict": "not_shipped", "cid": null, "reason": "None of Vu+, FarmBot, PlantLink, Myalarm, or HeaterMeter integrations are listed."}
+{"item_id": "259c175db2813a10", "verdict": "not_shipped", "cid": null, "reason": "Collapsible blueprint sections are not sensor blueprints, filters, icons, or reimport triggers."}

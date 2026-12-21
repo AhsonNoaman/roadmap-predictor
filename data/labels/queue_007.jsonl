@@ -1,0 +1,47 @@
+{"item_id": "61f5b407a16da1dd", "verdict": "not_shipped", "cid": null, "reason": "Vague request about password manager practice; no candidate delivers a specific matching capability."}
+{"item_id": "65ce1e7f178b1730", "verdict": "partial", "cid": 2, "reason": "Changing owner moves personal items into organizations, but no one-click unshare back to individual vault."}
+{"item_id": "68bda653bec8f59e", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds the responsible user to password history entries."}
+{"item_id": "8707f25b2c9d00a6", "verdict": "not_shipped", "cid": null, "reason": "Android dynamic wallpaper colors is not a Dracula theme; no theme option added."}
+{"item_id": "b4c18366fb45817f", "verdict": "not_shipped", "cid": null, "reason": "No candidate adopts Android BiometricPrompt API; API notes concern Public API endpoints."}
+{"item_id": "e5816a97b379fc34", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds listing or sorting items by newest."}
+{"item_id": "a402159752148f18", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds an option to disable the toggle visibility control."}
+{"item_id": "257c08dca1ac283b", "verdict": "not_shipped", "cid": null, "reason": "No candidate delivers new autofill capability for the Chrome extension specifically requested."}
+{"item_id": "3c810464a8c7eabb", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds display support for WQHD+ resolution."}
+{"item_id": "7f9c15aa43a6e65b", "verdict": "not_shipped", "cid": null, "reason": "No candidate makes users log in only once or changes login persistence."}
+{"item_id": "1c96961c422e8a53", "verdict": "not_shipped", "cid": null, "reason": "No candidate changes or adds context menu functionality."}
+{"item_id": "1a03be7dc735d5a5", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds icons for bank card brands."}
+{"item_id": "2a9775d46b7331ba", "verdict": "partial", "cid": 1, "reason": "Browser extension notifications got a new look, a small part of making apps look good."}
+{"item_id": "1221ecdf8768258f", "verdict": "not_shipped", "cid": null, "reason": "No candidate adopts UnifiedPush for push notifications; only notification redesigns and banners appear."}
+{"item_id": "b7d8f4128a89b3ea", "verdict": "not_shipped", "cid": null, "reason": "No candidate internationalizes credit card autofill for non-US card formats or fields."}
+{"item_id": "25a43b4974d21d1b", "verdict": "partial", "cid": 2, "reason": "Drag-and-drop added only for reordering website URIs, not items, folders or attachments."}
+{"item_id": "df6bace5904ec923", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds an option to change fonts."}
+{"item_id": "e2563b62db73318b", "verdict": "not_shipped", "cid": null, "reason": "No candidate sets a default organization for members of multiple organizations."}
+{"item_id": "176b1b5e1d54ef7a", "verdict": "not_shipped", "cid": null, "reason": "No candidates were listed, so nothing delivers a keyboard shortcut to wake Bitwarden."}
+{"item_id": "405f1663b616e295", "verdict": "partial", "cid": 4, "reason": "Some collection improvements like nested collections in search, a slice of the broad request."}
+{"item_id": "4fb9041fdd586abd", "verdict": "not_shipped", "cid": null, "reason": "No candidate lets users remove trusted devices from two-step login."}
+{"item_id": "540941f3685e63ae", "verdict": "not_shipped", "cid": null, "reason": "Quick copy actions mentioned, but no keyboard shortcuts for copying entries."}
+{"item_id": "1da9b6dc55d44a73", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds custom form fill on mobile."}
+{"item_id": "48a768844e1c3887", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds an importer for Microsoft Authenticator; only Edge csv and limits."}
+{"item_id": "adea5439d71c4bb8", "verdict": "not_shipped", "cid": null, "reason": "No candidate restores skipping the passkey popup when no passkeys exist."}
+{"item_id": "9625e6d027e5d720", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds account links functionality; external ID and Send notes differ."}
+{"item_id": "4fe3d8ae59defe0f", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds notification for autofill on insecure forms."}
+{"item_id": "71414a5224865b16", "verdict": "not_shipped", "cid": null, "reason": "No candidate renames master password to another term."}
+{"item_id": "fb20264b2af50e9d", "verdict": "not_shipped", "cid": null, "reason": "Generator UI refresh does not add automatic versus manual generation option."}
+{"item_id": "da6a10761662c0a7", "verdict": "not_shipped", "cid": null, "reason": "No candidate requires master password re-auth before enabling login request approval."}
+{"item_id": "f073814ec3a9ecf9", "verdict": "not_shipped", "cid": null, "reason": "No candidate automatically copies passwords to the clipboard after autofill or selection."}
+{"item_id": "65eb3252bd30d56b", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds iOS Safari web extension support."}
+{"item_id": "c9f57955fecb80d4", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds recursive updating or deleting of sub-folders."}
+{"item_id": "8517239bc749ecc7", "verdict": "not_shipped", "cid": null, "reason": "Generator UI refresh does not add custom generator functions."}
+{"item_id": "a385dec9ab407c20", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds visual separation between item fields."}
+{"item_id": "c3050cacd2f5c253", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds peer-to-peer or IPFS storage instead of the server."}
+{"item_id": "44cafbc19f373e3b", "verdict": "not_shipped", "cid": null, "reason": "No candidates were listed, so nothing delivers deauthorizing specific sessions."}
+{"item_id": "1793149749bd00a4", "verdict": "not_shipped", "cid": null, "reason": "No candidate removes the email address from the app header."}
+{"item_id": "efa508fe663462ab", "verdict": "not_shipped", "cid": null, "reason": "No candidate delivers a Bitwarden app for streaming devices such as TVs."}
+{"item_id": "c0e36a1eb1c61fa7", "verdict": "partial", "cid": 9, "reason": "Inline generator now offers saving new login, but no general add-to-vault from extension."}
+{"item_id": "d3bf395d97243a88", "verdict": "not_shipped", "cid": null, "reason": "No candidate opens the browser extension in a new tab instead of dropdown."}
+{"item_id": "0a4851603236b130", "verdict": "partial", "cid": 4, "reason": "Manage account recovery permission expands member permissions, not a new permission concept overall."}
+{"item_id": "fa4bd67d54026310", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds an OnlyKey integration; Chromium Android integrations are different."}
+{"item_id": "84e342ecf213c9ff", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds a domain field to items."}
+{"item_id": "bb0478854e433557", "verdict": "not_shipped", "cid": null, "reason": "No candidate lets users rotate the two-step login recovery code."}
+{"item_id": "b067088ded8d9dc2", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds the responsible user to password history entries."}
+{"item_id": "3932d491d47c7085", "verdict": "not_shipped", "cid": null, "reason": "Android dynamic wallpaper colors is not a Dracula theme; no theme option added."}

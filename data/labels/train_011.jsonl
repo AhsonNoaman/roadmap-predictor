@@ -1,0 +1,59 @@
+{"item_id": "59166506598d87dc", "verdict": "not_shipped", "cid": null, "reason": "Select entities and script field selectors do not add list selectors for blueprints"}
+{"item_id": "d17ff6729ab26eed", "verdict": "partial", "cid": 1, "reason": "Cron-based utility meter cycles add flexibility, but not rolling window meters"}
+{"item_id": "64a5bf6f938f941f", "verdict": "partial", "cid": 3, "reason": "Xiaomi and Google Assistant gained percentage fan speeds, partly covering numeric fan speeds"}
+{"item_id": "90f52b7faa1c083a", "verdict": "partial", "cid": 7, "reason": "Groups can now be assigned to areas, but areas do not become entities"}
+{"item_id": "09de362be31a2eb1", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds Raspberry Pi sound output or related hardware features"}
+{"item_id": "70c5032fc2687ccd", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds Synology DSM uptime, camera, or delay features"}
+{"item_id": "fbe023c41dad49b1", "verdict": "not_shipped", "cid": null, "reason": "Debugging and filtering do not add copy-paste to the automation editor"}
+{"item_id": "5f0b257d4c787d6f", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds dicts and lists support in python scripts"}
+{"item_id": "51c41934590e81e7", "verdict": "not_shipped", "cid": null, "reason": "Gauge needle mode is unrelated to spanning grid card rows and columns"}
+{"item_id": "e649637849761699", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds filtering to the history page"}
+{"item_id": "b2e0957d085bfd0f", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds new Lutron Caseta devices or Pico remotes"}
+{"item_id": "4624629f8c4dd9a1", "verdict": "partial", "cid": 1, "reason": "Shopping list gains a service to clear completed items, one smaller enhancement"}
+{"item_id": "69af71531dcec4dc", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds Ruuvi tag or other tag-related support"}
+{"item_id": "f922041a04ee80ee", "verdict": "not_shipped", "cid": null, "reason": "No candidate release notes available for Tasmota SetOption 114"}
+{"item_id": "d45899d3202a1592", "verdict": "not_shipped", "cid": null, "reason": "Trigger conditions and IDs do not add a NOT condition"}
+{"item_id": "0afc444243b735a5", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds Homematic IP HmIP-BROLL or other HmIP devices"}
+{"item_id": "d1ee181a327173e7", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds a count-up timer or timer changes"}
+{"item_id": "aef84c479663b86e", "verdict": "not_shipped", "cid": null, "reason": "No candidate allows sensor scan_interval above 60 seconds"}
+{"item_id": "aac607cc3c72470c", "verdict": "not_shipped", "cid": null, "reason": "None of the listed candidates adds Nabu Casa configuration backup"}
+{"item_id": "30b6263c0e057070", "verdict": "not_shipped", "cid": null, "reason": "Cloud TTS bitrate tweak does not deliver the broad cloud support ask"}
+{"item_id": "e93cb6b09689aeea", "verdict": "not_shipped", "cid": null, "reason": "No candidate clearly improves presence detection or zone assignment"}
+{"item_id": "4e5ebbdc63145e0c", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds dark mode for the map integration"}
+{"item_id": "db25b2ff1592fd81", "verdict": "not_shipped", "cid": null, "reason": "None of the listed candidates adds dynamic or templated friendly_name"}
+{"item_id": "a43e180501bd1c9c", "verdict": "not_shipped", "cid": null, "reason": "None of the listed candidates adds additional Tuya components"}
+{"item_id": "48dae1ec3f1e484f", "verdict": "not_shipped", "cid": null, "reason": "Generic Hygrostat is different from generic thermostat on/off changes"}
+{"item_id": "692e7059068fc889", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds a Snap package or package configuration changes"}
+{"item_id": "fdd658a33617faa5", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds CardDAV calendar support or Google Calendar changes"}
+{"item_id": "31dd9e43c53898e0", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds sync support or other emulated Hue enhancements"}
+{"item_id": "996247c97ab4bd59", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds Airmega or other requested air purifier support"}
+{"item_id": "988e7e289dbace89", "verdict": "not_shipped", "cid": null, "reason": "Z-Wave JS node status sensors and ping do not show node IDs"}
+{"item_id": "bd773b6d91be1515", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds a Clubhouse integration or frontend changes requested"}
+{"item_id": "001e0127a7f8f060", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds WeatherProHD, RainToday, or other requested integrations"}
+{"item_id": "bfa7e98c6777eeac", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds a REST thermostat or REST enhancements"}
+{"item_id": "914ab5ee3642c223", "verdict": "not_shipped", "cid": null, "reason": "None of the listed candidates adds Amcrest switches or sensors"}
+{"item_id": "15793b3be23449d5", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds an Xbox One or Smartglass integration"}
+{"item_id": "7c3848b15936e79e", "verdict": "not_shipped", "cid": null, "reason": "No candidate release notes available for Odyssey X86 support"}
+{"item_id": "6a344f96351bf5a6", "verdict": "not_shipped", "cid": null, "reason": "Honeywell Total Connect Comfort is a different product from Honeywell Lyric"}
+{"item_id": "473fd8bf3c041891", "verdict": "not_shipped", "cid": null, "reason": "Generic energy management does not add Pooled Energy or OVO support"}
+{"item_id": "a2a499a7c7919396", "verdict": "partial", "cid": 2, "reason": "BMW Connected Drive gains trip sensors; enhances existing integration, no SOCMAX sensor"}
+{"item_id": "5de14650b979bebd", "verdict": "not_shipped", "cid": null, "reason": "No candidate makes template binary sensor delays templatable"}
+{"item_id": "31d490e36688ee93", "verdict": "not_shipped", "cid": null, "reason": "None of the listed candidates enhances the OHM platform"}
+{"item_id": "df76a019471e4d22", "verdict": "not_shipped", "cid": null, "reason": "None of the listed candidates adds other gaming platform integrations"}
+{"item_id": "cdcdf6c74c798ab5", "verdict": "not_shipped", "cid": null, "reason": "None of the listed candidates adds an Opentherm away mode"}
+{"item_id": "761431367a1396d3", "verdict": "not_shipped", "cid": null, "reason": "Login page password manager support is unrelated to deprecated settings docs"}
+{"item_id": "d129afaca747dc3c", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds loading lists from a file"}
+{"item_id": "106d7361d86ab669", "verdict": "not_shipped", "cid": null, "reason": "No candidate provides Docker build info or Dockerfiles"}
+{"item_id": "a5a7cb3c47e6dd01", "verdict": "not_shipped", "cid": null, "reason": "Push updates for other lights do not cover Limitless LED"}
+{"item_id": "bb0bd3a0c6f7a6b8", "verdict": "not_shipped", "cid": null, "reason": "No candidate release notes available for Microsoft To-Do integration"}
+{"item_id": "ade0fa2012fa21e4", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds thermostat support for ISY controllers"}
+{"item_id": "f9a4c14c7eb3e840", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds Alexa standard card type support"}
+{"item_id": "962ec337fcb8599c", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds a dashboard alert for host restart before update"}
+{"item_id": "0206bcec5c33769e", "verdict": "not_shipped", "cid": null, "reason": "Ask is unspecified; various Sonos improvements cannot be confirmed as delivering it"}
+{"item_id": "df2a368fb8d1926e", "verdict": "not_shipped", "cid": null, "reason": "No candidate release notes available for FlightAware integration"}
+{"item_id": "9c218be82bd355fc", "verdict": "not_shipped", "cid": null, "reason": "No candidate release notes available for DarkSky wind gust"}
+{"item_id": "63ff42af88979cfa", "verdict": "not_shipped", "cid": null, "reason": "None of the listed candidates adds Wiolink esp8266 sensor support"}
+{"item_id": "5a6f3089767adac9", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds Epson media player web UI authentication"}
+{"item_id": "1a9c13945e2cfe0f", "verdict": "not_shipped", "cid": null, "reason": "No candidate allows specifying an external deCONZ URL in the add-on"}
+{"item_id": "37d2c07ecb7bfc76", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds Green Mountain Grill or Rec-Tec grill support"}
+{"item_id": "33e3328b034ee35b", "verdict": "not_shipped", "cid": null, "reason": "Supervisor update entities do not allow blocking supervisor auto-updates"}

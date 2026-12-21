@@ -1,0 +1,60 @@
+{"item_id": "90f349b37554f168", "verdict": "not_shipped", "cid": null, "reason": "No candidates; nothing about excluding local networks from the exposed passwords report."}
+{"item_id": "e47f0b5f781d6668", "verdict": "not_shipped", "cid": null, "reason": "Candidates cover extension UI and themes, no keyboard shortcut to open Settings."}
+{"item_id": "d9996b7964067e75", "verdict": "not_shipped", "cid": null, "reason": "No candidate mentions KDE global menu integration on Linux desktop."}
+{"item_id": "f9bfd689495a4c67", "verdict": "not_shipped", "cid": null, "reason": "Username generator and alias integrations do not remember generator settings per login item."}
+{"item_id": "1317b87a86c4367e", "verdict": "not_shipped", "cid": null, "reason": "SCIM and CLI serve changes do not add per-domain or per-folder default URI matching."}
+{"item_id": "603548ba651e866f", "verdict": "not_shipped", "cid": null, "reason": "No candidates at all; reordering custom fields within items is not delivered."}
+{"item_id": "aa3f0b15c505188a", "verdict": "not_shipped", "cid": null, "reason": "SCIM provisioning is unrelated to forcing lock option on system lock policy."}
+{"item_id": "0c9fa738c1bd23ed", "verdict": "not_shipped", "cid": null, "reason": "No candidates at all; graceful handling of license expiration is not delivered."}
+{"item_id": "9ff800dfd1cc68e1", "verdict": "not_shipped", "cid": null, "reason": "No candidates at all; previewing attachments inside the vault is not delivered."}
+{"item_id": "6dd6b07b685456e1", "verdict": "not_shipped", "cid": null, "reason": "Themed notification bars in extension do not address Big Sur menu bar color."}
+{"item_id": "047707b1aa924dae", "verdict": "not_shipped", "cid": null, "reason": "Login flow and device login changes do not stop logout on server errors."}
+{"item_id": "2943ac19e74e94ac", "verdict": "not_shipped", "cid": null, "reason": "No candidate delivers a Gnome shell extension or Linux-specific desktop features."}
+{"item_id": "ef6ada38e5e0252d", "verdict": "not_shipped", "cid": null, "reason": "No candidates; country restriction for cloud hosted not delivered."}
+{"item_id": "f663897511943c2b", "verdict": "not_shipped", "cid": null, "reason": "No candidates at all; supporting multiple combined lock criteria is not delivered."}
+{"item_id": "81e671fbe4cc6692", "verdict": "not_shipped", "cid": null, "reason": "Unified self-host deployment beta is not a unified desktop experience."}
+{"item_id": "3b2f1443224aa60d", "verdict": "not_shipped", "cid": null, "reason": "Apple Watch beta and login flow do not show additional autofill results in host mode."}
+{"item_id": "447e85503bddf7b1", "verdict": "not_shipped", "cid": null, "reason": "Login screen split and hCaptcha do not add a prompt to save new logins."}
+{"item_id": "57ce52f6ec8fbf5c", "verdict": "not_shipped", "cid": null, "reason": "Mobile themes and generators do not allow editing data from mobile browser overlay."}
+{"item_id": "21fa56067e71cebe", "verdict": "not_shipped", "cid": null, "reason": "No candidate turns Bitwarden into a secure contacts app."}
+{"item_id": "52bb6b23efe2a140", "verdict": "not_shipped", "cid": null, "reason": "KNX fans and unique IDs do not address cover position byte length setting."}
+{"item_id": "0673f8de75a840f9", "verdict": "not_shipped", "cid": null, "reason": "Card theming and shopping list ordering do not hide group card master switch."}
+{"item_id": "bd209fcc2858eea6", "verdict": "not_shipped", "cid": null, "reason": "No SmartThings progressPercentage sensor among candidates; other integrations only."}
+{"item_id": "fa8196b41bc6f760", "verdict": "not_shipped", "cid": null, "reason": "Template cover opening state is not an opening device_class for regular sensors."}
+{"item_id": "04f650624c90ecb9", "verdict": "not_shipped", "cid": null, "reason": "Nexia thermostat support and memory fixes do not add periodic checks to generic thermostat."}
+{"item_id": "6fa48209d9d10479", "verdict": "not_shipped", "cid": null, "reason": "Integration disable and polling options do not remove the Google Calendar sidebar button."}
+{"item_id": "5d178113e40a188b", "verdict": "not_shipped", "cid": null, "reason": "No candidate sets state context for EVENT_STATE_CHANGED events."}
+{"item_id": "33752e79b9f9e8db", "verdict": "not_shipped", "cid": null, "reason": "No candidates at all; Netatmo heating power reporting is not delivered."}
+{"item_id": "a06c4145198ba835", "verdict": "not_shipped", "cid": null, "reason": "No candidate updates LimitlessLED/Milight V6 iBox bridge support."}
+{"item_id": "f3ae77b609957ee3", "verdict": "not_shipped", "cid": null, "reason": "Scene duplication and filtering are not an easy scene editor."}
+{"item_id": "7eb5656c4f2057af", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds support for external authentication redirects or login providers."}
+{"item_id": "736bd5841740eb08", "verdict": "not_shipped", "cid": null, "reason": "M\u00e9t\u00e9o-France sensors unrelated to alert notification when condition clears."}
+{"item_id": "629c3085c35ee06c", "verdict": "shipped", "cid": 1, "reason": "Candidate 1 adds the Pentair ScreenLogic integration exactly as requested."}
+{"item_id": "08045d2336e01814", "verdict": "not_shipped", "cid": null, "reason": "No web scraping sensor; listed sensors are for other integrations."}
+{"item_id": "02900f8b7a3eff48", "verdict": "not_shipped", "cid": null, "reason": "Supervisor update entities do not let users block Supervisor auto-updates."}
+{"item_id": "6e7dcd0fe7a072cd", "verdict": "not_shipped", "cid": null, "reason": "Philips, LG and Apple TV support does not control Android TV or Nvidia Shield."}
+{"item_id": "1c6fab09a01563c9", "verdict": "not_shipped", "cid": null, "reason": "Color modes and dark themes unrelated to enhanced Volvo On Call integration."}
+{"item_id": "4c9c6dd07cdc2d9c", "verdict": "not_shipped", "cid": null, "reason": "Automation candidates do not enable POST requests with file payloads."}
+{"item_id": "4df8692f3b2f588e", "verdict": "not_shipped", "cid": null, "reason": "Database upgrades and UI tweaks do not provide a UI for configuration.yaml."}
+{"item_id": "67a0fd1c81c56364", "verdict": "not_shipped", "cid": null, "reason": "No PlantLink integration among the generic integration improvements listed."}
+{"item_id": "dac3fbbeb8b9ce6f", "verdict": "not_shipped", "cid": null, "reason": "Jinja min/max functions and template platforms do not add import or include."}
+{"item_id": "ec0ca53cf7e796be", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds TCP/IP connection mode to RFXtrx component."}
+{"item_id": "0e895967a8f6ed53", "verdict": "not_shipped", "cid": null, "reason": "New service call UI does not add a dropdown of elements on configurator page."}
+{"item_id": "9efa57fcde0b41af", "verdict": "not_shipped", "cid": null, "reason": "No Aqualin Bluetooth water irrigation integration appears among the candidates."}
+{"item_id": "33355a71a6754ecb", "verdict": "not_shipped", "cid": null, "reason": "Media player improvements do not add a codec attribute for media players."}
+{"item_id": "5b140738295f5af9", "verdict": "not_shipped", "cid": null, "reason": "Rachio pause/resume services do not provide quick run zone time data."}
+{"item_id": "d6749e9fd36de046", "verdict": "not_shipped", "cid": null, "reason": "Ingress linking is not an IFTTT style automation interface."}
+{"item_id": "0c35eef2ef635aa6", "verdict": "not_shipped", "cid": null, "reason": "No Nymea or Maveo integration among generic integration candidates."}
+{"item_id": "e1683e54d155dfc4", "verdict": "not_shipped", "cid": null, "reason": "Plex library count sensors do not add Lovelace media control for non-clients."}
+{"item_id": "f600bcf1f00aea92", "verdict": "not_shipped", "cid": null, "reason": "Log origin labels and regex filtering do not create a log file per component."}
+{"item_id": "90eb803a7a9e14d9", "verdict": "not_shipped", "cid": null, "reason": "Log display changes do not enhance WebSocket issue logging."}
+{"item_id": "07f5129939d9da47", "verdict": "not_shipped", "cid": null, "reason": "No candidate fixes gauge card invalid numeric figure handling."}
+{"item_id": "ee22b4b9d9cd47f2", "verdict": "not_shipped", "cid": null, "reason": "Light platform additions do not add person support to device sun light trigger."}
+{"item_id": "f7d1de8a38e3d117", "verdict": "not_shipped", "cid": null, "reason": "Device support additions do not provide emulated devices."}
+{"item_id": "6280b3c93d67c51c", "verdict": "not_shipped", "cid": null, "reason": "No Ruuvi tag or physical web BLE tag support among candidates."}
+{"item_id": "86b7cf430a473787", "verdict": "not_shipped", "cid": null, "reason": "No candidate provides configuration backup through the Nabu Casa cloud service."}
+{"item_id": "fb322241cf2f4df8", "verdict": "not_shipped", "cid": null, "reason": "Google Maps travel time is not dark mode for the map integration."}
+{"item_id": "96d08503a9dae421", "verdict": "not_shipped", "cid": null, "reason": "Restart FAQ and fixes do not eliminate the need for restarts."}
+{"item_id": "5b6a10926d501ac5", "verdict": "not_shipped", "cid": null, "reason": "Purging specific entities is not database backup or size-based purge."}
+{"item_id": "36dc5d49c2d95509", "verdict": "not_shipped", "cid": null, "reason": "No candidate rewrites or substantially redoes the Snapcast integration."}
+{"item_id": "b736a06f2b58aaf4", "verdict": "not_shipped", "cid": null, "reason": "No candidates; Whirlpool WiFi air conditioner not delivered."}

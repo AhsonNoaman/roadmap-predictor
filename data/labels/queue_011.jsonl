@@ -1,0 +1,52 @@
+{"item_id": "be5a57ce957e9b3f", "verdict": "partial", "cid": 1, "reason": "Android image previews deliver viewing attachments without download, not free-user attachments."}
+{"item_id": "2e0ec428236e5e7d", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds an MFA expiration or timeout policy."}
+{"item_id": "1ee3d39c92382f82", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds CLI password retrieval with Touch ID confirmation."}
+{"item_id": "e3e9606e01ab483f", "verdict": "not_shipped", "cid": null, "reason": "No candidate changes MFA checks to use UTC time."}
+{"item_id": "54e972daf40e69ce", "verdict": "not_shipped", "cid": null, "reason": "No candidate enables multiple unlock options to be active simultaneously."}
+{"item_id": "553bbeea9fe87b9f", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds custom fields holding auto-generated passwords."}
+{"item_id": "78ba91a69fe93f00", "verdict": "not_shipped", "cid": null, "reason": "No candidate lets enterprises create users directly without invitations."}
+{"item_id": "4dc580d89ae6904c", "verdict": "not_shipped", "cid": null, "reason": "No candidate lets users choose which login the autofill shortcut uses."}
+{"item_id": "35eea49e7d5bde93", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds or mentions an Edge browser extension."}
+{"item_id": "e01a1a50ae508898", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds URI matching that ignores query or fragment."}
+{"item_id": "551343fc68ae3a2f", "verdict": "not_shipped", "cid": null, "reason": "Fill assist targets problem sites generally; nothing specific to Google login autofill."}
+{"item_id": "06d6bf030c3e19be", "verdict": "not_shipped", "cid": null, "reason": "No candidate darkens vault item backgrounds on mouse hover."}
+{"item_id": "f89cfba77cd07c9e", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds auto-type to the desktop app."}
+{"item_id": "b032a1d38ede20c3", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds font selection or changes fonts."}
+{"item_id": "c67d09e0b96e6b7b", "verdict": "not_shipped", "cid": null, "reason": "Vague ask; no candidate delivers access under duress or threat."}
+{"item_id": "c96879ee81931ded", "verdict": "not_shipped", "cid": null, "reason": "No candidates listed; nothing assigns organization permissions to groups."}
+{"item_id": "cba306819f0d796c", "verdict": "not_shipped", "cid": null, "reason": "No candidate makes logging out harder; event log additions cover Sends, not items."}
+{"item_id": "32f4df4707726510", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds an OnlyKey integration; only SIEM and biometrics integrations."}
+{"item_id": "f4ef68be80e7af82", "verdict": "not_shipped", "cid": null, "reason": "No candidate lets members set a default organization across multiple organizations."}
+{"item_id": "0a416175226bae6c", "verdict": "partial", "cid": 5, "reason": "CXP on Android enables mobile import (another title), but no Enpass 6 importer."}
+{"item_id": "ce4b052ed4f8d48d", "verdict": "not_shipped", "cid": null, "reason": "No candidates listed; nothing increases paid subscription storage."}
+{"item_id": "857a608494ff15a5", "verdict": "not_shipped", "cid": null, "reason": "No candidate lets users change the default URI match detection."}
+{"item_id": "3bb56a29cc12da1e", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds web vault session timeout or lock options."}
+{"item_id": "16be8ffad26ac757", "verdict": "not_shipped", "cid": null, "reason": "No candidate records which user changed a password in password history."}
+{"item_id": "4e057de8a1dbed22", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds a Dracula theme; redesign beta is not theming."}
+{"item_id": "907e0dd88c193913", "verdict": "not_shipped", "cid": null, "reason": "No candidate adopts the Android BiometricPrompt API for unlock."}
+{"item_id": "7d01123843a14d0e", "verdict": "not_shipped", "cid": null, "reason": "Hover copy buttons and action bars are not context menu changes."}
+{"item_id": "dca8091271167e5e", "verdict": "not_shipped", "cid": null, "reason": "Vague Chrome autofill ask; general extension autofill tweaks do not clearly deliver it."}
+{"item_id": "689dab9dc5df6d08", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds display support for WQHD+ screen resolutions."}
+{"item_id": "681b441d4c6ad361", "verdict": "not_shipped", "cid": null, "reason": "No candidate improves the passphrase generator or its defaults."}
+{"item_id": "4ad3e5dcdec8db88", "verdict": "partial", "cid": 2, "reason": "Manage Send policy lets organizations control Send functions, but Send is not removed."}
+{"item_id": "88176b4a4cc8f0bb", "verdict": "not_shipped", "cid": null, "reason": "No candidate disables the extension entirely on specific sites."}
+{"item_id": "4cb7bcae000aa65b", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds logging in to Bitwarden via QR code."}
+{"item_id": "4d643c9bdbf78efc", "verdict": "not_shipped", "cid": null, "reason": "Extension biometrics setup was simplified, but no per-option biometric enable or disable."}
+{"item_id": "7ef1b453c7aa6373", "verdict": "not_shipped", "cid": null, "reason": "No candidates listed; nothing fetches icons from page head."}
+{"item_id": "25822629efdca6cf", "verdict": "not_shipped", "cid": null, "reason": "No candidates listed; nothing adds KeePassXC-style custom icons."}
+{"item_id": "9b105690aa340080", "verdict": "not_shipped", "cid": null, "reason": "No candidates listed; nothing adds icon pack support."}
+{"item_id": "2ca153038f00d1cb", "verdict": "not_shipped", "cid": null, "reason": "No candidates listed; nothing delivers an icon makeover."}
+{"item_id": "756527c5987b3d3d", "verdict": "not_shipped", "cid": null, "reason": "No candidates listed; nothing changes the KDF algorithm."}
+{"item_id": "31456d6e709c218f", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds serverless or peer-to-peer vault sync."}
+{"item_id": "5779dd42170ca137", "verdict": "not_shipped", "cid": null, "reason": "No candidates listed; nothing adds an option to disable tooltips."}
+{"item_id": "ee6322dd34aec530", "verdict": "not_shipped", "cid": null, "reason": "No candidate updates the masked password string after saving an edit."}
+{"item_id": "c93f65450806a079", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds multiline support for hidden custom fields."}
+{"item_id": "b12705070b0e9380", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds autofill password lookup by username."}
+{"item_id": "e5c4ef61a62eeb2e", "verdict": "not_shipped", "cid": null, "reason": "Sync button UI greys out during sync; no sync added to the autofill screen."}
+{"item_id": "4d9ef0c59fd5e7fc", "verdict": "not_shipped", "cid": null, "reason": "No candidate expands additional options when editing on mobile."}
+{"item_id": "c41402531ecff4e2", "verdict": "not_shipped", "cid": null, "reason": "Advertising suggestion; no candidate offers free plans or promotion changes."}
+{"item_id": "255e619ff861d251", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds hour-based options for vault timeout."}
+{"item_id": "66fe87119a8f8996", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds an account-level minimum lock time."}
+{"item_id": "7f370e7a469af4e0", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds SQRL identity authentication or login support."}
+{"item_id": "8738f4cd0a9ca56e", "verdict": "not_shipped", "cid": null, "reason": "No candidate shows subfolder contents as groups in folder view."}
+{"item_id": "942c0c40ec36d8ea", "verdict": "not_shipped", "cid": null, "reason": "No candidate supports multiple simultaneous Chrome user profiles."}

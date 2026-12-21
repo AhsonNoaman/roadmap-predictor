@@ -1,0 +1,47 @@
+{"item_id": "2ee24403983f6dab", "verdict": "not_shipped", "cid": null, "reason": "Account switching during autofill does not protect data from device cloning at borders"}
+{"item_id": "489343bded743c6a", "verdict": "not_shipped", "cid": null, "reason": "No candidate lets users change an existing item's type"}
+{"item_id": "57b2949fb29d59b0", "verdict": "not_shipped", "cid": null, "reason": "No candidate allows placing a login in multiple folders"}
+{"item_id": "59b59a5810c50ac3", "verdict": "not_shipped", "cid": null, "reason": "Pre-configured environment URLs do not add SOCKS5 proxy support"}
+{"item_id": "17c8d67af2c1d781", "verdict": "not_shipped", "cid": null, "reason": "No candidate lets managers see the members of a group"}
+{"item_id": "469c0be55c951be7", "verdict": "partial", "cid": 1, "reason": "Username generator for new credentials is related, but no default username autocomplete"}
+{"item_id": "d5295e49ec2a250f", "verdict": "not_shipped", "cid": null, "reason": "No candidate release lines were provided for exact-term search"}
+{"item_id": "9a2c97ffe91c1b2e", "verdict": "not_shipped", "cid": null, "reason": "No candidate release lines were provided for a data storage FAQ"}
+{"item_id": "075d8314e52c278a", "verdict": "not_shipped", "cid": null, "reason": "No candidate release lines were provided for PIN-gated password visibility"}
+{"item_id": "fa3725fdff7571de", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds confirmation prompts for changes or TOTP key edits"}
+{"item_id": "2fa853adb0926467", "verdict": "not_shipped", "cid": null, "reason": "SCIM and Directory Connector changes do not add users through the CLI"}
+{"item_id": "e58f9f4979583223", "verdict": "not_shipped", "cid": null, "reason": "Performance and export changes do not add OAuth account support"}
+{"item_id": "87e3fca6cc70c581", "verdict": "not_shipped", "cid": null, "reason": "No candidate release lines were provided for a switch user button"}
+{"item_id": "b8afea7985414d6d", "verdict": "not_shipped", "cid": null, "reason": "Web vault performance does not clean up Android accessibility options"}
+{"item_id": "d5738a3e78079c1a", "verdict": "not_shipped", "cid": null, "reason": "DuckDuckGo macOS browser integration does not deliver macOS Catalina support"}
+{"item_id": "9ccf210a7a13735e", "verdict": "not_shipped", "cid": null, "reason": "Username generator changes do not add random passphrase word separators"}
+{"item_id": "cd034f50df511b37", "verdict": "not_shipped", "cid": null, "reason": "Web vault performance and admin moves do not internationalize the web vault"}
+{"item_id": "4b4d62e2ea4c3367", "verdict": "not_shipped", "cid": null, "reason": "Extension UI updates do not resolve the Safari extension conflict"}
+{"item_id": "76efd9e2d5a4323f", "verdict": "not_shipped", "cid": null, "reason": "Login flow split does not redirect to the Send after login"}
+{"item_id": "19085293feba2fa5", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds password history to the Bitwarden CLI"}
+{"item_id": "c6d43d44e88f0841", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds listing items sorted by newest"}
+{"item_id": "14031e845161ddf7", "verdict": "not_shipped", "cid": null, "reason": "No candidate adopts the new Android BiometricPrompt API"}
+{"item_id": "1dc8c6f029ae675e", "verdict": "not_shipped", "cid": null, "reason": "Log in with device is not Bitwarden support for streaming devices"}
+{"item_id": "1858f593eb46d61b", "verdict": "not_shipped", "cid": null, "reason": "Encrypted export change does not add Enpass 6 import support"}
+{"item_id": "b54702dfd2059698", "verdict": "partial", "cid": 1, "reason": "Solarized Dark theme brought to mobile is one theme, a smaller part of more themes"}
+{"item_id": "67141489bb41b987", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds more vault timeout options; only unrelated UI changes"}
+{"item_id": "04bbc769a3c94815", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds scanning credit cards into Bitwarden"}
+{"item_id": "f198cc00e5c495df", "verdict": "not_shipped", "cid": null, "reason": "Extension UI updates do not deliver the Android Chrome extension ask"}
+{"item_id": "186116bbda00a686", "verdict": "partial", "cid": 4, "reason": "Log in with device is an easier login method, a related title, not log in once"}
+{"item_id": "c55bc6aae777f301", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds an option to disable the toggle visibility control"}
+{"item_id": "708c38ea49313a66", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds arbitrary sharing of items with other users"}
+{"item_id": "2cbd005b8798cc90", "verdict": "not_shipped", "cid": null, "reason": "SCIM and revocation do not introduce a new permission concept"}
+{"item_id": "75ccbbf11b4c9fe1", "verdict": "not_shipped", "cid": null, "reason": "No candidate lets users override the default app language"}
+{"item_id": "031b5d2f644f91fa", "verdict": "not_shipped", "cid": null, "reason": "Web vault performance does not add a don't suggest this item option"}
+{"item_id": "b8aab61b79284774", "verdict": "not_shipped", "cid": null, "reason": "Mobile and iOS generator access adds no keyboard shortcut for usernames"}
+{"item_id": "06f927494bbea427", "verdict": "not_shipped", "cid": null, "reason": "Extension UI updates do not add a Safari right-click menu option"}
+{"item_id": "af90b66ba3ed7523", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds drag and drop support for items or attachments"}
+{"item_id": "9f12fcdc09cc7e94", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds a draft feature for new items"}
+{"item_id": "766fab29f1c19b06", "verdict": "not_shipped", "cid": null, "reason": "No password generator option for choosing special characters appears"}
+{"item_id": "c0073cf5d8d361e9", "verdict": "not_shipped", "cid": null, "reason": "Settings and policy renames do not add a Docker compose project name"}
+{"item_id": "a22616e6a2095ade", "verdict": "not_shipped", "cid": null, "reason": "Policy renames do not add a policy requiring specific 2FA methods"}
+{"item_id": "ee923107442a6c1c", "verdict": "not_shipped", "cid": null, "reason": "No candidate lets users opt out of or disable the web vault"}
+{"item_id": "8f3fca467dd7e0ff", "verdict": "partial", "cid": 1, "reason": "SCIM directory provisioning is related user sync, but not SSO-based sync asked for"}
+{"item_id": "b0c4b9717a75899d", "verdict": "not_shipped", "cid": null, "reason": "No candidate release lines were provided for icons from page head"}
+{"item_id": "6987e98ee8433e66", "verdict": "not_shipped", "cid": null, "reason": "No candidate release lines were provided for KeePassXC-style icons"}
+{"item_id": "1e39bd68efaebaa6", "verdict": "not_shipped", "cid": null, "reason": "Provider seat reporting and billing tab move do not make billing read-only"}
+{"item_id": "7323b2427f4eec20", "verdict": "not_shipped", "cid": null, "reason": "No candidate release lines were provided for Safari compatibility issues"}

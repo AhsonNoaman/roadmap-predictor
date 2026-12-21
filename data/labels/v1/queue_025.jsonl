@@ -1,0 +1,60 @@
+{"item_id": "a3ccaf3311161d2e", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds hiding or fading of graph nodes."}
+{"item_id": "af8989a62299451b", "verdict": "not_shipped", "cid": null, "reason": "No candidate adjusts header levels or moves outline collapse arrows."}
+{"item_id": "adf669e0d60f217b", "verdict": "not_shipped", "cid": null, "reason": "No candidate styles, reorders, or repositions the vault picker."}
+{"item_id": "7234814de87288a8", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds hanging indents, custom indent characters, or indent toggles."}
+{"item_id": "244327bcb33bd850", "verdict": "not_shipped", "cid": null, "reason": "No candidate changes how Zettelkasten notes open or where they are created."}
+{"item_id": "d1764b973fecd186", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds custom colours in graph view or for messages."}
+{"item_id": "2ad02139c6ce2547", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds commands for opening notes in new panes or changing font size."}
+{"item_id": "59e628b59020d55b", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds quick opening of specific notes or positions."}
+{"item_id": "2ae418d9926a3f58", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds WebDAV, wifi-only sync, polling fallback, or blocking sync."}
+{"item_id": "86977b9100136fc6", "verdict": "not_shipped", "cid": null, "reason": "Fuzzy matching in settings suggestions is not a quick switcher improvement."}
+{"item_id": "0d9b9523332a1aeb", "verdict": "not_shipped", "cid": null, "reason": "Auto-reveal and context menus do not add explorer toggles, navigation hotkeys, or non-md files."}
+{"item_id": "8792730d0db68db9", "verdict": "partial", "cid": 8, "reason": "File context menu now opens from Search view, a step toward consistent note menus."}
+{"item_id": "49b683639a9b63c2", "verdict": "not_shipped", "cid": null, "reason": "Property alias and error tweaks do not add tab navigation, file.name, or property pages."}
+{"item_id": "d2e024b7b4e4551b", "verdict": "partial", "cid": 2, "reason": "Close current tab now unpins pinned tabs instead of closing, partly protecting tabs."}
+{"item_id": "f1da8f3765221b52", "verdict": "partial", "cid": 1, "reason": "Recently used commands at top is related to, but not, favorites or aliases."}
+{"item_id": "5f2c12b892bbb7ed", "verdict": "partial", "cid": 2, "reason": "Page previews now work in tab headers, one more place, but no scrolling or headers."}
+{"item_id": "1ee4dffaed025639", "verdict": "partial", "cid": 2, "reason": "Edge-to-edge app blends the mobile status bar, related to transparency but not reordering items."}
+{"item_id": "7734c09102efe1d5", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds the requested folder behaviours, bulk tagging, or sharing."}
+{"item_id": "6f2dab6392a8a64f", "verdict": "not_shipped", "cid": null, "reason": "Graph slider fix does not add minimap, partite view, or UI improvements."}
+{"item_id": "e92425812795f0f3", "verdict": "not_shipped", "cid": null, "reason": "Only an Open in live site command; no Publish hackability, intranet, or canvas."}
+{"item_id": "995956eaaae3e486", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds header formats, inline footnotes, or Dataview to Live Preview."}
+{"item_id": "4c2b114837ffcfa8", "verdict": "not_shipped", "cid": null, "reason": "Export button focus change does not add PDF outlines, printing, or page order."}
+{"item_id": "5bfc54d855a0b81f", "verdict": "not_shipped", "cid": null, "reason": "Property editor and labels do not add canvas zoom, magnifier, or nested editing."}
+{"item_id": "f1e0cd3ffdc068ea", "verdict": "not_shipped", "cid": null, "reason": "No candidate groups, sorts, or otherwise improves unlinked mentions in any way."}
+{"item_id": "d690e7e76956e2a0", "verdict": "not_shipped", "cid": null, "reason": "Tag property cleanup and filter do not add cascading tags or tag variations."}
+{"item_id": "8a751d0d63c73734", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds weak links, CamelCase links, or composite links."}
+{"item_id": "c571281bf46315eb", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds paragraph indentation, marks, or Enter-as-paragraph options."}
+{"item_id": "0e588375fa588fd5", "verdict": "not_shipped", "cid": null, "reason": "Saving ribbon visibility elsewhere does not add dividers, ordering, or moving the ribbon."}
+{"item_id": "22ec1ef4a51fe00c", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds settings search, case-insensitive search, or untagged search."}
+{"item_id": "1ef32063955d91d5", "verdict": "not_shipped", "cid": null, "reason": "Android storage changes do not add Termux, Shelter, widgets, or home screen vaults."}
+{"item_id": "bf1e8e4334bf4464", "verdict": "not_shipped", "cid": null, "reason": "Mermaid version bumps do not add internal links inside Mermaid diagrams."}
+{"item_id": "83dec435197c696c", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds block reference URIs, bookmark URIs, or newline configuration."}
+{"item_id": "721c24353096b079", "verdict": "shipped", "cid": 1, "reason": "Mermaid was upgraded to 11.3.0, delivering the requested bundled Mermaid update."}
+{"item_id": "66adfc903b9f0c2f", "verdict": "not_shipped", "cid": null, "reason": "Date functions do not add canvas daily notes, extra folders, or month subfolders."}
+{"item_id": "8d3832a895eb6d72", "verdict": "not_shipped", "cid": null, "reason": "No candidate exposes MathJax configuration or splits settings files."}
+{"item_id": "769ce42136821bb6", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds native macOS close buttons, tooltips, or minimize-on-close."}
+{"item_id": "9d8a5f277f603ec5", "verdict": "partial", "cid": 1, "reason": "Show backlinks preference now saved per tab, related but not a global default."}
+{"item_id": "2baf1a724f97c8d1", "verdict": "not_shipped", "cid": null, "reason": "No candidate auto-creates notes from links or adds an ontology."}
+{"item_id": "3187d27cbc508963", "verdict": "not_shipped", "cid": null, "reason": "Bases date functions do not add date insertion, partial dates, or date search in properties."}
+{"item_id": "05aa44f8a56a11c4", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds markup tools in preview or CriticMarkup support."}
+{"item_id": "dacb71cf571c0457", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds previews or longer context in the backlinks panel."}
+{"item_id": "4240dde6d24e60cb", "verdict": "not_shipped", "cid": null, "reason": "Black screen fix does not add iOS filesystem access."}
+{"item_id": "11f94ce23a372a67", "verdict": "not_shipped", "cid": null, "reason": "No candidate creates new notes from selected text or in-note selections."}
+{"item_id": "3b031c7164b7fb73", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds a fold toggle hotkey or preserved fold state in view mode."}
+{"item_id": "e375954db238cd46", "verdict": "not_shipped", "cid": null, "reason": "Selection contrast change does not add coloured text, multiselect, or transformations."}
+{"item_id": "9be43488a91e1524", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds default classes to the body tag."}
+{"item_id": "33af9bd13e3906c9", "verdict": "not_shipped", "cid": null, "reason": "No candidate opens ctrl-clicked notes in the other pane."}
+{"item_id": "34b7e524935acf94", "verdict": "not_shipped", "cid": null, "reason": "No candidate renames Manage to Browse or focuses the plugin search box."}
+{"item_id": "84f6d149ea3f0f03", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds multi-selecting notes on mobile or with CMD."}
+{"item_id": "5a80e0684a7ba4d0", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds built-in or handwritten PDF annotation."}
+{"item_id": "8a14a54634f2f2f1", "verdict": "not_shipped", "cid": null, "reason": "Bases boolean checkboxes do not enable checking embeds or checkboxes in markdown tables."}
+{"item_id": "c69ba3bcd262fa7c", "verdict": "not_shipped", "cid": null, "reason": "No candidate improves slides, presentation hotkeys, or presentation mode for Publish."}
+{"item_id": "1bca13bf1b319c78", "verdict": "not_shipped", "cid": null, "reason": "Bases date functions do not let users customise property date storage or display."}
+{"item_id": "bdc57755ec2dfc75", "verdict": "not_shipped", "cid": null, "reason": "Context menu additions do not add backlink context or header reference suggestions."}
+{"item_id": "2db282dc9499ddb1", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds dictionaries or adding words to the spellcheck dictionary."}
+{"item_id": "c26a08636fcd0b76", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds last updated sorting for plugins, themes, or Publish."}
+{"item_id": "929d545c1c95fb78", "verdict": "partial", "cid": 3, "reason": "Ctrl plus arrow keys now opens files while navigating explorer, a partial navigation hotkey gain."}
+{"item_id": "a91a5b90e5ba7c1a", "verdict": "partial", "cid": 6, "reason": "Copy path options added to link context menu, close to but not a copy-link command."}
+{"item_id": "93036d6384eac5b7", "verdict": "not_shipped", "cid": null, "reason": "Conflict resolution setting does not add WebDAV, wifi-only, or blocking sync."}
+{"item_id": "fe9092b590114e47", "verdict": "not_shipped", "cid": null, "reason": "No candidate improves quick switcher matching, aliases, or sorting."}

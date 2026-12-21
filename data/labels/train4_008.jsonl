@@ -1,0 +1,19 @@
+{"item_id": "238ea18d21665fde", "verdict": "not_shipped", "cid": null, "reason": "Search result expand hotkeys do not add typeover in the Ctrl-F search box."}
+{"item_id": "ce3f24c68ca146e5", "verdict": "not_shipped", "cid": null, "reason": "File explorer classes and collapse button do not reveal the opened file in explorer."}
+{"item_id": "eb9b1074bf898624", "verdict": "not_shipped", "cid": null, "reason": "No candidate continues checkboxes on newline or adds a bullet/checkbox toggle hotkey."}
+{"item_id": "fa9598f2a41de7df", "verdict": "not_shipped", "cid": null, "reason": "Canvas colors and color picker do not add degree-of-separation graph filtering."}
+{"item_id": "7a25a7023776020e", "verdict": "not_shipped", "cid": null, "reason": "Tab bar and search hotkey changes do not define Escape behavior in search bar."}
+{"item_id": "ed1d6beb9967e6a3", "verdict": "not_shipped", "cid": null, "reason": "Frameless UI mode is unrelated to Emacs org mode features."}
+{"item_id": "5a1113f51525d6a0", "verdict": "partial", "cid": 1, "reason": "Check for Updates in community plugins helps updating, but updates are not automatic."}
+{"item_id": "8c20e40abed6b491", "verdict": "shipped", "cid": 6, "reason": "Open current pane in new window command opens pop-out windows for the same vault."}
+{"item_id": "93a37f999df8a668", "verdict": "not_shipped", "cid": null, "reason": "Sidebar animation and font changes do not reveal the current note in sidebar."}
+{"item_id": "b6b44c3f9c90a150", "verdict": "not_shipped", "cid": null, "reason": "No candidate lets users choose a folder when creating notes from links."}
+{"item_id": "249b17ba3703ae45", "verdict": "not_shipped", "cid": null, "reason": "File name modal and export options do not give a file multiple names."}
+{"item_id": "4b37a8fe870cc6a3", "verdict": "not_shipped", "cid": null, "reason": "Finder wording change does not introduce a user-definable variables system."}
+{"item_id": "1e233e93896c9f1f", "verdict": "not_shipped", "cid": null, "reason": "Split renames and ribbon changes do not set the Accept-Language header."}
+{"item_id": "7a075811a22a7b13", "verdict": "not_shipped", "cid": null, "reason": "No candidate shows more levels of detail in linked mentions."}
+{"item_id": "9db6bc3c4024d75f", "verdict": "not_shipped", "cid": null, "reason": "Plugin sorting and color changes do not notify users of app updates on start."}
+{"item_id": "9675541eef89826d", "verdict": "not_shipped", "cid": null, "reason": "Unrelated toggles listed; nothing disables links with a backslash."}
+{"item_id": "dc29a8ac9703651a", "verdict": "not_shipped", "cid": null, "reason": "Live Preview tweaks in the editor do not bring Live Preview into backlinks."}
+{"item_id": "c85a431d1d9d75d7", "verdict": "not_shipped", "cid": null, "reason": "macOS menu changes do not make undo and redo respect remapped shortcuts."}
+{"item_id": "97440d1b1903a6ee", "verdict": "not_shipped", "cid": null, "reason": "No candidates listed, so no regional translation such as en_US or en_GB."}

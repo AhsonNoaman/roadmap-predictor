@@ -1,0 +1,59 @@
+{"item_id": "149d407c271b70a6", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds emulated zones for Alarm Decoder; only unrelated device and alarm items."}
+{"item_id": "3ff5a300bbef430e", "verdict": "not_shipped", "cid": null, "reason": "No Linux or PinePhone mobile app appears; candidates are unrelated integration updates."}
+{"item_id": "4df4bf63f57d687b", "verdict": "not_shipped", "cid": null, "reason": "Switch platforms added for other brands; nothing exposes Xiaomi switches as light switches."}
+{"item_id": "a9e3264287ead8ab", "verdict": "partial", "cid": 2, "reason": "Honeywell Total Connect Comfort integration is related Honeywell thermostat support, not clearly Honeywell Home."}
+{"item_id": "ca36d5cdf63a3b20", "verdict": "not_shipped", "cid": null, "reason": "Vague product review request; no candidate adds NetVue, Nest, Wyze or Incipio support."}
+{"item_id": "4f499e23693145d1", "verdict": "not_shipped", "cid": null, "reason": "No candidate release notes shown for making Dark Sky async."}
+{"item_id": "d81f7da6ba5e9f69", "verdict": "partial", "cid": 1, "reason": "Series version tags for Docker containers is related, but no Raspberry Pi 3 latest tag."}
+{"item_id": "6aefe9dc78f95343", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds a last_received attribute to OpenZWave entities."}
+{"item_id": "dcb1afba72c74668", "verdict": "partial", "cid": 2, "reason": "recorder.purge_entities manages recorded data per entity, a smaller part of managing recorder entities."}
+{"item_id": "6d227040e5ac44d3", "verdict": "not_shipped", "cid": null, "reason": "Push updates for other integrations only; nothing adds Windows WNS notifications."}
+{"item_id": "34b03c1840492c84", "verdict": "not_shipped", "cid": null, "reason": "No Samsung TV send_key service appears among the service additions listed."}
+{"item_id": "3f8bc65a3f06a1d0", "verdict": "not_shipped", "cid": null, "reason": "Nothing about configuring the chuangmi.plug.hmi208 Xiaomi plug in the candidates."}
+{"item_id": "884d411d4f357abc", "verdict": "not_shipped", "cid": null, "reason": "No change making the MQTT room sensor a device tracker is listed."}
+{"item_id": "19f62ed03ef70d9a", "verdict": "not_shipped", "cid": null, "reason": "No YAML editing for automations and scenes; candidates cover debugging and filtering."}
+{"item_id": "8df3f312571f3f4f", "verdict": "not_shipped", "cid": null, "reason": "Log filtering and log source labels appear, but no action to write to the log."}
+{"item_id": "8c43f30368f54cad", "verdict": "not_shipped", "cid": null, "reason": "New template functions added, but no is_service function nor clear other-title delivery."}
+{"item_id": "acbd83e22807a390", "verdict": "not_shipped", "cid": null, "reason": "No EDP re:dy integration or API update among the new platforms listed."}
+{"item_id": "3a7668a047e7133d", "verdict": "not_shipped", "cid": null, "reason": "No Google geocoded address for device trackers, nor multi-IP ping support."}
+{"item_id": "69de98b6d6ddbd5e", "verdict": "partial", "cid": 4, "reason": "Referencing other entities in triggers and conditions relates to triggering on another entity's state duration."}
+{"item_id": "f56a2dd4b60ee6f7", "verdict": "not_shipped", "cid": null, "reason": "No ability to block integrations or devices; only Hyperion effect hiding and debugging."}
+{"item_id": "a11e4ba8e4fc0bee", "verdict": "not_shipped", "cid": null, "reason": "No OpenHardwareMonitor platform enhancement among the new platform lines."}
+{"item_id": "19ae542662d4a671", "verdict": "not_shipped", "cid": null, "reason": "No gaming platform integration appears; candidates are unrelated new platforms."}
+{"item_id": "b824748bb4ee86b5", "verdict": "not_shipped", "cid": null, "reason": "Generic integration request; no specific matching integration delivered in candidates."}
+{"item_id": "39a9808f0a137fcd", "verdict": "not_shipped", "cid": null, "reason": "No integration for this specific service appears; candidates cover Ezviz, Tuya, motionEye and others."}
+{"item_id": "49c18bb156221b8e", "verdict": "not_shipped", "cid": null, "reason": "No integration for this specific service appears; candidates cover Ezviz, Tuya, motionEye and others."}
+{"item_id": "3879024d79e9ae0d", "verdict": "not_shipped", "cid": null, "reason": "No integration for this specific service appears; candidates cover Ezviz, Tuya, motionEye and others."}
+{"item_id": "cfcb6e805912e387", "verdict": "not_shipped", "cid": null, "reason": "No integration for this specific service appears; candidates cover Ezviz, Tuya, motionEye and others."}
+{"item_id": "8c33ae3ba773ca6c", "verdict": "not_shipped", "cid": null, "reason": "No integration for this specific service appears; candidates cover Ezviz, Tuya, motionEye and others."}
+{"item_id": "ea11fd2a31854a09", "verdict": "not_shipped", "cid": null, "reason": "No integration for this specific service appears; candidates cover Ezviz, Tuya, motionEye and others."}
+{"item_id": "204d42136126d909", "verdict": "not_shipped", "cid": null, "reason": "No integration for this specific service appears; candidates cover Ezviz, Tuya, motionEye and others."}
+{"item_id": "5c1b52c5baebc558", "verdict": "not_shipped", "cid": null, "reason": "No integration for this specific service appears; candidates cover Ezviz, Tuya, motionEye and others."}
+{"item_id": "247f30dd4e7b5f8d", "verdict": "not_shipped", "cid": null, "reason": "No integration for this specific service appears; candidates cover Ezviz, Tuya, motionEye and others."}
+{"item_id": "680817e1e3f02166", "verdict": "not_shipped", "cid": null, "reason": "No integration for this specific service appears; candidates cover Ezviz, Tuya, motionEye and others."}
+{"item_id": "dbd3104d332a769d", "verdict": "not_shipped", "cid": null, "reason": "No integration for this specific service appears; candidates cover Ezviz, Tuya, motionEye and others."}
+{"item_id": "28e96d692867b0a0", "verdict": "not_shipped", "cid": null, "reason": "No integration for this specific service appears; candidates cover Ezviz, Tuya, motionEye and others."}
+{"item_id": "4e26950e17a344e5", "verdict": "not_shipped", "cid": null, "reason": "No NOT condition support; trigger conditions and IDs do not deliver negation."}
+{"item_id": "77daa2e6874c3fce", "verdict": "not_shipped", "cid": null, "reason": "No Homematic IP HmIP-BROLL or other new Homematic IP device support listed."}
+{"item_id": "26910ed40eac6dd9", "verdict": "not_shipped", "cid": null, "reason": "No change allowing scan_interval over 60 seconds for sensors appears."}
+{"item_id": "7c640ec47aec2a9a", "verdict": "partial", "cid": 1, "reason": "VeSync Levoit air purifier support delivers the VeSync purifier title, not Airmega."}
+{"item_id": "00634cb6ab555900", "verdict": "not_shipped", "cid": null, "reason": "No count-up timer or timer card changes among the template and entity lines."}
+{"item_id": "bcdcab4c1a5192db", "verdict": "not_shipped", "cid": null, "reason": "No Snap package or packages feature changes among the candidates."}
+{"item_id": "4baaba41d7fa9088", "verdict": "partial", "cid": 1, "reason": "Shopping list gains a service to remove completed items, a smaller enhancement."}
+{"item_id": "8f5cfc2be67e01bc", "verdict": "partial", "cid": 1, "reason": "Redesigned area Lovelace card relates to area entities card, but no area hierarchies."}
+{"item_id": "631a90490c921610", "verdict": "not_shipped", "cid": null, "reason": "No Nabu Casa configuration backup or other Nabu Casa feature listed."}
+{"item_id": "7dc2742615c5f782", "verdict": "not_shipped", "cid": null, "reason": "No cloud support features for Home Assistant Cloud among candidates."}
+{"item_id": "599828d8b1902ca7", "verdict": "not_shipped", "cid": null, "reason": "No Google Maps card or map changes among the candidates."}
+{"item_id": "23df1b2ea5f81455", "verdict": "not_shipped", "cid": null, "reason": "Traces persist across restarts and WLED restarts, but restarts are not eliminated."}
+{"item_id": "f3bc73e1139ffb59", "verdict": "not_shipped", "cid": null, "reason": "No Plejd dimmer integration or dimmer group support listed."}
+{"item_id": "1817ac1c8dfe62c7", "verdict": "not_shipped", "cid": null, "reason": "No dynamic or templated friendly_name support appears in candidates."}
+{"item_id": "3afb65c1a81166c2", "verdict": "partial", "cid": 1, "reason": "New Tuya integration relates to wider Tuya support but does not clearly add components."}
+{"item_id": "21f524513586ce2e", "verdict": "not_shipped", "cid": null, "reason": "Unique IDs added for groups and Vallox only, not filter or derivative platforms."}
+{"item_id": "aa454f0df96e5f6b", "verdict": "not_shipped", "cid": null, "reason": "FRITZ!Box Tools gains switches, but no configurable polling rate."}
+{"item_id": "3610c8e084354006", "verdict": "not_shipped", "cid": null, "reason": "No typed entity states or requested context availability appear in candidates."}
+{"item_id": "d0e8e2983abaeeb1", "verdict": "not_shipped", "cid": null, "reason": "No Lutron or Caseta support changes among the candidates."}
+{"item_id": "71ffa8bb4e3ac693", "verdict": "not_shipped", "cid": null, "reason": "No filter for developer tools states view; only a statistics dev tool."}
+{"item_id": "3e02baa520a92279", "verdict": "not_shipped", "cid": null, "reason": "Entity categories added, but not categories for organizing automations."}
+{"item_id": "e4bf36f16c78bcc2", "verdict": "not_shipped", "cid": null, "reason": "No copy-paste in the automation editor among the candidates."}
+{"item_id": "4999efb5bc568a06", "verdict": "partial", "cid": 1, "reason": "Flexible utility meter cron cycles deliver the cycles title, not rolling meters."}
+{"item_id": "fa2deec755c6341d", "verdict": "not_shipped", "cid": null, "reason": "No feature to show what caused a switch to turn on."}

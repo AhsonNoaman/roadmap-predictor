@@ -1,0 +1,60 @@
+{"item_id": "81569fa39363681d", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds canvas properties, export, preview, or file embed features."}
+{"item_id": "f7c59d4120734e43", "verdict": "not_shipped", "cid": null, "reason": "No candidate changes Mermaid support, links, or layout engines."}
+{"item_id": "e553c2aba618e6c0", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds always-open-in-new-tab or tab limit behavior; only tab activation tweaks."}
+{"item_id": "f9eb8a7b26f82d0b", "verdict": "not_shipped", "cid": null, "reason": "Candidates are build notes; nothing about commercial license reminders, terms, or insider access."}
+{"item_id": "12663f0af19b8322", "verdict": "partial", "cid": 2, "reason": "Formula and file properties now show dates by OS locale; not full customizable date formats."}
+{"item_id": "d54fd5f56ec4d51a", "verdict": "not_shipped", "cid": null, "reason": "Attachment download now covers properties, but no filename format or select-all toggle."}
+{"item_id": "44c604e48a8b98d9", "verdict": "not_shipped", "cid": null, "reason": "Context menu additions are for files and macOS tools, not editor submenus or callouts."}
+{"item_id": "edc79bae6dae0a55", "verdict": "not_shipped", "cid": null, "reason": "List view in Bases is unrelated to numbered list editing behavior requested."}
+{"item_id": "5e642f5f01edc27d", "verdict": "shipped", "cid": 1, "reason": "Default toolbar now shows undo and redo buttons, delivering the undo/redo buttons ask."}
+{"item_id": "3df79b35db2c27f6", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds folder-wide tagging, open-all, sharing, or new-files folder."}
+{"item_id": "e7e178b7571c4d17", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds native CSV or text file viewing."}
+{"item_id": "8540a4928cff16e9", "verdict": "not_shipped", "cid": null, "reason": "No candidate extends show-context-menu-at-cursor command or its scope."}
+{"item_id": "274cb02d0a9d4e1f", "verdict": "not_shipped", "cid": null, "reason": "Candidates are table navigation keys, nothing about editor or code block line numbers."}
+{"item_id": "39929ed66cb39c36", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds multiple cursor hotkeys or mouse-drag multi-cursor editing."}
+{"item_id": "5bef4159188c3e39", "verdict": "not_shipped", "cid": null, "reason": "No candidate improves inline image rendering in the editor."}
+{"item_id": "8ca3507b463e798a", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds heading or section folding in preview mode."}
+{"item_id": "6a25888c6342a987", "verdict": "not_shipped", "cid": null, "reason": "Canvas gained duplicate option, not node resizing, sizing, or node IDs."}
+{"item_id": "cc7bb9ec6ab9726a", "verdict": "not_shipped", "cid": null, "reason": "Only Bases remember scroll position; notes, outline, and canvas positions not addressed."}
+{"item_id": "3079aecc3549f33e", "verdict": "not_shipped", "cid": null, "reason": "Nothing adds pop-up editing windows, disabling pop-ups, or a guided tour."}
+{"item_id": "09429e0153d03309", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds switching between vertical and horizontal split."}
+{"item_id": "6835b25e13e9fc71", "verdict": "not_shipped", "cid": null, "reason": "Nothing about email as username, hiding email, or emailed invoices."}
+{"item_id": "32cc504a2fb18019", "verdict": "not_shipped", "cid": null, "reason": "Loading spinner on async buttons is not an app loading screen."}
+{"item_id": "c243ba180da9be24", "verdict": "not_shipped", "cid": null, "reason": "No candidate auto-creates notes from links or adds ontology linking."}
+{"item_id": "5a7b9aa4988714c7", "verdict": "not_shipped", "cid": null, "reason": "No candidate merges folder notes or navigates to the parent folder."}
+{"item_id": "d2e48959fc3e1c86", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds graph subfolder filtering or tag Venn diagrams."}
+{"item_id": "6e766527edae4a88", "verdict": "not_shipped", "cid": null, "reason": "No candidate auto-creates missing folders for daily notes or moves."}
+{"item_id": "681c3e4edc063820", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds AAC support, sidebar audio player, or audio recording improvements."}
+{"item_id": "66e2c498498f0144", "verdict": "not_shipped", "cid": null, "reason": "No candidate concerns Publish site TOC, outline, tag pane, or resizing."}
+{"item_id": "186f72c8609bd489", "verdict": "not_shipped", "cid": null, "reason": "Bases grouping by tags is not hierarchical tag organization."}
+{"item_id": "2f960c09407dfa31", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds text wrapping for titles or around images."}
+{"item_id": "9c187a80e866c350", "verdict": "not_shipped", "cid": null, "reason": "Candidates are Bases APIs and plugins; no totals, readonly mode, typeOf, or tasks."}
+{"item_id": "deceb9860feb0207", "verdict": "not_shipped", "cid": null, "reason": "Context menu changes cover properties and files, not image, comment, or link items requested."}
+{"item_id": "965b84ff7dd198a9", "verdict": "not_shipped", "cid": null, "reason": "Small file explorer tweaks; no base views, toggle, hotkeys, or non-md file display."}
+{"item_id": "b319509124cbbb0e", "verdict": "not_shipped", "cid": null, "reason": "Corner-shape CSS and property tweaks do not add tab navigation, file.name, or caret-shape."}
+{"item_id": "e6ecd79f97d12178", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds graph minimap, partite layout, or graph UI improvements."}
+{"item_id": "d05b439dda92db1d", "verdict": "not_shipped", "cid": null, "reason": "Search tweaks do not add case options, PageRank ranking, embedding, or filter behavior."}
+{"item_id": "88d87038a77b2b4a", "verdict": "not_shipped", "cid": null, "reason": "Link updates in properties do not address autorename option, aliased headings, or weak links."}
+{"item_id": "abab3a94dfa2e25d", "verdict": "not_shipped", "cid": null, "reason": "No candidate concerns PDF printing, export outlines, or page order."}
+{"item_id": "1922639a1e6a9125", "verdict": "not_shipped", "cid": null, "reason": "No candidate improves File Recovery as requested by these titles."}
+{"item_id": "cdc99ebcfedcfdbf", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds code block pasting, folding, links, or hotkeys."}
+{"item_id": "7a2c17b26efb645a", "verdict": "not_shipped", "cid": null, "reason": "No candidate concerns Obsidian Publish hackability, intranet hosting, or canvas support."}
+{"item_id": "93228873039de70e", "verdict": "not_shipped", "cid": null, "reason": "Image resizing in Live Preview does not deliver requested header, Dataview, or footnote support."}
+{"item_id": "ced2fed1135d63fc", "verdict": "not_shipped", "cid": null, "reason": "Faster pinch zoom is not a magnifier, nested canvas editing, or font size control."}
+{"item_id": "ffdbae0bf96e9471", "verdict": "not_shipped", "cid": null, "reason": "Headless sync client and logging do not add WebDAV, wifi-only, or disconnect-wipe."}
+{"item_id": "9dbf873368b60973", "verdict": "not_shipped", "cid": null, "reason": "No candidate improves, groups, or extends unlinked mentions in any way."}
+{"item_id": "6ed725f8e0937348", "verdict": "not_shipped", "cid": null, "reason": "Bases API items do not add multi-line lists, multiple images, or clickable card content."}
+{"item_id": "ed47892aff711220", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds native EPUB, AsciiDoc, Typst, or column support."}
+{"item_id": "2e22fb7ad361a19e", "verdict": "not_shipped", "cid": null, "reason": "Headless sync does not add one-way sync, large files, or search-based exclusions."}
+{"item_id": "ac8e850e4999f901", "verdict": "not_shipped", "cid": null, "reason": "Default startup file setting is not always opening in new tabs or tab limits."}
+{"item_id": "ee33e10ac84a6d0b", "verdict": "not_shipped", "cid": null, "reason": "No candidate changes readable line length options or per-file toggles."}
+{"item_id": "49a2f99ec396c6c0", "verdict": "not_shipped", "cid": null, "reason": "No candidate changes Download attachments command naming, selection, or property images."}
+{"item_id": "c4e2934f45b1a3c7", "verdict": "partial", "cid": 2, "reason": "ISO 8601 timezone offset parsing added; not locale-independent formatting or seconds editing."}
+{"item_id": "6feade9f1085c9b8", "verdict": "not_shipped", "cid": null, "reason": "Undo/redo shortcuts in another context; no buttons or remapped shortcut fix."}
+{"item_id": "b5dd9d6cd2e0efb3", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds Web Viewer bypass or open-in-default-browser shortcut."}
+{"item_id": "858650d6214f8316", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds saved layouts, scenes, or workspace layout updates."}
+{"item_id": "ee7b1725b4e9f1db", "verdict": "not_shipped", "cid": null, "reason": "Canvas backlink detection does not separate or prioritize backlink panes."}
+{"item_id": "b660da40c8de20b4", "verdict": "not_shipped", "cid": null, "reason": "Vault switching commands do not remove vaults or allow free page ordering."}
+{"item_id": "4ff1b3fdf589e69f", "verdict": "not_shipped", "cid": null, "reason": "Minor search focus tweaks do not make search or app fully keyboard usable."}
+{"item_id": "d853046791016f93", "verdict": "shipped", "cid": 5, "reason": "New Default file to open setting lets users avoid reopening last used notes."}
+{"item_id": "7ac4c5c50a1af0f6", "verdict": "not_shipped", "cid": null, "reason": "Image copy and resize items do not add text wrapping around titles or images."}

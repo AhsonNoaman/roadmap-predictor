@@ -1,0 +1,58 @@
+{"item_id": "193ce080c68046ca", "verdict": "not_shipped", "cid": null, "reason": "No Daikin AC integration or Daikin energy support among candidates."}
+{"item_id": "36565e6576ee4a30", "verdict": "not_shipped", "cid": null, "reason": "No GTFS sensor changes exposing more events in any candidate."}
+{"item_id": "fa7eb7787ff85178", "verdict": "not_shipped", "cid": null, "reason": "Search fields only get auto-focus; no wildcard characters added."}
+{"item_id": "31d6226eee1617e4", "verdict": "not_shipped", "cid": null, "reason": "No demo page config file added to examples in candidates."}
+{"item_id": "99da46a1daa75606", "verdict": "not_shipped", "cid": null, "reason": "No component control pattern matching; candidates are new integrations."}
+{"item_id": "172c83b0f55f1555", "verdict": "not_shipped", "cid": null, "reason": "No thread_ts support for Slack notify among candidates."}
+{"item_id": "61f99608939da49c", "verdict": "not_shipped", "cid": null, "reason": "Backup features listed, none fall back to local on network failure."}
+{"item_id": "5b69ff8f6eafba8d", "verdict": "not_shipped", "cid": null, "reason": "No Lupus camera integration; camera candidates cover other brands."}
+{"item_id": "c22bb3a7a67eabcd", "verdict": "not_shipped", "cid": null, "reason": "No zone creation from a person's current location in candidates."}
+{"item_id": "23e825af1b1f4533", "verdict": "not_shipped", "cid": null, "reason": "No full check function; candidates are Matter and template additions."}
+{"item_id": "ec04a49b0ce0cb05", "verdict": "not_shipped", "cid": null, "reason": "No PlayStation 4 component changes in any candidate line."}
+{"item_id": "7bf3fbd159f40ac2", "verdict": "not_shipped", "cid": null, "reason": "No ast literal_eval allowed in python_scripts; only Python upgrade."}
+{"item_id": "334e19ed7ed481c6", "verdict": "not_shipped", "cid": null, "reason": "No mole unit added; only other units like mWh and reactive energy."}
+{"item_id": "e4f7789354d12b6a", "verdict": "not_shipped", "cid": null, "reason": "No Yandex voice assistant support; voice items are generic improvements."}
+{"item_id": "096671bb2739886d", "verdict": "partial", "cid": 1, "reason": "Broader Matter device support is general improvement, not the specific asks."}
+{"item_id": "ea5c87bc54c8855d", "verdict": "not_shipped", "cid": null, "reason": "Developer tools not moved into settings; sidebar and filter items unrelated."}
+{"item_id": "85a16b56659de8bc", "verdict": "not_shipped", "cid": null, "reason": "UniFi Protect got AI Port support, not crossing line detection."}
+{"item_id": "5acd331e0f55829b", "verdict": "not_shipped", "cid": null, "reason": "No general cloud support; only Link subscription repair issue added."}
+{"item_id": "5bd987bbc3fdf3ac", "verdict": "partial", "cid": 6, "reason": "Home Assistant Link backups likely offsite backups, cloud not explicitly stated."}
+{"item_id": "c32530b4947073fc", "verdict": "not_shipped", "cid": null, "reason": "No phantom energy usage display; energy items are other integrations."}
+{"item_id": "529c960c8c461d6d", "verdict": "not_shipped", "cid": null, "reason": "No NOT condition added among editor or template changes."}
+{"item_id": "322b3fd9c6f78638", "verdict": "not_shipped", "cid": null, "reason": "No shopping list enhancements; to-do LLM tool and Cookidoo are different."}
+{"item_id": "44572ef35ae34e8e", "verdict": "not_shipped", "cid": null, "reason": "No scene improvements; candidates are automation and card features."}
+{"item_id": "591d2e934f43c905", "verdict": "partial", "cid": 5, "reason": "Home Assistant Link backups may cover config backup; Nabu Casa not named."}
+{"item_id": "f7b7fbb9eb413e0a", "verdict": "not_shipped", "cid": null, "reason": "No sub-areas; only area dashboard and area dialog changes."}
+{"item_id": "1db4a17299b52aaf", "verdict": "not_shipped", "cid": null, "reason": "No Homematic IP HmIP-BSM device support among candidates."}
+{"item_id": "a16b0d26c0cd643f", "verdict": "partial", "cid": 1, "reason": "Schedule helper got a config retrieval action, a small schedule improvement."}
+{"item_id": "3908a4960965e7a3", "verdict": "partial", "cid": 4, "reason": "Categories when creating automations relates to automation category, not Lovelace."}
+{"item_id": "382ec41e8e0f59e5", "verdict": "partial", "cid": 1, "reason": "HomeKit Bridge air purifier support covers Xiaomi HomeKit title, not Airmega."}
+{"item_id": "c848abbfe81bbb0d", "verdict": "not_shipped", "cid": null, "reason": "No Xiaomi air fryer icon or other icon changes in candidates."}
+{"item_id": "7984abfdf3690972", "verdict": "not_shipped", "cid": null, "reason": "No Kronoterm integration or heat pump support in energy dashboard."}
+{"item_id": "f9f7c1fa80839459", "verdict": "not_shipped", "cid": null, "reason": "No Hue smart plug shown as switch option among candidates."}
+{"item_id": "a34f10eeeee6c50d", "verdict": "not_shipped", "cid": null, "reason": "No two-headed or range slider card among candidates."}
+{"item_id": "050be8d54468e67c", "verdict": "not_shipped", "cid": null, "reason": "No AVM FRITZ!SmartHome DECT plug support among candidates."}
+{"item_id": "c8774b116184f87f", "verdict": "not_shipped", "cid": null, "reason": "No way to dismiss HTML5 push notifications in candidates."}
+{"item_id": "52259609d9e9c495", "verdict": "not_shipped", "cid": null, "reason": "No Wake on LAN button reclassification; candidates are about backups."}
+{"item_id": "8320f18381ae79a5", "verdict": "not_shipped", "cid": null, "reason": "No ROTH Touchline underfloor heating integration among candidates."}
+{"item_id": "86b225afa020bf37", "verdict": "not_shipped", "cid": null, "reason": "No new UI language support; candidates are unrelated integrations."}
+{"item_id": "c108b47f9c0278cb", "verdict": "not_shipped", "cid": null, "reason": "No CANopen hub or multiple hub support among candidates."}
+{"item_id": "6a91365559feb250", "verdict": "not_shipped", "cid": null, "reason": "No open source two-factor authentication support among candidates."}
+{"item_id": "5c127f8a28912382", "verdict": "not_shipped", "cid": null, "reason": "No Ecobee OAuth2 support for legacy thermostats among candidates."}
+{"item_id": "529151d74ebe76fe", "verdict": "not_shipped", "cid": null, "reason": "Nothing makes beta testing integrations easier; only editor menu change."}
+{"item_id": "335308d54230eafe", "verdict": "not_shipped", "cid": null, "reason": "No configurable ping count for the Wake on LAN switch."}
+{"item_id": "7e281fd91bab6ec8", "verdict": "not_shipped", "cid": null, "reason": "No car recognition in courtyards or data exchange feature shipped."}
+{"item_id": "113fcff052ce189f", "verdict": "not_shipped", "cid": null, "reason": "No Mocreo environmental sensor support appears among the candidate lines."}
+{"item_id": "3f59567f60b9e01b", "verdict": "not_shipped", "cid": null, "reason": "No hours_offset option for Workday integration among candidates."}
+{"item_id": "e28fe118ecef2f69", "verdict": "not_shipped", "cid": null, "reason": "No photo frame or photo sharing software; Immich integration is different."}
+{"item_id": "be62c6c381866b6c", "verdict": "not_shipped", "cid": null, "reason": "No Loqed attribute exposure; candidates are card features."}
+{"item_id": "0dd4ca0aef344edd", "verdict": "not_shipped", "cid": null, "reason": "No iAlarm XR integration appears among the candidate lines."}
+{"item_id": "5dbaa2e220c5778d", "verdict": "not_shipped", "cid": null, "reason": "No Open Connectivity Foundation support appears among the candidate lines."}
+{"item_id": "3ed3c848a74b9bd5", "verdict": "not_shipped", "cid": null, "reason": "No option to invert icon state coloring among candidates."}
+{"item_id": "f816ed8bf8c901fd", "verdict": "not_shipped", "cid": null, "reason": "No natural language description for scripts in automation UI."}
+{"item_id": "70e36a760f09ab7a", "verdict": "not_shipped", "cid": null, "reason": "No pass placeholder for triggers, conditions or actions in automation UI."}
+{"item_id": "a99650d28c1494fc", "verdict": "not_shipped", "cid": null, "reason": "No integration of opensensemap.org data appears among the candidate lines."}
+{"item_id": "81eda6ad392da5ee", "verdict": "not_shipped", "cid": null, "reason": "No Android UI change for accessing different views among candidates."}
+{"item_id": "1dd45d39f4413c14", "verdict": "not_shipped", "cid": null, "reason": "Input_number still shows decimals; only unit shown next to slider."}
+{"item_id": "da26771ddc2ed2c8", "verdict": "not_shipped", "cid": null, "reason": "No documentation example improvements among the candidate lines."}
+{"item_id": "8d0f1d5e30b53644", "verdict": "not_shipped", "cid": null, "reason": "No Xiaomi 360 camera support; TP-Link cameras are a different brand."}

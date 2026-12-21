@@ -1,0 +1,60 @@
+{"item_id": "2510cf8271f61aac", "verdict": "not_shipped", "cid": null, "reason": "Sync logging and headless client; no option to sync only on Wi-Fi."}
+{"item_id": "9458b0e96a994532", "verdict": "not_shipped", "cid": null, "reason": "Canvas backlinks only; nothing improves text legibility when zoomed out."}
+{"item_id": "67475340b10a0c4b", "verdict": "not_shipped", "cid": null, "reason": "Daily note and folder import changes; no automatic or manual note arrangement."}
+{"item_id": "96a6b2d23694e212", "verdict": "not_shipped", "cid": null, "reason": "No canvas navigation using right mouse button plus wheel."}
+{"item_id": "c6aab2fbe4f32fe8", "verdict": "not_shipped", "cid": null, "reason": "Bases table and import changes; no video thumbnails as card covers."}
+{"item_id": "bd7f80c4ff45a8fa", "verdict": "not_shipped", "cid": null, "reason": "Font bundling and interface refresh; no independent interface and text font settings."}
+{"item_id": "5a1c850cd7f1bed9", "verdict": "not_shipped", "cid": null, "reason": "Copy-paste support added without stated Canvas context; not copying canvas cards to files."}
+{"item_id": "6defeb8d54cb867a", "verdict": "not_shipped", "cid": null, "reason": "Tab switcher and sidebar changes; no option to hide single-tab bar."}
+{"item_id": "7560209c6909684f", "verdict": "not_shipped", "cid": null, "reason": "Cursor paste fixes only; no cursor browsing in preview mode."}
+{"item_id": "5d9ee0a4aa8aca55", "verdict": "not_shipped", "cid": null, "reason": "File explorer tweaks; no shortcut for pinning notes."}
+{"item_id": "480c43ae52526bca", "verdict": "not_shipped", "cid": null, "reason": "Bookmarks search and canvas backlinks; no tag autocomplete in search."}
+{"item_id": "656143717a37f4f1", "verdict": "not_shipped", "cid": null, "reason": "Quick Capture and widgets; no appending future daily notes to a daily note."}
+{"item_id": "61685875ac6cb982", "verdict": "not_shipped", "cid": null, "reason": "Drag and drop tweaks and kanban; no toggle to disable drag and drop on mobile."}
+{"item_id": "4252862004e50e20", "verdict": "not_shipped", "cid": null, "reason": "Quick Capture and lightbox changes; daily note not opened in preview mode."}
+{"item_id": "ac33e6869473d39d", "verdict": "not_shipped", "cid": null, "reason": "Sync view context menu items; no Add image context menu option."}
+{"item_id": "5bccbbe43e4e5fa6", "verdict": "not_shipped", "cid": null, "reason": "Vague bug haul; candidates are only generic parity notes."}
+{"item_id": "2ae8742981bbd285", "verdict": "not_shipped", "cid": null, "reason": "Generic desktop parity notes; no specific desktop functionality for mobile."}
+{"item_id": "2eef0fd0dede9f31", "verdict": "not_shipped", "cid": null, "reason": "No command to create the next day's daily note or skip weekends."}
+{"item_id": "d96c41f36796e0e7", "verdict": "not_shipped", "cid": null, "reason": "Settings icons only; no additional or alternative app icons."}
+{"item_id": "85d25605721985f4", "verdict": "not_shipped", "cid": null, "reason": "Quick Capture locations; daily note folder formatting by year/month not added."}
+{"item_id": "0c8445df8e9dee3f", "verdict": "not_shipped", "cid": null, "reason": "Quick Capture and widget changes; no index of daily notes."}
+{"item_id": "8de1deeffbc78179", "verdict": "not_shipped", "cid": null, "reason": "Mermaid banner and Sync menus; unlinked mentions unchanged."}
+{"item_id": "8ca8f8bdbe4d6144", "verdict": "not_shipped", "cid": null, "reason": "Quick Capture template variables only; no MediaWiki-style templates."}
+{"item_id": "bf966a94f616455a", "verdict": "not_shipped", "cid": null, "reason": "Settings search and Note Composer changes; no Mermaid diagrams in outlines."}
+{"item_id": "32d9dc3cc185d815", "verdict": "not_shipped", "cid": null, "reason": "Quick switcher escape fix and algorithm; aliases not added to quick switcher."}
+{"item_id": "9590ffa688592bed", "verdict": "not_shipped", "cid": null, "reason": "Color highlights added, but nothing combining highlights with pipe links."}
+{"item_id": "8ecdaf15e58f29fa", "verdict": "not_shipped", "cid": null, "reason": "Import and property changes; nothing new about PDF export."}
+{"item_id": "cc754fe42732eaa7", "verdict": "not_shipped", "cid": null, "reason": "Bookmarks search and sync menus; no local graph visualization changes."}
+{"item_id": "1199f3656d54f2e2", "verdict": "not_shipped", "cid": null, "reason": "Text scales with system size; no hotkey for changing font size."}
+{"item_id": "cb945c21335a6ed7", "verdict": "not_shipped", "cid": null, "reason": "Open-file command and settings window; nothing about an Obsidian CLI."}
+{"item_id": "eb69cda570fc4d03", "verdict": "not_shipped", "cid": null, "reason": "URI dialog and share sheet changes; no Web Viewer site blocklist."}
+{"item_id": "5fb6452bdfbea409", "verdict": "not_shipped", "cid": null, "reason": "Snippet pop-out fix and callout color change; no user-customizable snippet variables."}
+{"item_id": "ab4e24b1c89f941d", "verdict": "not_shipped", "cid": null, "reason": "Settings and bookmarks search; no way to show excluded files in search."}
+{"item_id": "2df7a923af249b2b", "verdict": "shipped", "cid": 5, "reason": "Configurable Quick Capture Home Screen widget and View Note widgets added for iOS."}
+{"item_id": "f385ad309ce4b59f", "verdict": "not_shipped", "cid": null, "reason": "Unique Note Creator template link only; no unique code placed in properties."}
+{"item_id": "c024054ad7f8b4f3", "verdict": "shipped", "cid": 2, "reason": "Color highlights added: emoji prefix or formatting submenu changes highlight color."}
+{"item_id": "30add970b49d5771", "verdict": "not_shipped", "cid": null, "reason": "Live Preview image changes; no comment formatting features."}
+{"item_id": "d85651521b534429", "verdict": "not_shipped", "cid": null, "reason": "Download counts abbreviated; no recent downloads metric for plugins."}
+{"item_id": "70763204bd47bda1", "verdict": "not_shipped", "cid": null, "reason": "RTL workspace flip only; no new translation or locale variants."}
+{"item_id": "8d3f044d3a30f037", "verdict": "not_shipped", "cid": null, "reason": "Accent and dark mode styling; no automatic following of system theme."}
+{"item_id": "16fe0b099b8ba796", "verdict": "not_shipped", "cid": null, "reason": "Bases table changes; no parameters added to base:views CLI command."}
+{"item_id": "e5bf80e8a29ede93", "verdict": "shipped", "cid": 4, "reason": "New iOS Share Sheet with configurable locations delivers the share sheet extension."}
+{"item_id": "33264ecf62aea608", "verdict": "not_shipped", "cid": null, "reason": "Plugin list and settings search changes; no Sketch core plugin."}
+{"item_id": "7bd103c44b1ae099", "verdict": "not_shipped", "cid": null, "reason": "Sync view interaction changes; no command to view sync log."}
+{"item_id": "ad7d8e9b82aa4409", "verdict": "not_shipped", "cid": null, "reason": "Math renderer swapped in both modes, but no stated reading/editing consistency work."}
+{"item_id": "e93a6f46f2a740f6", "verdict": "not_shipped", "cid": null, "reason": "Settings search and bookmarks search; no fuzzy search for plugins."}
+{"item_id": "3dbabaf1d8aad2a0", "verdict": "not_shipped", "cid": null, "reason": "Live Preview image changes only; no new horizontal rule types."}
+{"item_id": "241028fc53b5629d", "verdict": "not_shipped", "cid": null, "reason": "Search boxes added to settings and bookmarks; no diacritic-insensitive search matching."}
+{"item_id": "d7c866d692d09da1", "verdict": "not_shipped", "cid": null, "reason": "Text sizing and image changes; no footnotes from transcluded text."}
+{"item_id": "fb1b4ad26feea881", "verdict": "not_shipped", "cid": null, "reason": "Sync view deletion and selection; nothing targets largest files at quota."}
+{"item_id": "dc72740963b1be04", "verdict": "not_shipped", "cid": null, "reason": "Live Preview image changes; find in note still loses rich rendering."}
+{"item_id": "971d4ba58b2baaa3", "verdict": "not_shipped", "cid": null, "reason": "Image selection keyboard changes; no focusing on a heading or list level."}
+{"item_id": "36cb7bc89cb35eaa", "verdict": "not_shipped", "cid": null, "reason": "Highlight suggestion added; no option to disable typing assistance in code blocks."}
+{"item_id": "ecb0a813e6d5aeac", "verdict": "not_shipped", "cid": null, "reason": "Settings focus changes; search window focus not addressed."}
+{"item_id": "13fa4c5f3bb6d55e", "verdict": "not_shipped", "cid": null, "reason": "Font size variable and parity notes; no per-device card image aspect ratio."}
+{"item_id": "d5f5d6ce8da502d6", "verdict": "not_shipped", "cid": null, "reason": "Text sizing and formatting tweaks; no toggle to treat dollar signs as text."}
+{"item_id": "40cbc2791ef93af9", "verdict": "partial", "cid": 4, "reason": "New Live Preview image experience stops images expanding to filename, related to removing link."}
+{"item_id": "6d061812755045a8", "verdict": "not_shipped", "cid": null, "reason": "Math block class and editor tweaks; no display of non-breaking characters."}
+{"item_id": "836ddf4b703145d7", "verdict": "not_shipped", "cid": null, "reason": "Settings and sync changes; graphs not made into editable files."}
+{"item_id": "151019362a537402", "verdict": "not_shipped", "cid": null, "reason": "Group collapsing and list paste fix; no extended task list states."}

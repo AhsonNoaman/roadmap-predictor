@@ -1,0 +1,60 @@
+{"item_id": "bb417aa827435998", "verdict": "not_shipped", "cid": null, "reason": "No candidate treats callouts as headings or links them in the outline."}
+{"item_id": "415d9810b516769f", "verdict": "not_shipped", "cid": null, "reason": "Table selection and summaries are not a Typora-style GUI markdown table editor."}
+{"item_id": "8b364c0048778eca", "verdict": "not_shipped", "cid": null, "reason": "No candidate eases restoring or purging deleted files."}
+{"item_id": "900a9420f7295e04", "verdict": "not_shipped", "cid": null, "reason": "No team permissions, multiplayer comments, or Teams drag-and-drop attachments delivered."}
+{"item_id": "acf2c6cd51618f57", "verdict": "not_shipped", "cid": null, "reason": "Linux keychain handling does not add new Linux packaging, transparency, or WSL support."}
+{"item_id": "7f885f98d99d2e61", "verdict": "not_shipped", "cid": null, "reason": "No candidate changes auto-pairing of brackets, tags, or Markdown syntax."}
+{"item_id": "48c2ae3413815f63", "verdict": "shipped", "cid": 4, "reason": "New choose-vault URI action opens the vault switcher, delivering vault selector via URI."}
+{"item_id": "071f74d3aff66731", "verdict": "not_shipped", "cid": null, "reason": "No candidate improves auto-indent or swapping of folded lines."}
+{"item_id": "d38b2a2f9f95e783", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds pandoc line blocks or dragging blocks of text."}
+{"item_id": "77e46702736c0fca", "verdict": "shipped", "cid": 1, "reason": "Widgets and Control Center actions let users quickly open a specific note."}
+{"item_id": "767b3b2cefb56d08", "verdict": "not_shipped", "cid": null, "reason": "Vault management changes do not provide a web app for vault access."}
+{"item_id": "aa7d6a4cccf51b97", "verdict": "not_shipped", "cid": null, "reason": "No default autopin, global property folding, or date-link daily note creation."}
+{"item_id": "ba4c4ca8942c3bb3", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds a homepage note on startup or jump-to-homepage command."}
+{"item_id": "054484a9effa69b0", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds backlink search or file path breadcrumbs in search."}
+{"item_id": "36b7fc84c7c70034", "verdict": "not_shipped", "cid": null, "reason": "No hotkeys for jumping between headings or panels are added."}
+{"item_id": "b195291ed69dadb8", "verdict": "not_shipped", "cid": null, "reason": "Bases search button and copy/paste do not add totals, readonly, typeOf, or tasks."}
+{"item_id": "bda6c3ddb9bc0550", "verdict": "partial", "cid": 3, "reason": "Keyboard navigation improved in Global Properties view, not tab navigation in note properties."}
+{"item_id": "8c8236ec248464c7", "verdict": "not_shipped", "cid": null, "reason": "Minor file explorer tweaks; no base views, toggle, hotkeys, or non-md files shown."}
+{"item_id": "e13b5dc40290edf5", "verdict": "not_shipped", "cid": null, "reason": "Context menu additions do not cover add image, comment, or link menus requested."}
+{"item_id": "3d9f028b248fdbce", "verdict": "not_shipped", "cid": null, "reason": "No graph view minimap, layout, or UI improvements delivered."}
+{"item_id": "27be972ea9e23764", "verdict": "not_shipped", "cid": null, "reason": "Daily notes path normalization does not add subfolders, canvas daily notes, or extra folders."}
+{"item_id": "5991afd428990e14", "verdict": "not_shipped", "cid": null, "reason": "No new core plugins or ability to uninstall core plugins."}
+{"item_id": "56aca5893c11e873", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds reading-mode properties, ebook view, undo, or line numbers."}
+{"item_id": "fbf3e18a10ebbab8", "verdict": "not_shipped", "cid": null, "reason": "Bases table tweaks do not add Markdown table splitting, filtering, checkboxes, or pagination."}
+{"item_id": "018dad33ca872630", "verdict": "not_shipped", "cid": null, "reason": "No candidate changes Bases formula editing, JavaScript formulas, or rollups."}
+{"item_id": "1e92198e87569f0b", "verdict": "not_shipped", "cid": null, "reason": "No candidate concerns the Obsidian Publish features requested in these titles."}
+{"item_id": "1f0cca3cdbbbba71", "verdict": "not_shipped", "cid": null, "reason": "Image editing improvements do not add header formatting, Dataview, Elixir, or footnotes in Live Preview."}
+{"item_id": "e0ca5995706c76d3", "verdict": "not_shipped", "cid": null, "reason": "No canvas magnifier, infinite zoom, nested editing, or font size feature."}
+{"item_id": "7c5b5a79d2722d79", "verdict": "not_shipped", "cid": null, "reason": "No candidate concerns PDF printing, outlines, or page order."}
+{"item_id": "d6ea63b7068950cc", "verdict": "not_shipped", "cid": null, "reason": "Sync logging and headless client do not add WebDAV, wifi-only, or wipe options."}
+{"item_id": "d539910685eaa4fb", "verdict": "not_shipped", "cid": null, "reason": "No candidate improves, groups, or extends unlinked mentions in any way."}
+{"item_id": "6b50ef123e733198", "verdict": "not_shipped", "cid": null, "reason": "No autorename option, aliased headings, weak links, or composite links delivered."}
+{"item_id": "50a25bf406fcc87b", "verdict": "partial", "cid": 1, "reason": "Dragging results supported in Quick switcher, not core search result dragging or grouping."}
+{"item_id": "f6f7456fca1363cb", "verdict": "not_shipped", "cid": null, "reason": "No termux, Accrescent, DeX resizing, Shelter, or Content Provider support."}
+{"item_id": "ebe3a729ae048020", "verdict": "not_shipped", "cid": null, "reason": "No template features such as nesting, clipboard variable, or cursor placement."}
+{"item_id": "d7d9bdc00c3ffd1f", "verdict": "shipped", "cid": 1, "reason": "Ctrl-N and Ctrl-P now navigate next and previous suggestions on all platforms."}
+{"item_id": "9f1f8089cca489b0", "verdict": "not_shipped", "cid": null, "reason": "Settings icons and app actions do not deliver graph icons or icon styling asked."}
+{"item_id": "d6ae5e5eb417498f", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds light/dark toggles or automatic system mode adherence."}
+{"item_id": "37a28806caa6d13f", "verdict": "not_shipped", "cid": null, "reason": "No candidate changes readable line length options or per-file toggles."}
+{"item_id": "6316334e716dd649", "verdict": "shipped", "cid": 1, "reason": "New setting automatically checks for community plugin updates, delivering update notifications."}
+{"item_id": "b61827666c1cc572", "verdict": "not_shipped", "cid": null, "reason": "URI paneType and unique actions do not add ID links or open-in-default-app URIs."}
+{"item_id": "0749efd75338fde7", "verdict": "not_shipped", "cid": null, "reason": "No folder attachment download, filename format, or create-in-current-folder option delivered."}
+{"item_id": "62d0395ac5f5d667", "verdict": "shipped", "cid": 5, "reason": "iOS Home Screen widgets now let users create, view, or open daily notes."}
+{"item_id": "88937114e6b7589a", "verdict": "not_shipped", "cid": null, "reason": "No unselect-all, reveal-in-folder, or link path autocomplete change delivered."}
+{"item_id": "46b02a9a8ad0e5dd", "verdict": "not_shipped", "cid": null, "reason": "No candidate concerns Twitter embeds or web clipper features."}
+{"item_id": "a2e9f319da8eee4d", "verdict": "partial", "cid": 1, "reason": "Pull-down action trigger changed when navigation hidden; not adjustable distance or tabbar-only start."}
+{"item_id": "43c02149cc5ae984", "verdict": "not_shipped", "cid": null, "reason": "No candidate improves vim mode or its keybindings."}
+{"item_id": "3ca33ee06bda5a12", "verdict": "not_shipped", "cid": null, "reason": "No candidate sorts selected text or changes mobile selection direction."}
+{"item_id": "eab9d4679fe674f9", "verdict": "not_shipped", "cid": null, "reason": "Vault management changes do not allow files or embeds outside the vault."}
+{"item_id": "b5af3fe82e00e7ff", "verdict": "not_shipped", "cid": null, "reason": "No candidate improves new note creation naming, folders, or autocomplete."}
+{"item_id": "f2c63fee40081228", "verdict": "not_shipped", "cid": null, "reason": "Attachment deletion prompt does not add new attachment folder naming or timestamp options."}
+{"item_id": "89599c6763e44eda", "verdict": "not_shipped", "cid": null, "reason": "Copy path and copy image items do not add copy embed link or heading ranges."}
+{"item_id": "ccf95615075d52f4", "verdict": "not_shipped", "cid": null, "reason": "No candidate changes footnote appearance or pandoc preview options."}
+{"item_id": "12608759705a94bd", "verdict": "not_shipped", "cid": null, "reason": "No cursor column display or go-to line:column feature added."}
+{"item_id": "dffa8fc47f259141", "verdict": "not_shipped", "cid": null, "reason": "No Bases source mode access or opening views from quick switcher."}
+{"item_id": "3701b385e956ae09", "verdict": "not_shipped", "cid": null, "reason": "No candidate redesigns the top bar or puts editable note names there."}
+{"item_id": "a810c3bc6febf18a", "verdict": "not_shipped", "cid": null, "reason": "iOS share extension does not open vaults from external storage or create backups."}
+{"item_id": "bf420e9afb17f609", "verdict": "not_shipped", "cid": null, "reason": "No second-degree connection filtering or backlink-of-backlink shortcut is delivered."}
+{"item_id": "cfe003db6c4475b6", "verdict": "not_shipped", "cid": null, "reason": "Candidates are build notes; nothing about listing or adding tags at note bottom."}
+{"item_id": "0683bf88c99ae1b4", "verdict": "not_shipped", "cid": null, "reason": "No graph view second-degree connection visualization is delivered by candidates."}

@@ -1,0 +1,60 @@
+{"item_id": "e6ecc7865c10ff3b", "verdict": "not_shipped", "cid": null, "reason": "Outline view gained heading highlights and search, but no floating outline for the PDF viewer."}
+{"item_id": "74254aed32d31114", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds a hotkey that opens a markdown link under the cursor."}
+{"item_id": "68caba75e65cab19", "verdict": "not_shipped", "cid": null, "reason": "No candidate covers deselecting canvas nodes with alt plus region selection."}
+{"item_id": "d3f4d27b4d6c7298", "verdict": "not_shipped", "cid": null, "reason": "No inline delete confirmation; tag suggestions only sorted alphabetically, not made fuzzier."}
+{"item_id": "61f23f86d94ffea2", "verdict": "not_shipped", "cid": null, "reason": "No candidate release notes were provided for HTML checkbox state persistence."}
+{"item_id": "0c9fd6a065822cd4", "verdict": "not_shipped", "cid": null, "reason": "Publish gained full-text search only; nothing about paywalls or gated content."}
+{"item_id": "5b1cee6311f79d40", "verdict": "not_shipped", "cid": null, "reason": "Enter key handling for filename titlebar changed, but no Enter toggle for checkbox properties."}
+{"item_id": "0eab4e874ccbc917", "verdict": "not_shipped", "cid": null, "reason": "Highlight changes concern outline and workspaces; no graph link thickness option."}
+{"item_id": "c4e08b596f06467f", "verdict": "not_shipped", "cid": null, "reason": "Vim and formatting menu changes, but no 3-way editor mode toggle replacing the menu."}
+{"item_id": "c7978bf8c16d6518", "verdict": "not_shipped", "cid": null, "reason": "No Publish whitelist or ignore config exposed; only unrelated config folder move."}
+{"item_id": "d842472d84324893", "verdict": "not_shipped", "cid": null, "reason": "Only a login screen 2FA wording fix; nothing about unlinked mentions or Zettelkasten prefixes."}
+{"item_id": "c2d302acfc370512", "verdict": "not_shipped", "cid": null, "reason": "No candidate keeps open panes intact after external file renames."}
+{"item_id": "a7d7f3f8442be6e0", "verdict": "not_shipped", "cid": null, "reason": "Nothing about indentation under headers being parsed as code blocks."}
+{"item_id": "5b25fcac11f362cb", "verdict": "shipped", "cid": 5, "reason": "New Format submenu in the editor right-click menu delivers nested submenu items there."}
+{"item_id": "f15f773585e2209e", "verdict": "not_shipped", "cid": null, "reason": "Split commands copy scroll position, but reading position is not saved across sessions."}
+{"item_id": "86cead4c40525d10", "verdict": "not_shipped", "cid": null, "reason": "No note inheritance or node features; only accessibility and canvas focus fixes."}
+{"item_id": "267d932b94d10b9d", "verdict": "not_shipped", "cid": null, "reason": "No setting to create new zettelkasten notes in the currently active folder."}
+{"item_id": "feae58f6bc81eb4d", "verdict": "not_shipped", "cid": null, "reason": "Numbered list alignment and list property edits; no multi-level or alphabetic list support."}
+{"item_id": "4ad55676c5db71f9", "verdict": "not_shipped", "cid": null, "reason": "Nothing makes Search current file move the cursor to the found term."}
+{"item_id": "09aa2b2e4613dcbe", "verdict": "not_shipped", "cid": null, "reason": "No natural sort order for the quick switcher; only table sorting and explorer tweaks."}
+{"item_id": "aaed921f3c082293", "verdict": "not_shipped", "cid": null, "reason": "Vague properties request; candidates are small property tweaks that do not clearly deliver it."}
+{"item_id": "c4a679c82a719dcb", "verdict": "not_shipped", "cid": null, "reason": "No dedicated property pages; only merge flashing, focus and editing tweaks."}
+{"item_id": "89789c15519c74d5", "verdict": "partial", "cid": 1, "reason": "Vague ask; new table editor and backspace table deletion add some table features."}
+{"item_id": "79e9b39855b69bb3", "verdict": "not_shipped", "cid": null, "reason": "No quiz type plugin; only property type reloading and property tweaks."}
+{"item_id": "e14993289bea1d59", "verdict": "not_shipped", "cid": null, "reason": "Property list editing tweaks, but no support for internal markdown links in properties."}
+{"item_id": "075aa9fc383554d9", "verdict": "not_shipped", "cid": null, "reason": "No vault-wide option to bypass property change warnings."}
+{"item_id": "d74c97f055a7e1a0", "verdict": "not_shipped", "cid": null, "reason": "No file.name property added to the properties plugin."}
+{"item_id": "334285d92b2a7b1c", "verdict": "not_shipped", "cid": null, "reason": "No copy-link command added to context menus; only bookmark menu removals and alias command."}
+{"item_id": "ecd7876f58a3e57b", "verdict": "not_shipped", "cid": null, "reason": "No search inside the Settings screen; only property and Publish search changes."}
+{"item_id": "e0b15e7d71f3a833", "verdict": "partial", "cid": 1, "reason": "Vague ask; Live Preview got indented text, list and scrolling improvements."}
+{"item_id": "0f42293c4618e083", "verdict": "not_shipped", "cid": null, "reason": "Drag and drop into table cells added, but no toggle to disable drag and drop on mobile."}
+{"item_id": "18327848fa8b03e6", "verdict": "not_shipped", "cid": null, "reason": "No changes to unlinked mentions; candidates are property and alias items."}
+{"item_id": "de97e5e83f171c65", "verdict": "not_shipped", "cid": null, "reason": "Quick switcher got Tab path completion, but no accent-insensitive matching."}
+{"item_id": "eebd6a5a64ad0d75", "verdict": "not_shipped", "cid": null, "reason": "No mermaid diagram support in outlines; candidates are page preview and search tweaks."}
+{"item_id": "6644792648cd9b54", "verdict": "not_shipped", "cid": null, "reason": "No daily note copy feature; candidates are generic version roll-ups and property tweaks."}
+{"item_id": "e97cc837d5b2ba3f", "verdict": "not_shipped", "cid": null, "reason": "No highlight-plus-pipelink feature; candidates are footnote and RTL changes."}
+{"item_id": "50aa3924cf07516b", "verdict": "not_shipped", "cid": null, "reason": "Quick font size adjustment disabled by default; no new font size hotkey added."}
+{"item_id": "084f26787097477d", "verdict": "not_shipped", "cid": null, "reason": "No local graph visualization changes; candidates are previews and path completion."}
+{"item_id": "5c7c732804086c7d", "verdict": "not_shipped", "cid": null, "reason": "No new attachment folder options; candidates are table editing changes."}
+{"item_id": "39468d57ddc71c71", "verdict": "not_shipped", "cid": null, "reason": "No PDF export changes among candidates; only property and alias items."}
+{"item_id": "dbf6db63e65e067c", "verdict": "not_shipped", "cid": null, "reason": "Nothing about why paths are obfuscated or showing full paths."}
+{"item_id": "9636e5b69a7a3f0f", "verdict": "not_shipped", "cid": null, "reason": "No toggle or remove internal link command; only folder and alias commands added."}
+{"item_id": "7d23465550449ae8", "verdict": "not_shipped", "cid": null, "reason": "No shortcut filter option; candidates are focus, theme and keyboard tweaks."}
+{"item_id": "77e4c290edfe9a29", "verdict": "not_shipped", "cid": null, "reason": "No duplicate or clone tab function; only tab menu Close ordering changed."}
+{"item_id": "004579ceea112beb", "verdict": "not_shipped", "cid": null, "reason": "No centralized settings for frequently used property values."}
+{"item_id": "d769e2665ca6ad82", "verdict": "not_shipped", "cid": null, "reason": "No Publish password management improvements appear among these candidate release notes."}
+{"item_id": "1232f62ea17e53d9", "verdict": "not_shipped", "cid": null, "reason": "No geotagging on mobile; only mobile sidebar and drawer design tweaks."}
+{"item_id": "599af4e20b15f314", "verdict": "not_shipped", "cid": null, "reason": "Link display text changes are general; no alias link support inside mermaid diagrams."}
+{"item_id": "6f53eff02b1c3093", "verdict": "not_shipped", "cid": null, "reason": "No autocomplete for callout types; only table autocomplete and formatting changes."}
+{"item_id": "1eddcf273ed25bff", "verdict": "not_shipped", "cid": null, "reason": "Live Preview and table column tweaks, but no multi-column layout in Live Preview."}
+{"item_id": "d5c09c7e06fadf1e", "verdict": "partial", "cid": 3, "reason": "Settings buttons gained loading states for remote requests; not a general slow-connection loading icon."}
+{"item_id": "033996cc6fcca3f5", "verdict": "shipped", "cid": 1, "reason": "Formatting commands now recognize underscores for italic and double underscores for bold."}
+{"item_id": "df3f538616198987", "verdict": "not_shipped", "cid": null, "reason": "No bookmark title autofill from selected text among these candidates."}
+{"item_id": "80e8666fb6ed3b39", "verdict": "not_shipped", "cid": null, "reason": "No setting for maximum image size; candidates concern sharing, RTL and fonts."}
+{"item_id": "659542f56f328563", "verdict": "not_shipped", "cid": null, "reason": "No viewer-side light/dark toggle for Publish sites; only app keyboard theme update."}
+{"item_id": "da49c9258b8eecd7", "verdict": "not_shipped", "cid": null, "reason": "Only generic bug-fix roll-ups; no iframe height fix mentioned."}
+{"item_id": "599f47523abf6c81", "verdict": "not_shipped", "cid": null, "reason": "No keyboard shortcut to cycle panes; candidates are soft keyboard behavior changes."}
+{"item_id": "09de97d2589d5201", "verdict": "not_shipped", "cid": null, "reason": "No option to exclude terms or links from unlinked mention detection."}
+{"item_id": "a53cbe8e7463c6dd", "verdict": "not_shipped", "cid": null, "reason": "Toggle bullet list converts tasks to bullets; Toggle checklist does not create lists."}
+{"item_id": "e21f4c16eb16f061", "verdict": "partial", "cid": 1, "reason": "Vault name now always visible, a secondary title; heading fold arrows unchanged."}

@@ -1,0 +1,61 @@
+app,cutoff,label,keywords,size,p,hit_180,match_score_180,match_text,match_date
+bitwarden,2025-10-01,Integration with OnlyKey,"integration, orion, simple, go",11,0.24807514105306128,True,0.4816,"Android Chrome integration version requirement: To continue using the Chrome browser integration on Android, upgrade the Chrome app to at least version 135. This is required due structural changes in Chrome and Bitwarden autofill integration processes.",2025-10-15
+obsidian,2026-04-01,Add Other App Icons,"icon, donate, dark, published",11,0.715688624274769,False,0.3587,,
+obsidian,2024-04-01,Quick formatting options,"formatting, checkboxe, searche, footnote",5,0.6503015836124619,False,0.1206,,
+obsidian,2026-01-01,Bases: Total-Values (Simple-Math-/Excel-Functionality) for Bases-Views,base,1,0.6306789801153126,False,0.3971,,
+obsidian,2023-04-01,Support Numeric Keypad (+ / -) Zoom In / Out,"zoom, contextual, reset, fit",6,0.5464609135328564,False,0.0585,,
+homeassistant,2024-07-01,Dashboard feature request,"dashboard, template dashboard, template",2,0.6513477630376859,True,0.4081,New badges for your dashboard,2024-08-07
+obsidian,2023-01-01,Anki Plugin,plugin,1,0.5471914409131998,True,0.4436,"If you were relying on app://local for functionality within your plugin, you should use vault.getResourcePath(file: T …",2023-05-03
+obsidian,2025-04-01,Adding site-specific user created blocklist in Web Viewer,"web, web viewer, viewer, browser",11,0.5270598260797323,True,0.5279,"You can now bypass the Web viewer and specify that a URL is opened in the user’s default browser using window.open(url, …",2025-05-21
+bitwarden,2023-07-01,Bitwarden password manager practice,"manager, become, apple, set",4,0.17512260982543207,True,0.4532,"Manager collection access: To reduce visibility to non-essential data, managers can now only see collections that they are assigned to.",2023-08-15
+homeassistant,2024-07-01,NationalGridUS uses Opower,"opower, national, setup, grid",3,0.8040261672559053,True,0.5229,"Mercury NZ Limited, provided by Opower",2024-08-07
+bitwarden,2024-07-01,Self-Hosted Bitwarden Server IPv6 support,"self-hosted server, self-hosted, server, automated",4,0.26647845874058423,False,0.329,,
+obsidian,2023-01-01,Mobile PDF Export,"export, hope, import, remember",11,0.5370822966692477,True,0.4711,"Bugfixes — fixes for Export to PDF, mermaid graph colors, and list numbering.",2023-02-22
+homeassistant,2023-10-01,New entity: lightgroup,entity,1,0.6198551779749601,True,0.555,Map entity marker options,2023-10-04
+bitwarden,2023-04-01,Autofill when there is only one login available,"available, installer, f-droid, scroll",6,0.21467799143552216,False,0.2892,,
+bitwarden,2025-04-01,Bitwarden on desktop,"desktop, button desktop, button, generator",3,0.21302811473827668,False,0.2435,,
+bitwarden,2024-04-01,Account Switching Improvements,"switching, increase, limit, number",4,0.17666816119083978,False,0.1364,,
+obsidian,2025-10-01,Centralised settings for frequently used values,"value, fuzzy, checkbox, duplicate",7,0.5371363587779311,True,0.5074,Properties: List properties now allow duplicate values.,2025-11-11
+obsidian,2023-07-01,Sorting Bookmarks,"bookmark, highlighted, reveal, sorting",7,0.6870560137936577,True,0.6555,Dragging a bookmark from the *bookmarks* view to the editor will include the subpath if there is one.,2023-10-10
+bitwarden,2023-10-01,Adding new users using the CLI,"cli, force, group, authentication",9,0.3405636855446985,False,0.358,,
+homeassistant,2025-04-01,"Add unit_of_measurement: ""mole""","unit, unit measurement, measurement, class",15,0.6779641601529582,False,0.2605,,
+obsidian,2023-01-01,New Canvas,"canva, canva search, canva create, canva link",4,0.7538318591975193,True,0.5224,Canvas: Added a new Canvas settings tab for configuring Canvas preferences for your entire vault. The currently availabl …,2023-01-10
+obsidian,2024-07-01,Properties Plugin Feature request,"property, plugin",1,0.6185979214421429,False,0.3705,,
+homeassistant,2023-01-01,Bluetooth chandelier in HA,"bluetooth, night, philip, mac",9,0.7863320380658267,True,0.4766,"LD2410 BLE: Integrates a $4 LD2410 Bluetooth mmWave sensor, which works with our Bluetooth proxies!",2023-02-01
+obsidian,2025-04-01,Obsidian Sync: allow for more vaults,"sync, sync vault, vault, sync plugin",3,0.525345481005337,False,0.2536,,
+homeassistant,2023-04-01,Shelly feature request,"shelly, rgbw, shared, naming",12,0.8105520332264032,True,0.5795,The Shelly integration now supports the Shelly Gas Valve addon. Thanks @bieniu!,2023-09-06
+obsidian,2023-10-01,Add property type for XYZ,"xyz, type",1,0.7235994721488215,False,0.1408,,
+obsidian,2026-04-01,Add option to open today’s daily note in preview mode,"today daily, today, daily, whose",4,0.6375669444172779,True,0.4362,"Quick Capture: Create Locations to capture to a new note, today’s daily note, a bookmarked note, or any note you choose.",2026-09-02
+homeassistant,2025-01-01,Cloud support for HASS,"cloud, wallbox, non, solaredge",13,0.6755611255874405,True,0.6134,"SensorPush Cloud: Integrate your SensorPush devices with Home Assistant, using their cloud service.",2025-03-05
+homeassistant,2024-07-01,More usefull Voice Assist,"voice assist, assist, voice, ecobee",7,0.6308991155223077,True,0.9379,Voice & Assist,2024-07-03
+bitwarden,2025-01-01,Integration with OnlyKey,"integration, simple, go, flag",10,0.2504046813015093,True,0.474,"Integrations page: An Integrations page has been added to the Admin Console navigation menu. The integrations page provides Help Center links to popular Bitwarden integrations for SSO, event management and more!",2025-01-15
+obsidian,2024-07-01,New Features for Tables,"table, checkboxe, simple, sorting",13,0.9020429481722384,False,0.0265,,
+bitwarden,2025-01-01,Bitwarden on desktop,"desktop, button desktop, button, generator",3,0.2182666733500286,False,0.3764,,
+bitwarden,2025-01-01,Inline auto-fill,"inline, overlay, policy, clipboard",5,0.34371898389764965,True,0.6154,Inline autofill for TOTP codes: The inline autofill menu can now be used to select TOTP codes. Learn more about the inline autofill menu here.,2025-01-15
+obsidian,2024-01-01,New Features for Tables,"table, live, checkboxe, simple",12,0.832398253386698,True,0.6559,It’s now possible to delete tables by placing the cursor after the table and pressing backspace.,2024-02-13
+obsidian,2025-10-01,"""Notepad"" function","function, unique, duplicate, replace",13,0.8128970118698483,True,0.4862,Bases: You can now escape text for HTML using the new escapeHTML() function.,2025-10-21
+obsidian,2024-10-01,Live Preview: Support footnotes in tables,"footnote, live, callout, inline",7,0.6606551979171257,True,0.6163,You can now create new footnotes by clicking on the hover preview of a footnote ID.,2024-10-16
+homeassistant,2024-07-01,Expander Card,card,1,0.6640267224252967,False,0.3689,,
+bitwarden,2025-10-01,Log in only once,"log, connection, people, event log",15,0.2548145119884639,True,0.4275,"Log in with passkey support on browser extensions: Users can now log in to browser extensions with a passkey. Currently, Chrome and Chromium-based browsers like Edge are supported.",2025-11-15
+bitwarden,2024-07-01,Add support for Passkeys,"passkey, sign, special, fido2",7,0.6313961604799252,False,0.3998,,
+homeassistant,2023-10-01,Add Functions,"function, sum, manager, conditional",14,0.6699459782085508,False,0.3197,,
+bitwarden,2024-10-01,GPG-encrypted vault exports,"export, pdf, selection, additional",12,0.20500906845343747,False,0.332,,
+bitwarden,2023-01-01,Lock Options after app update,"update, version",2,0.23840611380059157,False,0.3236,,
+bitwarden,2026-01-01,Default Organization when Member of Multiple Organizations,"member, deleted, audit, enforce",4,0.23109384278924966,True,0.4931,API - New member management endpoints: The Public API now includes endpoints for revoking and restoring access to organization members.,2026-02-01
+bitwarden,2025-07-01,Add Via browser support,"browser, extension mobile, mobile browser, browser android",4,0.32480821572078,True,0.4745,"Onscreen tips for new users - Browser extension: To assist new users, onscreen tips have been added to the browser extension. These tips will help introduce new users to the features and components of the browser extension. Learn more here.",2025-07-15
+obsidian,2025-01-01,Accent-insensitive quick switcher lookup,"switcher, action, palette, fuzzy",20,0.42385819623433,True,0.5303,Improved rendering of bookmarked URLs in the quick switcher.,2025-01-22
+homeassistant,2024-07-01,Blueprint filter,"blueprint, variable, optional, selector",19,0.6390629288283204,False,0.3629,,
+bitwarden,2026-01-01,Log in only once,"log, connection, people, event log",15,0.5169589841674852,False,0.2597,,
+obsidian,2025-07-01,Toggle File explorer,"file, file explorer, explorer, toggle",6,0.6544041792086843,True,0.6426,File Explorer: Right-clicking in the file explorer will now include options to create a new base or a new canvas.,2025-08-14
+obsidian,2023-07-01,Feature Request and (possible) Bugs Haul,"bug, height, iframe",2,0.5152013799121058,True,0.4995,Includes all new functionality and bug fixes up to Obsidian Desktop v1.4.15.,2023-10-10
+bitwarden,2023-07-01,Bitwarden for apple watch,"apple watch, watch, apple, compatibility",7,0.18174964338723607,False,0.0,,
+homeassistant,2023-04-01,Add integration for Grundfos (BLE),"ble, convention, magic, lamp",8,0.606173488851195,True,0.506,"Sensirion BLE now supports the SHT4x and SHT3x sensors, thanks @akx!",2023-07-05
+homeassistant,2024-04-01,Shopping List enhancement,"shopping, grouping, item, delivery",27,0.7566706265414337,True,0.4091,"@joostlek and @andrew-codechimp have been extending the Mealie integration with a lot of new actions and features. Most notably, the ability to import recipes, set meal plans, and view shopping lists. Thanks!",2024-08-07
+homeassistant,2025-01-01,Matter Improvements,"matter, type, cluster, feature-request",11,0.7594668893514003,True,0.5482,"Also, @lboue! This hero keeps extending the device support for the Matter integration by adding support for more and more devices. Home Assistant is close to reaching full Matter 1.4 device support!",2025-02-05
+obsidian,2025-07-01,Copy-link command in context menu,"context, right, fuzzy, starred",14,0.6656566496615262,True,0.675,Canvas: Added ‘Duplicate’ option to the node context menu.,2025-08-14
+bitwarden,2025-01-01,Bitwarden - Terraform Provider,"provider, managed, subscription, billing",4,0.32148117966834366,True,0.4597,Add existing organizations to Provider Portal: Existing organizations may now be added to the Provider Portal by provider users if they are also the owner of the organization. Learn more here.,2025-02-15
+bitwarden,2024-04-01,Add a filter to the event logs,"event, event log, log, filter",6,0.26837844324049337,True,0.5523,Splunk Cloud integration: The Bitwarden Event Logs app is available for information and event management on Splunk Cloud Classic and Splunk Cloud Victoria. Learn more here.,2024-05-15
+bitwarden,2026-04-01,Integration with OnlyKey,"integration, orion, simple, go",11,0.3584204781150034,False,0.339,,
+homeassistant,2024-10-01,"""New"" section in Components","section, width, wth, size",10,0.7859176802665069,True,0.5686,Sections dashboard no longer experimental!,2024-11-06
+obsidian,2023-07-01,Option to add in-links within a canvas,canva,1,0.5622393027253493,False,0.3648,,
+obsidian,2024-01-01,Allow vault-wide bypass of property change warning,warning,1,0.7076216226525841,False,0.0,,

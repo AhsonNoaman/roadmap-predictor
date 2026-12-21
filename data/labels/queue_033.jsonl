@@ -1,0 +1,4 @@
+{"item_id": "e6971bd5f0b31e60", "verdict": "not_shipped", "cid": null, "reason": "Callout color and icon changes; no option to show bullets as dashes in preview."}
+{"item_id": "65aa746fbdb4eea2", "verdict": "not_shipped", "cid": null, "reason": "Only Quick Capture locations; no note title length indicator."}
+{"item_id": "87a03795ce7b95f1", "verdict": "not_shipped", "cid": null, "reason": "Settings page changes; no linking to an exact page of external PDFs."}
+{"item_id": "189abe347924982d", "verdict": "not_shipped", "cid": null, "reason": "Note Composer link rewriting only; no stable identifiers for Publish sections."}

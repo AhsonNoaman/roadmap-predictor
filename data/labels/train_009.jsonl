@@ -1,0 +1,57 @@
+{"item_id": "09f7e28cbc5fa0ae", "verdict": "not_shipped", "cid": null, "reason": "Only a generic browser extension UI update; no consistency or View-button change described"}
+{"item_id": "3706dd6f20f3c772", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds right-click context menu password generation in the browser extension"}
+{"item_id": "34a265416893972a", "verdict": "not_shipped", "cid": null, "reason": "No candidate release notes available for this autofill button request"}
+{"item_id": "7fe8edbec4336a8f", "verdict": "not_shipped", "cid": null, "reason": "No candidate saves Firefox add-on position or adds context menu password features"}
+{"item_id": "b7f1eece0603e295", "verdict": "not_shipped", "cid": null, "reason": "No candidate release notes available for docker-compose image version tags"}
+{"item_id": "45d7dce44f24f913", "verdict": "not_shipped", "cid": null, "reason": "No candidate release notes available for a recycle bin"}
+{"item_id": "54dd8eb3f58ac958", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds multi-select of vault entries with bulk actions"}
+{"item_id": "e53ed7d9da5ef0b6", "verdict": "not_shipped", "cid": null, "reason": "No candidate changes the number of PIN digits on mobile"}
+{"item_id": "d7ccc01a8c5f49a1", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds camera capture for vault item attachments on mobile"}
+{"item_id": "ba42d9f8c31ba3f7", "verdict": "not_shipped", "cid": null, "reason": "Password-protected export is different; no export without master password re-entry"}
+{"item_id": "d1d6bf40eb03537b", "verdict": "not_shipped", "cid": null, "reason": "No candidate release notes available for KeePass attachment import"}
+{"item_id": "7f4185efd5d77e97", "verdict": "shipped", "cid": 1, "reason": "Mobile apps gained a Verification Codes screen giving quick TOTP access, effectively a TOTP tab"}
+{"item_id": "6008d7b941c62cc1", "verdict": "not_shipped", "cid": null, "reason": "Login flow split into two screens; no support for additional login email addresses"}
+{"item_id": "1c6af1fb0f048386", "verdict": "not_shipped", "cid": null, "reason": "No candidate release notes available for sync conflict detection"}
+{"item_id": "2661bd05a44dd828", "verdict": "not_shipped", "cid": null, "reason": "Settings name updates are unrelated to making the item Name field optional"}
+{"item_id": "6caceba40f7feb57", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds tree-like collection display across multiple organisations"}
+{"item_id": "bad12d7504558f93", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds a global hotkey to lock or log out"}
+{"item_id": "c4ef4b71664fcbc5", "verdict": "not_shipped", "cid": null, "reason": "Candidates cover generators and aliases, not cross-device sync explanation or window minimizing"}
+{"item_id": "96b8ff8ec8236a77", "verdict": "not_shipped", "cid": null, "reason": "No candidate release notes available for Send timers after opening"}
+{"item_id": "c2d52f60b69c1c85", "verdict": "not_shipped", "cid": null, "reason": "Authenticator screen update does not add separate unlock for TOTP codes"}
+{"item_id": "4d8157454941c29d", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds a Qupzilla/Falkon plugin or the other listed plugins"}
+{"item_id": "2b50cf4449fd5f0f", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds history tracking for TOTP authenticator keys"}
+{"item_id": "9e66f78a04aa1e9e", "verdict": "not_shipped", "cid": null, "reason": "None of the listed candidates adds more Escape key handling"}
+{"item_id": "35941d13b97a6095", "verdict": "not_shipped", "cid": null, "reason": "No candidate release notes available for hiding the No Folder folder"}
+{"item_id": "2d647af5a3e349c4", "verdict": "not_shipped", "cid": null, "reason": "No candidate release notes available for accepting Bitcoin payments"}
+{"item_id": "051b1b00f9f4ace3", "verdict": "not_shipped", "cid": null, "reason": "No candidate makes biometric unlock the default option"}
+{"item_id": "ef52eab8fbdae129", "verdict": "not_shipped", "cid": null, "reason": "No candidate lets admins disable the skip fingerprint phrase verification option"}
+{"item_id": "577e2727b0384d39", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds a hotkey to fill the default identity"}
+{"item_id": "83e037c14925d252", "verdict": "not_shipped", "cid": null, "reason": "No candidate makes double-click action configurable or changes action icons"}
+{"item_id": "c50fc37386feb906", "verdict": "not_shipped", "cid": null, "reason": "No candidate compresses uploaded images or adds image display"}
+{"item_id": "db2fd0940bbb0fb8", "verdict": "not_shipped", "cid": null, "reason": "Themed notification bars do not auto-assign saved logins to a folder"}
+{"item_id": "55f05cd30d40227a", "verdict": "not_shipped", "cid": null, "reason": "None of the listed candidates adds pattern-based password generation"}
+{"item_id": "00bb41d3efc35428", "verdict": "not_shipped", "cid": null, "reason": "No candidate changes default passphrase length in the generator"}
+{"item_id": "9f1fa22677444e9e", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds purchasable extra seats for the Family plan"}
+{"item_id": "2e80a309c0b6b5ab", "verdict": "not_shipped", "cid": null, "reason": "No candidate changes No folder handling or folder display"}
+{"item_id": "b3dc20ac556c2ee7", "verdict": "partial", "cid": 5, "reason": "Variable automation triggers cover template trigger variables, not general variables in settings"}
+{"item_id": "d756353d4f6c1349", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds rolling or new cycle options for utility meters"}
+{"item_id": "2fdeb00e7ba59712", "verdict": "not_shipped", "cid": null, "reason": "New blueprint selectors do not add a QA process or blueprint store"}
+{"item_id": "bbf0cb771259d358", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds a NOT condition or OR conditions for cards"}
+{"item_id": "ff45b6de197223d9", "verdict": "partial", "cid": 4, "reason": "Step aliases annotate automations like notes, but no copy-paste in the automation editor"}
+{"item_id": "bcbfb9d4a8a7c51e", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds sound output or other Raspberry Pi hardware features"}
+{"item_id": "8f21160fa10ec2c6", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds Synology DSM uptime, camera, or delay features"}
+{"item_id": "d966543fdab03420", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds derived or inherited automations and scripts"}
+{"item_id": "742691c70caec996", "verdict": "not_shipped", "cid": null, "reason": "Media player integration tweaks; nothing clearly addresses the broad media player overhaul ask"}
+{"item_id": "5a0af002cd747fb9", "verdict": "not_shipped", "cid": null, "reason": "None of the listed candidates adds a light snapshot service"}
+{"item_id": "e7d0efd35e62f502", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds a list view in the media browser"}
+{"item_id": "4c6aa51d2334848f", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds row or column spanning in the grid card"}
+{"item_id": "18979ef3eb6a0124", "verdict": "partial", "cid": 2, "reason": "Developer states tool now shows entity names and wildcard filtering, a partial presentation improvement"}
+{"item_id": "ca7fdf8868c33cda", "verdict": "not_shipped", "cid": null, "reason": "Nettigo and VeSync additions do not add uHoo sensors, Flair vents, or air fryers"}
+{"item_id": "3c37a0d8d69c7556", "verdict": "partial", "cid": 2, "reason": "Select selector gives dropdown choices in blueprints, but no dictionary or list selector"}
+{"item_id": "4ad8cc6a2cd166d7", "verdict": "partial", "cid": 1, "reason": "Adds other Homematic IP devices (HDM1, DRD3) but not HmIP-BROLL"}
+{"item_id": "70813f08ffab93ea", "verdict": "not_shipped", "cid": null, "reason": "No candidate allows sensor scan_interval above 60 seconds"}
+{"item_id": "6912fde3557c460c", "verdict": "not_shipped", "cid": null, "reason": "None of the listed candidates adds tvheadend or netdata connections"}
+{"item_id": "5536680de0ecb4a9", "verdict": "not_shipped", "cid": null, "reason": "None of the listed candidates adds Nabu Casa configuration backup"}
+{"item_id": "1ea5cfe330c8ebee", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds a count-up timer or timer changes"}
+{"item_id": "773d7d30f59a86b0", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds Intergas incomfort LAN2RF gateway support"}
+{"item_id": "cd9432abe69537ba", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds a Snap package or package configuration changes"}

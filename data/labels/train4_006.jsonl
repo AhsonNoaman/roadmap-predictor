@@ -1,0 +1,60 @@
+{"item_id": "0eb4ff8f75dadb5a", "verdict": "not_shipped", "cid": null, "reason": "No candidate addresses renaming Z-Wave devices; only generic device navigation and diagnostics."}
+{"item_id": "9cb8fe4fa79f99e5", "verdict": "not_shipped", "cid": null, "reason": "No candidates listed, so nothing delivers Echo Plus support."}
+{"item_id": "911eff17b7cdd06e", "verdict": "not_shipped", "cid": null, "reason": "No candidate mentions MagicHome devices or adds support for them."}
+{"item_id": "f6a85ee855d96917", "verdict": "not_shipped", "cid": null, "reason": "Candidates cover Z-Wave renaming and firmware updates, not Zipato RGBW light support."}
+{"item_id": "b3783242c3951543", "verdict": "not_shipped", "cid": null, "reason": "Bare File Upload and File Size headings do not show an API file-sharing folder."}
+{"item_id": "f9397561e98e4875", "verdict": "not_shipped", "cid": null, "reason": "Generic File Upload heading does not clearly deliver uploading snapshots for restore or migration."}
+{"item_id": "6f685e9d67d89383", "verdict": "not_shipped", "cid": null, "reason": "Media browser work mentions Logitech Squeezebox, not the Harmony API or integration."}
+{"item_id": "3d42af4568a41e7e", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds a moving median filter type; only history filtering and template filters."}
+{"item_id": "9f28251ef70d88da", "verdict": "not_shipped", "cid": null, "reason": "Only WiZ power monitoring listed; nothing about ISY994 heartbeat monitoring."}
+{"item_id": "e3dd13e88ba7ef5e", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds a Grohe Sense integration; candidates concern triggers and solar."}
+{"item_id": "984431949441ab4e", "verdict": "not_shipped", "cid": null, "reason": "No candidate changes picture glance card tap behavior to toggle state."}
+{"item_id": "7803cda0a7f5e923", "verdict": "not_shipped", "cid": null, "reason": "Verisure MFA and icon autocomplete do not address keys, tokens and passwords handling."}
+{"item_id": "ecf21d2ec05dbe51", "verdict": "not_shipped", "cid": null, "reason": "No candidate extends OpenSky to show carrier names."}
+{"item_id": "eec4ff598a674c63", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds a download folder option to Transmission add_torrent service."}
+{"item_id": "347c7a90748c5678", "verdict": "not_shipped", "cid": null, "reason": "No candidates listed, so no yearly reminder feature is shown."}
+{"item_id": "7f4d1df9718fd0e8", "verdict": "not_shipped", "cid": null, "reason": "New duration sensor class and Shelly covers do not add a ball valve cover class."}
+{"item_id": "e771f519daef7b52", "verdict": "not_shipped", "cid": null, "reason": "No candidate touches Buienradar forecast temperature or its sensors."}
+{"item_id": "5415b7a859d8cef1", "verdict": "not_shipped", "cid": null, "reason": "Database performance notes do not let users limit read or write queries."}
+{"item_id": "87c926e0d1fd3e81", "verdict": "not_shipped", "cid": null, "reason": "Generic automation feature headings do not clearly add else or else-if branches."}
+{"item_id": "717ee7236780f221", "verdict": "not_shipped", "cid": null, "reason": "Template selector and template entity changes do not add templating to group.set."}
+{"item_id": "90b9722feab7fdac", "verdict": "not_shipped", "cid": null, "reason": "Google Calendars integration is unrelated to a Google Assistant Firebase bridge."}
+{"item_id": "6cc5958b6feb1c0c", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds a channel number option to the Amcrest camera integration."}
+{"item_id": "144c918c1098dede", "verdict": "not_shipped", "cid": null, "reason": "No candidates listed, so Nanoleaf Aurora support is not shown."}
+{"item_id": "44bb38421be6c731", "verdict": "not_shipped", "cid": null, "reason": "Camera preload setting move does not fix TTS without NAT loopback."}
+{"item_id": "cfcabd968c00df48", "verdict": "not_shipped", "cid": null, "reason": "Gauge card and thermostat integrations do not deliver a compact thermostat card."}
+{"item_id": "b3a7f43049253759", "verdict": "not_shipped", "cid": null, "reason": "No candidates listed, so no Vorwerk Kobold component is shown."}
+{"item_id": "c8d5959b75e74ad6", "verdict": "not_shipped", "cid": null, "reason": "No candidates listed, so no Untappd API integration is shown."}
+{"item_id": "85e403815195a917", "verdict": "not_shipped", "cid": null, "reason": "No candidates listed, so mired range mapping is not shown."}
+{"item_id": "e9eba8aeaab47718", "verdict": "shipped", "cid": 3, "reason": "Honeywell Total Connect Comfort integration gained outdoor sensor support, matching outside temperature and humidity."}
+{"item_id": "56b34c20cde6d928", "verdict": "not_shipped", "cid": null, "reason": "Automation feature headings do not add folders, categories or tags for sorting."}
+{"item_id": "ff82a55c95845460", "verdict": "not_shipped", "cid": null, "reason": "No candidates listed, so no Amber Electric resolution option is shown."}
+{"item_id": "15052f268323217b", "verdict": "not_shipped", "cid": null, "reason": "No candidate lets users disable tracking of new device_tracker devices."}
+{"item_id": "999645e5ab7566f1", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds a ROTH Touchline integration or system status."}
+{"item_id": "d136260069217d71", "verdict": "not_shipped", "cid": null, "reason": "Tile card and other cards are not clearly a compact thermostat card for mobile."}
+{"item_id": "868f81cd1311a694", "verdict": "not_shipped", "cid": null, "reason": "No candidates listed, so Homematic remote support is not shown."}
+{"item_id": "0d6852b432289b41", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds a Healthchecks.io integration; only other integration updates."}
+{"item_id": "ef2788f0a2ecd39f", "verdict": "not_shipped", "cid": null, "reason": "Logbook auto-pause is unrelated to starting Home Assistant from server management."}
+{"item_id": "9ef5f65d220d2517", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds Tesla presence detection or file detection sensors."}
+{"item_id": "cd9fd101217dff52", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds a Restreamer integration; only other integration updates."}
+{"item_id": "eccc8d82284260bc", "verdict": "not_shipped", "cid": null, "reason": "Better map colors does not clearly add automatic dark mode to map card."}
+{"item_id": "0c09a4b738434152", "verdict": "not_shipped", "cid": null, "reason": "Yale and NETGEAR access items are unrelated to add-on /var/log access."}
+{"item_id": "2df3c681afc60265", "verdict": "not_shipped", "cid": null, "reason": "Only Shelly platinum status listed; nothing for Samsung Family Hub in SmartThings."}
+{"item_id": "ab67ac82402fbfdc", "verdict": "not_shipped", "cid": null, "reason": "SwitchBot bulbs do not add MyQ remote light support."}
+{"item_id": "82c604a804b4faa2", "verdict": "not_shipped", "cid": null, "reason": "No candidates listed, so no as_timestamp sanity check is shown."}
+{"item_id": "5a3aea52e494c8f8", "verdict": "not_shipped", "cid": null, "reason": "No candidates listed, so no RFXtrx cover support is shown."}
+{"item_id": "298320c6fea3ba9b", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds DNS hostname support alongside IP addresses for components."}
+{"item_id": "d91f62dd393e8a2d", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds a Sonarr sensor or integration."}
+{"item_id": "f1643aac06a0925c", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds a Netro integration; only other integration updates."}
+{"item_id": "683c1d10efa6d252", "verdict": "not_shipped", "cid": null, "reason": "Water usage insights do not add the Lidl Parkside water computer."}
+{"item_id": "1dd704d96da3c0fb", "verdict": "not_shipped", "cid": null, "reason": "Automation editor changes do not allow object or array automation variables."}
+{"item_id": "00bf1196c82c2659", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds an on/off switch to the generic heat control thermostat."}
+{"item_id": "6137bfabe23c41bc", "verdict": "not_shipped", "cid": null, "reason": "No candidates listed, so no component popularity list is shown."}
+{"item_id": "1b623a3f0106bb0f", "verdict": "not_shipped", "cid": null, "reason": "History panel filtering is not automatic recovery of a corrupt SQLite database."}
+{"item_id": "120f8f205ecf2cad", "verdict": "not_shipped", "cid": null, "reason": "No candidates listed, so no option to block supervisor auto-updates."}
+{"item_id": "a8423e4aad03c2d6", "verdict": "not_shipped", "cid": null, "reason": "Statistic card changes do not add cost or energy statistics to Tibber."}
+{"item_id": "dc61d9419920d3f2", "verdict": "not_shipped", "cid": null, "reason": "Local calendar and Awair local control do not add local Roomba support."}
+{"item_id": "943c4c536152cff3", "verdict": "not_shipped", "cid": null, "reason": "No candidate inverts Z-Wave JS covers or adds ping or device names."}
+{"item_id": "80888ac318aaf695", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds Daikin AC energy dashboard support or other Daikin changes."}
+{"item_id": "f2b03647b0d4fe14", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds per-user metric standard or server time settings."}
+{"item_id": "672faa08b881a41e", "verdict": "not_shipped", "cid": null, "reason": "Template helpers are unrelated to extending the LG Netcast component."}

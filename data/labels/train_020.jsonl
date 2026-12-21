@@ -1,0 +1,60 @@
+{"item_id": "d891c6a37fd473a6", "verdict": "not_shipped", "cid": null, "reason": "Publish frontmatter flag does not allow hosting Obsidian Publish on an intranet."}
+{"item_id": "c76f9fb5226e3b8d", "verdict": "not_shipped", "cid": null, "reason": "Publish frontmatter selection flags do not add customization or hackability to Publish sites."}
+{"item_id": "0b1d433005e7925b", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds tag suggestions; heading link change only avoids tag confusion."}
+{"item_id": "0778dbeaf0d6929c", "verdict": "not_shipped", "cid": null, "reason": "Publish frontmatter flags do not add analytics support for Publish sites."}
+{"item_id": "1ee3b860e0b2b9eb", "verdict": "not_shipped", "cid": null, "reason": "iOS fixes listed do not add Shortcuts app support."}
+{"item_id": "50ffe512786058c0", "verdict": "not_shipped", "cid": null, "reason": "Question about voting on features is not delivered by any release note line."}
+{"item_id": "0ba0b4d0f50fb2df", "verdict": "not_shipped", "cid": null, "reason": "Copy share link is for community plugins, not copying a Publish page URL."}
+{"item_id": "1f4cb24dfa7f9a9f", "verdict": "not_shipped", "cid": null, "reason": "Removing a hardcoded search hotkey does not deliver the requested search results hotkeys."}
+{"item_id": "a3b1db1563b6e894", "verdict": "not_shipped", "cid": null, "reason": "Sync history and hotkey sync do not allow sharing a vault with others."}
+{"item_id": "a9fc1486d324dec5", "verdict": "not_shipped", "cid": null, "reason": "Saved folding state and hotkey changes do not add folding in preview mode."}
+{"item_id": "df71482e10150367", "verdict": "partial", "cid": 9, "reason": "Dropping outline items creates heading links, a smaller part of drag-to-link notes."}
+{"item_id": "ff7a937e0ff0ce9a", "verdict": "partial", "cid": 4, "reason": "Rearranging headings from outline matches another title; mermaid diagrams in outline absent."}
+{"item_id": "05c877778d8b9534", "verdict": "not_shipped", "cid": null, "reason": "Graph highlight color is unrelated to highlighting text with pipelinks or highlight syntax."}
+{"item_id": "773c36e90a34a865", "verdict": "not_shipped", "cid": null, "reason": "Vague graph view ideas not clearly delivered; animation and highlight tweaks are generic."}
+{"item_id": "c5178c961256cf37", "verdict": "not_shipped", "cid": null, "reason": "No candidate lets the quick switcher create a new note."}
+{"item_id": "82d5ebebfe7e1685", "verdict": "not_shipped", "cid": null, "reason": "Importing shared files into attachment folder is not a new attachment folder option."}
+{"item_id": "85db00107ebb9239", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds per-folder sort settings in the file explorer."}
+{"item_id": "1642c19282411b67", "verdict": "not_shipped", "cid": null, "reason": "HTML sanitizing and Android sharing do not add or improve PDF export."}
+{"item_id": "61e1aa63aeb5d777", "verdict": "not_shipped", "cid": null, "reason": "No candidate here adds slash-triggered autocomplete; listed items are graph and publish changes."}
+{"item_id": "cf9d0a62d5dbf90d", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds tag aliases or note alias support."}
+{"item_id": "5fc332d26dbff387", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds filtering to tag pane, backlinks or elsewhere."}
+{"item_id": "cebdab0c5fea4a9d", "verdict": "not_shipped", "cid": null, "reason": "Default editing mode setting does not enable editing multiple notes at once."}
+{"item_id": "d751a475a68dc0e7", "verdict": "not_shipped", "cid": null, "reason": "No candidate improves unlinked mentions or links them automatically."}
+{"item_id": "88c9ee309a5ae3eb", "verdict": "not_shipped", "cid": null, "reason": "Context menu additions target headings and navigation, not a context menu for links."}
+{"item_id": "c8e34b047fda4140", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds a configurable homepage note on mobile."}
+{"item_id": "f392532d97b09fe6", "verdict": "not_shipped", "cid": null, "reason": "Sync hotkey and restore features do not extend sync to all file types."}
+{"item_id": "253ba82e2c7f31a9", "verdict": "not_shipped", "cid": null, "reason": "No candidate hides YAML frontmatter in edit mode."}
+{"item_id": "5b576c0c0ae4e24d", "verdict": "not_shipped", "cid": null, "reason": "show-plugin URI action does not add block or heading anchors to Obsidian URIs."}
+{"item_id": "5879384b387b1ac7", "verdict": "shipped", "cid": 1, "reason": "Spell checker languages can now be changed on Windows and Linux, delivering other languages."}
+{"item_id": "d1754a6f6e090e5a", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds image link format or relative path settings."}
+{"item_id": "b3be5242aaf9c71e", "verdict": "partial", "cid": 2, "reason": "Word count now recomputes less often, reducing status bar churn but not clearly removing motion."}
+{"item_id": "4c6e6029b7568ca8", "verdict": "not_shipped", "cid": null, "reason": "Slash commands and plugin APIs do not deliver a quiz-type plugin."}
+{"item_id": "f2bcf26bee5a381a", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds alternate titles for notes; syntax items are unrelated."}
+{"item_id": "332cdb8ef6ba65e4", "verdict": "not_shipped", "cid": null, "reason": "Hiding the # on heading links does not replicate the Gwern site setup."}
+{"item_id": "e22b3b908b8917da", "verdict": "not_shipped", "cid": null, "reason": "Hiding the # on heading links does not add cascading or inherited tags."}
+{"item_id": "0ffdb1949d9894d0", "verdict": "not_shipped", "cid": null, "reason": "Theme store revamp and workspace events do not add per-workspace themes."}
+{"item_id": "4af13b1fefdb3525", "verdict": "partial", "cid": 1, "reason": "Mermaid blocks now render, matching Mermaid integration title, but non-English mermaid links absent."}
+{"item_id": "d388a10f175fac38", "verdict": "not_shipped", "cid": null, "reason": "Graph animation changes do not add a relax or stretch function to graph view."}
+{"item_id": "d6139dbc9cbf6ec6", "verdict": "not_shipped", "cid": null, "reason": "No candidate makes readable line length adjustable or toggleable."}
+{"item_id": "7706bd22965ee692", "verdict": "partial", "cid": 1, "reason": "Ctrl/Cmd or middle-click opens daily note separately, close to but not clearly a new window."}
+{"item_id": "3770919d2a0ee055", "verdict": "not_shipped", "cid": null, "reason": "Edit mode and live preview changes listed here do not mention syntax highlighting."}
+{"item_id": "815d5b503af71049", "verdict": "not_shipped", "cid": null, "reason": "Separating hotkeys into own file does not split permanent and ephemeral config."}
+{"item_id": "1cc0b8d1c5d16b82", "verdict": "not_shipped", "cid": null, "reason": "No candidate lets section search include subheadings; generic includes lines do not count."}
+{"item_id": "6c31c2d1e8ad6a53", "verdict": "not_shipped", "cid": null, "reason": "Daily note opening tweaks do not always reuse the same pinned pane."}
+{"item_id": "09635d2d42ab3bc5", "verdict": "not_shipped", "cid": null, "reason": "Draggable graph nodes do not lock highlighted nodes via button or hotkey."}
+{"item_id": "e83aae779125a2e6", "verdict": "not_shipped", "cid": null, "reason": "No candidate changes the maximize button into a restore button when maximized."}
+{"item_id": "482a5a6e6a465cc7", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds bracket matching or the other requested matching features."}
+{"item_id": "c99a0f94c4d5b09c", "verdict": "not_shipped", "cid": null, "reason": "No candidate changes macOS Dock icon behaviour or adds a Dock recent files menu."}
+{"item_id": "7ac58e5de1041ff4", "verdict": "not_shipped", "cid": null, "reason": "Embed rendering improvements do not display embedded blocks as simple inline text."}
+{"item_id": "b34f240369a0e1ae", "verdict": "not_shipped", "cid": null, "reason": "Plugin API and share link changes do not add plugin groups or folders."}
+{"item_id": "4e7d1f3886357aa7", "verdict": "not_shipped", "cid": null, "reason": "Inline LaTeX and footnote parsing do not add block or inline comment syntax."}
+{"item_id": "05d3a32caa3d0a34", "verdict": "shipped", "cid": 2, "reason": "Code syntax highlighting added for source mode and live preview editors."}
+{"item_id": "2cbaa070c031b0e7", "verdict": "not_shipped", "cid": null, "reason": "No candidate fixes Alt+E hotkeys being registered as Alt plus dead key."}
+{"item_id": "2eb7ae88877b5821", "verdict": "not_shipped", "cid": null, "reason": "Only generic includes-all-features lines; nothing adds aliases to unlinked references."}
+{"item_id": "36df913f7f5995d7", "verdict": "not_shipped", "cid": null, "reason": "Per-file undo history is not compressing the navigate back history."}
+{"item_id": "17e7cacfdca6ede1", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds vault zones, filters or focus areas."}
+{"item_id": "6f951dbb8fd44553", "verdict": "not_shipped", "cid": null, "reason": "No candidate auto-focuses the search field when tapping the search icon."}
+{"item_id": "fc2fb9219469fee3", "verdict": "not_shipped", "cid": null, "reason": "No candidate adds a views counter for notes or published pages."}
+{"item_id": "30272e3bae67f417", "verdict": "partial", "cid": 2, "reason": "Middle click opening links in new panes matches another title; Ctrl+Shift+N new pane absent."}
+{"item_id": "5317665ea00c46fa", "verdict": "not_shipped", "cid": null, "reason": "No candidate differentiates search result color from text highlight color."}
